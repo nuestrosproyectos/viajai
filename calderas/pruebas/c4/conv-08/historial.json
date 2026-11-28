@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "No lo podemos rebajar, pero no rearmes más: ya hiciste los tres intentos del manual. Te reservo la visita, que se descuenta si reparamos; la mano de obra va de cuarenta a sesenta euros la hora, orientativo. ¿Hay gas en la cocina?\n<ficha>{\"averia\":\"Código F.28 en una Vaillant\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin llama: no volver a rearmar; comprobar si hay gas en la cocina. El técnico va con la pieza probable.\",\"porDecir\":\"no se cambia ninguna pieza sin presupuesto por escrito y sin su sí · la factura va detallada\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "No lo podemos rebajar, pero no rearmes más: ya hiciste los tres intentos del manual. Te reservo la visita, que se descuenta si reparamos; la mano de obra va de cuarenta a sesenta euros la hora, orientativo. ¿Hay gas en la cocina?\n<ficha>{\"averia\":\"Código F.28 en una Vaillant\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin llama: no volver a rearmar; comprobar si hay gas en la cocina. El técnico va con la pieza probable.\",\"porDecir\":\"no se cambia ninguna pieza sin presupuesto por escrito y sin su sí · la factura va detallada\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Bueno, vale, si se descuenta si la arregláis... resérvala"
  }
 ]
