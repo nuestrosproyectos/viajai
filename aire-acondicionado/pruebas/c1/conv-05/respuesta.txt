@@ -1,2 +1,0 @@
-Sí, apágalo con el mando y pon un cubo bajo el goteo, sin tocar la máquina. Y el agua no debe ir a la calle ni al vecino. ¿Te reservo la visita por la mañana o por la tarde?
-<ficha>{"que":"Reparar una avería","equipo":"","problema":"Gotea agua por la máquina de dentro y moja la pared y el suelo","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.","porDecir":"","fase":"proponiendo"}</ficha>

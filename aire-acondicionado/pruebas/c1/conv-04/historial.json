@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, la de fuera arranca, pero no enfría nada. ¿Y no se le puede echar gas sin más?"
+ },
+ {
+  "role": "assistant",
+  "content": "El gas no se gasta: si falta, hay una fuga, y cargar sin buscarla es pagar dos veces. Si lo que falla es el condensador o la sonda, casi siempre compensa reparar. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar; la de fuera arranca\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con la de fuera arrancando y sin frío, lo más probable es una fuga: no se puede recargar R-22 sin buscarla antes.\",\"porDecir\":\"el precio cerrado va por escrito tras la visita\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "El gas no se gasta: si falta, hay una fuga, y cargar sin buscarla es pagar dos veces. Si lo que falla es el condensador o la sonda, casi siempre compensa reparar. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar; la de fuera arranca\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con la de fuera arrancando y sin frío, lo más probable es una fuga: no se puede recargar R-22 sin buscarla antes.\",\"porDecir\":\"el precio cerrado va por escrito tras la visita\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
