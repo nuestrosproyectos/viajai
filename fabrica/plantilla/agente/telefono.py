@@ -29,6 +29,7 @@ from livekit.agents import Agent, AgentServer, JobContext, RunContext, ToolError
 
 import agente
 from agente import Negocio, Tecnico, atender, cargar_negocio
+from avisar import avisar
 
 log = logging.getLogger("fabrica")
 
@@ -75,7 +76,7 @@ def registrar_aviso(neg: Negocio, datos: dict, envio: dict, llamante: str | None
     """Guarda la solicitud del teléfono (y la manda al servidor de avisos si está puesto). Devuelve el nº de aviso."""
     numero = "T-" + time.strftime("%y%m%d-%H%M%S")
     registro = {**datos, **{k: v for k, v in envio.items() if v not in ("", None)},
-                "numero": numero, "origen": "teléfono", "web": neg.id, "marca": neg.web["marca"],
+                "numero": numero, "origen": "teléfono", "web": neg.id, "marca_web": neg.web["marca"],
                 "llamante": llamante or "", "creado": time.strftime("%Y-%m-%dT%H:%M:%S%z")}
     with AVISOS_ARCHIVO.open("a", encoding="utf-8") as f:
         f.write(json.dumps(registro, ensure_ascii=False) + "\n")
@@ -87,6 +88,7 @@ def registrar_aviso(neg: Negocio, datos: dict, envio: dict, llamante: str | None
         except Exception as e:  # queda guardada en el archivo igualmente
             log.warning("no se pudo mandar el aviso al servidor: %s", e)
     log.info("AVISO DE TELÉFONO %s: %s", numero, json.dumps(registro, ensure_ascii=False)[:300])
+    avisar(registro, neg.web["marca"])  # WhatsApp a Juan (si está configurado)
     return numero
 
 

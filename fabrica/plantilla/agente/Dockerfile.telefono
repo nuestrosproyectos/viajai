@@ -6,7 +6,7 @@ ENV PYTHONUNBUFFERED=1
 WORKDIR /app/fabrica/plantilla/agente
 COPY fabrica/plantilla/agente/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
-COPY fabrica/plantilla/agente/agente.py fabrica/plantilla/agente/decir.py fabrica/plantilla/agente/apuntador.py fabrica/plantilla/agente/telefono.py ./
+COPY fabrica/plantilla/agente/agente.py fabrica/plantilla/agente/decir.py fabrica/plantilla/agente/apuntador.py fabrica/plantilla/agente/telefono.py fabrica/plantilla/agente/avisar.py ./
 # Las carpetas <web>/agente de todas las webs (las genera node fabrica/construir.mjs --todas)
 COPY accidentes-trafico/agente /app/accidentes-trafico/agente
 COPY aire-acondicionado/agente /app/aire-acondicionado/agente

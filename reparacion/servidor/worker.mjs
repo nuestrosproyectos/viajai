@@ -89,8 +89,10 @@ async function aviso(req, env) {
   let a;
   try { a = await req.json(); } catch { return new Response("JSON no válido", { status: 400 }); }
   const limpio = {};
-  for (const k of ["tipo", "nombre", "telefono", "direccion", "municipio", "aparato", "marca", "modelo", "averia", "codigo", "franja", "urgente", "notas", "origen", "creado"])
-    if (a[k] != null) limpio[k] = String(a[k]).slice(0, 500);
+  // Los campos de la solicitud cambian de una web a otra (aparato y marca en Reparo; caldera y código en calderas…):
+  // se guardan todos los de texto, salvo la ficha completa y la página, con un tope por si alguien abusa.
+  for (const [k, v] of Object.entries(a).slice(0, 40))
+    if (v != null && typeof v !== "object" && /^[a-z_]{1,20}$/.test(k) && !["ficha", "pagina"].includes(k)) limpio[k] = String(v).slice(0, 500);
   if (!limpio.telefono) return new Response("Falta el teléfono", { status: 400 });
 
   // 1) Guardar en la base de datos de Cloudflare (D1), si está configurada
@@ -105,12 +107,54 @@ async function aviso(req, env) {
       body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT, text: texto })
     }).catch(() => {});
   }
-  // 3) Reenviar a cualquier otra herramienta (hoja de Google, CRM...) si hay AVISOS_WEBHOOK
+  // 3) WhatsApp a Juan con cada solicitud (las del teléfono ya lo mandan desde el agente: no se repite)
+  if (limpio.origen !== "teléfono") await whatsapp(env, limpio);
+  // 4) Reenviar a cualquier otra herramienta (hoja de Google, CRM...) si hay AVISOS_WEBHOOK
   if (env.AVISOS_WEBHOOK) {
     await fetch(env.AVISOS_WEBHOOK, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(limpio) }).catch(() => {});
   }
   return Response.json({ ok: true });
 }
+
+// ---- Aviso por WhatsApp (pedido por Juan el 28-11-2026). Mismo texto que el agente del teléfono (avisar.py).
+// WHATSAPP_MODO = "callmebot" (gratis, a tu propio WhatsApp; clave en WHATSAPP_CLAVE) o "meta" (API oficial:
+// WHATSAPP_TOKEN, WHATSAPP_NUMERO_ID y una plantilla aprobada con un parámetro, WHATSAPP_PLANTILLA).
+// WHATSAPP_DESTINO: el móvil que recibe los avisos, con prefijo y sin +: 34600111222.
+const ETIQUETAS = { averia: "Avería", caldera: "Caldera", codigo: "Código", energia: "Energía", aparato: "Aparato", marca: "Marca",
+  modelo: "Modelo", que: "Necesita", equipo: "Equipo", problema: "Qué le pasa", exterior: "Máquina de fuera" };
+const NO_CASO = ["nombre", "telefono", "direccion", "municipio", "franja", "tipo", "urgente", "notas", "numero", "origen", "web",
+  "marca_web", "llamante", "creado", "inicio"];
+
+function textoAviso(r) {
+  const tel = String(r.telefono || "").replace(/\D/g, ""), telBonito = tel.length === 9 ? `${tel.slice(0, 3)} ${tel.slice(3, 6)} ${tel.slice(6)}` : tel;
+  const lineas = [`${r.urgente === "true" ? "🚨 URGENTE · " : "🔧 "}Nueva solicitud${r.marca_web ? " de " + r.marca_web : ""}${r.origen ? ` (${r.origen})` : ""}`,
+    [r.nombre, telBonito].filter(Boolean).join(" · "),
+    ...Object.entries(r).filter(([k, v]) => !NO_CASO.includes(k) && String(v).trim()).slice(0, 5)
+      .map(([k, v]) => `${ETIQUETAS[k] || k[0].toUpperCase() + k.slice(1)}: ${v}`),
+    [[r.direccion, r.municipio].filter(Boolean).join(", "), r.franja].filter(Boolean).join(" · "),
+    r.notas ? "Notas: " + r.notas.slice(0, 300) : "", r.numero ? "Nº " + r.numero : ""];
+  return lineas.filter(l => l && l.trim()).join("\n");
+}
+
+async function whatsapp(env, r) {
+  if (!env.WHATSAPP_MODO || !env.WHATSAPP_DESTINO) return false;
+  const texto = textoAviso(r);
+  try {
+    if (env.WHATSAPP_MODO === "callmebot") {
+      const q = new URLSearchParams({ phone: env.WHATSAPP_DESTINO, text: texto, apikey: env.WHATSAPP_CLAVE });
+      return (await fetch("https://api.callmebot.com/whatsapp.php?" + q)).ok;
+    }
+    if (env.WHATSAPP_MODO === "meta") {
+      const cuerpo = { messaging_product: "whatsapp", to: env.WHATSAPP_DESTINO, type: "template",
+        template: { name: env.WHATSAPP_PLANTILLA || "nueva_solicitud", language: { code: "es" },
+          components: [{ type: "body", parameters: [{ type: "text", text: texto.replace(/\n/g, " · ").slice(0, 1000) }] }] } };
+      return (await fetch(`https://graph.facebook.com/v21.0/${env.WHATSAPP_NUMERO_ID}/messages`, { method: "POST",
+        headers: { "content-type": "application/json", authorization: "Bearer " + env.WHATSAPP_TOKEN }, body: JSON.stringify(cuerpo) })).ok;
+    }
+  } catch (e) { console.error("WhatsApp:", e?.message); }
+  return false;
+}
+export { textoAviso };
 
 // Pase de 10 minutos para que el navegador del cliente entre en una sala nueva de
 // LiveKit, donde LiveKit Cloud envía al agente "andres" (dispatch explícito).

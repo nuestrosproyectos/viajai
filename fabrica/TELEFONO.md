@@ -23,7 +23,8 @@ Decidido por Juan el 28-11-2026: los clientes llaman al **móvil de Juan (Orange
 1. **Cuentas y claves**: LiveKit Cloud, Deepgram, ElevenLabs y Anthropic (van en `fabrica/plantilla/agente/.env`, nunca en GitHub).
 2. **Número de Zadarma** (≈2 €/mes): piden DNI o CIF y una dirección.
 3. **LiveKit, entrada de llamadas**: crear la «troncal de entrada» con el número de Zadarma y una regla que mande cada llamada al agente `andres-telefono`.
-4. **Zadarma**: en el número, desviar las llamadas a la dirección SIP de LiveKit del proyecto. *(Por comprobar en la primera prueba.)*
+4. **Zadarma**: en «Números virtuales», el engranaje del número → «Servidor externo (SIP URI)»: `+34NÚMERO@PROYECTO.sip.livekit.cloud`. *(Por comprobar en la primera prueba: hay casos de «No trunk found» entre Zadarma y LiveKit que se arreglan creando antes la troncal de entrada en LiveKit con ese número.)*
+   - En Granada, Zadarma da números **858** (también de Granada; el 958 no lo ofrece). Piden DNI o CIF (por las dos caras) y una dirección en España.
 5. **Arrancar a Andrés**: `TELEFONO_WEBS=calderas,aire-acondicionado python fabrica/plantilla/agente/telefono.py start` (o la imagen `Dockerfile.telefono`).
 6. **Juan, en su móvil Orange**, una sola vez:
    - `**61*NÚMERO#` → salta Andrés si no lo coge.
@@ -34,7 +35,9 @@ Decidido por Juan el 28-11-2026: los clientes llaman al **móvil de Juan (Orange
 ## Dónde quedan las solicitudes
 - En `avisos-telefono.jsonl` (una por línea, con el negocio, los datos, si es urgente y el número desde el que llamó). **No se sube a GitHub** (datos personales).
 - Si se pone `AVISOS_URL` (el `/aviso` del servidor de las webs), salen también en el panel de avisos, igual que las de la web.
-- Pendiente (siguiente paso, con OK): que a Juan le llegue un WhatsApp o un correo con cada solicitud nueva.
+- **WhatsApp a Juan con cada solicitud** (hecho el 28-11-2026, `avisar.py` y el servidor de las webs): llega al momento con negocio, nombre, teléfono, avería, dirección, franja, notas y «URGENTE» si lo es. Vale para las del teléfono y las de la web (sin repetir).
+  - **Gratis (CallMeBot)**: guardar en el móvil el contacto de CallMeBot (número en callmebot.com), mandarle «I allow callmebot to send me messages», y la clave que contesta va en `WHATSAPP_CLAVE`. Su uso gratis es personal.
+  - **Oficial (Meta)**: desde un número de empresa (puede ser el de Zadarma) a unos 0,017 € + IVA por aviso; hace falta cuenta de Meta Business y una plantilla aprobada. Más adelante, si crece.
 
 ## Comprobado sin llamada real (28-11-2026)
 - `prueba` de las piezas: carga los negocios, lee el número de quien llama (y número oculto), ofrece llamar a ese mismo, no envía sin datos, guarda la solicitud con el número de aviso, la recepción pasa al negocio correcto y rechaza uno que no está. 17 de 17 bien.

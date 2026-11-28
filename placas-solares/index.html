@@ -1656,7 +1656,7 @@ function pintarDocumentos(d) {
 
 async function registrarAviso(aviso) {
   avisoHecho = aviso.origen === "técnico virtual" || aviso.origen === "cliente" ? true : avisoHecho;
-  const registro = { ...aviso, ficha: fichaActual, creado: new Date().toISOString(), pagina: location.href.slice(0, 200) };
+  const registro = { ...aviso, marca_web: N.marca || N.nombre || "", ficha: fichaActual, creado: new Date().toISOString(), pagina: location.href.slice(0, 200) };
   let guardado = false;
   try { const db = await pDb; if (db) { await db.collection("avisos").add(registro); guardado = true; } } catch {}
   if (SERVIDOR) { try { const r = await fetch(SERVIDOR + "/aviso", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(registro) }); guardado = guardado || r.ok; } catch {} }

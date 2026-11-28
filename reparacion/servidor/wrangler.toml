@@ -27,6 +27,10 @@ simple = { limit = 30, period = 60 }
 #   npx wrangler secret put TELEGRAM_TOKEN      (opcional)
 #   npx wrangler secret put TELEGRAM_CHAT       (opcional)
 #   npx wrangler secret put AVISOS_WEBHOOK      (opcional)
+#   Aviso por WhatsApp a Juan con cada solicitud (opcional):
+#   npx wrangler secret put WHATSAPP_MODO       (callmebot o meta)
+#   npx wrangler secret put WHATSAPP_DESTINO    (34 + tu móvil, sin + ni espacios)
+#   npx wrangler secret put WHATSAPP_CLAVE      (callmebot)  · o WHATSAPP_TOKEN + WHATSAPP_NUMERO_ID + WHATSAPP_PLANTILLA (meta)
 #   Llamada de voz con LiveKit (opcional):
 #   npx wrangler secret put LIVEKIT_URL         (wss://TU-PROYECTO.livekit.cloud)
 #   npx wrangler secret put LIVEKIT_API_KEY
