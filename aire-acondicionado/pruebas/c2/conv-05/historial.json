@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Cae al suelo, no hay enchufes cerca. Vale, reserva la visita"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te apunto la visita. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y si el agua viene de hielo, suele ser por filtros muy sucios o una fuga de gas.\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo; cae al suelo, no hay enchufes cerca\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisar el desagüe y la bandeja; si el agua llega a enchufes o al cuadro, apagar y bajar el automático del aire.\",\"porDecir\":\"El agua del desagüe nunca debe caer a la calle ni al vecino\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te apunto la visita. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y si el agua viene de hielo, suele ser por filtros muy sucios o una fuga de gas.\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo; cae al suelo, no hay enchufes cerca\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisar el desagüe y la bandeja; si el agua llega a enchufes o al cuadro, apagar y bajar el automático del aire.\",\"porDecir\":\"El agua del desagüe nunca debe caer a la calle ni al vecino\",\"fase\":\"datos\"}</ficha>"
  }
 ]

@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Ya, pero yo solo quiero que me la carguen, sin líos. ¿No se puede?"
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo, pero el gas no se gasta: si falta, hay una fuga, y lo correcto es buscarla, repararla, hacer vacío y cargar. Solo una empresa habilitada puede hacerlo, y lo somos. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"que\":\"Cargar gas\",\"equipo\":\"\",\"problema\":\"Se le ha quedado sin gas; también se quedó el año pasado\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Entiendo, pero el gas no se gasta: si falta, hay una fuga, y lo correcto es buscarla, repararla, hacer vacío y cargar. Solo una empresa habilitada puede hacerlo, y lo somos. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"que\":\"Cargar gas\",\"equipo\":\"\",\"problema\":\"Se le ha quedado sin gas; también se quedó el año pasado\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

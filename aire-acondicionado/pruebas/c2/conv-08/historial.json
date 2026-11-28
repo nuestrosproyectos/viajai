@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "En internet he visto algunos más baratos. ¿No me lo podéis dejar en 40 aunque sea?"
+ },
+ {
+  "role": "assistant",
+  "content": "Lo que sí puedo decirte es que si reparamos, esos sesenta euros con cincuenta se descuentan del arreglo, así que no es un gasto extra. No puedo rebajarla. ¿Te reservo la visita?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería se descuenta si reparamos; el precio de la reparación va por escrito antes de hacer nada.\",\"porDecir\":\"En Granada el aire sirve de frío y de calefacción · Se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Lo que sí puedo decirte es que si reparamos, esos sesenta euros con cincuenta se descuentan del arreglo, así que no es un gasto extra. No puedo rebajarla. ¿Te reservo la visita?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería se descuenta si reparamos; el precio de la reparación va por escrito antes de hacer nada.\",\"porDecir\":\"En Granada el aire sirve de frío y de calefacción · Se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

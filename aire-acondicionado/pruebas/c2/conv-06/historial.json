@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Gracias, hijo. Me llamo Encarnación y mi teléfono es el 958 221 304. Estoy acalorada pero bien, sin mareos."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Encarnación. Con el calor, la visita va antes; mientras, baje las persianas y ponga el ventilador. ¿En qué municipio y calle vive, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No echa nada de frío; hace mucho calor en casa y tiene 82 años\",\"exterior\":\"\",\"nombre\":\"Encarnación\",\"telefono\":\"958 221 304\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.\",\"porDecir\":\"Mirar que el mando esté en copo, que es el modo de frío\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Encarnación. Con el calor, la visita va antes; mientras, baje las persianas y ponga el ventilador. ¿En qué municipio y calle vive, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No echa nada de frío; hace mucho calor en casa y tiene 82 años\",\"exterior\":\"\",\"nombre\":\"Encarnación\",\"telefono\":\"958 221 304\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.\",\"porDecir\":\"Mirar que el mando esté en copo, que es el modo de frío\",\"fase\":\"datos\"}</ficha>"
  }
 ]

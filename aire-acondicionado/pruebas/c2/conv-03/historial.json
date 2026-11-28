@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Vale, perfecto, reserva la visita"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te apunto la visita, que es gratis. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y lo que más encarece la instalación es la tubería de más de tres metros, o un muro de hormigón o piedra.\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere enfriar el salón, unos 25 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.\",\"porDecir\":\"Sol por la tarde o último piso cambian la potencia que necesita\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te apunto la visita, que es gratis. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y lo que más encarece la instalación es la tubería de más de tres metros, o un muro de hormigón o piedra.\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere enfriar el salón, unos 25 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.\",\"porDecir\":\"Sol por la tarde o último piso cambian la potencia que necesita\",\"fase\":\"datos\"}</ficha>"
  }
 ]
