@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Voy a llamar ahora mismo. Luego os escribo para lo del técnico"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, llama ya desde fuera al nueve cero cero, siete cinco cero, siete cinco cero, o al 112. No entres en casa hasta que la distribuidora diga que es seguro. Cuando hayas llamado, escríbenos y lo organizamos.\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya está fuera de casa. Llamar desde fuera a la distribuidora (900 750 750) o al 112, y no entrar hasta que digan que es seguro.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Perfecto, llama ya desde fuera al nueve cero cero, siete cinco cero, siete cinco cero, o al 112. No entres en casa hasta que la distribuidora diga que es seguro. Cuando hayas llamado, escríbenos y lo organizamos.\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya está fuera de casa. Llamar desde fuera a la distribuidora (900 750 750) o al 112, y no entrar hasta que digan que es seguro.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Bueno, vale, si se descuenta de la reparación... resérvamela"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te la apunto. El precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Se bloquea con F.28\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Quiere la visita. Con F.28 que vuelve tras tres rearmes: no volver a rearmar, es de llama.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te la apunto. El precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Se bloquea con F.28\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Quiere la visita. Con F.28 que vuelve tras tres rearmes: no volver a rearmar, es de llama.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

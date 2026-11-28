@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Mil doscientos a dos mil es mucho rango. ¿El técnico me da el precio exacto de la nueva y lo de las ayudas cuando venga, o tengo que pagar la visita igual?"
+ },
+ {
+  "role": "assistant",
+  "content": "Sí, la visita son sesenta euros con cincuenta, que se descuentan si reparamos. El precio exacto y las ayudas los confirma el técnico; lo que más lo mueve es la salida de humos. Con condensación gastas un 25 % menos, orientativo. ¿Te la apunto?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Gotea y no calienta bien con 18 años: la visita dice si compensa reparar o cambiar a condensación.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Sí, la visita son sesenta euros con cincuenta, que se descuentan si reparamos. El precio exacto y las ayudas los confirma el técnico; lo que más lo mueve es la salida de humos. Con condensación gastas un 25 % menos, orientativo. ¿Te la apunto?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Gotea y no calienta bien con 18 años: la visita dice si compensa reparar o cambiar a condensación.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Perdone usted, no sé qué letras son, no veo bien la pantallita. ¿Y ese grifo de llenado cuál es? No sé dónde está, a ver si me lo explica con calma."
+ },
+ {
+  "role": "assistant",
+  "content": "No se preocupe, lo vemos despacio. El grifo de llenado es la llave con la que se echa agua a la caldera; dónde está depende del modelo, y el técnico se lo enseña. ¿Le apunto la visita?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (cree); en la pantalla sale algo que no logra leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja (0,3). Con la caldera fría, rellénela con el grifo de llenado hasta entre 1 y 1,5 bar y ciérrelo bien. Si no encuentra el grifo, el técnico se lo indica; si alguien de casa puede fotografiar la pantalla, mejor.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "No se preocupe, lo vemos despacio. El grifo de llenado es la llave con la que se echa agua a la caldera; dónde está depende del modelo, y el técnico se lo enseña. ¿Le apunto la visita?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (cree); en la pantalla sale algo que no logra leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja (0,3). Con la caldera fría, rellénela con el grifo de llenado hasta entre 1 y 1,5 bar y ciérrelo bien. Si no encuentra el grifo, el técnico se lo indica; si alguien de casa puede fotografiar la pantalla, mejor.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
