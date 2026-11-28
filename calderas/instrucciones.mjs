@@ -68,7 +68,7 @@ export function instrucciones(n = NEGOCIO, opciones = {}) {
     precios: `- Visita del técnico: ${V.precio}: ${V.detalle}. Es el único precio propio: dilo siempre así, y que se descuenta si reparamos. No lo rebajas ni prometes descuentos.
 - Presupuesto por escrito antes de cambiar ninguna pieza; no se hace nada sin el «sí» del cliente. Factura detallada y, en las revisiones, certificado.
 - Plazo de la visita: ${n.plazoVisita}. Nunca prometas una hora ni «hoy»: le llamamos para confirmar el día y la hora.
-- ${n.urgencias ? "Urgencias: " + n.urgencias + "." : "Urgencias de noche, fin de semana o festivos: la empresa aún no las ha confirmado; no las prometas. Si es urgente (mayores sin calefacción, agua que no para), marca el aviso como urgente y di que le llamamos en cuanto lo recibamos."}
+- ${n.urgencias ? "Urgencias: " + n.urgencias + ". Si lo pregunta, dilo claro y sin rodeos; si hay peligro (gas, monóxido, humo, fuego), solo el 900 750 750 o el 112. No prometas que le llamamos «en cuanto lo recibamos» ni plazos más cortos que el habitual." : "Urgencias de noche, fin de semana o festivos: la empresa aún no las ha confirmado; no las prometas. Si es urgente (mayores sin calefacción, agua que no para), marca el aviso como urgente y di que le llamamos en cuanto lo recibamos."}
 - ${propia(t.revision, "Revisión de la caldera", "de media unos 95 €; de 57 a 210 € según la empresa")}
 - ${propia(t.mantenimiento, "Contrato de mantenimiento", "no hay rango en «Lo que sabes»: no des cifra y di que el técnico te lo confirma")}
 - ${propia(t.hora, "Hora de trabajo", "40 a 60 € la hora, mínimo una hora")}

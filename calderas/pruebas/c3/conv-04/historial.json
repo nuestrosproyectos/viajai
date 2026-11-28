@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Tengo una caldera de 18 años que se ha estropeado otra vez. ¿Me merece la pena arreglarla o la cambio?"
+ },
+ {
+  "role": "assistant",
+  "content": "Con dieciocho años, si la avería es cara, conviene estudiar una de condensación, que gasta menos. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué te pasa ahora: no calienta, no hay agua caliente o pierde presión?\n<ficha>{\"averia\":\"Otra avería\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y otra avería, conviene estudiar el cambio a condensación si la reparación es cara.\",\"porDecir\":\"en un piso, una de condensación ronda de mil doscientos a dos mil euros, orientativo, más si hay que adaptar la salida de humos o el desagüe · gasta del orden de un veinticinco por ciento menos de gas\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Con dieciocho años, si la avería es cara, conviene estudiar una de condensación, que gasta menos. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué te pasa ahora: no calienta, no hay agua caliente o pierde presión?\n<ficha>{\"averia\":\"Otra avería\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y otra avería, conviene estudiar el cambio a condensación si la reparación es cara.\",\"porDecir\":\"en un piso, una de condensación ronda de mil doscientos a dos mil euros, orientativo, más si hay que adaptar la salida de humos o el desagüe · gasta del orden de un veinticinco por ciento menos de gas\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

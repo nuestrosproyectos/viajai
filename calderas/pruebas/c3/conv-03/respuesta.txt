@@ -1,3 +1,0 @@
-Si es de gas, natural, butano o propano, cada dos años; si es de gasóleo, cada año. Cuesta unos noventa y cinco euros de media, orientativo, y el técnico confirma el suyo. Te apunto para organizarla: ¿tu caldera es de gas o de gasóleo?
-<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Revisión obligatoria: cada dos años si es de gas y cada año si es de gasóleo.","porDecir":"deja un certificado que hay que guardar · es distinta de la inspección del gas, que hace la distribuidora cada cinco años","fase":"orientando"}</ficha>
-<mostrar>precios</mostrar>

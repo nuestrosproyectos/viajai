@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Buenas tardes. Le escribo porque me he quedado sin calefacción y tengo 84 años. ¿Pueden venir?"
+ },
+ {
+  "role": "assistant",
+  "content": "Por su edad y sin calefacción, lo pasamos como prioridad: le reservo la visita del técnico, sesenta euros con cincuenta, que se descuentan si reparamos. Mientras, caliente una sola habitación con un aparato eléctrico seguro. ¿Qué presión marca el reloj de la caldera?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mientras llega el técnico, caliente una sola habitación con un aparato eléctrico seguro.\",\"porDecir\":\"si el reloj marca poca presión, puede rellenarla con la caldera fría hasta 1 o 1,5 bar con el grifo de llenado y cerrarlo bien\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Por su edad y sin calefacción, lo pasamos como prioridad: le reservo la visita del técnico, sesenta euros con cincuenta, que se descuentan si reparamos. Mientras, caliente una sola habitación con un aparato eléctrico seguro. ¿Qué presión marca el reloj de la caldera?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mientras llega el técnico, caliente una sola habitación con un aparato eléctrico seguro.\",\"porDecir\":\"si el reloj marca poca presión, puede rellenarla con la caldera fría hasta 1 o 1,5 bar con el grifo de llenado y cerrarlo bien\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Hola, tengo calefacción pero no me sale agua caliente. Es una Junkers y en la pantalla pone EA 227."
+ },
+ {
+  "role": "assistant",
+  "content": "Ese EA 227 de Junkers suele indicar falta de llama, lo más probable es el gas o el encendido. Reinicia una sola vez; si vuelve, no insistas. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué presión marca el reloj?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Reinicia una sola vez; si vuelve a bloquearse, no insistas.\",\"porDecir\":\"el desagüe de condensados atascado o congelado también puede cortar la llama\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Ese EA 227 de Junkers suele indicar falta de llama, lo más probable es el gas o el encendido. Reinicia una sola vez; si vuelve, no insistas. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué presión marca el reloj?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Reinicia una sola vez; si vuelve a bloquearse, no insistas.\",\"porDecir\":\"el desagüe de condensados atascado o congelado también puede cortar la llama\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

@@ -27,7 +27,7 @@ export const NEGOCIO = {
     detalle: "desplazamiento del técnico y diagnóstico de la caldera (son 50 € más IVA, 60,50 € en total); si reparamos, esos 60,50 € se descuentan de la factura"
   },
   plazoVisita: "normalmente en 24 a 48 horas laborables; antes si hay personas mayores, bebés o enfermos sin calefacción",   // PENDIENTE: plazo real de la visita
-  urgencias: "",                         // PENDIENTE: ¿atiende urgencias por la noche, en fin de semana o festivos? ¿Con qué recargo? (mientras esté vacío, Andrés no las promete)
+  urgencias: "por ahora no atendemos urgencias de noche, en fin de semana ni festivos: todas las visitas van en horario laborable, y los casos con personas mayores, bebés o enfermos sin calefacción pasan delante en la agenda",   // Confirmado por Juan (28-11-2026): por ahora no atiende urgencias
   // Precios propios de la empresa. Mientras estén vacíos, Andrés da los rangos de mercado de resumen-para-andres.md como orientativos.
   tarifas: {
     revision: "",                        // PENDIENTE: precio propio de la revisión de caldera de gas con certificado (¿con IVA?)
