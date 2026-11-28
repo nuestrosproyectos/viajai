@@ -25,3 +25,14 @@ Fuentes leídas directamente:
 - Ley europea de IA, art. 50.1 (desde el 2-8-2026): decir al principio de la llamada que es una IA. (Fuente secundaria:
   https://artificialintelligenceact.eu/es/article/50/)
 - Instagram: sus normas prohíben los mensajes masivos o automatizados (no verificado en el texto de Meta en esta sesión).
+
+## Prueba real: técnicos en Lisboa (28-11-2026)
+- Apify `compass/crawler-google-places`, run `PzOHK5AKYZAPS29u3`, conjunto de datos `wvLA3II6wfe34MBoj` (en la cuenta de Apify de Juan).
+- Búsquedas (pt-PT, «Lisboa, Portugal», 50 por búsqueda): reparação de eletrodomésticos · assistência técnica eletrodomésticos ·
+  reparação de máquinas de lavar · técnico de eletrodomésticos. 200 resultados.
+- Ruido: unas 40 lavanderías (por «máquinas de lavar»), tiendas (Worten, FNAC, Radio Popular) y fontaneros. Quitar ese término.
+- Técnicos de electrodomésticos útiles: unos 57 fichas, unos 40 negocios distintos (SOS dos Fogões, sospiquetes y tecnicodegas
+  aparecen con varias fichas).
+- Por el nombre: 15 sociedades claras (Lda / Unipessoal / Limitada), 8 personas físicas claras, unos 18 sin saber
+  (marcas sin forma jurídica; hay que mirar el NIF en su web).
+- Climatización (para la tarifa de 42 €): 8 negocios, casi todos sociedades.
