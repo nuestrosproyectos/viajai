@@ -1,0 +1,2 @@
+Gracias, Lucía, ya lo tengo. ¿En qué municipio, calle y número está la caldera, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Revisión","caldera":"Unos 6 años","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La última revisión fue hace 3 años; en gas toca cada dos, así que conviene hacerla ya.","porDecir":"","fase":"datos"}</ficha>
