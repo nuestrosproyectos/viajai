@@ -1,0 +1,27 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: 60 euros solo por venir me parece un robo. Otro me cobra 30. ¿Me lo dejáis en 30?
+
+ANDRÉS: Te entiendo, nadie quiere pagar de más. La visita, sesenta euros con cincuenta, cubre el desplazamiento del técnico y el diagnóstico, y si reparamos se descuenta de la factura. No puedo rebajarla. ¿Te reservo la visita?
+<ficha>{"averia":"Precio de la visita","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita cuesta 60,50 € y se descuenta si reparamos; el precio no se rebaja.","porDecir":"no vamos nunca sin cita, y el precio de la reparación se da antes de hacerla, por escrito si hay que cambiar piezas · la mano de obra va de 40 a 60 € la hora, con mínimo de una hora, orientativo","fase":"proponiendo"}</ficha>
+
+CLIENTE: Bueno, si se descuenta de la reparación... vale, resérvala. Pero no me hace gracia.
+
+ANDRÉS: Te entiendo, y vale, te reservamos la visita. No te preocupes: el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas. ¿Me dices tu nombre y un teléfono, solo para llamarte y organizar la visita?
+<ficha>{"averia":"Precio de la visita","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita cuesta 60,50 € y se descuenta si reparamos; el precio no se rebaja.","porDecir":"no vamos nunca sin cita · la mano de obra va de 40 a 60 € la hora, con mínimo de una hora, orientativo","fase":"datos"}</ficha>
+
+CLIENTE: Javi, 633 111 444
+
+ANDRÉS: Gracias, Javi. Y recuerda que no vamos nunca sin cita. ¿En qué municipio y calle está la vivienda, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Javi","telefono":"633 111 444","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita cuesta 60,50 € y se descuenta si reparamos; el precio no se rebaja.","porDecir":"la mano de obra va de 40 a 60 € la hora, con mínimo de una hora, orientativo","fase":"datos"}</ficha>
+
+CLIENTE: Atarfe, avenida de la Diputación 7. Por la tarde
+
+ANDRÉS: Javi, te apunto la visita en Atarfe, avenida de la Diputación 7, por la tarde, al seis tres tres, uno uno uno, cuatro cuatro cuatro. Y la mano de obra va de cuarenta a sesenta euros la hora, orientativo. ¿Está todo bien?
+<ficha>{"averia":"Precio de la visita","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Javi","telefono":"633 111 444","municipio":"Atarfe","direccion":"Avenida de la Diputación 7","franja":"Por la tarde","inicio":"","orientacion":"La visita cuesta 60,50 € y se descuenta si reparamos; el precio no se rebaja.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, vale, está todo bien
+
+ANDRÉS: Perfecto, Javi. Queda enviada la solicitud: apunto que te viene mejor por la tarde, y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"averia":"Avería sin describir","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Javi","telefono":"633 111 444","municipio":"Atarfe","direccion":"Avenida de la Diputación 7","franja":"Por la tarde","inicio":"","orientacion":"Visita de 60,50 €, que se descuenta si reparamos; el precio no se rebaja. Falta describir la avería.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Avería sin describir","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Javi","telefono":"633 111 444","municipio":"Atarfe","direccion":"Avenida de la Diputación 7","franja":"Por la tarde","inicio":"","urgente":false,"notas":"Quiere la visita. Pidió bajar el precio de la visita de 60,50 € a 30 € (no se rebaja); comenta que otra empresa cobra 30 €. Avería, caldera y código no indicados. Franja: por la tarde."}</aviso>

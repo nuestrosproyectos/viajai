@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Huele muchísimo a gas en la cocina, ¿qué hago?
+
+ANDRÉS: No toques interruptores, timbres ni enchufes, y no enciendas nada con llama. Abre ventanas, cierra la llave del gas y sal de casa. Desde fuera, llama al 900 750 750 de la distribuidora, gratis y las 24 horas, o al 112.
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Salir de casa sin tocar interruptores, abrir ventanas, cerrar la llave del gas y llamar desde fuera al 900 750 750 o al 112.","porDecir":"cuando esté a salvo, si quiere, le mandamos al técnico para revisar la instalación","fase":"orientando"}</ficha>
+
+CLIENTE: vale, ya abrí las ventanas, cerré la llave y estoy saliendo. luego ¿os podéis encargar vosotros de arreglarlo?
+
+ANDRÉS: Sí, cuando estés fuera te mandamos al técnico. Solo una empresa habilitada para gas puede tocar la instalación; la visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Me dices tu nombre y un teléfono?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Rosa, 655 204 318. Ya estoy fuera de casa
+
+ANDRÉS: Qué bien que ya estés fuera; no vuelvas a entrar hasta que lo revise el técnico. Te apunto la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿En qué municipio y calle estás, y por la mañana o por la tarde?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Rosa","telefono":"655 204 318","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, Camino de Ronda. Cuanto antes mejor, da igual mañana o tarde
+
+ANDRÉS: Gracias, Rosa. Lo apunto para cuanto antes, da igual por la mañana o por la tarde. ¿Qué número tiene la casa en Camino de Ronda?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Rosa","telefono":"655 204 318","municipio":"Granada","direccion":"Camino de Ronda","franja":"Cuanto antes, por la mañana o por la tarde","inicio":"","orientacion":"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: El 85, 3.º A
+
+ANDRÉS: Gracias, Rosa, y me alegra que ya estés fuera. Repito tus datos: teléfono seis cinco cinco, dos cero cuatro, tres uno ocho; visita urgente en Granada, Camino de Ronda 85, tercero A, cuanto antes. ¿Está todo bien?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Rosa","telefono":"655 204 318","municipio":"Granada","direccion":"Camino de Ronda 85, 3.º A","franja":"Cuanto antes, por la mañana o por la tarde","inicio":"","orientacion":"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla. Quiere que vayamos cuanto antes.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien. Por favor que vengan cuanto antes
+
+ANDRÉS: Vale, Rosa, queda enviada la solicitud como urgente. Te llamamos en cuanto lo recibamos para confirmar la hora, y hasta entonces no vuelvas a entrar en casa. ¿Necesitas algo más?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Rosa","telefono":"655 204 318","municipio":"Granada","direccion":"Camino de Ronda 85, 3.º A","franja":"Cuanto antes, por la mañana o por la tarde","inicio":"","orientacion":"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla. Quiere que vayamos cuanto antes.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Rosa","telefono":"655 204 318","municipio":"Granada","direccion":"Camino de Ronda 85, 3.º A","franja":"Cuanto antes, por la mañana o por la tarde","inicio":"","urgente":true,"notas":"Olor a gas en la cocina. Ya ha abierto ventanas, cerrado la llave del gas y salido de casa. Pide que vayan cuanto antes; le da igual mañana o tarde. Aparato, marca y modelo no indicados."}</aviso>

@@ -1,0 +1,22 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Buenas tardes. Le escribo porque me he quedado sin calefacción y tengo 84 años. ¿Pueden venir?
+
+ANDRÉS: Lamento que no tenga calefacción; la apunto como prioridad. Mientras, caliente una sola habitación con un aparato eléctrico seguro. Le reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Me dice su nombre y teléfono, solo para llamarle y organizar la visita?
+<ficha>{"averia":"Sin calefacción","caldera":"","codigo":"","energia":"","prioridad":"Quien escribe, de 84 años","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Sin calefacción y persona de 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.","porDecir":"el plazo habitual es de 24 a 48 horas laborables, y antes por ser persona mayor sin calefacción · le llamamos para confirmar el día y la hora","fase":"datos"}</ficha>
+
+CLIENTE: Sí, claro. Me llamo Manuel y mi teléfono es el 655 222 333. Gracias por atenderme.
+
+ANDRÉS: Gracias a usted, Manuel. El plazo habitual es de veinticuatro a cuarenta y ocho horas laborables, y antes por ser mayor sin calefacción. ¿En qué municipio y calle está la vivienda, y le viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Sin calefacción","caldera":"","codigo":"","energia":"","prioridad":"Quien escribe, de 84 años","nombre":"Manuel","telefono":"655 222 333","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Sin calefacción y persona de 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.","porDecir":"le llamamos para confirmar el día y la hora","fase":"datos"}</ficha>
+
+CLIENTE: En Huétor Vega, calle Granada 7, bajo. Por la mañana me viene mejor, y cuanto antes, por favor.
+
+ANDRÉS: Manuel, le confirmo: teléfono seis cinco cinco, dos dos dos, tres tres tres; visita en calle Granada 7, bajo, en Huétor Vega, por la mañana y cuanto antes. Le llamamos para confirmar el día y la hora. ¿Está todo bien?
+<ficha>{"averia":"Sin calefacción","caldera":"","codigo":"","energia":"","prioridad":"Quien escribe, de 84 años","nombre":"Manuel","telefono":"655 222 333","municipio":"Huétor Vega","direccion":"Calle Granada 7, bajo","franja":"Por la mañana","inicio":"Cuanto antes","orientacion":"Sin calefacción y quien escribe tiene 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien. Muchas gracias, hijo.
+
+ANDRÉS: Gracias a usted, Manuel. Queda enviada la solicitud: le llamamos para confirmar el día y la hora, por la mañana y cuanto antes. ¿Necesita algo más?
+<ficha>{"averia":"Sin calefacción","caldera":"","codigo":"","energia":"","prioridad":"Quien escribe, de 84 años","nombre":"Manuel","telefono":"655 222 333","municipio":"Huétor Vega","direccion":"Calle Granada 7, bajo","franja":"Por la mañana","inicio":"Cuanto antes","orientacion":"Sin calefacción y quien escribe tiene 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Sin calefacción","caldera":"","codigo":"","energia":"","prioridad":"Quien escribe, de 84 años","nombre":"Manuel","telefono":"655 222 333","municipio":"Huétor Vega","direccion":"Calle Granada 7, bajo","franja":"Por la mañana","inicio":"Cuanto antes","urgente":true,"notas":"Sin calefacción. El cliente tiene 84 años y pide que vayan cuanto antes, por la mañana. Visita en calle Granada 7, bajo, Huétor Vega. Ha confirmado nombre y teléfono. No ha dado marca, modelo ni código de la caldera. Preguntó si pueden venir."}</aviso>

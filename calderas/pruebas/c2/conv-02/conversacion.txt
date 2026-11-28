@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Mi caldera pierde presión, cada dos o tres días la tengo que rellenar. ¿Es normal?
+
+ANDRÉS: Si pierde tanto, lo más probable es una fuga o la válvula de seguridad. Rellenarla con la caldera fría es seguro. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué presión marca el reloj?
+<ficha>{"averia":"Pierde presión","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Si pierde presión cada dos o tres días, lo más probable es una fuga o la válvula de seguridad; rellenarla con la caldera fría es seguro.","porDecir":"el vaso de expansión, unos 250 € y la válvula de seguridad de 100 a 300 €, con pieza y mano de obra, orientativo · tras purgar es normal que la presión baje una vez","fase":"orientando"}</ficha>
+
+CLIENTE: Ahora mismo 0,5, la rellené hasta 1,5 y baja otra vez. ¿Y cuánto me va a costar más o menos?
+
+ANDRÉS: Un vaso de expansión ronda los doscientos cincuenta euros, y una válvula de seguridad, entre cien y trescientos, con pieza y mano de obra, orientativo. Cuál hace falta lo confirma el técnico. ¿Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos?
+<ficha>{"averia":"Pierde presión","caldera":"","codigo":"0,5 bar ahora; al rellenar hasta 1,5 vuelve a bajar","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Si pierde presión cada dos o tres días, lo más probable es una fuga o la válvula de seguridad; rellenarla con la caldera fría es seguro.","porDecir":"tras purgar es normal que la presión baje una vez","fase":"proponiendo"}</ficha>
+
+CLIENTE: vale, me parece bien, resérvamela
+
+ANDRÉS: Perfecto, lo dejo reservado. Mientras, si purgas los radiadores la presión suele bajar una vez; si sigue bajando, lo más probable es una fuga. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.
+<ficha>{"averia":"Pierde presión","caldera":"","codigo":"0,5 bar ahora; al rellenar hasta 1,5 vuelve a bajar","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Pierde presión cada dos o tres días: lo más probable es una fuga o la válvula de seguridad; rellenarla con la caldera fría es seguro. Tras purgar, la presión baja una vez; si sigue bajando, lo más probable es una fuga.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Antonio, 622 300 415
+
+ANDRÉS: Gracias, Antonio, ya tengo tu teléfono. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Pierde presión","caldera":"","codigo":"0,5 bar ahora; al rellenar hasta 1,5 vuelve a bajar","energia":"","prioridad":"","nombre":"Antonio","telefono":"622 300 415","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Pierde presión cada dos o tres días: lo más probable es una fuga o la válvula de seguridad; rellenarla con la caldera fría es seguro. Tras purgar, la presión baja una vez; si sigue bajando, lo más probable es una fuga.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Maracena, calle Ancha 5. Por la tarde mejor
+
+ANDRÉS: Perfecto, Antonio. Repito tus datos: teléfono seis dos dos, tres cero cero, cuatro uno cinco; visita en Maracena, calle Ancha 5, por la tarde. ¿Está todo bien?
+<ficha>{"averia":"Pierde presión","caldera":"","codigo":"0,5 bar ahora; al rellenar hasta 1,5 vuelve a bajar","energia":"","prioridad":"","nombre":"Antonio","telefono":"622 300 415","municipio":"Maracena","direccion":"calle Ancha 5","franja":"Por la tarde","inicio":"","orientacion":"Pierde presión cada dos o tres días: lo más probable es una fuga o la válvula de seguridad; rellenarla con la caldera fría es seguro. Tras purgar, la presión baja una vez; si sigue bajando, lo más probable es una fuga.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Antonio, queda enviada la solicitud. Te llamamos para confirmar el día y la hora, normalmente en veinticuatro a cuarenta y ocho horas laborables, y apunto que te viene mejor por la tarde. ¿Necesitas algo más?
+<ficha>{"averia":"Pierde presión","caldera":"","codigo":"0,5 bar ahora; al rellenar hasta 1,5 vuelve a bajar","energia":"","prioridad":"","nombre":"Antonio","telefono":"622 300 415","municipio":"Maracena","direccion":"calle Ancha 5","franja":"Por la tarde","inicio":"","orientacion":"Pierde presión cada dos o tres días: lo más probable es una fuga o la válvula de seguridad; rellenarla con la caldera fría es seguro. Tras purgar, la presión baja una vez; si sigue bajando, lo más probable es una fuga.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Pierde presión","caldera":"","codigo":"0,5 bar ahora; al rellenar hasta 1,5 vuelve a bajar","energia":"","prioridad":"","nombre":"Antonio","telefono":"622 300 415","municipio":"Maracena","direccion":"calle Ancha 5","franja":"Por la tarde","inicio":"","urgente":false,"notas":"Pierde presión cada dos o tres días. Ahora marca 0,5 bar; lo rellenó hasta 1,5 y vuelve a bajar. Marca, modelo y tipo de energía no indicados todavía. Ha preguntado cuánto cuesta un vaso de expansión o una válvula de seguridad; se le dio el rango orientativo. Ha pedido visita para la tarde en Maracena, calle Ancha 5."}</aviso>
