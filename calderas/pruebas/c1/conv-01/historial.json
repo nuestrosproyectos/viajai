@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Sí, todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Listo, Carmen, la solicitud queda enviada; te llamamos para confirmar la hora del jueves por la mañana. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"jueves por la mañana\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearmar una sola vez y no insistir.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Listo, Carmen, la solicitud queda enviada; te llamamos para confirmar la hora del jueves por la mañana. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"jueves por la mañana\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearmar una sola vez y no insistir.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"jueves por la mañana\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Tiene calefacción pero no agua caliente. Junkers, código EA 227 (no hay llama). Tiene gas natural y la cocina funciona. Se le pidió foto de la etiqueta y de la pantalla; no consta que la haya enviado. No ha dicho la presión ni si ha rearmado. No indica mayores, bebés ni enfermos. No preguntó por precios ni ayudas. Sin datos de garantía ni contrato con otra empresa.\"}</aviso>"
  }
 ]

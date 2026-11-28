@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Sí, está todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Listo, Encarna, la solicitud queda enviada; le llamamos para confirmar la hora, por la mañana. ¿Necesita algo más?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"Armilla\",\"direccion\":\"calle Pablo Picasso 4\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"No abra ni pague al supuesto revisor; si insiste, avise a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Listo, Encarna, la solicitud queda enviada; le llamamos para confirmar la hora, por la mañana. ¿Necesita algo más?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"Armilla\",\"direccion\":\"calle Pablo Picasso 4\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"No abra ni pague al supuesto revisor; si insiste, avise a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"Armilla\",\"direccion\":\"calle Pablo Picasso 4\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Quiere la revisión de su calentador. Ha mencionado una bombona, sin indicar el tipo de energía. Hoy ha venido a casa un señor de la compañía del gas que quería revisar la caldera, cambiar el tubo de la bombona y cobrar 150 € en el momento. No le ha abierto y no ha pagado. No le llegó ninguna carta antes. Preguntó si hacemos calentadores: se le dijo que sí. Prefiere la visita por la mañana.\"}</aviso>"
  }
 ]
