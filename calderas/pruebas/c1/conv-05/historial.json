@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Sí, cuando estés a salvo y te digan que la casa es segura, el técnico puede venir. Ahora céntrate en la llamada al 900 750 750 o al 112, y no vuelvas a entrar hasta que te lo digan.\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Emergencia: salir de casa, no tocar interruptores ni enchufes, cerrar la llave del gas y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>",
   "original": "Sí, cuando estés a salvo y te digan que la casa es segura, el técnico puede venir. Ahora céntrate en la llamada al 900 750 750 o al 112, y no vuelvas a entrar hasta que te lo digan.\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Emergencia: salir de casa, no tocar interruptores ni enchufes, cerrar la llave del gas y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ya he llamado y me han dicho que espere fuera. Luego os aviso entonces para lo del arreglo, ¿vale?"
  }
 ]

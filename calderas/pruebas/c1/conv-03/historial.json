@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Lucía. Lo apunto para que el técnico sepa que es la revisión de tu caldera de gas. ¿En qué municipio y en qué calle está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas: la revisión es cada dos años; es distinta de la inspección del gas que aparece en la factura.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Lucía. Lo apunto para que el técnico sepa que es la revisión de tu caldera de gas. ¿En qué municipio y en qué calle está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas: la revisión es cada dos años; es distinta de la inspección del gas que aparece en la factura.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Zaidín, en Granada, calle Palencia 10. Por las mañanas mejor"
  }
 ]

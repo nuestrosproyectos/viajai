@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Encarna. Lo apunto para que el técnico revise el calentador. ¿En qué municipio y en qué calle vive, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al supuesto revisor; si insiste, avisar a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Encarna. Lo apunto para que el técnico revise el calentador. ¿En qué municipio y en qué calle vive, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al supuesto revisor; si insiste, avisar a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "En Armilla, calle Pablo Picasso 4. Por la mañana mejor"
  }
 ]
