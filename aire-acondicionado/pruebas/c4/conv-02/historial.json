@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Recárgame el gas y ya, que el año pasado también se quedó sin gas. ¿Cuánto me cobras?"
+ },
+ {
+  "role": "assistant",
+  "content": "El gas no se gasta: si falta, hay una fuga, y recargar sin repararla es pagar dos veces. Buscarla, repararla y cargar ronda ciento veinte a doscientos cincuenta euros, más si es complicada; te reservo la visita para encontrarla. ¿Cuántos años tiene el aparato?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"se queda sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita sirve para encontrarla\",\"porDecir\":\"el R-22 no se puede recargar, así que si su equipo es R-22 toca cambiarlo · con más de diez o quince años suele compensar uno nuevo\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "El gas no se gasta: si falta, hay una fuga, y recargar sin repararla es pagar dos veces. Buscarla, repararla y cargar ronda ciento veinte a doscientos cincuenta euros, más si es complicada; te reservo la visita para encontrarla. ¿Cuántos años tiene el aparato?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"se queda sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita sirve para encontrarla\",\"porDecir\":\"el R-22 no se puede recargar, así que si su equipo es R-22 toca cambiarlo · con más de diez o quince años suele compensar uno nuevo\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

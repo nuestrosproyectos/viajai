@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Buenas tardes. Tengo 82 años y el aparato no echa nada de frío. Estoy muy acalorada, ¿pueden venir pronto?"
+ },
+ {
+  "role": "assistant",
+  "content": "Con este calor hay que cuidarse: habitación más fresca, persianas bajadas y agua aunque no tenga sed. Si se marea o se confunde, llame al 112. Le reservo la visita con prioridad, sesenta euros con cincuenta que se descuentan si reparamos. ¿Se encuentra bien ahora?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"no enfría; calor fuerte en casa; 82 años\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Habitación más fresca, persianas bajadas y beber agua; si se marea o se confunde, llamar al 112; visita con prioridad por el calor y la edad\",\"porDecir\":\"comprobar el mando: copo es frío, sol es calor · quitar lo que tape la máquina de fuera\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Con este calor hay que cuidarse: habitación más fresca, persianas bajadas y agua aunque no tenga sed. Si se marea o se confunde, llame al 112. Le reservo la visita con prioridad, sesenta euros con cincuenta que se descuentan si reparamos. ¿Se encuentra bien ahora?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"no enfría; calor fuerte en casa; 82 años\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Habitación más fresca, persianas bajadas y beber agua; si se marea o se confunde, llamar al 112; visita con prioridad por el calor y la edad\",\"porDecir\":\"comprobar el mando: copo es frío, sol es calor · quitar lo que tape la máquina de fuera\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

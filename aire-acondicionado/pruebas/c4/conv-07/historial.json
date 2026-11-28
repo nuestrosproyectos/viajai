@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Vivo en un bloque y quiero poner un split. La máquina de fuera la pondría en la fachada que da a la calle. ¿Necesito permiso?"
+ },
+ {
+  "role": "assistant",
+  "content": "Lo mejor es hablarlo antes con el presidente o el administrador, los tribunales lo miran caso a caso. Te reservo el presupuesto de instalación, que es gratis, y el técnico lo comprueba. ¿El edificio ya tiene tuberías comunes para aires en la fachada?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split; vive en un bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis\",\"porDecir\":\"los metros de la habitación, para calcular la potencia · el desagüe nunca va a la calle, y lo conduce el técnico\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Lo mejor es hablarlo antes con el presidente o el administrador, los tribunales lo miran caso a caso. Te reservo el presupuesto de instalación, que es gratis, y el técnico lo comprueba. ¿El edificio ya tiene tuberías comunes para aires en la fachada?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split; vive en un bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis\",\"porDecir\":\"los metros de la habitación, para calcular la potencia · el desagüe nunca va a la calle, y lo conduce el técnico\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
