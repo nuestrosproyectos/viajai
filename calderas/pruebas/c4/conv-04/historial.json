@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Vale, pues sí, resérvamela"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te apunto la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te apunto la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

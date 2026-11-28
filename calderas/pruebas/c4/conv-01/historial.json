@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Carmen, 644 778 120"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Carmen. ¿En qué municipio y en qué calle y número está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227; la presión en 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hay gas en la cocina y la presión es normal: lo más probable es el electrodo o el desagüe atascado; el técnico va con la pieza probable.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Carmen. ¿En qué municipio y en qué calle y número está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227; la presión en 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hay gas en la cocina y la presión es normal: lo más probable es el electrodo o el desagüe atascado; el técnico va con la pieza probable.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

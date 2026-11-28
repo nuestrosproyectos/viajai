@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Manuel, 655 222 333. Gracias."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Manuel. ¿En qué municipio y calle está la vivienda, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Radiadores fríos; sí hay agua caliente\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3; código de la pantalla pendiente de foto\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja, en 0,3: rellenar con la caldera fría hasta uno coma cinco bar y cerrar el grifo; si los radiadores siguen fríos, revisar el termostato y el modo verano.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Manuel. ¿En qué municipio y calle está la vivienda, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Radiadores fríos; sí hay agua caliente\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3; código de la pantalla pendiente de foto\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja, en 0,3: rellenar con la caldera fría hasta uno coma cinco bar y cerrar el grifo; si los radiadores siguen fríos, revisar el termostato y el modo verano.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
