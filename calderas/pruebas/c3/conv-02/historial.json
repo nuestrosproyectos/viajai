@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Con ocho años y una Baxi de gas natural, lo más probable sigue siendo una fuga o el vaso sin carga, y el técnico lo comprueba. Si puedes, manda una foto de la pegatina para que vaya con la pieza. ¿Te apunto la visita?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"Baxi, unos 8 años; modelo exacto no lo sabe\",\"codigo\":\"la aguja en 0,5; la relleno hasta 1,5 y a los días vuelve a bajar\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si baja en días tras rellenar, lo más probable es fuga o vaso sin carga. Rellenar con la caldera fría es seguro.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Con ocho años y una Baxi de gas natural, lo más probable sigue siendo una fuga o el vaso sin carga, y el técnico lo comprueba. Si puedes, manda una foto de la pegatina para que vaya con la pieza. ¿Te apunto la visita?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"Baxi, unos 8 años; modelo exacto no lo sabe\",\"codigo\":\"la aguja en 0,5; la relleno hasta 1,5 y a los días vuelve a bajar\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si baja en días tras rellenar, lo más probable es fuga o vaso sin carga. Rellenar con la caldera fría es seguro.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, vale, apúntame la visita"
  }
 ]

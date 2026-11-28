@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Sí, hacemos calentadores de gas. Un calentador pequeño se revisa cada cinco años, salvo que el manual pida menos, y el precio lo confirma el técnico. ¿Te apunto la revisión?\n<ficha>{\"averia\":\"Revisión del calentador de butano\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Sí, hacemos calentadores de gas. Un calentador pequeño se revisa cada cinco años, salvo que el manual pida menos, y el precio lo confirma el técnico. ¿Te apunto la revisión?\n<ficha>{\"averia\":\"Revisión del calentador de butano\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, apúnteme la revisión, gracias"
  }
 ]

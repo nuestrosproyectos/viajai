@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Me alegra que la cocina tenga gas, así descartamos el suministro. Lo más probable ahora es el encendido, el electrodo o la válvula de gas, y eso lo ve el técnico con la pieza. ¿Te apunto la visita?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227; presión 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión bien (1,2 bar). Gas de cocina correcto: lo más probable es el encendido, el electrodo o la válvula de gas. Reinicia una sola vez; si vuelve a bloquearse, no insistas.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Me alegra que la cocina tenga gas, así descartamos el suministro. Lo más probable ahora es el encendido, el electrodo o la válvula de gas, y eso lo ve el técnico con la pieza. ¿Te apunto la visita?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227; presión 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión bien (1,2 bar). Gas de cocina correcto: lo más probable es el encendido, el electrodo o la válvula de gas. Reinicia una sola vez; si vuelve a bloquearse, no insistas.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, apúntame la visita"
  }
 ]
