@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Gotea por abajo y no calienta bien. Oye, ¿y hay alguna ayuda para cambiarla?"
+ },
+ {
+  "role": "assistant",
+  "content": "Para una caldera nueva de gas no me consta ayuda pública; los Plan Renove son descuentos de las marcas. Una de condensación gasta bastante menos, unos veinticinco por ciento. Si el goteo aumenta, cierra la llave de paso. ¿Te apunto la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"si se cambia, necesita desagüe de condensados y salida de humos adecuada; el vapor blanco por fuera es normal · el técnico confirma si cabe en su caso\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Para una caldera nueva de gas no me consta ayuda pública; los Plan Renove son descuentos de las marcas. Una de condensación gasta bastante menos, unos veinticinco por ciento. Si el goteo aumenta, cierra la llave de paso. ¿Te apunto la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"si se cambia, necesita desagüe de condensados y salida de humos adecuada; el vapor blanco por fuera es normal · el técnico confirma si cabe en su caso\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
