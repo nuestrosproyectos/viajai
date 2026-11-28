@@ -43,6 +43,7 @@ Una herramienta para crear, para cualquier negocio, una web como Reparo y Herenc
 - Autores de varias fotos de Pexels: sin apuntar (pexels.com bloqueado).
 - Llamada de voz real: sin probar.
 - Teléfono (28-11-2026, Juan): Andrés en el móvil de Juan (Orange) con desvío a un número de Zadarma; saludo «Hola, soy Andrés, el técnico virtual. ¿Qué te pasa?»; un número para todos los negocios (recepción que pasa al negocio). Hecho `fabrica/plantilla/agente/telefono.py` + guía `fabrica/TELEFONO.md`; probado sin llamada real (17/17). Falta: claves, número y prueba real (con OK de Juan).
+- Colombia (28-11-2026): Juan compró en Zadarma un móvil de Colombia (+57 3, ~23 $/mes) para un negocio que pondrá allí. Configurado por Juan con la extensión de Chrome: número → «Enviar a SIP» (su SIP principal, CallerID activado) y en el SIP desvío «sin respuesta o no disponible» a su móvil de España. Suena gratis en la app de Zadarma; si no contesta en ~20 s o sin internet, salta a su móvil (se paga del saldo de Zadarma). Pendiente: prueba real; Andrés para ese negocio cuando diga de qué es.
 
 ## Pendiente (al cerrar el 27-11-2026)
 - Juan: datos reales de cada negocio (teléfonos, horarios, precios propios, garantías, años), OEPM de las 4 marcas, revisión de cada `revision-profesional.md` por el profesional del sector.
