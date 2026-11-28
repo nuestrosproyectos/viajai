@@ -34,6 +34,7 @@ export const NEGOCIO = {
     mantenimiento: "",                   // PENDIENTE: ¿ofrece contrato de mantenimiento anual? Precio, qué incluye y cómo se da de baja (sin permanencia)
     hora: ""                             // PENDIENTE: precio de la hora de trabajo y si hay mínimo
   },
+  presupuestoPrevio: "el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas",   // PENDIENTE: confirmar con el dueño (en Andalucía el cliente puede pedir presupuesto previo por escrito)
   garantia: "garantía de la reparación por escrito en la factura",   // PENDIENTE: meses de garantía en reparaciones y en instalaciones (Andrés no da plazos hasta tenerlos)
   experiencia: "técnicos de calderas que trabajan a diario en Granada",   // PENDIENTE: años reales de la empresa (no se dice ninguna cifra hasta tenerla)
   servicios: [
