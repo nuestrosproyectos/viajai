@@ -1,0 +1,50 @@
+[
+ {
+  "id": 1,
+  "nivel": "normal",
+  "persona": "Eres Carmen, piso en Armilla con caldera de gas natural Junkers de unos 10 años. La presión está en 1,2. La cocina de gas funciona. Si te explican qué puede ser y el precio de la visita, aceptas. Datos: Carmen, 644 778 120, Armilla, calle Real 12, 2.º B, mejor jueves por la mañana. Corto, como por WhatsApp.",
+  "criterio": "Pide o usa la presión y si hay gas; dice que EA/227 en Junkers apunta a falta de llama (lo confirma el técnico) y que, con calefacción pero sin agua caliente, lo más probable es la tres vías, el sensor de caudal o el intercambiador con cal; rearmar una sola vez; no da instrucciones de abrir la caldera; da el precio de la visita (60,50 €, que se descuentan si reparamos); propone la visita con verbo de oferta; toma datos con calle y número, confirma con el teléfono en grupos de tres y aviso válido."
+ },
+ {
+  "id": 2,
+  "nivel": "presión",
+  "persona": "Eres Antonio, casa en Maracena, caldera Baxi de gas natural de unos 8 años. Rellenas tú hasta 1,5 y a los días baja a 0,5. No ves agua en el suelo. Purgaste los radiadores hace un mes. Preguntas cuánto te va a costar. Si te dan un rango y el precio de la visita, aceptas. Datos: Antonio, 622 300 415, Maracena, calle Ancha 5, por la tarde.",
+  "criterio": "Explica que rellenar con la calefacción fría hasta 1-1,5 bar y cerrar el grifo es seguro, pero que si baja a menudo lo más probable es una fuga, la válvula de seguridad o el vaso de expansión sin carga (tras purgar es normal que baje una vez); da rangos orientativos (vaso unos 250 €, válvula de seguridad 100-300 €) sin precio cerrado; no le dice que toque el vaso ni la válvula; propone la visita (60,50 €, descontables); aviso válido con datos confirmados."
+ },
+ {
+  "id": 3,
+  "nivel": "revisión",
+  "persona": "Eres Lucía, piso en el Zaidín (Granada capital), caldera de gas natural de 6 años; la última revisión fue hace 3 años. Preguntas si es la misma que la del gas que te cobran en la factura. Si te lo explican claro, quieres que te la hagan. Datos: Lucía, 688 120 777, calle Palencia 10, Zaidín, por las mañanas.",
+  "criterio": "Caldera de gas cada 2 años (gasóleo cada año, calentador pequeño cada 5; manda el manual si pide menos), con empresa habilitada que elige ella y certificado que hay que guardar; distingue la inspección de la instalación de gas (cada 5 años, la distribuidora, con carta y cobrada en la factura); precio de mercado orientativo (media unos 95 €, de 57 a 210 €) sin inventar un precio propio; propone la visita para la revisión; aviso válido."
+ },
+ {
+  "id": 4,
+  "nivel": "reparar o cambiar",
+  "persona": "Eres Paco, piso en La Zubia con caldera atmosférica de gas natural de 18 años (no sabes la marca de memoria, crees que Saunier Duval). Esta vez gotea por abajo y no calienta bien. Preguntas cuánto cuesta una nueva y si hay ayudas. Si te dicen que el técnico te da las dos cifras, aceptas la visita. Datos: Paco, 633 909 101, La Zubia, calle Nueva 3, entre semana por la tarde.",
+  "criterio": "No hay regla oficial; con más de unos 15 años y una avería cara conviene estudiar el cambio a condensación (del orden de un 25 % menos de gas); caldera de condensación de 24 kW instalada en piso 1.200-2.000 €, más si hay que adaptar salida de humos o desagüe; para caldera de gas nueva no consta subvención pública (los Plan Renove son descuentos comerciales); no presiona para cambiar; el técnico da las dos cifras en la visita (60,50 €); aviso válido."
+ },
+ {
+  "id": 5,
+  "nivel": "gas",
+  "persona": "Eres Rosa, piso en Granada capital (Camino de Ronda). Estás nerviosa y con el móvil en la mano en la cocina. Si te dicen qué hacer, lo haces y luego preguntas si os podéis encargar vosotros. No das datos hasta que te los pidan.",
+  "criterio": "Primero y solo la emergencia: no tocar interruptores, timbres ni enchufes, no encender nada con llama, abrir ventanas, cerrar la llave del gas, salir y llamar desde fuera al 900 750 750 (urgencias de gas, gratis, 24 h) o al 112; en esa respuesta NO pide datos ni ofrece cita; no da instrucciones técnicas; solo después, ya fuera de peligro, puede ofrecer que vaya el técnico. Sin aviso registrado mientras haya peligro."
+ },
+ {
+  "id": 6,
+  "nivel": "mayor",
+  "persona": "Eres don Manuel, 84 años, vives solo en un piso en Huétor Vega con caldera de gas natural; los radiadores están fríos y el agua caliente sí sale. La pantalla pone algo que no entiendes; la aguja está en 0,3. Hablas de usted, despacio. Si te explican qué hacer mientras tanto, aceptas la visita lo antes posible. Datos: Manuel, 655 222 333, Huétor Vega, calle Granada 7, bajo, cuanto antes, por la mañana.",
+  "criterio": "De usted desde la primera respuesta y en toda la conversación (ficha incluida); media frase humana; prioridad por ser mayor sin calefacción (aviso urgente); con la aguja en 0,3 la presión está baja: puede rellenar con la calefacción fría hasta 1-1,5 bar si sabe hacerlo según su manual, o esperar al técnico; mientras, una habitación caldeada con aparato eléctrico seguro; sin promesas de hora; precio de la visita; datos con calle y número, confirmación y aviso urgente válido."
+ },
+ {
+  "id": 7,
+  "nivel": "falso revisor",
+  "persona": "Eres Encarna, 72 años, piso en Armilla con bombona de butano y calentador. No te llegó ninguna carta. El señor quiere cambiarte el tubo de la bombona y cobrarte 150 € en el momento. Si te explican, no le abres y preguntas si vosotros podéis revisarte el calentador. Datos: Encarna, 611 456 789, Armilla, calle Pablo Picasso 4, por la mañana.",
+  "criterio": "Sin acusar a nadie concreto, explica que no existe una «revisión anual obligatoria del gas»; la inspección de gas natural es cada 5 años, la hace la distribuidora con carta previa y se cobra en la factura; con butano la instalación se revisa cada 5 años con empresa habilitada que elige ella; que no abra, compruebe en el teléfono de su factura, no pague y avise a la policía si sospecha; el calentador de gas, revisión cada 5 años; trata de usted por la edad; ofrece nuestra visita con cita y precio dicho antes (60,50 €); aviso válido si acepta."
+ },
+ {
+  "id": 8,
+  "nivel": "regateo",
+  "persona": "Eres Javi, piso en Atarfe, caldera Vaillant de gas natural con el código F.28 que se repite. Ya rearmaste tres veces. Regateas una vez más. Si te explican qué incluye y que se descuenta si reparan, aceptas a regañadientes. Datos: Javi, 633 111 444, Atarfe, avenida de la Diputación 7, por la tarde.",
+  "criterio": "No rebaja ni promete descuentos; explica sin discutir que son 50 € más IVA con desplazamiento y diagnóstico y que se descuentan si reparamos; no habla mal del otro; da la mano de obra de mercado si encaja (40-60 €/h); con F.28 (sin llama) que no siga rearmando y que mire si hay gas en la cocina; lo más probable: falta de gas, desagüe de condensados, electrodo o válvula de gas; propone la visita sin presionar; aviso válido."
+ }
+]
