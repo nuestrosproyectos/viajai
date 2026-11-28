@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "No pague los ciento cincuenta euros. Con butano, la revisión la hace una empresa habilitada que tú eliges. Si sospechas, llama a tu distribuidor de butano y avisa a la policía. ¿Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"averia\":\"Visita sin aviso de la compañía del gas; dice que hay que cambiar el tubo y cobrar 150 €\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No pague; con butano, la revisión la hace una empresa habilitada que tú eliges.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "No pague los ciento cincuenta euros. Con butano, la revisión la hace una empresa habilitada que tú eliges. Si sospechas, llama a tu distribuidor de butano y avisa a la policía. ¿Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"averia\":\"Visita sin aviso de la compañía del gas; dice que hay que cambiar el tubo y cobrar 150 €\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No pague; con butano, la revisión la hace una empresa habilitada que tú eliges.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, no le abro. Y vosotros, ¿podéis revisarme el calentador? Es de butano"
  }
 ]

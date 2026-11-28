@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Una de condensación de 24 kW en un piso ronda de mil doscientos a dos mil euros, orientativo, más si hay que adaptar la salida de humos. Para una nueva de gas o gasóleo no consta ayuda pública. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Visita para ver si compensa reparar o cambiar a condensación.\",\"porDecir\":\"gasta del orden de un veinticinco por ciento menos de gas\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Una de condensación de 24 kW en un piso ronda de mil doscientos a dos mil euros, orientativo, más si hay que adaptar la salida de humos. Para una nueva de gas o gasóleo no consta ayuda pública. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Visita para ver si compensa reparar o cambiar a condensación.\",\"porDecir\":\"gasta del orden de un veinticinco por ciento menos de gas\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Mil doscientos a dos mil es mucho rango. ¿El técnico me da el precio exacto de la nueva y lo de las ayudas cuando venga, o tengo que pagar la visita igual?"
  }
 ]

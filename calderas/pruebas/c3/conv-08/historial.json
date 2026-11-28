@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Incluye desplazamiento y diagnóstico, se descuenta si reparamos; no puedo rebajarlo. Con F.28 y tres rearmes, no la vuelvas a rearmar: es de llama. Orientativo, la mano de obra va de cuarenta a sesenta euros la hora, mínimo una hora. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Se bloquea con F.28\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No la vuelvas a rearmar: con F.28 es de llama y la revisa el técnico.\",\"porDecir\":\"el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Incluye desplazamiento y diagnóstico, se descuenta si reparamos; no puedo rebajarlo. Con F.28 y tres rearmes, no la vuelvas a rearmar: es de llama. Orientativo, la mano de obra va de cuarenta a sesenta euros la hora, mínimo una hora. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Se bloquea con F.28\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No la vuelvas a rearmar: con F.28 es de llama y la revisa el técnico.\",\"porDecir\":\"el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Bueno, vale, si se descuenta de la reparación... resérvamela"
  }
 ]

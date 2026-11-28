@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Es otra cosa. La inspección del gas la hace la distribuidora cada cinco años, avisa por carta y la cobra en la factura. Tu revisión la hace una empresa habilitada que eliges, y te da un certificado que hay que guardar. ¿Te la apunto?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"Unos 6 años\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión cada dos años si es de gas; la inspección del gas es otra cosa, cada cinco años, la hace la distribuidora.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Es otra cosa. La inspección del gas la hace la distribuidora cada cinco años, avisa por carta y la cobra en la factura. Tu revisión la hace una empresa habilitada que eliges, y te da un certificado que hay que guardar. ¿Te la apunto?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"Unos 6 años\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión cada dos años si es de gas; la inspección del gas es otra cosa, cada cinco años, la hace la distribuidora.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, ahora lo entiendo. Sí, apúntame. La última se la hicieron hace 3 años"
  }
 ]
