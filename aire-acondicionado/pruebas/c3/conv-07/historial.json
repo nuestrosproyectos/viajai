@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Javier. El desagüe lo conduce el técnico en la visita. ¿En qué municipio y calle y número es el piso, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Habitación de 12 m² en un piso de bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; sin perforar elementos comunes suele haber menos problema.\",\"porDecir\":\"potencia y precio orientativos según los metros\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Javier. El desagüe lo conduce el técnico en la visita. ¿En qué municipio y calle y número es el piso, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Habitación de 12 m² en un piso de bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; sin perforar elementos comunes suele haber menos problema.\",\"porDecir\":\"potencia y precio orientativos según los metros\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Granada, calle Arabial 70, 4.º A, en los Pajaritos. Por la tarde"
  }
 ]

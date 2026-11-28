@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Vale, Paco: tu teléfono es seis tres tres, dos cero uno, cuatro cinco seis; la visita en Granada, barrio de la Chana, calle Andrés Segovia 20, por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"Granada\",\"direccion\":\"calle Andrés Segovia 20, barrio de la Chana\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Vale, Paco: tu teléfono es seis tres tres, dos cero uno, cuatro cinco seis; la visita en Granada, barrio de la Chana, calle Andrés Segovia 20, por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"Granada\",\"direccion\":\"calle Andrés Segovia 20, barrio de la Chana\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo correcto"
  }
 ]

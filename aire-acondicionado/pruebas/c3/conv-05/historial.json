@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Entiendo, con la pared mojada no conviene esperar. Te apunto la visita, es solo para llamarte y organizarla. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo; no cae a ningún enchufe\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lavar los filtros con el equipo apagado; si sigue goteando, lo más probable es el desagüe atascado o la bandeja sucia.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Entiendo, con la pared mojada no conviene esperar. Te apunto la visita, es solo para llamarte y organizarla. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo; no cae a ningún enchufe\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lavar los filtros con el equipo apagado; si sigue goteando, lo más probable es el desagüe atascado o la bandeja sucia.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Rocío, 611 908 734"
  }
 ]

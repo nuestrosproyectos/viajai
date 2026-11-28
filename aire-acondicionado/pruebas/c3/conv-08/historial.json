@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia, lo más habitual; el técnico lo confirma en la visita. Te apunto la visita, es solo para llamarte y organizarla. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"7 años\",\"problema\":\"Ruido fuerte al arrancar la máquina\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia, lo más habitual; el técnico lo confirma en la visita. Te apunto la visita, es solo para llamarte y organizarla. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"7 años\",\"problema\":\"Ruido fuerte al arrancar la máquina\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Manuel, 699 512 044"
  }
 ]

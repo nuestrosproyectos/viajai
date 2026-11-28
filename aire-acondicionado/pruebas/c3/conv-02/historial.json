@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Vale, Antonio: tu teléfono es seis cinco cinco, cuatro uno cero, dos dos cero, y la visita en Maracena, calle Real 14, por la tarde. Tu equipo lleva R-410A, que sigue siendo legal en equipos instalados, así que se puede reparar y recargar. ¿Está todo bien?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"R-410A\",\"problema\":\"Falta de gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena\",\"direccion\":\"calle Real 14\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Recargar sin buscar la fuga es pagar dos veces; lo correcto es localizarla, repararla, hacer vacío y cargar.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Vale, Antonio: tu teléfono es seis cinco cinco, cuatro uno cero, dos dos cero, y la visita en Maracena, calle Real 14, por la tarde. Tu equipo lleva R-410A, que sigue siendo legal en equipos instalados, así que se puede reparar y recargar. ¿Está todo bien?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"R-410A\",\"problema\":\"Falta de gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena\",\"direccion\":\"calle Real 14\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Recargar sin buscar la fuga es pagar dos veces; lo correcto es localizarla, repararla, hacer vacío y cargar.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]
