@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Granada, en el Zaidín, calle Palencia 10. Por las mañanas"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Lucía. Te apunto: teléfono seis ocho ocho, uno dos cero, siete siete siete; en Granada, Zaidín, calle Palencia número diez; por la mañana, para la revisión. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"La revisión de gas natural es cada dos años y deja certificado que hay que guardar; la última fue hace tres años. La inspección de la distribuidora es otra cosa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Lucía. Te apunto: teléfono seis ocho ocho, uno dos cero, siete siete siete; en Granada, Zaidín, calle Palencia número diez; por la mañana, para la revisión. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"La revisión de gas natural es cada dos años y deja certificado que hay que guardar; la última fue hace tres años. La inspección de la distribuidora es otra cosa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

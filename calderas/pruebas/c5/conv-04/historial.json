@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "La Zubia, calle Nueva 3. Entre semana por la tarde"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Paco. Te apunto: teléfono seis tres tres, nueve cero nueve, uno cero uno; en La Zubia, calle Nueva número tres; entre semana por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"La Zubia\",\"direccion\":\"calle Nueva 3\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería así, conviene que el técnico compare reparar frente a cambiar por una de condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Paco. Te apunto: teléfono seis tres tres, nueve cero nueve, uno cero uno; en La Zubia, calle Nueva número tres; entre semana por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"La Zubia\",\"direccion\":\"calle Nueva 3\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería así, conviene que el técnico compare reparar frente a cambiar por una de condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

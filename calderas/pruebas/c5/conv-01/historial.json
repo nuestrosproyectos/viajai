@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Sí, todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Carmen. Queda enviada la solicitud: apunto que te viene mejor el jueves por la mañana, y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"Jueves por la mañana\",\"inicio\":\"\",\"orientacion\":\"Rearmar una sola vez; si vuelve a bloquearse, no insistir. Hay gas en la cocina.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Carmen. Queda enviada la solicitud: apunto que te viene mejor el jueves por la mañana, y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"Jueves por la mañana\",\"inicio\":\"\",\"orientacion\":\"Rearmar una sola vez; si vuelve a bloquearse, no insistir. Hay gas en la cocina.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"Jueves por la mañana\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Calefacción funciona, sin agua caliente. Junkers, código EA 227 (falla de llama). Dice que la cocina de gas funciona bien. Acepta la visita del técnico; prefiere el jueves por la mañana.\"}</aviso>"
  }
 ]

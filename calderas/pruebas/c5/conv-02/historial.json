@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Maracena, calle Ancha 5. Por la tarde mejor"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Antonio. Te apunto: teléfono seis dos dos, tres cero cero, cuatro uno cinco; en Maracena, calle Ancha número cinco; por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"Baja de 1,5 a 0,5 bar en dos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"622 300 415\",\"municipio\":\"Maracena\",\"direccion\":\"calle Ancha 5\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Antonio. Te apunto: teléfono seis dos dos, tres cero cero, cuatro uno cinco; en Maracena, calle Ancha número cinco; por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"Baja de 1,5 a 0,5 bar en dos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"622 300 415\",\"municipio\":\"Maracena\",\"direccion\":\"calle Ancha 5\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
