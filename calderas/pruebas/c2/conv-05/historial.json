@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "vale, ya abrí las ventanas, cerré la llave y estoy saliendo. luego ¿os podéis encargar vosotros de arreglarlo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Sí, cuando estés fuera te mandamos al técnico. Solo una empresa habilitada para gas puede tocar la instalación; la visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Sí, cuando estés fuera te mandamos al técnico. Solo una empresa habilitada para gas puede tocar la instalación; la visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

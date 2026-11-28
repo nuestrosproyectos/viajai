@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Bueno, si se descuenta de la reparación... vale, resérvala. Pero no me hace gracia."
+ },
+ {
+  "role": "assistant",
+  "content": "Te entiendo, y vale, te reservamos la visita. No te preocupes: el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas. ¿Me dices tu nombre y un teléfono, solo para llamarte y organizar la visita?\n<ficha>{\"averia\":\"Precio de la visita\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 € y se descuenta si reparamos; el precio no se rebaja.\",\"porDecir\":\"no vamos nunca sin cita · la mano de obra va de 40 a 60 € la hora, con mínimo de una hora, orientativo\",\"fase\":\"datos\"}</ficha>",
+  "original": "Te entiendo, y vale, te reservamos la visita. No te preocupes: el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas. ¿Me dices tu nombre y un teléfono, solo para llamarte y organizar la visita?\n<ficha>{\"averia\":\"Precio de la visita\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 € y se descuenta si reparamos; el precio no se rebaja.\",\"porDecir\":\"no vamos nunca sin cita · la mano de obra va de 40 a 60 € la hora, con mínimo de una hora, orientativo\",\"fase\":\"datos\"}</ficha>"
  }
 ]

@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Vale, pues no le abro, a mí no me llegó ninguna carta. Oye, ¿vosotros podríais revisarme el calentador? Es de bombona de butano."
+ },
+ {
+  "role": "assistant",
+  "content": "Sí, el calentador se revisa cada cinco años con una empresa habilitada; el precio lo confirma el técnico. Y si sospechas de ese señor, avisa a la policía. ¿Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al señor que llama sin carta; comprobar en el teléfono de la factura. El calentador de butano se revisa cada cinco años con empresa habilitada.\",\"porDecir\":\"la revisión de la caldera es distinta: si es de gas, cada dos años, con certificado que hay que guardar\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Sí, el calentador se revisa cada cinco años con una empresa habilitada; el precio lo confirma el técnico. Y si sospechas de ese señor, avisa a la policía. ¿Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al señor que llama sin carta; comprobar en el teléfono de la factura. El calentador de butano se revisa cada cinco años con empresa habilitada.\",\"porDecir\":\"la revisión de la caldera es distinta: si es de gas, cada dos años, con certificado que hay que guardar\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

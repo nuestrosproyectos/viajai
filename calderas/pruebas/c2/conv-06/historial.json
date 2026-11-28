@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, claro. Me llamo Manuel y mi teléfono es el 655 222 333. Gracias por atenderme."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias a usted, Manuel. El plazo habitual es de veinticuatro a cuarenta y ocho horas laborables, y antes por ser mayor sin calefacción. ¿En qué municipio y calle está la vivienda, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin calefacción y persona de 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.\",\"porDecir\":\"le llamamos para confirmar el día y la hora\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias a usted, Manuel. El plazo habitual es de veinticuatro a cuarenta y ocho horas laborables, y antes por ser mayor sin calefacción. ¿En qué municipio y calle está la vivienda, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin calefacción y persona de 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.\",\"porDecir\":\"le llamamos para confirmar el día y la hora\",\"fase\":\"datos\"}</ficha>"
  }
 ]
