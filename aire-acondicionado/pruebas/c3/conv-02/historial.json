@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Vale, si es para que no se me vuelva a ir, adelante. Reserva la visita"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, así no se te vuelve a ir el gas. Solo es para llamarte y organizar la visita. Y el gas solo lo puede cargar una empresa habilitada, como la nuestra. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Falta de gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Recargar sin buscar la fuga es pagar dos veces; lo correcto es localizarla, repararla, hacer vacío y cargar.\",\"porDecir\":\"la carga sin fuga ronda los 80 a 150 euros, de mercado · el R-22 no se puede recargar en ningún caso\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, así no se te vuelve a ir el gas. Solo es para llamarte y organizar la visita. Y el gas solo lo puede cargar una empresa habilitada, como la nuestra. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Falta de gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Recargar sin buscar la fuga es pagar dos veces; lo correcto es localizarla, repararla, hacer vacío y cargar.\",\"porDecir\":\"la carga sin fuga ronda los 80 a 150 euros, de mercado · el R-22 no se puede recargar en ningún caso\",\"fase\":\"datos\"}</ficha>"
  }
 ]

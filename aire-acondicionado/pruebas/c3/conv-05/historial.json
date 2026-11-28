@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "No, hielo no veo. Solo gotea agua"
+ },
+ {
+  "role": "assistant",
+  "content": "Pues eso ayuda. Con el equipo apagado, puedes sacar y lavar los filtros sin riesgo, y si sigue goteando, la visita por avería cuesta sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te reservo la visita?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si el agua llega a un enchufe, apagar y bajar el automático del aire; lo más probable, desagüe atascado o bandeja sucia.\",\"porDecir\":\"si hace falta limpieza a fondo, ronda los 100 € de mercado\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Pues eso ayuda. Con el equipo apagado, puedes sacar y lavar los filtros sin riesgo, y si sigue goteando, la visita por avería cuesta sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te reservo la visita?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si el agua llega a un enchufe, apagar y bajar el automático del aire; lo más probable, desagüe atascado o bandeja sucia.\",\"porDecir\":\"si hace falta limpieza a fondo, ronda los 100 € de mercado\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

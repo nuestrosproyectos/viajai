@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Es que en internet he visto otros que vienen más baratos... ¿no puedes dejarlo en 40 aunque sea?"
+ },
+ {
+  "role": "assistant",
+  "content": "Te entiendo, es un gasto. No hacemos rebajas, pero en Granada ese equipo se usa todo el año, como frío y como calefacción, y si reparamos, la visita de sesenta euros con cincuenta se descuenta. ¿Te reservo la visita?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos.\",\"porDecir\":\"se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Te entiendo, es un gasto. No hacemos rebajas, pero en Granada ese equipo se usa todo el año, como frío y como calefacción, y si reparamos, la visita de sesenta euros con cincuenta se descuenta. ¿Te reservo la visita?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos.\",\"porDecir\":\"se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
