@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Perfecto, Carmen. Te repito los datos: teléfono seis cuatro cuatro, siete siete ocho, uno dos cero; visita en Armilla, calle Real 12, segundo B, el jueves por la mañana. ¿Está todo bien?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"jueves por la mañana\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearma una sola vez y no insistas.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Carmen. Te repito los datos: teléfono seis cuatro cuatro, siete siete ocho, uno dos cero; visita en Armilla, calle Real 12, segundo B, el jueves por la mañana. ¿Está todo bien?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"jueves por la mañana\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearma una sola vez y no insistas.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]

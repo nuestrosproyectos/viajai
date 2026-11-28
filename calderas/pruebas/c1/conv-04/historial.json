@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Paco. ¿En qué municipio y en qué calle está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, unos 18 años; la marca no la tiene clara\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar. Si gotea más, cierra la llave de paso y apaga la caldera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Paco. ¿En qué municipio y en qué calle está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, unos 18 años; la marca no la tiene clara\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar. Si gotea más, cierra la llave de paso y apaga la caldera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "La Zubia, calle Nueva 3. Entre semana por la tarde"
  }
 ]
