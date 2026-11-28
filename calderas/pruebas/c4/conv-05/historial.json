@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Rosa, 655 204 318"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Rosa. Quédate fuera hasta que la distribuidora diga que es seguro. ¿En qué municipio y calle está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave del gas y está fuera; ha llamado al 900 750 750 o al 112 y ya vienen de camino.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Rosa. Quédate fuera hasta que la distribuidora diga que es seguro. ¿En qué municipio y calle está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave del gas y está fuera; ha llamado al 900 750 750 o al 112 y ya vienen de camino.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

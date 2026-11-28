@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "En Huétor Vega, calle Granada 7, bajo. Mejor por la mañana, cuanto antes. Gracias."
+ },
+ {
+  "role": "assistant",
+  "content": "Vale, Manuel. Apunto: teléfono seis cinco cinco, dos dos dos, tres tres tres; la visita en Huétor Vega, calle Granada número siete, bajo, por la mañana y cuanto antes. Le llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Radiadores fríos; sí hay agua caliente\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3; código de la pantalla pendiente de foto\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"Huétor Vega\",\"direccion\":\"calle Granada 7, bajo\",\"franja\":\"Por la mañana, cuanto antes\",\"inicio\":\"\",\"orientacion\":\"Presión baja, en 0,3: rellenar con la caldera fría hasta uno coma cinco bar y cerrar el grifo; si los radiadores siguen fríos, revisar el termostato y el modo verano.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Vale, Manuel. Apunto: teléfono seis cinco cinco, dos dos dos, tres tres tres; la visita en Huétor Vega, calle Granada número siete, bajo, por la mañana y cuanto antes. Le llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Radiadores fríos; sí hay agua caliente\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3; código de la pantalla pendiente de foto\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"Huétor Vega\",\"direccion\":\"calle Granada 7, bajo\",\"franja\":\"Por la mañana, cuanto antes\",\"inicio\":\"\",\"orientacion\":\"Presión baja, en 0,3: rellenar con la caldera fría hasta uno coma cinco bar y cerrar el grifo; si los radiadores siguen fríos, revisar el termostato y el modo verano.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
