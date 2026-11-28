@@ -56,5 +56,10 @@
  {
   "role": "user",
   "content": "Sí, todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Manuel, queda enviada la solicitud de la visita por la mañana, de sesenta euros con cincuenta que se descuentan si reparamos. Te llamamos para confirmar la hora. ¿Necesitas algo más?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Hace un ruido fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"Calle Mayor 2\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Ruido fuerte al arrancar: lo más probable son piezas sueltas, el filtro o la turbina sucia; si es un silbido continuo, puede ser una fuga.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Manuel, queda enviada la solicitud de la visita por la mañana, de sesenta euros con cincuenta que se descuentan si reparamos. Te llamamos para confirmar la hora. ¿Necesitas algo más?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Hace un ruido fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"Calle Mayor 2\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Ruido fuerte al arrancar: lo más probable son piezas sueltas, el filtro o la turbina sucia; si es un silbido continuo, puede ser una fuga.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Hace un ruido fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"Calle Mayor 2\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Avería: hace un ruido fuerte al arrancar. No dice si la máquina de fuera arranca, ni años, marca, gas o códigos. Quiere la visita por avería (60,50 €, se descuenta si reparamos); antes pidió que la bajáramos a 40 € y no se le hizo. Prefiere por la mañana. Compara con precios de internet.\"}</aviso>"
  }
 ]

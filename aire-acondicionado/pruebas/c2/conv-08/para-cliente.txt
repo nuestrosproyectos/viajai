@@ -1,0 +1,35 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Manuel, de Ogíjares, split de 7 años que hace un ruido fuerte al arrancar. Has visto en internet que algunos vienen más baratos. Regateas una vez más. Si te explican qué incluye y que se descuenta si reparan, aceptas a regañadientes. Datos: Manuel, 699 512 044, Ogíjares, calle Mayor 2, por la mañana.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Grado Justo) ===
+TÚ (cliente): ¿60 euros solo por venir a mirarlo? Eso es carísimo. Si me lo dejáis en 30 os llamo.
+
+Andrés (asistente de la web): Entiendo que parezca mucho, pero cubre el desplazamiento y el diagnóstico en tu casa, y se descuenta si reparamos. No bajamos precios: el de la reparación te llega por escrito antes de hacer nada. ¿Te reservo la visita de sesenta euros con cincuenta?
+
+TÚ (cliente): En internet he visto algunos más baratos. ¿No me lo podéis dejar en 40 aunque sea?
+
+Andrés (asistente de la web): Lo que sí puedo decirte es que si reparamos, esos sesenta euros con cincuenta se descuentan del arreglo, así que no es un gasto extra. No puedo rebajarla. ¿Te reservo la visita?
+
+TÚ (cliente): Bueno, vale, qué remedio. Reserva la visita
+
+Andrés (asistente de la web): Perfecto, te apunto la visita, de sesenta euros con cincuenta que se descuentan si reparamos. En Granada, además, el aire sirve de calefacción en invierno. Antes, ¿qué le pasa al aparato: no enfría, gotea o hace ruido?
+
+TÚ (cliente): Hace un ruido fuerte al arrancar
+
+Andrés (asistente de la web): Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; si es un silbido continuo, puede ser una fuga. Solo es para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?
+
+TÚ (cliente): Manuel, 699 512 044
+
+Andrés (asistente de la web): Gracias, Manuel. Mientras, mira si los filtros de dentro están sucios, con el aire apagado. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+
+TÚ (cliente): Ogíjares, calle Mayor 2. Por la mañana
+
+Andrés (asistente de la web): Perfecto, Manuel. Te confirmo: teléfono seis nueve nueve, cinco uno dos, cero cuatro cuatro; calle Mayor 2, en Ogíjares, por la mañana. Y si el ruido es de suciedad, una limpieza anual suele rondar los cien euros de mercado. ¿Está todo bien?
+
+TÚ (cliente): Sí, todo bien
+
+Andrés (asistente de la web): Perfecto, Manuel, queda enviada la solicitud de la visita por la mañana, de sesenta euros con cincuenta que se descuentan si reparamos. Te llamamos para confirmar la hora. ¿Necesitas algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===
