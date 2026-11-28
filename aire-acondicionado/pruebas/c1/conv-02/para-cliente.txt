@@ -1,0 +1,35 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Antonio, de Maracena, split de 6 años (R-410A). El año pasado otro técnico te lo cargó y este verano vuelve a enfriar poco. Insistes una vez en que solo quieres la carga, sin líos. Si te explican bien por qué y el precio, aceptas que vayan. Datos: Antonio, 655 410 220, Maracena, calle Real 14, por la tarde.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Grado Justo) ===
+TÚ (cliente): Recárgame el gas y ya, que el año pasado también se quedó sin gas. ¿Cuánto me cobras?
+
+Andrés (asistente de la web): El gas no se gasta: si se fue el año pasado, hay una fuga, y recargar sin repararla es pagar dos veces. Buscarla, repararla y recargar suele costar unos 120 a 250 euros, más si es complicada. ¿Te reservo la visita para encontrarla?
+
+TÚ (cliente): Ya, pero yo solo quiero que lo carguen, sin líos. ¿Y la visita cuánto cuesta?
+
+Andrés (asistente de la web): Sesenta euros con cincuenta por la visita, que se descuentan si reparamos. Sin buscar la fuga, el gas se iría igual por el mismo sitio, y si la etiqueta pone R-22, ese gas ya no se recarga. ¿Te reservo la visita por la mañana o por la tarde?
+
+TÚ (cliente): Vale, si es así tiene sentido. Resérvame la visita, por la tarde
+
+Andrés (asistente de la web): Perfecto, por la tarde. El precio lo damos por escrito antes de reparar. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?
+
+TÚ (cliente): Antonio, 655 410 220
+
+Andrés (asistente de la web): Gracias, Antonio. Apunto el teléfono: seis cinco cinco, cuatro uno cero, dos dos cero. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?
+
+TÚ (cliente): Maracena, calle Real 14
+
+Andrés (asistente de la web): Gracias, Antonio. Te apunto en Maracena, calle Real, número catorce, por la tarde, y el teléfono seis cinco cinco, cuatro uno cero, dos dos cero. ¿En qué barrio de Maracena está la calle?
+
+TÚ (cliente): Barrio no sé, es el centro del pueblo, calle Real 14
+
+Andrés (asistente de la web): Vale, Antonio. Repaso: te llamamos al 655 410 220 para organizar la visita por la tarde, en calle Real, número 14, centro de Maracena. ¿Está todo bien?
+
+TÚ (cliente): Sí, todo bien
+
+Andrés (asistente de la web): Perfecto, Antonio. Queda enviada la solicitud y te llamamos al seis cinco cinco, cuatro uno cero, dos dos cero para confirmar el día y la hora de la visita por la tarde. ¿Necesitas algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===
