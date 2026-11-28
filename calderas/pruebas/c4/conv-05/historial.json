@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Huele muchísimo a gas en la cocina, ¿qué hago?"
+ },
+ {
+  "role": "assistant",
+  "content": "Tranquilidad, vamos paso a paso. No toques interruptores ni enchufes, no enciendas nada, abre ventanas, cierra la llave del gas, sal y llama desde fuera al 900 750 750 o al 112. ¿Ya has salido de casa?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: salir de casa y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"cuando esté fuera y la distribuidora diga que es seguro, el técnico puede revisar la caldera y los aparatos · la instalación de gas solo la toca una empresa habilitada\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Tranquilidad, vamos paso a paso. No toques interruptores ni enchufes, no enciendas nada, abre ventanas, cierra la llave del gas, sal y llama desde fuera al 900 750 750 o al 112. ¿Ya has salido de casa?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: salir de casa y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"cuando esté fuera y la distribuidora diga que es seguro, el técnico puede revisar la caldera y los aparatos · la instalación de gas solo la toca una empresa habilitada\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

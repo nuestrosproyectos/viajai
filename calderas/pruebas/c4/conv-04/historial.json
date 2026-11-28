@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Tengo una caldera de 18 años que se ha estropeado otra vez. ¿Me merece la pena arreglarla o la cambio?"
+ },
+ {
+  "role": "assistant",
+  "content": "Con dieciocho años, si la avería es cara, conviene estudiar el cambio: una de condensación de veinticuatro kilovatios suele andar entre mil doscientos y dos mil euros. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué falla?\n<ficha>{\"averia\":\"Avería repetida\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y si la avería es cara, conviene estudiar el cambio a una de condensación.\",\"porDecir\":\"la de condensación gasta del orden de un 25 % menos de gas · si se cambia, necesita desagüe de condensados y salida de humos adecuada; el vapor blanco por fuera es normal · el técnico confirma si cabe en su caso\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Con dieciocho años, si la avería es cara, conviene estudiar el cambio: una de condensación de veinticuatro kilovatios suele andar entre mil doscientos y dos mil euros. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué falla?\n<ficha>{\"averia\":\"Avería repetida\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y si la avería es cara, conviene estudiar el cambio a una de condensación.\",\"porDecir\":\"la de condensación gasta del orden de un 25 % menos de gas · si se cambia, necesita desagüe de condensados y salida de humos adecuada; el vapor blanco por fuera es normal · el técnico confirma si cabe en su caso\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

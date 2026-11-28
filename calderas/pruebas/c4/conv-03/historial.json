@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "¿Cada cuánto hay que pasar la revisión de la caldera y cuánto cuesta?"
+ },
+ {
+  "role": "assistant",
+  "content": "Si es de gas, la revisión es cada dos años; si es de gasóleo, cada año. La hace una empresa autorizada que elijas, de media unos 95 € orientativos, y te deja un certificado que hay que guardar. ¿Es de gas o de gasóleo?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión cada dos años si es de gas, cada año si es de gasóleo, con certificado que se guarda.\",\"porDecir\":\"la revisión no es una avería, así que su precio no se descuenta de la visita · un instalador independiente suele cobrar entre 65 y 145 € · la inspección del gas es otra cosa: cada cinco años, la hace la distribuidora y la cobra en la factura, nunca en mano\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Si es de gas, la revisión es cada dos años; si es de gasóleo, cada año. La hace una empresa autorizada que elijas, de media unos 95 € orientativos, y te deja un certificado que hay que guardar. ¿Es de gas o de gasóleo?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión cada dos años si es de gas, cada año si es de gasóleo, con certificado que se guarda.\",\"porDecir\":\"la revisión no es una avería, así que su precio no se descuenta de la visita · un instalador independiente suele cobrar entre 65 y 145 € · la inspección del gas es otra cosa: cada cinco años, la hace la distribuidora y la cobra en la factura, nunca en mano\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
