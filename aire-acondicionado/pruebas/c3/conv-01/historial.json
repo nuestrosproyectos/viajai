@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Sí, todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Lucía. Queda enviada la solicitud: te llamamos para confirmar el día y la hora de la visita, por la mañana. ¿Necesitas algo más?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría, la de dentro sopla y la de fuera no arranca, código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Lucía. Queda enviada la solicitud: te llamamos para confirmar el día y la hora de la visita, por la mañana. ¿Necesitas algo más?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría, la de dentro sopla y la de fuera no arranca, código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría, la de dentro sopla y la de fuera no arranca, código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Avería: la de dentro sopla y la de fuera no arranca; código E4 en pantalla. LG, unos 8 años. No ha dicho el tipo de gas ni cuándo se limpiaron los filtros. Dirección: calle Palencia 10, Zaidín, Granada. Prefiere por la mañana.\"}</aviso>"
  }
 ]

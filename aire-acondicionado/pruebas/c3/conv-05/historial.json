@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Albolote, calle Nueva 8, 2.º B. Por la tarde mejor"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Rocío. Lo repaso: tu teléfono es seis uno uno, nueve cero ocho, siete tres cuatro; la visita en calle Nueva 8, segundo B, Albolote, por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo; no cae a ningún enchufe\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"Albolote\",\"direccion\":\"calle Nueva 8, 2.º B\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Lavar los filtros con el equipo apagado; si sigue goteando, lo más probable es el desagüe atascado o la bandeja sucia.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Rocío. Lo repaso: tu teléfono es seis uno uno, nueve cero ocho, siete tres cuatro; la visita en calle Nueva 8, segundo B, Albolote, por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo; no cae a ningún enchufe\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"Albolote\",\"direccion\":\"calle Nueva 8, 2.º B\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Lavar los filtros con el equipo apagado; si sigue goteando, lo más probable es el desagüe atascado o la bandeja sucia.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
