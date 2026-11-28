@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Manuel, 699 512 044"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Manuel. Apunto el teléfono: seis nueve nueve, cinco uno dos, cero cuatro cuatro. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Manuel. Apunto el teléfono: seis nueve nueve, cinco uno dos, cero cuatro cuatro. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

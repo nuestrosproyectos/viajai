@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Antonio, 655 410 220"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Antonio. Apunto el teléfono: seis cinco cinco, cuatro uno cero, dos dos cero. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Antonio. Apunto el teléfono: seis cinco cinco, cuatro uno cero, dos dos cero. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

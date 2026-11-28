@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Javier, 688 302 119"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Javier. Apunto el teléfono: seis ocho ocho, tres cero dos, uno uno nueve. Para la visita, ¿en qué municipio y barrio está el edificio, y cuál es la calle con el número?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Javier. Apunto el teléfono: seis ocho ocho, tres cero dos, uno uno nueve. Para la visita, ¿en qué municipio y barrio está el edificio, y cuál es la calle con el número?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
