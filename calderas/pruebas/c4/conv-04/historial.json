@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Vale. Y el técnico cuando venga, ¿me dice lo que costaría arreglarla y lo que costaría una nueva?"
+ },
+ {
+  "role": "assistant",
+  "content": "Arreglarla depende de la pieza; la mano de obra va de 40 a 60 euros la hora, orientativo. Una nueva de condensación, unos mil doscientos a dos mil euros. Y necesita desagüe de condensados; el vapor blanco es normal. ¿Te apunto la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico da las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"el técnico confirma si cabe en su caso\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Arreglarla depende de la pieza; la mano de obra va de 40 a 60 euros la hora, orientativo. Una nueva de condensación, unos mil doscientos a dos mil euros. Y necesita desagüe de condensados; el vapor blanco es normal. ¿Te apunto la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico da las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"el técnico confirma si cabe en su caso\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

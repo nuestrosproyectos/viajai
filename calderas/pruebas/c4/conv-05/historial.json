@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Ya estoy fuera, en el portal. Voy a llamar ahora"
+ },
+ {
+  "role": "assistant",
+  "content": "Muy bien, ahora llama desde fuera al 900 750 750 o al 112. Y ten en cuenta que la instalación de gas solo la toca una empresa habilitada. ¿Ya has llamado?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave y está fuera; ahora llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Muy bien, ahora llama desde fuera al 900 750 750 o al 112. Y ten en cuenta que la instalación de gas solo la toca una empresa habilitada. ¿Ya has llamado?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave y está fuera; ahora llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

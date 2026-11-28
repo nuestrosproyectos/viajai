@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Bueno, vale, si se descuenta si la arregláis... resérvala"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te apunto la visita. No se cambia ninguna pieza sin presupuesto por escrito y sin tu sí. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Código F.28 en una Vaillant\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin llama: no volver a rearmar; comprobar si hay gas en la cocina. El técnico va con la pieza probable.\",\"porDecir\":\"la factura va detallada\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te apunto la visita. No se cambia ninguna pieza sin presupuesto por escrito y sin tu sí. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Código F.28 en una Vaillant\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin llama: no volver a rearmar; comprobar si hay gas en la cocina. El técnico va con la pieza probable.\",\"porDecir\":\"la factura va detallada\",\"fase\":\"datos\"}</ficha>"
  }
 ]
