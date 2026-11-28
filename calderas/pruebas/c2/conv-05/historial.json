@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Granada, Camino de Ronda. Cuanto antes mejor, da igual mañana o tarde"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Rosa. Lo apunto para cuanto antes, da igual por la mañana o por la tarde. ¿Qué número tiene la casa en Camino de Ronda?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda\",\"franja\":\"Cuanto antes, por la mañana o por la tarde\",\"inicio\":\"\",\"orientacion\":\"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Rosa. Lo apunto para cuanto antes, da igual por la mañana o por la tarde. ¿Qué número tiene la casa en Camino de Ronda?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda\",\"franja\":\"Cuanto antes, por la mañana o por la tarde\",\"inicio\":\"\",\"orientacion\":\"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Atarfe, avenida de la Diputación 7. Por la tarde"
+ },
+ {
+  "role": "assistant",
+  "content": "Javi, te apunto la visita en Atarfe, avenida de la Diputación 7, por la tarde, al seis tres tres, uno uno uno, cuatro cuatro cuatro. Y la mano de obra va de cuarenta a sesenta euros la hora, orientativo. ¿Está todo bien?\n<ficha>{\"averia\":\"Precio de la visita\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"Atarfe\",\"direccion\":\"Avenida de la Diputación 7\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 € y se descuenta si reparamos; el precio no se rebaja.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Javi, te apunto la visita en Atarfe, avenida de la Diputación 7, por la tarde, al seis tres tres, uno uno uno, cuatro cuatro cuatro. Y la mano de obra va de cuarenta a sesenta euros la hora, orientativo. ¿Está todo bien?\n<ficha>{\"averia\":\"Precio de la visita\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"Atarfe\",\"direccion\":\"Avenida de la Diputación 7\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 € y se descuenta si reparamos; el precio no se rebaja.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

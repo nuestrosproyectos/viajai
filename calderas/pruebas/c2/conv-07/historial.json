@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Encarna, 611 456 789"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Encarna. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al señor que llama sin carta; comprobar en el teléfono de la factura. El calentador de butano se revisa cada cinco años con empresa habilitada; el precio lo confirma el técnico.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Encarna. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al señor que llama sin carta; comprobar en el teléfono de la factura. El calentador de butano se revisa cada cinco años con empresa habilitada; el precio lo confirma el técnico.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
