@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Te entiendo. Son sesenta euros con cincuenta por el desplazamiento y el diagnóstico en tu casa, que se descuentan si reparamos; la reparación se da por escrito antes de hacerla. Te reservo la visita si te parece. ¿Qué le pasa al aparato?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería son 60,50 € y se descuentan si reparamos; no hay rebajas. Antes de reservarla, decir qué le pasa al aparato\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>",
   "original": "Te entiendo. Son sesenta euros con cincuenta por el desplazamiento y el diagnóstico en tu casa, que se descuentan si reparamos; la reparación se da por escrito antes de hacerla. Te reservo la visita si te parece. ¿Qué le pasa al aparato?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería son 60,50 € y se descuentan si reparamos; no hay rebajas. Antes de reservarla, decir qué le pasa al aparato\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Hace un ruido fuerte al arrancar. Y en internet he visto otros que vienen más baratos, ¿no me lo dejáis en 40 al menos?"
  }
 ]

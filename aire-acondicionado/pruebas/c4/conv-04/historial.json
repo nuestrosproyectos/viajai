@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Con R-22, el gas antiguo, y quince años, lo más probable es que compense cambiarlo: ese gas ya no se recarga. Te reservo el presupuesto de instalación, que es gratis, y allí se calcula la potencia que necesita. ¿Cuántos metros tiene la habitación?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con R-22 y quince años suele compensar cambiarlo, porque el R-22 no se puede recargar; presupuesto de instalación gratis con visita del técnico\",\"porDecir\":\"un split de 2.250 a 3.000 frigorías instalado ronda 800-1.200 € de mercado · los nuevos llevan R-32, que se usa con normalidad\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Con R-22, el gas antiguo, y quince años, lo más probable es que compense cambiarlo: ese gas ya no se recarga. Te reservo el presupuesto de instalación, que es gratis, y allí se calcula la potencia que necesita. ¿Cuántos metros tiene la habitación?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con R-22 y quince años suele compensar cambiarlo, porque el R-22 no se puede recargar; presupuesto de instalación gratis con visita del técnico\",\"porDecir\":\"un split de 2.250 a 3.000 frigorías instalado ronda 800-1.200 € de mercado · los nuevos llevan R-32, que se usa con normalidad\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Pues será un dormitorio normal, unos 12 metros más o menos"
  }
 ]
