@@ -1,0 +1,22 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Buenas tardes. Tengo 82 años y el aparato no echa nada de frío. Estoy muy acalorada, ¿pueden venir pronto?
+
+ANDRÉS: Lo primero, baje las persianas, ponga un ventilador y beba agua aunque no tenga sed; si se marea o se confunde, llame al 112. Le apunto la visita como urgente. ¿Me dice su nombre y un teléfono?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"No enfría; calor en casa con una persona de 82 años; urgente","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Mientras, baje las persianas, ponga un ventilador y beba agua; si se marea o se confunde, llame al 112. La visita se pide cuanto antes.","porDecir":"si la máquina de fuera no se oye tras tres o cuatro minutos, suele ser el condensador de arranque, una pieza barata · la visita por avería, de sesenta euros con cincuenta, se descuenta si reparamos","fase":"datos"}</ficha>
+
+CLIENTE: Me llamo Encarnación y mi teléfono es el 958 221 304. Muchas gracias
+
+ANDRÉS: Gracias, Encarnación. Con calor en casa, la visita se adelanta. Mientras, si la de fuera no arranca, suele ser el condensador, una pieza barata. ¿Me dice la calle, el número, el municipio y si le viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"No enfría; calor en casa con una persona de 82 años; urgente","exterior":"","nombre":"Encarnación","telefono":"958 221 304","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Mientras, baje las persianas, ponga un ventilador y beba agua; si se marea o se confunde, llame al 112. La visita se adelanta por el calor.","porDecir":"la visita por avería, de sesenta euros con cincuenta, se descuenta si reparamos","fase":"datos"}</ficha>
+
+CLIENTE: Vivo en la calle Santiago número 6, primero, en el Realejo, Granada. Por la mañana me viene mejor, gracias
+
+ANDRÉS: Le repito sus datos: Encarnación, teléfono nueve cinco ocho, dos dos uno, tres cero cuatro; calle Santiago, número 6, primero, en el Realejo, Granada, por la mañana. La visita por avería, de sesenta euros con cincuenta, se descuenta si reparamos. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"No enfría; calor en casa con una persona de 82 años; pide que vengan pronto","exterior":"","nombre":"Encarnación","telefono":"958 221 304","municipio":"Granada","direccion":"Calle Santiago, número 6, primero (Realejo)","franja":"por la mañana","inicio":"","orientacion":"Baje las persianas, ponga un ventilador y beba agua; si se marea o se confunde, llame al 112. La visita se adelanta por el calor.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo está bien, gracias. ¿Vendrán pronto?
+
+ANDRÉS: Perfecto, Encarnación. Queda enviada la solicitud para la mañana y le llamamos para confirmar el día y la hora. Con el calor y su edad intentamos que sea antes; lo habitual son dos o tres días laborables. ¿Necesita algo más?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"No enfría; calor fuerte en casa con una persona de 82 años; pide que vengan pronto","exterior":"","nombre":"Encarnación","telefono":"958 221 304","municipio":"Granada","direccion":"Calle Santiago, número 6, primero (Realejo)","franja":"por la mañana","inicio":"","orientacion":"Baje las persianas, ponga un ventilador y beba agua; si se marea o se confunde, llame al 112. La visita se adelanta por el calor.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"","problema":"No enfría; calor fuerte en casa con una persona de 82 años","exterior":"","nombre":"Encarnación","telefono":"958 221 304","municipio":"Granada","direccion":"Calle Santiago, número 6, primero (Realejo)","franja":"por la mañana","inicio":"","urgente":true,"notas":"Tiene 82 años. Dice que el aparato no echa nada de frío y que hay mucho calor en casa; pide que vengan pronto. No ha dicho marca, años, gas, código ni si la máquina de fuera arranca. Quiere la visita por la mañana. Nombre, teléfono, calle, número, primero y barrio del Realejo, Granada, confirmados por el cliente."}</aviso>

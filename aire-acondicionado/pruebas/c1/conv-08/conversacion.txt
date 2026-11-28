@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: ¿60 euros solo por venir a mirarlo? Eso es carísimo. Si me lo dejáis en 30 os llamo.
+
+ANDRÉS: Entiendo que suene caro. Son 60,50 euros, 50 más IVA, por el desplazamiento y el diagnóstico en casa, y se descuentan si reparamos. No bajamos el precio. ¿Te la reservo por la mañana o por la tarde?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay descuentos, pero el precio de la reparación se da por escrito antes de repararla.","porDecir":"el precio de la reparación se da por escrito antes de reparar","fase":"orientando"}</ficha>
+
+CLIENTE: Es que en internet he visto otros que vienen más baratos. ¿Seguro que no se puede bajar algo? Aunque sea un poco
+
+ANDRÉS: Entiendo que el precio te pese. No hacemos rebajas y no comparo con otras empresas, pero el precio de la reparación se da por escrito antes de tocar nada. ¿Te reservo la visita por la mañana o por la tarde?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Bueno, vale, si se descuenta de la reparación... Resérvamela por la mañana
+
+ANDRÉS: Perfecto, por la mañana. Así el técnico mira el aparato y te dice qué conviene hacer. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"por la mañana","inicio":"","orientacion":"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Manuel, 699 512 044
+
+ANDRÉS: Gracias, Manuel. Apunto el teléfono: seis nueve nueve, cinco uno dos, cero cuatro cuatro. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"","direccion":"","franja":"por la mañana","inicio":"","orientacion":"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Ogíjares, calle Mayor 2
+
+ANDRÉS: Gracias, Manuel. Apunto en Ogíjares, calle Mayor, número dos, por la mañana, y el teléfono seis nueve nueve, cinco uno dos, cero cuatro cuatro. ¿En qué barrio de Ogíjares está la calle?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares","direccion":"Calle Mayor 2","franja":"por la mañana","inicio":"","orientacion":"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Barrio no sé, es el centro de Ogíjares, calle Mayor 2
+
+ANDRÉS: Vale, Manuel. Te llamamos al seis nueve nueve, cinco uno dos, cero cuatro cuatro para confirmar el día y la hora, por la mañana, en calle Mayor, número dos, Ogíjares. ¿Está todo bien?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares, centro del pueblo","direccion":"Calle Mayor 2","franja":"por la mañana","inicio":"","orientacion":"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Manuel. Queda enviada la solicitud: te llamamos al seis nueve nueve, cinco uno dos, cero cuatro cuatro para confirmar la hora de la visita por la mañana. ¿Necesitas algo más?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares, centro del pueblo","direccion":"Calle Mayor 2","franja":"por la mañana","inicio":"","orientacion":"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"","problema":"","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares, centro del pueblo","direccion":"Calle Mayor 2","franja":"por la mañana","inicio":"","urgente":false,"notas":"Quiere la visita por avería para que el técnico mire el aparato, por la mañana. No ha descrito el problema, ni marca, años, gas, código ni si la máquina de fuera arranca. Vivienda en Ogíjares, centro, calle Mayor 2; no sabe el barrio. Pidió rebaja: le desanimó el precio de la visita (60,50 €, 50 € más IVA, se descuenta si reparamos). Dijo que en internet ha visto otros más baratos; no se le hizo ninguna rebaja ni comparación. Aceptó la visita porque se descuenta de la reparación y el precio de la reparación va por escrito antes de repararla."}</aviso>

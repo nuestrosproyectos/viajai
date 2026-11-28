@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Me gotea agua la máquina de dentro del aire, está mojando la pared y el suelo.
+
+ANDRÉS: Lo más probable es el desagüe atascado o la bandeja sucia; si hay hielo, suele ser filtro muy sucio o fuga de gas. Te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. ¿El agua llega a algún enchufe?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Gotea agua por la máquina de dentro y moja la pared y el suelo","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Lo más probable es el desagüe atascado o la bandeja sucia; si el agua llega a un enchufe o al cuadro, apagar y bajar el automático del aire.","porDecir":"si el agua cae sobre enchufes o el cuadro, es urgente · el agua del desagüe nunca debe caer a la calle ni al vecino","fase":"orientando"}</ficha>
+
+CLIENTE: No, cae al suelo, enchufes no hay cerca. Mientras tanto qué hago, ¿lo apago?
+
+ANDRÉS: Sí, apágalo con el mando y pon un cubo bajo el goteo, sin tocar la máquina. Y el agua no debe ir a la calle ni al vecino. ¿Te reservo la visita por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Gotea agua por la máquina de dentro y moja la pared y el suelo","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, lo apago y pongo un cubo. Sí, resérvame la visita, por la tarde
+
+ANDRÉS: Perfecto, por la tarde. Mientras, no toques la máquina y vacía el cubo con cuidado. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Gotea agua por la máquina de dentro y moja la pared y el suelo","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"por la tarde","inicio":"","orientacion":"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Rocío, 611 908 734
+
+ANDRÉS: Gracias, Rocío. Apunto el teléfono: seis uno uno, nueve cero ocho, siete tres cuatro. Para la visita, ¿en qué municipio y barrio está la casa, y cuál es la calle con el número?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Gotea agua por la máquina de dentro y moja la pared y el suelo","exterior":"","nombre":"Rocío","telefono":"611 908 734","municipio":"","direccion":"","franja":"por la tarde","inicio":"","orientacion":"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Albolote, calle Nueva 8, 2.º B
+
+ANDRÉS: Perfecto, Rocío. Apunto en Albolote, calle Nueva, número ocho, segundo B, por la tarde, y el teléfono seis uno uno, nueve cero ocho, siete tres cuatro. ¿En qué barrio de Albolote está la calle?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Gotea agua por la máquina de dentro y moja la pared y el suelo","exterior":"","nombre":"Rocío","telefono":"611 908 734","municipio":"Albolote","direccion":"Calle Nueva 8, 2.º B","franja":"por la tarde","inicio":"","orientacion":"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Barrio no sé, es el centro de Albolote, calle Nueva 8, 2.º B
+
+ANDRÉS: Vale, Rocío. Te llamamos al seis uno uno, nueve cero ocho, siete tres cuatro para confirmar el día y la hora, por la tarde, en calle Nueva, número ocho, segundo B, Albolote. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Gotea agua por la máquina de dentro y moja la pared y el suelo","exterior":"","nombre":"Rocío","telefono":"611 908 734","municipio":"Albolote, centro del pueblo","direccion":"Calle Nueva 8, 2.º B","franja":"por la tarde","inicio":"","orientacion":"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Rocío. Queda enviada la solicitud: te llamamos al seis uno uno, nueve cero ocho, siete tres cuatro para confirmar la hora de la visita por la tarde. ¿Necesitas algo más?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Gotea agua por la máquina de dentro y moja la pared y el suelo","exterior":"","nombre":"Rocío","telefono":"611 908 734","municipio":"Albolote, centro","direccion":"Calle Nueva 8, 2.º B","franja":"por la tarde","inicio":"","orientacion":"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"","problema":"Gotea agua por la máquina de dentro y moja la pared y el suelo","exterior":"","nombre":"Rocío","telefono":"611 908 734","municipio":"Albolote, centro","direccion":"Calle Nueva 8, 2.º B","franja":"por la tarde","inicio":"","urgente":false,"notas":"Avería: gotea agua por la máquina de dentro y moja la pared y el suelo. El agua cae al suelo y no llega a enchufes ni al cuadro eléctrico. Se le indicó apagar el aire con el mando, poner un cubo bajo el goteo y no tocar la máquina. Lo más probable que se le explicó: desagüe atascado o bandeja sucia; si hubiera hielo, filtro muy sucio o fuga. No ha dicho marca, modelo, años, código ni si la máquina de fuera arranca. No sabe el barrio; el municipio es Albolote, centro, calle Nueva 8, 2.º B. Preguntó por el coste: se le dio la visita por avería de 60,50 €, que se descuenta si reparamos. Prefiere visita por la tarde."}</aviso>

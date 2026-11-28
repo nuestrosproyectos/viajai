@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Tengo un aire de hace 15 años que ha dejado de enfriar. En la etiqueta pone R-22. ¿Merece la pena arreglarlo?
+
+ANDRÉS: Con quince años y R-22, lo más probable es que compense cambiarlo, porque ese gas ya no se puede recargar. Te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. ¿La de fuera arranca?
+<ficha>{"que":"Reparar una avería","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.","porDecir":"si falla el condensador, el ventilador o la sonda, casi siempre compensa repararlo · el precio cerrado va por escrito tras la visita","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, la de fuera arranca, pero no enfría nada. ¿Y no se le puede echar gas sin más?
+
+ANDRÉS: El gas no se gasta: si falta, hay una fuga, y cargar sin buscarla es pagar dos veces. Si lo que falla es el condensador o la sonda, casi siempre compensa reparar. ¿Te reservo la visita por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"15 años, R-22","problema":"Ha dejado de enfriar; la de fuera arranca","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con la de fuera arrancando y sin frío, lo más probable es una fuga: no se puede recargar R-22 sin buscarla antes.","porDecir":"el precio cerrado va por escrito tras la visita","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, entiendo. Que vaya alguien a verlo y me diga qué hacer, y si hay que cambiarlo que me den precio de uno nuevo. Por la mañana
+
+ANDRÉS: Perfecto, por la mañana. Si al final toca cambiarlo, la visita para el presupuesto de la instalación es gratis, y el precio cerrado te lo damos por escrito. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Reparar una avería","equipo":"15 años, R-22","problema":"Ha dejado de enfriar; la de fuera arranca","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"por la mañana","inicio":"","orientacion":"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Paco, 633 201 456
+
+ANDRÉS: Gracias, Paco. Apunto el teléfono: seis tres tres, dos cero uno, cuatro cinco seis. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?
+<ficha>{"que":"Reparar una avería","equipo":"15 años, R-22","problema":"Ha dejado de enfriar; la de fuera arranca","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"","direccion":"","franja":"por la mañana","inicio":"","orientacion":"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, barrio de la Chana, calle Andrés Segovia 20
+
+ANDRÉS: Perfecto, Paco. Apunto en Granada, barrio de la Chana, calle Andrés Segovia, número veinte, por la mañana, y el teléfono seis tres tres, dos cero uno, cuatro cinco seis. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"15 años, R-22","problema":"Ha dejado de enfriar; la de fuera arranca","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"Granada, barrio de la Chana","direccion":"Calle Andrés Segovia 20","franja":"por la mañana","inicio":"","orientacion":"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Paco. Tu solicitud queda enviada para visita por la mañana. Te llamamos al seis tres tres, dos cero uno, cuatro cinco seis para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"que":"Reparar una avería","equipo":"15 años, R-22","problema":"Ha dejado de enfriar; la de fuera arranca","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"Granada, barrio de la Chana","direccion":"Calle Andrés Segovia 20","franja":"por la mañana","inicio":"","orientacion":"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"15 años, R-22","problema":"Ha dejado de enfriar; la de fuera arranca","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"Granada, barrio de la Chana","direccion":"Calle Andrés Segovia 20","franja":"por la mañana","inicio":"","urgente":false,"notas":"Avería. Aire de unos 15 años con gas R-22 según la etiqueta. Ha dejado de enfriar. La máquina de fuera arranca. Pregunta si se puede cargar gas sin más: se le explicó que hay que buscar la fuga antes. Quiere que alguien vaya a revisarlo y, si hay que cambiarlo, precio de uno nuevo. Vivienda en Granada, barrio de la Chana, calle Andrés Segovia 20. Prefiere visita por la mañana."}</aviso>

@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Hola, mi aire no enfría. La de dentro echa aire pero la de fuera no arranca y en la pantalla sale E4. Es un LG.
+
+ANDRÉS: Con la de fuera parada, lo más probable es el condensador de arranque, una pieza barata, o la placa electrónica. Anota el E cuatro y te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. ¿Cuántos años tiene?
+<ficha>{"que":"Reparar una avería","equipo":"LG","problema":"No enfría; la máquina de fuera no arranca; código E4","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Anotar el código E4 antes de quitar la corriente y reiniciar solo una vez; la visita del técnico puede revisar el condensador de arranque o la placa.","porDecir":"limpiar los filtros cada dos semanas en verano si se usa mucho · comprobar que el mando esté en modo frío","fase":"orientando"}</ficha>
+
+CLIENTE: Unos 8 años
+
+ANDRÉS: Con ocho años, suele compensar reparar, sobre todo si es el condensador o la placa. Mientras tanto, limpia los filtros cada dos semanas en verano si se usa mucho. ¿Te reservo la visita por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría; la máquina de fuera no arranca; código E4","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Anotar el código E4 y reiniciar solo una vez; con 8 años suele compensar reparar; el técnico revisa el condensador de arranque o la placa.","porDecir":"comprobar que el mando esté en modo frío","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, me parece bien. Por la mañana mejor
+
+ANDRÉS: Perfecto, por la mañana. Mientras, mira que el mando esté en modo copo, que es el de frío. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría; la máquina de fuera no arranca; código E4","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"por la mañana","inicio":"","orientacion":"Anotar el código E4 y reiniciar solo una vez; con 8 años suele compensar reparar; el técnico revisa el condensador de arranque o la placa.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Lucía, 644 778 120
+
+ANDRÉS: Gracias, Lucía. Apunto el teléfono: seis cuatro cuatro, siete siete ocho, uno dos cero. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría; la máquina de fuera no arranca; código E4","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"","direccion":"","franja":"por la mañana","inicio":"","orientacion":"Anotar el código E4 y reiniciar solo una vez; con 8 años suele compensar reparar; el técnico revisa el condensador de arranque o la placa.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada capital, barrio Zaidín, calle Palencia 10
+
+ANDRÉS: Perfecto, Lucía. Te apunto: teléfono seis cuatro cuatro, siete siete ocho, uno dos cero; visita por la mañana en calle Palencia, número diez, Zaidín, Granada. Y la reparación te la damos por escrito antes de empezar. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría; la máquina de fuera no arranca; código E4","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"Granada capital, barrio Zaidín","direccion":"Calle Palencia 10","franja":"por la mañana","inicio":"","orientacion":"Anotar el código E4 y reiniciar solo una vez; con 8 años suele compensar reparar; el técnico revisa el condensador de arranque o la placa.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Lucía. Tu solicitud queda enviada para visita por la mañana, en calle Palencia diez, Zaidín. Te llamamos al teléfono que nos has dado para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría; la máquina de fuera no arranca; código E4","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"Granada capital, barrio Zaidín","direccion":"Calle Palencia 10","franja":"por la mañana","inicio":"","orientacion":"Anotar el código E4 y reiniciar solo una vez; con 8 años suele compensar reparar; el técnico revisa el condensador de arranque o la placa.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría; la máquina de fuera no arranca; código E4","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"Granada capital, barrio Zaidín","direccion":"Calle Palencia 10","franja":"por la mañana","inicio":"","urgente":false,"notas":"Avería. La máquina de dentro sopla aire y la de fuera no arranca. Pantalla de la de dentro: código E4. Marca LG, unos 8 años. Gas no indicado. Vivienda en calle Palencia 10, Zaidín (Granada capital). Prefiere visita por la mañana."}</aviso>
