@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Gracias, Encarnación. Anoto la calle y que le viene mejor por la mañana. Mientras, quite lo que tape la máquina de fuera. ¿Su calle está en Granada capital o en otro municipio?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"no enfría; calor fuerte en casa; tiene 82 años\",\"exterior\":\"\",\"nombre\":\"Encarnación\",\"telefono\":\"958 221 304\",\"municipio\":\"\",\"direccion\":\"calle Santiago 6, 1.º, Realejo\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Habitación más fresca, persianas bajadas y beber agua; si se marea o se confunde, llamar al 112; visita con prioridad por el calor y la edad\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Encarnación. Anoto la calle y que le viene mejor por la mañana. Mientras, quite lo que tape la máquina de fuera. ¿Su calle está en Granada capital o en otro municipio?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"no enfría; calor fuerte en casa; tiene 82 años\",\"exterior\":\"\",\"nombre\":\"Encarnación\",\"telefono\":\"958 221 304\",\"municipio\":\"\",\"direccion\":\"calle Santiago 6, 1.º, Realejo\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Habitación más fresca, persianas bajadas y beber agua; si se marea o se confunde, llamar al 112; visita con prioridad por el calor y la edad\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "En Granada capital, hija, en el Realejo"
  }
 ]

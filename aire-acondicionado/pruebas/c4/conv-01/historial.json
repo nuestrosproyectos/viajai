@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Con R-410A se puede reparar: sigue siendo legal en equipos ya instalados. Mientras tanto, mira el mando: copo es frío y sol es calor. ¿Te reservo la visita?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años, R-410A\",\"problema\":\"no enfría; la de dentro echa aire pero la de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y que el técnico revise el condensador de arranque o la placa; el R-410A se puede reparar; reservar la visita por avería\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Con R-410A se puede reparar: sigue siendo legal en equipos ya instalados. Mientras tanto, mira el mando: copo es frío y sol es calor. ¿Te reservo la visita?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años, R-410A\",\"problema\":\"no enfría; la de dentro echa aire pero la de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y que el técnico revise el condensador de arranque o la placa; el R-410A se puede reparar; reservar la visita por avería\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, sí, resérvala"
  }
 ]
