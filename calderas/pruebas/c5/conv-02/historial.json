@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Con la caldera fría puedes rellenarla hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué presión marca el reloj?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"el vaso de expansión, unos 250 €, y la válvula de seguridad, de 100 a 300 €, con pieza y mano de obra, orientativo\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Con la caldera fría puedes rellenarla hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué presión marca el reloj?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"el vaso de expansión, unos 250 €, y la válvula de seguridad, de 100 a 300 €, con pieza y mano de obra, orientativo\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "La relleno hasta 1,5 y a los dos días está en 0,5. Y cuánto me va a costar arreglarlo?"
  }
 ]

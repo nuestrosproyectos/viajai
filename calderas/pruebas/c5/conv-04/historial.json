@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "A los dieciocho años, si la avería es cara, lo habitual es estudiar el cambio a una de condensación, que gasta un veinticinco por ciento menos de gas. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué le pasa ahora?\n<ficha>{\"averia\":\"Se ha estropeado otra vez\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"A los 18 años, si la avería es cara, conviene estudiar el cambio a una de condensación.\",\"porDecir\":\"una de condensación de 24 kW en un piso cuesta unos 1.200 a 2.000 €, orientativo, más si hay que adaptar la salida de humos · para una caldera de gas nueva no consta subvención pública\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "A los dieciocho años, si la avería es cara, lo habitual es estudiar el cambio a una de condensación, que gasta un veinticinco por ciento menos de gas. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué le pasa ahora?\n<ficha>{\"averia\":\"Se ha estropeado otra vez\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"A los 18 años, si la avería es cara, conviene estudiar el cambio a una de condensación.\",\"porDecir\":\"una de condensación de 24 kW en un piso cuesta unos 1.200 a 2.000 €, orientativo, más si hay que adaptar la salida de humos · para una caldera de gas nueva no consta subvención pública\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ahora gotea por abajo y no calienta bien. Si hay que cambiarla, cuánto cuesta una nueva? Y hay ayudas?"
  }
 ]

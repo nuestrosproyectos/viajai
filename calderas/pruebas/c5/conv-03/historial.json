@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Con gas, natural, butano o propano, cada dos años; con gasóleo, cada año. De media, una revisión cuesta unos 95 € orientativos, y el técnico te confirma el precio. ¿Qué combustible usa tu caldera?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La revisión es obligatoria cada dos años con gas y cada año con gasóleo; hay que guardar el certificado que deja la empresa.\",\"porDecir\":\"un instalador independiente suele cobrar entre 65 y 145 €, orientativo · la inspección del gas es otra cosa, cada cinco años, y la avisa la distribuidora por carta\",\"fase\":\"orientando\"}</ficha>",
   "original": "Con gas, natural, butano o propano, cada dos años; con gasóleo, cada año. De media, una revisión cuesta unos 95 € orientativos, y el técnico te confirma el precio. ¿Qué combustible usa tu caldera?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La revisión es obligatoria cada dos años con gas y cada año con gasóleo; hay que guardar el certificado que deja la empresa.\",\"porDecir\":\"un instalador independiente suele cobrar entre 65 y 145 €, orientativo · la inspección del gas es otra cosa, cada cinco años, y la avisa la distribuidora por carta\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Gas natural. Y esa revisión es la misma que la del gas que me cobran en la factura?"
  }
 ]
