@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Mientras, si el mando está en copo, que es el modo de frío, compruébelo. Le repito: Encarnación, teléfono nueve cinco ocho, dos dos uno, tres cero cuatro, calle Santiago número seis, primero, en el Realejo, por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No echa nada de frío; hace mucho calor en casa y tiene 82 años\",\"exterior\":\"\",\"nombre\":\"Encarnación\",\"telefono\":\"958 221 304\",\"municipio\":\"Granada\",\"direccion\":\"Realejo, calle Santiago número 6, primero\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Mientras, si el mando está en copo, que es el modo de frío, compruébelo. Le repito: Encarnación, teléfono nueve cinco ocho, dos dos uno, tres cero cuatro, calle Santiago número seis, primero, en el Realejo, por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No echa nada de frío; hace mucho calor en casa y tiene 82 años\",\"exterior\":\"\",\"nombre\":\"Encarnación\",\"telefono\":\"958 221 304\",\"municipio\":\"Granada\",\"direccion\":\"Realejo, calle Santiago número 6, primero\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, hijo, todo está bien. Gracias"
  }
 ]

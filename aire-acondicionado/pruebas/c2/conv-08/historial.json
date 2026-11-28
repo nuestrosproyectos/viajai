@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Perfecto, te apunto la visita, de sesenta euros con cincuenta que se descuentan si reparamos. En Granada, además, el aire sirve de calefacción en invierno. Antes, ¿qué le pasa al aparato: no enfría, gotea o hace ruido?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería se descuenta si reparamos; el precio de la reparación va por escrito antes de hacer nada.\",\"porDecir\":\"Se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"entendiendo\"}</ficha>",
   "original": "Perfecto, te apunto la visita, de sesenta euros con cincuenta que se descuentan si reparamos. En Granada, además, el aire sirve de calefacción en invierno. Antes, ¿qué le pasa al aparato: no enfría, gotea o hace ruido?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería se descuenta si reparamos; el precio de la reparación va por escrito antes de hacer nada.\",\"porDecir\":\"Se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"entendiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Hace un ruido fuerte al arrancar"
  }
 ]

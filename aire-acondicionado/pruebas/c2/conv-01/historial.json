@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Gracias, Lucía. Y en verano, limpia los filtros de dentro cada dos semanas si lo usas mucho, que un filtro sucio lo fuerza. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG\",\"problema\":\"La de dentro sopla, la de fuera no arranca, código E4 en pantalla\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Lucía. Y en verano, limpia los filtros de dentro cada dos semanas si lo usas mucho, que un filtro sucio lo fuerza. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG\",\"problema\":\"La de dentro sopla, la de fuera no arranca, código E4 en pantalla\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Granada, en el Zaidín, calle Palencia 10. Por la mañana mejor"
  }
 ]
