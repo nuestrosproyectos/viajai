@@ -1,0 +1,2 @@
+Con 1,2 bar la presión está bien. Con gas en la cocina y ese código, lo más probable es que la llama no prenda y el técnico va con la pieza. ¿Te reservo la visita?
+<ficha>{"averia":"Sin agua caliente","caldera":"Junkers","codigo":"EA 227; la presión en 1,2 bar","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hay gas en la cocina y la presión es normal: lo más probable es el electrodo o el desagüe atascado; el técnico va con la pieza probable.","porDecir":"","fase":"proponiendo"}</ficha>
