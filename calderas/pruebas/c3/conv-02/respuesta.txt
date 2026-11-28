@@ -1,2 +1,0 @@
-Vale, te apunto la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.
-<ficha>{"averia":"Pierde presión","caldera":"Baxi, unos 8 años; modelo exacto no lo sabe","codigo":"la aguja en 0,5; la relleno hasta 1,5 y a los días vuelve a bajar","energia":"Gas natural","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Si baja en días tras rellenar, lo más probable es fuga o vaso sin carga. Rellenar con la caldera fría es seguro.","porDecir":"","fase":"datos"}</ficha>

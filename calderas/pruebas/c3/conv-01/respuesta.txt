@@ -1,2 +1,0 @@
-Perfecto, te apunto la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.
-<ficha>{"averia":"Sin agua caliente, con calefacción","caldera":"Junkers","codigo":"EA 227; presión 1,2 bar","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Presión bien (1,2 bar). Gas de cocina correcto: lo más probable es el encendido, el electrodo o la válvula de gas. Reinicia una sola vez; si vuelve a bloquearse, no insistas.","porDecir":"","fase":"datos"}</ficha>
