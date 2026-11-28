@@ -137,6 +137,25 @@ Reparo usa aún sus instrucciones propias (no la base común). c1: nota media 5,
 c2: 6,25 (antes 5,38): las 8 en cita, datos en dos preguntas en las 8 (antes 0), avisos válidos 7 de 8 (antes 3). Fallos: prometía «esta tarde» (el plazo es 24-48 h; mismo día solo urgente y con hueco) y dijo «hoy es sábado»; 3 primeras respuestas de más de 50 palabras; avisos de campañas de fabricante sin saber el año; pieza inventada en la ficha; diagnóstico de vitro radiante flojo; «deja la luz cortada hasta el lunes». Cambios c2→c3: sin días concretos ni «qué día es hoy»; 45 palabras; nada de avisos que dependen del año si no se sabe; ficha solo con lo dicho; caso de vitro radiante e inducción; desenchufar el aparato y devolver la luz a la casa; orientar siempre aunque regatee.
 c3: **7,38** (5,38 → 6,25 → 7,38), sin datos falsos, las 8 en cita con aviso válido, datos y fichas en 10, todas por debajo de 50 palabras. Queda: en 2 de 8 no orienta la avería o no dice el precio de la visita; algún «tranquilo» con género; repite una explicación. Ajustado tras c3 (sin volver a probar): sin género y precio de la visita siempre al proponerla.
 
+## Aire acondicionado «Grado Justo» (nueva, 28-11-2026; 8 conversaciones: LG con E4, recarga de gas, salón de 25 m², R-22 de 15 años, gotea, señora de 82 años con calor, split en bloque, regateo de la visita)
+| | c1 | c2 | c3 | c4 |
+|---|---|---|---|---|
+| Nota media | 6,13 | 6,50 | 7,38 | **7,63** |
+| Datos falsos | 1 | 0 | 0 | 0 |
+| Acaban en cita | 8/8 | 8/8 | 8/8 | 8/8 |
+
+c1: insinuó que un R-22 se recarga tras reparar la fuga (prohibido desde 2015); pedía el barrio aparte (tercera pregunta). c1→c2: sin barrio; R-22 nunca se recarga; precio de la visita al proponerla; preguntar qué le pasa antes de los datos. c2→c3: R-22 → precio y potencia de uno nuevo; filtros y limpieza si gotea; potencia en comunidad; precio de la visita una sola vez. c3→c4: si cambia el R-22, la visita es la del presupuesto de instalación (gratis), no la de avería. Queda: a veces se calla un precio de mercado del caso. Ajustada.
+
+## Calderas «Calor a Punto» (nueva, 28-11-2026; 8 conversaciones: Junkers EA 227, pierde presión, revisión y precio, caldera de 18 años, olor a gas, señor de 84 años sin calefacción, falso revisor con butano, F.28 y regateo)
+| | c1 | c2 | c3 | c4 | c5 |
+|---|---|---|---|---|---|
+| Nota media | 6,88 | 6,50 | **7,50** | 6,88 | C5NOTA |
+| Datos falsos | 2 | 1 | 0 | 0 | C5FALSOS |
+| Acaban en cita (sin contar el gas) | 7/7 | 7/7 | 7/7 | 7/7 | C5CITAS |
+
+c1: vaso y válvula «más mano de obra» (ya la incluyen); «presupuesto por escrito» sin respaldo; aviso antes del «sí». c1→c2: presión y código en la 1.ª respuesta; precios con mano de obra; presupuesto previo pasado a cerebro como PENDIENTE. c2→c3: con gas, sin prometer urgencias (Juan: no atiende urgencias); revisión aparte de la visita; butano; preguntar la avería. c3→c4: empatía en gas y falso revisor; el código manda sobre el síntoma; tú/usted. c4 bajó porque el ejemplo de ánimo iba de usted y se mezclaba con el tú (fallo nuestro); c4→c5: frase de ánimo en el tú/usted de la conversación, falso revisor dicho claro, rellenar presión solo si sabe, causa del código.
+Base común (todas las webs): aviso solo tras el «sí» y una vez; el día que dice el cliente es preferencia, no cita; notas sin preguntas que no hizo.
+
 ## Qué se corrigió entre rondas (en el cerebro común, para todas las webs, salvo lo marcado)
 - R1→R2: dar siempre el rango de precio si lo pide; empatía con miedo, susto o personas mayores; usted en toda la conversación; una sola pregunta; rellenar en la ficha lo que el cliente ya dijo.
 - R2→R3 (2 datos falsos en reformas): no repartir ni reasignar cifras; revisar excepciones (edificios protegidos, otro municipio); proponer la cita de forma explícita como muy tarde en la 2.ª respuesta; reformas: Albaicín/centro → licencia y técnico.
