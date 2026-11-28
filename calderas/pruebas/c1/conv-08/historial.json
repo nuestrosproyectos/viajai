@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Entiendo que te parezca mucho, pero no puedo rebajarlo. Incluye el desplazamiento del técnico y el diagnóstico de tu caldera: son 50 euros más IVA. No cambiamos ninguna pieza sin presupuesto por escrito y sin tu sí. ¿Te reservo la visita?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 €, desplazamiento y diagnóstico, y se descuenta si reparamos; no se cambia ninguna pieza sin presupuesto por escrito.\",\"porDecir\":\"la factura es detallada, y en las revisiones lleva certificado\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Entiendo que te parezca mucho, pero no puedo rebajarlo. Incluye el desplazamiento del técnico y el diagnóstico de tu caldera: son 50 euros más IVA. No cambiamos ninguna pieza sin presupuesto por escrito y sin tu sí. ¿Te reservo la visita?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 €, desplazamiento y diagnóstico, y se descuenta si reparamos; no se cambia ninguna pieza sin presupuesto por escrito.\",\"porDecir\":\"la factura es detallada, y en las revisiones lleva certificado\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Pfff, vale, si se descuenta de la reparación. Resérvala"
  }
 ]

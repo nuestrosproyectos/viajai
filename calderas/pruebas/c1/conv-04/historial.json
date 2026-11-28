@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "No consta ayuda pública para una de gas nueva; el técnico te confirma si algo te aplica. Si gotea más, cierra la llave de paso y apaga la caldera. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te la apunto?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, 18 años; la marca no la tiene clara\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si gotea más, cerrar la llave de paso y apagar la caldera; no consta ninguna ayuda pública para una caldera de gas nueva.\",\"porDecir\":\"el técnico te dice si compensa reparar · una de condensación necesita desagüe y salida de humos adecuados; si hay que adaptarlos, el precio sube\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "No consta ayuda pública para una de gas nueva; el técnico te confirma si algo te aplica. Si gotea más, cierra la llave de paso y apaga la caldera. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te la apunto?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, 18 años; la marca no la tiene clara\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si gotea más, cerrar la llave de paso y apagar la caldera; no consta ninguna ayuda pública para una caldera de gas nueva.\",\"porDecir\":\"el técnico te dice si compensa reparar · una de condensación necesita desagüe y salida de humos adecuados; si hay que adaptarlos, el precio sube\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Y el técnico me dice cuánto costaría arreglarla y cuánto cambiarla, las dos cosas?"
  }
 ]

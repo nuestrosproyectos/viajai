@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Gracias, Manuel. El plazo habitual es de 24 a 48 horas laborables, pero por su situación puede ser antes. ¿En qué municipio y calle está la vivienda, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años, sin calefacción\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mientras, caliente una sola habitación con un aparato eléctrico seguro; la visita tendrá prioridad.\",\"porDecir\":\"la visita y el diagnóstico, 60,50 €, se descuentan si reparamos\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Manuel. El plazo habitual es de 24 a 48 horas laborables, pero por su situación puede ser antes. ¿En qué municipio y calle está la vivienda, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años, sin calefacción\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mientras, caliente una sola habitación con un aparato eléctrico seguro; la visita tendrá prioridad.\",\"porDecir\":\"la visita y el diagnóstico, 60,50 €, se descuentan si reparamos\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Es en Huétor Vega, calle Granada 7, en el bajo. Mejor por la mañana, si puede ser cuanto antes. Gracias"
  }
 ]

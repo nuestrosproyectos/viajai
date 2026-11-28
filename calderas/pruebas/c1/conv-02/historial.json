@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Si en pocos días baja un bar, lo más probable es una fuga. Mejor no toques la válvula de seguridad ni el vaso de expansión. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te la apunto?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"Baxi\",\"codigo\":\"Sin código en pantalla; el manómetro baja de 1,5 a 0,5 bar en pocos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si la presión baja de 1,5 a 0,5 bar en pocos días, lo más probable es una fuga; no tocar la válvula de seguridad ni el vaso de expansión.\",\"porDecir\":\"una foto de la etiqueta ayuda al técnico\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Si en pocos días baja un bar, lo más probable es una fuga. Mejor no toques la válvula de seguridad ni el vaso de expansión. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te la apunto?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"Baxi\",\"codigo\":\"Sin código en pantalla; el manómetro baja de 1,5 a 0,5 bar en pocos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si la presión baja de 1,5 a 0,5 bar en pocos días, lo más probable es una fuga; no tocar la válvula de seguridad ni el vaso de expansión.\",\"porDecir\":\"una foto de la etiqueta ayuda al técnico\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, pero y luego cuánto me va a costar arreglarlo más o menos? Aparte de la visita"
  }
 ]
