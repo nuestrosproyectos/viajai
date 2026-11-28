@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Encarna, 611 456 789"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Encarna. Ya tengo tu nombre y tu teléfono. Dime en qué municipio, calle y número está el calentador, y si te viene mejor por la mañana o por la tarde.\n<ficha>{\"averia\":\"Revisión del calentador de butano\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Encarna. Ya tengo tu nombre y tu teléfono. Dime en qué municipio, calle y número está el calentador, y si te viene mejor por la mañana o por la tarde.\n<ficha>{\"averia\":\"Revisión del calentador de butano\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

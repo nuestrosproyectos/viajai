@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Paco, 633 909 101"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Paco. Ya tengo tu nombre y tu teléfono. Dime en qué municipio, calle y número está la caldera, y si te viene mejor por la mañana o por la tarde.\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Gotea y no calienta bien con 18 años: la visita dice si compensa reparar o cambiar a condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Paco. Ya tengo tu nombre y tu teléfono. Dime en qué municipio, calle y número está la caldera, y si te viene mejor por la mañana o por la tarde.\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Gotea y no calienta bien con 18 años: la visita dice si compensa reparar o cambiar a condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
