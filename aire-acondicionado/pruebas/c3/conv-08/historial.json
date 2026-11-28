@@ -56,5 +56,10 @@
  {
   "role": "user",
   "content": "Sí, está bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Manuel, queda enviada la solicitud. Te llamamos para confirmar el día y la hora, por la mañana. ¿Necesitas algo más?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"7 años\",\"problema\":\"Ruido fuerte al arrancar la máquina\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"calle Mayor 2\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Manuel, queda enviada la solicitud. Te llamamos para confirmar el día y la hora, por la mañana. ¿Necesitas algo más?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"7 años\",\"problema\":\"Ruido fuerte al arrancar la máquina\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"calle Mayor 2\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"que\":\"Reparar una avería\",\"equipo\":\"7 años\",\"problema\":\"Ruido fuerte al arrancar la máquina\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"calle Mayor 2\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Avería: ruido fuerte al arrancar la máquina. Tiene unos 7 años; marca, gas y si la máquina de fuera arranca no indicados. Le pareció caro el precio de la visita por avería (60,50 €) y pidió que bajara a 30 y luego a 40 €; acepta la visita al saber que se descuenta si reparan. Dirección: calle Mayor 2, Ogíjares.\"}</aviso>"
  }
 ]
