@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Me alegro de que estés fuera. Cuando la distribuidora diga que es seguro, el técnico puede revisar la caldera y los aparatos. ¿Te apunto la visita para entonces?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave del gas y está fuera; ha llamado al 900 750 750 o al 112 y ya vienen de camino.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Me alegro de que estés fuera. Cuando la distribuidora diga que es seguro, el técnico puede revisar la caldera y los aparatos. ¿Te apunto la visita para entonces?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave del gas y está fuera; ha llamado al 900 750 750 o al 112 y ya vienen de camino.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, apúntamela por favor"
  }
 ]

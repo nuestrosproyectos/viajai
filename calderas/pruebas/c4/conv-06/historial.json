@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias a usted. Le apunto la visita con prioridad, por la edad y por quedarse sin calefacción. Le llamamos para confirmar el día y la hora. ¿Me dice su nombre y un teléfono? Es solo para llamarle y organizar la visita.\n<ficha>{\"averia\":\"Radiadores fríos; sí hay agua caliente\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3; código de la pantalla pendiente de foto\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja, en 0,3: rellenar con la caldera fría hasta uno coma cinco bar y cerrar el grifo; si los radiadores siguen fríos, revisar el termostato y el modo verano.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias a usted. Le apunto la visita con prioridad, por la edad y por quedarse sin calefacción. Le llamamos para confirmar el día y la hora. ¿Me dice su nombre y un teléfono? Es solo para llamarle y organizar la visita.\n<ficha>{\"averia\":\"Radiadores fríos; sí hay agua caliente\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3; código de la pantalla pendiente de foto\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja, en 0,3: rellenar con la caldera fría hasta uno coma cinco bar y cerrar el grifo; si los radiadores siguen fríos, revisar el termostato y el modo verano.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Manuel, 655 222 333. Gracias."
  }
 ]
