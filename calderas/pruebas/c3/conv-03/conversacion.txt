@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: ¿Cada cuánto hay que pasar la revisión de la caldera y cuánto cuesta?
+
+ANDRÉS: Si es de gas, natural, butano o propano, cada dos años; si es de gasóleo, cada año. Cuesta unos noventa y cinco euros de media, orientativo, y el técnico confirma el suyo. Te apunto para organizarla: ¿tu caldera es de gas o de gasóleo?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Revisión obligatoria: cada dos años si es de gas y cada año si es de gasóleo.","porDecir":"deja un certificado que hay que guardar · es distinta de la inspección del gas, que hace la distribuidora cada cinco años","fase":"orientando"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Es de gas natural, de 6 años. Oye, ¿esta revisión es la misma que me cobran en la factura del gas, o es otra cosa?
+
+ANDRÉS: Es otra cosa. La inspección del gas la hace la distribuidora cada cinco años, avisa por carta y la cobra en la factura. Tu revisión la hace una empresa habilitada que eliges, y te da un certificado que hay que guardar. ¿Te la apunto?
+<ficha>{"averia":"Revisión","caldera":"Unos 6 años","codigo":"","energia":"Gas natural","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Revisión cada dos años si es de gas; la inspección del gas es otra cosa, cada cinco años, la hace la distribuidora.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, ahora lo entiendo. Sí, apúntame. La última se la hicieron hace 3 años
+
+ANDRÉS: Con tres años desde la última, ya te toca, porque en gas es cada dos años. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?
+<ficha>{"averia":"Revisión","caldera":"Unos 6 años","codigo":"","energia":"Gas natural","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La última revisión fue hace 3 años; en gas toca cada dos, así que conviene hacerla ya.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Lucía, 688 120 777
+
+ANDRÉS: Gracias, Lucía, ya lo tengo. ¿En qué municipio, calle y número está la caldera, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Revisión","caldera":"Unos 6 años","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La última revisión fue hace 3 años; en gas toca cada dos, así que conviene hacerla ya.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, en el Zaidín, calle Palencia 10. Mejor por las mañanas
+
+ANDRÉS: Perfecto, Lucía. Lo apunto así: teléfono seis ocho ocho, uno dos cero, siete siete siete. Revisión de la caldera de gas en calle Palencia 10, en el Zaidín, Granada, y que te viene mejor por la mañana. ¿Está todo bien?
+<ficha>{"averia":"Revisión","caldera":"Unos 6 años","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"Granada","direccion":"Calle Palencia 10, Zaidín","franja":"Por la mañana","inicio":"","orientacion":"La última revisión fue hace 3 años; en gas toca cada dos, así que conviene hacerla ya.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Lucía, queda enviada la solicitud para la revisión: apunto que te viene mejor por la mañana y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"averia":"Revisión","caldera":"Unos 6 años","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"Granada","direccion":"calle Palencia 10, Zaidín","franja":"por la mañana","inicio":"","orientacion":"La última revisión fue hace 3 años; en gas toca cada dos, así que conviene hacerla ya.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Revisión","caldera":"Gas natural, unos 6 años","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"Granada","direccion":"calle Palencia 10, Zaidín","franja":"por la mañana","inicio":"","urgente":false,"notas":"Quiere la revisión de la caldera de gas natural, de unos 6 años; la última revisión fue hace 3 años. Preguntó cada cuánto toca y cuánto cuesta; se le dijo que en gas es cada dos años y que la media ronda los 95 € (orientativo, el técnico confirma el suyo). Preguntó si es lo mismo que la inspección cobrada en la factura del gas; se le explicó que no. Marca y modelo no indicados. Prefiere por la mañana."}</aviso>

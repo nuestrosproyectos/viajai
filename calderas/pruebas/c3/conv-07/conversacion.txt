@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Ha venido un señor de la compañía del gas que dice que tiene que revisarme la caldera hoy, que es obligatorio todos los años. ¿Le abro?
+
+ANDRÉS: No abras ni pagues nada. No existe una revisión anual obligatoria del gas: la inspección del gas natural es cada cinco años, la hace la distribuidora, avisa por carta y se cobra en la factura. ¿Te llegó carta antes?
+<ficha>{"averia":"Visita sin aviso para revisar la caldera","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir ni pagar nada; la inspección del gas natural es cada cinco años, la hace la distribuidora, avisa por carta y se cobra en la factura.","porDecir":"mira en el teléfono de tu factura del gas si el aviso es real, y si sospechas, avisa a la policía","fase":"orientando"}</ficha>
+
+CLIENTE: No, carta no me ha llegado ninguna. Además yo tengo bombona de butano, y él dice que me tiene que cambiar el tubo y cobrarme 150 € ahora mismo.
+
+ANDRÉS: No pague los ciento cincuenta euros. Con butano, la revisión la hace una empresa habilitada que tú eliges. Si sospechas, llama a tu distribuidor de butano y avisa a la policía. ¿Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos?
+<ficha>{"averia":"Visita sin aviso de la compañía del gas; dice que hay que cambiar el tubo y cobrar 150 €","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No pague; con butano, la revisión la hace una empresa habilitada que tú eliges.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, no le abro. Y vosotros, ¿podéis revisarme el calentador? Es de butano
+
+ANDRÉS: Sí, hacemos calentadores de gas. Un calentador pequeño se revisa cada cinco años, salvo que el manual pida menos, y el precio lo confirma el técnico. ¿Te apunto la revisión?
+<ficha>{"averia":"Revisión del calentador de butano","caldera":"Calentador de butano","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, apúnteme la revisión, gracias
+
+ANDRÉS: Perfecto, te apunto la revisión del calentador. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizarla.
+<ficha>{"averia":"Revisión del calentador de butano","caldera":"Calentador de butano","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Encarna, 611 456 789
+
+ANDRÉS: Gracias, Encarna. Ya tengo tu nombre y tu teléfono. Dime en qué municipio, calle y número está el calentador, y si te viene mejor por la mañana o por la tarde.
+<ficha>{"averia":"Revisión del calentador de butano","caldera":"Calentador de butano","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Armilla, calle Pablo Picasso 4. Por la mañana mejor
+
+ANDRÉS: Perfecto, Encarna. Teléfono seis uno uno, cuatro cinco seis, siete ocho nueve; en Armilla, calle Pablo Picasso número 4; y te viene mejor por la mañana, así que te llamamos para confirmar el día y la hora. ¿Está todo bien?
+<ficha>{"averia":"Revisión del calentador de butano","caldera":"Calentador de butano","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"por la mañana","inicio":"","orientacion":"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Encarna. Queda enviada tu solicitud de revisión del calentador en Armilla, calle Pablo Picasso cuatro, por la mañana. Te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"averia":"Revisión del calentador de butano","caldera":"Calentador de butano","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"por la mañana","inicio":"","orientacion":"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Revisión del calentador de butano","caldera":"Calentador de butano","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"por la mañana","inicio":"","urgente":false,"notas":"Revisión de calentador de gas pequeño, de butano; modelo no indicado. Antes, una persona de la compañía del gas se presentó sin carta previa, dijo que había que cambiar el tubo y cobrar 150 € en el momento; quien escribe no le abrió ni pagó. Pide revisar el calentador. Prefiere por la mañana."}</aviso>

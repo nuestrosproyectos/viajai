@@ -1,0 +1,16 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Huele muchísimo a gas en la cocina, ¿qué hago?
+
+ANDRÉS: Ahora mismo: no toques interruptores, timbres ni enchufes, y no enciendas nada con llama. Abre ventanas, cierra la llave del gas y sal de casa. Desde fuera, llama al nueve cero cero, siete cinco cero, siete cinco cero, o al 112. ¿Ya estás fuera?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Salir de casa, no tocar interruptores y llamar desde fuera al 900 750 750 o al 112.","porDecir":"cuando la distribuidora diga que es seguro, el técnico puede revisar la instalación","fase":"entendiendo"}</ficha>
+
+CLIENTE: Sí, ya estoy fuera, he abierto las ventanas y cerrado la llave. ¿Y vosotros os podéis encargar de arreglarlo?
+
+ANDRÉS: Sí, el técnico puede revisar la instalación cuando la distribuidora diga que es seguro, y hasta entonces no enciendas nada. ¿Ya has llamado al nueve cero cero, siete cinco cero, siete cinco cero?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Salir de casa, no tocar interruptores y llamar desde fuera al 900 750 750 o al 112.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Voy a llamar ahora mismo. Luego os escribo para lo del técnico
+
+ANDRÉS: Perfecto, llama ya desde fuera al nueve cero cero, siete cinco cero, siete cinco cero, o al 112. No entres en casa hasta que la distribuidora diga que es seguro. Cuando hayas llamado, escríbenos y lo organizamos.
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ya está fuera de casa. Llamar desde fuera a la distribuidora (900 750 750) o al 112, y no entrar hasta que digan que es seguro.","porDecir":"","fase":"orientando"}</ficha>
