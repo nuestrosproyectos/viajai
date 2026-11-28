@@ -57,3 +57,6 @@ Una herramienta para crear, para cualquier negocio, una web como Reparo y Herenc
 - Siguiente: el resto de sectores de uno en uno (reformas, placas, fontanería, Reparo).
 - 28-11-2026 Juan confirma: presupuesto de reformas gratis; incluye declaración responsable, escombros y limpieza final (licencia con técnico, detallada aparte).
 - 28-11-2026 Juan confirma: en placas, el presupuesto lleva el ahorro estimado, tras la visita y si el cliente sigue interesado.
+
+## 28-11-2026 · Juan: dos webs nuevas, calderas y aire acondicionado (Granada), en vez de dejar Reparo para publicar
+- En marcha: conocimiento con fuentes (calderas/conocimiento, aire-acondicionado/conocimiento) y estudio de competencia, marca y diseño (*/estudio/). Después: marca con dominios, crear con la fábrica, cerebro (casos), fotos de Pexels, pruebas de conversaciones como las demás.
