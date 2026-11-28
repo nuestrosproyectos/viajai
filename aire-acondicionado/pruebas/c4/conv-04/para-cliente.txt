@@ -1,0 +1,35 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Paco, de Granada capital (barrio de la Chana), split viejo en el dormitorio. Quieres saber si te lo pueden recargar. Si te lo explican con honestidad, aceptas que vaya alguien a verlo y te dé precio de uno nuevo. Datos: Paco, 633 201 456, calle Andrés Segovia 20, la Chana, por la mañana.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Grado Justo) ===
+TÚ (cliente): Tengo un aire de hace 15 años que ha dejado de enfriar. En la etiqueta pone R-22. ¿Merece la pena arreglarlo?
+
+Andrés (asistente de la web): Con R-22, el gas antiguo, y quince años, lo más probable es que compense cambiarlo: ese gas ya no se recarga. Te reservo el presupuesto de instalación, que es gratis, y allí se calcula la potencia que necesita. ¿Cuántos metros tiene la habitación?
+
+TÚ (cliente): Pues será un dormitorio normal, unos 12 metros más o menos
+
+Andrés (asistente de la web): Un dormitorio de doce metros pide unas dos mil doscientas frigorías, y un equipo así instalado ronda ochocientos a mil doscientos euros de mercado, orientativo. Te reservo la visita para el presupuesto; ¿la habitación da al sol por la tarde o es último piso?
+
+TÚ (cliente): No es último piso, y sol por la tarde le da poco
+
+Andrés (asistente de la web): Con poco sol y no siendo último piso, lo más habitual es quedarse en la parte baja, unas dos mil frigorías. Los equipos nuevos llevan R-32, que se usa con normalidad. ¿Te reservo la visita del presupuesto, que es gratis?
+
+TÚ (cliente): Vale, que vengan a verlo y me dan precio
+
+Andrés (asistente de la web): Perfecto, el técnico viene a verlo y el presupuesto es gratis. Es solo para llamarte y organizarlo: ¿me dices tu nombre y un teléfono?
+
+TÚ (cliente): Paco, 633 201 456
+
+Andrés (asistente de la web): Gracias, Paco. Así el técnico ve el aparato y calcula bien la potencia. ¿En qué municipio, calle y número está la casa, y te viene mejor por la mañana o por la tarde?
+
+TÚ (cliente): Granada, calle Andrés Segovia 20, en la Chana. Por la mañana
+
+Andrés (asistente de la web): Perfecto, Paco. Te apunto: teléfono seis tres tres, dos cero uno, cuatro cinco seis; calle Andrés Segovia, número veinte, en la Chana, Granada, y por la mañana. ¿Está todo bien?
+
+TÚ (cliente): Sí, está todo bien
+
+Andrés (asistente de la web): Perfecto, Paco. La solicitud queda enviada: apunto que te viene mejor por la mañana y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===
