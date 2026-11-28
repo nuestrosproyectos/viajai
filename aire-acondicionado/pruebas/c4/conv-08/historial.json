@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Bueno, si se descuenta del arreglo... vale, resérvala"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te reservo la visita y apunto el golpeteo al arrancar para el técnico. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"hace un golpeteo fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Golpeteo fuerte al arrancar: lo más probable son piezas sueltas o la turbina sucia; la visita por avería cuesta 60,50 € y se descuenta si reparamos\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te reservo la visita y apunto el golpeteo al arrancar para el técnico. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"hace un golpeteo fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Golpeteo fuerte al arrancar: lo más probable son piezas sueltas o la turbina sucia; la visita por avería cuesta 60,50 € y se descuenta si reparamos\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

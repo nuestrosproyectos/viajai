@@ -1,2 +1,0 @@
-Perfecto, el técnico viene a verlo y el presupuesto es gratis. Es solo para llamarte y organizarlo: ¿me dices tu nombre y un teléfono?
-<ficha>{"que":"Cambiar un aparato viejo","equipo":"15 años, R-22","problema":"ha dejado de enfriar; dormitorio de unos 12 m², no es último piso y da poco sol por la tarde","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Cambiar por un equipo nuevo de unas 2.000 a 2.250 frigorías; el técnico confirma la potencia en el presupuesto de instalación","porDecir":"","fase":"datos"}</ficha>

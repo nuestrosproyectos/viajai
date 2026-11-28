@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Sí, resérvala por favor"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te reservo la visita. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"4 años\",\"problema\":\"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, o hielo por filtros sucios, y la visita lo confirma\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te reservo la visita. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"4 años\",\"problema\":\"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, o hielo por filtros sucios, y la visita lo confirma\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
