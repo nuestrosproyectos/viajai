@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Ya estoy en la calle, ahora llamo. Y luego os encargáis vosotros de arreglarlo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Lo estás haciendo bien. Eso lo vemos después, cuando estés a salvo. Ahora, desde fuera, llama al 900 750 750 o al 112, y no vuelvas a entrar hasta que te digan que es seguro.\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya has abierto ventanas y cerrado la llave; llama desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"cuando estés fuera de peligro, si quieres, el técnico puede venir a revisarlo\",\"fase\":\"entendiendo\"}</ficha>",
+  "original": "Lo estás haciendo bien. Eso lo vemos después, cuando estés a salvo. Ahora, desde fuera, llama al 900 750 750 o al 112, y no vuelvas a entrar hasta que te digan que es seguro.\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya has abierto ventanas y cerrado la llave; llama desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"cuando estés fuera de peligro, si quieres, el técnico puede venir a revisarlo\",\"fase\":\"entendiendo\"}</ficha>"
  }
 ]

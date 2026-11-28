@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Pfff, vale, si se descuenta de la reparación. Resérvala"
+ },
+ {
+  "role": "assistant",
+  "content": "Vale, te la apunto. Y la factura va detallada, y si es una revisión, con certificado. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 €, desplazamiento y diagnóstico, y se descuenta si reparamos; no se cambia ninguna pieza sin presupuesto por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Vale, te la apunto. Y la factura va detallada, y si es una revisión, con certificado. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 €, desplazamiento y diagnóstico, y se descuenta si reparamos; no se cambia ninguna pieza sin presupuesto por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

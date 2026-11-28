@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Vale, pues sí, resérvamela"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, así el técnico va con la pieza más probable. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearmar una sola vez y no insistir.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, así el técnico va con la pieza más probable. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearmar una sola vez y no insistir.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
