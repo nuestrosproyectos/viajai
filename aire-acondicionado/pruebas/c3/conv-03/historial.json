@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Armilla, calle Granada 33. El jueves por la tarde si puede ser"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Marta: tu teléfono es seis dos dos, uno cuatro cinco, ocho siete nueve; la visita en Armilla, calle Granada 33, y apunto que te viene mejor el jueves por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"calle Granada 33\",\"franja\":\"jueves por la tarde\",\"inicio\":\"\",\"orientacion\":\"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Marta: tu teléfono es seis dos dos, uno cuatro cinco, ocho siete nueve; la visita en Armilla, calle Granada 33, y apunto que te viene mejor el jueves por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"calle Granada 33\",\"franja\":\"jueves por la tarde\",\"inicio\":\"\",\"orientacion\":\"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

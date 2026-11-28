@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Lucía, 644 778 120"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Lucía, lo apunto. El técnico mirará ese código según el modelo. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría, la de dentro sopla y la de fuera no arranca, código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Lucía, lo apunto. El técnico mirará ese código según el modelo. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría, la de dentro sopla y la de fuera no arranca, código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
