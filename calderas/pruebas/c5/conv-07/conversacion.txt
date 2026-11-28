@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Ha venido un señor de la compañía del gas que dice que tiene que revisarme la caldera hoy, que es obligatorio todos los años. ¿Le abro?
+
+ANDRÉS: Bien hecho al preguntar: tiene toda la pinta del falso revisor. No existe una revisión anual obligatoria del gas, y la inspección es cada cinco años, con carta previa. No abras ni pagues; llama al teléfono de tu factura. ¿Te avisó antes por carta?
+<ficha>{"averia":"Visita de un supuesto revisor del gas","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes.","porDecir":"si sospechas, avisa a la policía · con butano o propano, la instalación también se revisa cada cinco años, con empresa habilitada elegida por el cliente","fase":"orientando"}</ficha>
+
+CLIENTE: No, no me llegó ninguna carta. Dice que me cambia el tubo de la bombona y que son 150 euros ahora mismo. No le voy a abrir. Vosotros podríais revisarme el calentador?
+
+ANDRÉS: Bien hecho: la inspección avisa antes por carta, y tú no la recibiste. Si insiste, avisa a la policía. Para el calentador sí podemos: un técnico lo revisa y te da certificado. ¿Te apunto la revisión?
+<ficha>{"averia":"Visita de un supuesto revisor del gas","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes. No llegó ninguna carta.","porDecir":"con butano o propano, la instalación también se revisa cada cinco años, con empresa habilitada elegida por el cliente","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, apúntame la revisión del calentador, por favor. Cuánto me cuesta?
+
+ANDRÉS: Una revisión de gas cuesta de media unos 95 € orientativos, y el del calentador lo confirma el técnico. Con butano, la instalación se revisa cada cinco años, con empresa habilitada que eliges tú. ¿Me dices tu nombre y un teléfono? Es solo para llamarte.
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes. No llegó ninguna carta.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Encarna, 611 456 789
+
+ANDRÉS: Gracias, Encarna. Ya tengo cómo llamarte. ¿En qué municipio y en qué calle y número está la vivienda, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes. No llegó ninguna carta.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: En Armilla, calle Pablo Picasso 4. Por la mañana
+
+ANDRÉS: Perfecto, Encarna. Te apunto: teléfono seis uno uno, cuatro cinco seis, siete ocho nueve; en Armilla, calle Pablo Picasso número cuatro; por la mañana, para la revisión del calentador. ¿Está todo bien?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"Por la mañana","inicio":"","orientacion":"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes. No llegó ninguna carta.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí hija, todo bien
+
+ANDRÉS: Perfecto, Encarna. Queda enviada la solicitud: apunto que te viene mejor por la mañana y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"Por la mañana","inicio":"","orientacion":"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes. No llegó ninguna carta.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"Por la mañana","inicio":"","urgente":false,"notas":"Revisión del calentador de butano. Ha venido a casa un supuesto revisor de la compañía del gas que decía que había que revisar hoy la caldera todos los años y que le cambiaba el tubo de la bombona por 150 €. No le ha abierto ni ha pagado; no ha recibido ninguna carta previa. Se le dijo que no abra ni pague y que avise a la policía si insiste. Pide la revisión del calentador con certificado y preguntó el precio: se le dio el rango orientativo de unos 95 € de media, y que el técnico confirma el suyo. Marca, modelo y años del calentador no dichos."}</aviso>

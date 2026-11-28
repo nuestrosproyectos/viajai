@@ -1,0 +1,36 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Huele muchísimo a gas en la cocina, ¿qué hago?
+
+ANDRÉS: Tranquilidad, vamos paso a paso. No toques interruptores, timbres ni enchufes, y no enciendas nada con llama. Abre ventanas, cierra la llave del gas y sal. Desde fuera, llama al 900 750 750 o al 112. ¿Ya estás fuera?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ventilar, cerrar la llave del gas y salir; llamar desde fuera al 900 750 750 o al 112.","porDecir":"cuando la distribuidora diga que es seguro, el técnico revisa la caldera y los aparatos · la instalación de gas solo la toca una empresa habilitada","fase":"entendiendo"}</ficha>
+
+CLIENTE: ya abrí las ventanas y cerré la llave, estoy saliendo al rellano. Luego os podéis encargar vosotros de revisarlo?
+
+ANDRÉS: Muy bien hecho, sigue así. Cuando la distribuidora diga que es seguro, el técnico puede revisar la caldera y los aparatos; la instalación de gas solo la toca una empresa habilitada. ¿Ya has llamado desde fuera al 900 750 750?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ya has abierto ventanas y cerrado la llave del gas, y estás saliendo. Llama desde fuera al 900 750 750 o al 112.","porDecir":"","fase":"entendiendo"}</ficha>
+
+CLIENTE: estoy fuera ya, ahora llamo. Y entonces vosotros vendríais después a revisarlo?
+
+ANDRÉS: Perfecto. Llama ya desde fuera a la distribuidora, al 900 750 750, y cuando te digan que es seguro, el técnico puede revisar la caldera y los aparatos. ¿Ya has llamado?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ya has abierto ventanas y cerrado la llave del gas, y estás fuera. Llama desde fuera al 900 750 750 o al 112.","porDecir":"","fase":"entendiendo"}</ficha>
+
+CLIENTE: Sí, ya he llamado, me dicen que viene un técnico de la distribuidora. Y luego me podéis mandar a alguien vosotros?
+
+ANDRÉS: Me alegra que estés fuera. Sí, el técnico puede ir a revisar la caldera y los aparatos cuando la distribuidora diga que es seguro. La visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te reservo la visita?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ya has ventilado, cerrado la llave del gas y salido, y has llamado a la distribuidora. Después, el técnico revisa la caldera y los aparatos cuando la distribuidora diga que es seguro.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, por favor, reservamela
+
+ANDRÉS: Perfecto, te reservo la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ya has ventilado, cerrado la llave del gas y salido, y has llamado a la distribuidora. Después, el técnico revisa la caldera y los aparatos cuando la distribuidora diga que es seguro.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Rosa, 655 204 318
+
+ANDRÉS: Gracias, Rosa. Ya tengo cómo llamarte. Mientras, no vuelvas a entrar hasta que la distribuidora diga que es seguro. ¿En qué municipio y en qué calle y número está la vivienda, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Rosa","telefono":"655 204 318","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ya has ventilado, cerrado la llave del gas y salido, y has llamado a la distribuidora. Después, el técnico revisa la caldera y los aparatos cuando la distribuidora diga que es seguro.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, Camino de Ronda 85. Por la tarde mejor, gracias
+
+ANDRÉS: Perfecto, Rosa. Apunto: teléfono seis cinco cinco, dos cero cuatro, tres uno ocho; visita en Camino de Ronda 85, Granada, por la tarde. ¿Está todo bien?
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Rosa","telefono":"655 204 318","municipio":"Granada","direccion":"Camino de Ronda 85","franja":"Por la tarde","inicio":"","orientacion":"Ya has ventilado, cerrado la llave del gas y salido, y has llamado a la distribuidora. Después, el técnico revisa la caldera y los aparatos cuando la distribuidora diga que es seguro.","porDecir":"","fase":"datos"}</ficha>

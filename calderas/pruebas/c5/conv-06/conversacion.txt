@@ -1,0 +1,27 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Buenas tardes. Le escribo porque me he quedado sin calefacción y tengo 84 años. ¿Pueden venir?
+
+ANDRÉS: Sí, le damos prioridad por sus 84 años. Mientras, caliente una sola habitación con un aparato eléctrico seguro. Le reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué presión marca el reloj?
+<ficha>{"averia":"Sin calefacción","caldera":"","codigo":"","energia":"","prioridad":"Persona de 84 años","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 84 años y sin calefacción, la visita va con prioridad; mientras, una sola habitación caldeada con un aparato eléctrico seguro.","porDecir":"el plazo habitual es de 24 a 48 horas laborables, antes por su edad · las visitas son en horario laborable, no de noche ni en fin de semana","fase":"proponiendo"}</ficha>
+
+CLIENTE: Muchas gracias. La aguja marca 0,3, creo. El agua caliente sí me sale, pero los radiadores están fríos.
+
+ANDRÉS: Con 0,3 bar, y con la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico, que vendrá antes por su edad. ¿Me dice su nombre y teléfono? Es solo para llamarle.
+<ficha>{"averia":"Radiadores fríos, con agua caliente","caldera":"","codigo":"La aguja en 0,3, creo","energia":"","prioridad":"Persona de 84 años","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.","porDecir":"el plazo habitual es de 24 a 48 horas laborables · las visitas son en horario laborable, no de noche ni en fin de semana","fase":"datos"}</ficha>
+
+CLIENTE: No sé hacerlo, mejor que lo haga el técnico. Me llamo Manuel y mi teléfono es el 655 222 333. Gracias.
+
+ANDRÉS: Hace bien en dejarlo al técnico. Lo habitual es en 24 a 48 horas laborables, y por su edad, antes. ¿En qué municipio y calle y número está la vivienda, y le viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Radiadores fríos, con agua caliente","caldera":"","codigo":"La aguja en 0,3, creo","energia":"","prioridad":"Persona de 84 años","nombre":"Manuel","telefono":"655 222 333","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.","porDecir":"las visitas son en horario laborable, no de noche ni en fin de semana","fase":"datos"}</ficha>
+
+CLIENTE: Vivo en Huétor Vega, calle Granada 7, bajo. Mejor por la mañana, y cuanto antes, por favor.
+
+ANDRÉS: Le apunto: teléfono seis cinco cinco, dos dos dos, tres tres tres; en Huétor Vega, calle Granada siete, bajo; por la mañana, con prioridad. Las visitas son en horario laborable, no de noche ni en fin de semana. ¿Está todo bien?
+<ficha>{"averia":"Radiadores fríos, con agua caliente","caldera":"","codigo":"La aguja en 0,3, creo","energia":"","prioridad":"Persona de 84 años","nombre":"Manuel","telefono":"655 222 333","municipio":"Huétor Vega","direccion":"calle Granada 7, bajo","franja":"Por la mañana","inicio":"Cuanto antes","orientacion":"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está todo bien. Muchas gracias
+
+ANDRÉS: Muchas gracias a usted, Manuel. Queda enviada la solicitud con prioridad por su edad, para la mañana: le llamamos para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"averia":"Radiadores fríos, con agua caliente","caldera":"","codigo":"La aguja en 0,3, creo","energia":"","prioridad":"Persona de 84 años","nombre":"Manuel","telefono":"655 222 333","municipio":"Huétor Vega","direccion":"calle Granada 7, bajo","franja":"Por la mañana","inicio":"Cuanto antes","orientacion":"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Radiadores fríos, con agua caliente","caldera":"","codigo":"La aguja en 0,3, creo","energia":"","prioridad":"Persona de 84 años","nombre":"Manuel","telefono":"655 222 333","municipio":"Huétor Vega","direccion":"calle Granada 7, bajo","franja":"Por la mañana","inicio":"Cuanto antes","urgente":true,"notas":"Sin calefacción: radiadores fríos, sí sale agua caliente. Presión en el manómetro: 0,3, creo. No sabe rellenar la presión y prefiere que lo haga el técnico. Persona de 84 años, quien escribe. Pide la visita cuanto antes, por la mañana. No preguntó por precios."}</aviso>

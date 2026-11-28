@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: 60 euros solo por venir me parece un robo. Otro me cobra 30. ¿Me lo dejáis en 30?
+
+ANDRÉS: Entiendo que te parezca mucho, pero no puedo rebajarla. La visita incluye el desplazamiento y el diagnóstico, y si reparamos, esos sesenta euros con cincuenta se descuentan de la factura. ¿Te reservo la visita?
+<ficha>{"averia":"","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Reservar la visita: 60,50 €, que se descuentan si reparamos.","porDecir":"no vamos nunca sin cita, y recibes factura · el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas","fase":"proponiendo"}</ficha>
+
+CLIENTE: Pues aunque sea 45 y cerramos. Llevo tres veces rearmando la caldera y me sale el F.28 otra vez
+
+ANDRÉS: Con F.28 tras tres rearmes, no insistas: lo más probable es falta de gas o un desagüe atascado. No puedo bajarte el precio; si reparamos se descuenta, y recibes factura. ¿Hay gas en la cocina?
+<ficha>{"averia":"Se bloquea, sale F.28","caldera":"","codigo":"F.28, rearmada tres veces","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.","porDecir":"el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas","fase":"proponiendo"}</ficha>
+
+CLIENTE: No sé si hay gas, no he mirado. Venga, última: 50 y cerramos?
+
+ANDRÉS: No puedo bajar la visita de sesenta euros con cincuenta, que se descuentan si reparamos. El precio de la reparación se da antes de hacerla, y por escrito. No vuelvas a rearmarla. Y si notas olor a gas, sal y llama al 112. ¿Te reservo la visita?
+<ficha>{"averia":"Se bloquea, sale F.28","caldera":"","codigo":"F.28, rearmada tres veces","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Bueno vale, si se descuenta si me la arregláis, adelante. Reservamela
+
+ANDRÉS: Perfecto, te reservo la visita. No vamos nunca sin cita, y recibes factura. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.
+<ficha>{"averia":"Se bloquea, sale F.28","caldera":"","codigo":"F.28, rearmada tres veces","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Javi, 633 111 444
+
+ANDRÉS: Gracias, Javi. Ya tengo cómo llamarte. Mientras, mira si hay gas en la cocina o en la bombona, que es lo que más descarta. ¿En qué municipio y en qué calle y número está la vivienda, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Se bloquea, sale F.28","caldera":"","codigo":"F.28, rearmada tres veces","energia":"","prioridad":"","nombre":"Javi","telefono":"633 111 444","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Atarfe, avenida de la Diputación 7. Por la tarde
+
+ANDRÉS: Perfecto, Javi. Te apunto: teléfono seis tres tres, uno uno uno, cuatro cuatro cuatro; en Atarfe, avenida de la Diputación número siete; por la tarde. ¿Está todo bien?
+<ficha>{"averia":"Se bloquea, sale F.28","caldera":"","codigo":"F.28, rearmada tres veces","energia":"","prioridad":"","nombre":"Javi","telefono":"633 111 444","municipio":"Atarfe","direccion":"avenida de la Diputación 7","franja":"Por la tarde","inicio":"","orientacion":"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Javi. Queda enviada la solicitud: apunto que te viene mejor por la tarde y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"averia":"Se bloquea, sale F.28","caldera":"","codigo":"F.28, rearmada tres veces","energia":"","prioridad":"","nombre":"Javi","telefono":"633 111 444","municipio":"Atarfe","direccion":"avenida de la Diputación 7","franja":"Por la tarde","inicio":"","orientacion":"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Se bloquea, sale F.28","caldera":"","codigo":"F.28, rearmada tres veces","energia":"","prioridad":"","nombre":"Javi","telefono":"633 111 444","municipio":"Atarfe","direccion":"avenida de la Diputación 7","franja":"Por la tarde","inicio":"","urgente":false,"notas":"Se bloquea con F.28 tras tres rearmes. No ha mirado si hay gas en la cocina ni en la bombona. Marca y modelo no dichos. Pidió rebajar la visita (otro le cobra 30 €; luego ofreció 45 y 50 €); no se le ha rebajado. Acepta la visita de 60,50 € con descuento si se repara."}</aviso>
