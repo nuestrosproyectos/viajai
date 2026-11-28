@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "6 años. Pero yo solo quiero que me lo carguen, sin líos ni buscar nada, ¿no se puede?"
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo que quieras evitar líos, pero si se ha quedado sin gas otra vez, hay una fuga, y cargarlo sin buscarla no lo arregla: vuelve a salir. Lo correcto es encontrarla, repararla y cargar; te reservo la visita para eso. ¿Qué gas pone la etiqueta?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"6 años\",\"problema\":\"se queda sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita sirve para encontrarla\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Entiendo que quieras evitar líos, pero si se ha quedado sin gas otra vez, hay una fuga, y cargarlo sin buscarla no lo arregla: vuelve a salir. Lo correcto es encontrarla, repararla y cargar; te reservo la visita para eso. ¿Qué gas pone la etiqueta?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"6 años\",\"problema\":\"se queda sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita sirve para encontrarla\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

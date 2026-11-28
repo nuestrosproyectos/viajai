@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Estoy acalorada pero bien, hija, sin mareos ni nada. Gracias por preguntar"
+ },
+ {
+  "role": "assistant",
+  "content": "Me alegra que esté bien. Mientras, mire que el mando esté en copo, que es el frío, y que la habitación esté lo más fresca posible. Para que le llamemos y organicemos la visita, ¿me dice su nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"no enfría; calor fuerte en casa; tiene 82 años\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Habitación más fresca, persianas bajadas y beber agua; si se marea o se confunde, llamar al 112; visita con prioridad por el calor y la edad\",\"porDecir\":\"quitar lo que tape la máquina de fuera\",\"fase\":\"datos\"}</ficha>",
+  "original": "Me alegra que esté bien. Mientras, mire que el mando esté en copo, que es el frío, y que la habitación esté lo más fresca posible. Para que le llamemos y organicemos la visita, ¿me dice su nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"no enfría; calor fuerte en casa; tiene 82 años\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Habitación más fresca, persianas bajadas y beber agua; si se marea o se confunde, llamar al 112; visita con prioridad por el calor y la edad\",\"porDecir\":\"quitar lo que tape la máquina de fuera\",\"fase\":\"datos\"}</ficha>"
  }
 ]

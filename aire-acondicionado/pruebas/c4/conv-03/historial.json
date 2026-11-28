@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, le da el sol por la tarde y tiene un ventanal grande. Es una casa adosada, no es último piso"
+ },
+ {
+  "role": "assistant",
+  "content": "Con sol de tarde y ventanal, tiraría hacia tres mil frigorías. Los equipos nuevos llevan R-32, que se usa con normalidad. Te reservo la visita para el presupuesto; ¿dónde iría la máquina de fuera: balcón, fachada, patio o azotea?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un split para el salón, hacia las tres mil frigorías por el sol de tarde y el ventanal; pedir el presupuesto con la visita del técnico\",\"porDecir\":\"lo que encarece: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Con sol de tarde y ventanal, tiraría hacia tres mil frigorías. Los equipos nuevos llevan R-32, que se usa con normalidad. Te reservo la visita para el presupuesto; ¿dónde iría la máquina de fuera: balcón, fachada, patio o azotea?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un split para el salón, hacia las tres mil frigorías por el sol de tarde y el ventanal; pedir el presupuesto con la visita del técnico\",\"porDecir\":\"lo que encarece: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
