@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Es un dormitorio de unos 12 metros"
+ },
+ {
+  "role": "assistant",
+  "content": "Para un dormitorio de doce metros, lo más habitual son unas dos mil frigorías, que es la potencia del frío. Y el desagüe nunca puede caer a la calle ni al vecino: lo conduce el técnico. ¿Te reservo la visita del presupuesto?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split; vive en un bloque; dormitorio de unos 12 m²\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; dormitorio de unos 12 m², unas 2.000 frigorías; presupuesto de instalación gratis\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Para un dormitorio de doce metros, lo más habitual son unas dos mil frigorías, que es la potencia del frío. Y el desagüe nunca puede caer a la calle ni al vecino: lo conduce el técnico. ¿Te reservo la visita del presupuesto?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split; vive en un bloque; dormitorio de unos 12 m²\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; dormitorio de unos 12 m², unas 2.000 frigorías; presupuesto de instalación gratis\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "R-410A. Vale, si es para encontrar la fuga y arreglarlo bien, que vengan"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, así sí vamos a encontrar la fuga. La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"6 años, R-410A\",\"problema\":\"se queda sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita por avería sirve para encontrarla\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, así sí vamos a encontrar la fuga. La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"6 años, R-410A\",\"problema\":\"se queda sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita por avería sirve para encontrarla\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
