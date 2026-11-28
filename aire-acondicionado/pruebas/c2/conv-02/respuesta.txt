@@ -1,0 +1,2 @@
+Perfecto, te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"","problema":"Se le ha quedado sin gas; también se quedó el año pasado","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.","porDecir":"","fase":"datos"}</ficha>
