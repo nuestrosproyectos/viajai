@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Sí, todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Carmen. Queda enviada la solicitud: apunto que te viene mejor el jueves por la mañana, y te llamamos para confirmar la hora. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227, presión 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"Jueves por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con EA 227 (sin llama), lo más probable es falta de gas o el desagüe atascado; puedes rearmarla una vez. La presión de 1,2 bar está bien.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Carmen. Queda enviada la solicitud: apunto que te viene mejor el jueves por la mañana, y te llamamos para confirmar la hora. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227, presión 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"Jueves por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con EA 227 (sin llama), lo más probable es falta de gas o el desagüe atascado; puedes rearmarla una vez. La presión de 1,2 bar está bien.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227, presión 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"Jueves por la mañana\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Tiene calefacción pero no agua caliente. Junkers, pantalla EA 227 (sin llama). Presión 1,2 bar. Modelo, antigüedad y tipo de energía no indicados.\"}</aviso>"
  }
 ]

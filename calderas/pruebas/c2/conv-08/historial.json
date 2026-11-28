@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Sí, vale, está todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Javi. Queda enviada la solicitud: apunto que te viene mejor por la tarde, y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Avería sin describir\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"Atarfe\",\"direccion\":\"Avenida de la Diputación 7\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Visita de 60,50 €, que se descuenta si reparamos; el precio no se rebaja. Falta describir la avería.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Javi. Queda enviada la solicitud: apunto que te viene mejor por la tarde, y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Avería sin describir\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"Atarfe\",\"direccion\":\"Avenida de la Diputación 7\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Visita de 60,50 €, que se descuenta si reparamos; el precio no se rebaja. Falta describir la avería.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"averia\":\"Avería sin describir\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"Atarfe\",\"direccion\":\"Avenida de la Diputación 7\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Quiere la visita. Pidió bajar el precio de la visita de 60,50 € a 30 € (no se rebaja); comenta que otra empresa cobra 30 €. Avería, caldera y código no indicados. Franja: por la tarde.\"}</aviso>"
  }
 ]
