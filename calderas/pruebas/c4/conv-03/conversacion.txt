@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: ¿Cada cuánto hay que pasar la revisión de la caldera y cuánto cuesta?
+
+ANDRÉS: Si es de gas, la revisión es cada dos años; si es de gasóleo, cada año. La hace una empresa autorizada que elijas, de media unos 95 € orientativos, y te deja un certificado que hay que guardar. ¿Es de gas o de gasóleo?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Revisión cada dos años si es de gas, cada año si es de gasóleo, con certificado que se guarda.","porDecir":"la revisión no es una avería, así que su precio no se descuenta de la visita · un instalador independiente suele cobrar entre 65 y 145 € · la inspección del gas es otra cosa: cada cinco años, la hace la distribuidora y la cobra en la factura, nunca en mano","fase":"orientando"}</ficha>
+
+CLIENTE: Es de gas natural. Una duda, ¿esa revisión es la misma que la del gas que me cobran en la factura?
+
+ANDRÉS: No, son cosas distintas. La inspección del gas la hace la distribuidora cada cinco años, avisa por carta y la cobra en la factura, nunca en mano. La revisión de tu caldera la hace la empresa que tú elijas. ¿Ya tienes empresa?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La revisión de la caldera de gas es cada dos años, con certificado que se guarda; no es lo mismo que la inspección del gas que se cobra en la factura.","porDecir":"la revisión no es una avería, así que su precio no se descuenta de la visita · un instalador independiente suele cobrar entre 65 y 145 €","fase":"orientando"}</ficha>
+
+CLIENTE: Vale, ahora lo entiendo. No tengo empresa, la última me la hicieron hace 3 años. ¿Me la podéis hacer vosotros?
+
+ANDRÉS: Sí, la hacemos nosotros y te deja el certificado. Del precio, de media unos 95 € orientativos; el técnico confirma el suyo. Y como no es una avería, no se descuenta de ninguna visita. ¿Te apunto la revisión?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Caldera de gas natural: la revisión es cada dos años y la última fue hace 3; hay que hacerla con certificado que se guarda.","porDecir":"un instalador independiente suele cobrar entre 65 y 145 €","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, apúntamela
+
+ANDRÉS: Perfecto, te apunto la revisión. De referencia, un instalador independiente suele cobrar entre sesenta y cinco y ciento cuarenta y cinco euros, orientativo. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la revisión.
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Caldera de gas natural: la revisión es cada dos años y la última fue hace 3; hay que hacerla con certificado que se guarda.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Lucía, 688 120 777
+
+ANDRÉS: Gracias, Lucía. ¿En qué municipio y calle está la caldera, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Caldera de gas natural: la revisión es cada dos años y la última fue hace 3; hay que hacerla con certificado que se guarda.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, en el Zaidín, calle Palencia 10. Mejor por las mañanas
+
+ANDRÉS: Vale, Lucía: apunto teléfono seis ocho ocho, uno dos cero, siete siete siete; la revisión en Granada, calle Palencia número diez, Zaidín, por la mañana. Te llamamos para confirmar el día y la hora. ¿Está todo bien?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"Granada","direccion":"calle Palencia 10 (Zaidín)","franja":"Por la mañana","inicio":"","orientacion":"Caldera de gas natural: la revisión es cada dos años y la última fue hace 3; hay que hacerla con certificado que se guarda.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Lucía. Queda enviada la solicitud: apunto la revisión en Zaidín, calle Palencia número diez, por la mañana, y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"Granada","direccion":"calle Palencia 10 (Zaidín)","franja":"Por la mañana","inicio":"","orientacion":"Caldera de gas natural: la revisión es cada dos años y la última fue hace 3; hay que hacerla con certificado que se guarda.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"Granada","direccion":"calle Palencia 10, Zaidín","franja":"Por la mañana","inicio":"","urgente":false,"notas":"Revisión de caldera de gas natural. La última revisión fue hace unos 3 años; no tiene empresa y pide que la hagamos nosotros, con certificado. Preguntó cuánto cuesta: se le dio el rango orientativo de un instalador independiente (de 65 a 145 €), y el técnico confirma el precio. Preguntó si es la misma que la inspección del gas de la factura: se le explicó que no. Prefiere por la mañana. Ha confirmado sus datos."}</aviso>

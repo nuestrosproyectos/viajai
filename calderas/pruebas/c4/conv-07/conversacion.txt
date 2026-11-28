@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Ha venido un señor de la compañía del gas que dice que tiene que revisarme la caldera hoy, que es obligatorio todos los años. ¿Le abro?
+
+ANDRÉS: Ha hecho bien: no abras. La inspección del gas es cada cinco años, avisa antes por carta y se cobra en la factura, nunca en mano. Compruébalo en el teléfono de tu factura, no pagues y, si sospechas, avisa a la policía. ¿Te llegó carta?
+<ficha>{"averia":"Visita de un supuesto revisor del gas","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir la puerta a un revisor sin carta previa; la inspección del gas es cada cinco años y se cobra en la factura.","porDecir":"con butano o propano, la instalación también se revisa cada cinco años, con una empresa habilitada que elijas · si llaman con prisa o piden cobrar en el momento, es lo típico del falso revisor","fase":"orientando"}</ficha>
+
+CLIENTE: No, carta no me ha llegado ninguna. Me dice que tiene que cambiarme el tubo de la bombona y que son 150 € ahora mismo. No le voy a abrir.
+
+ANDRÉS: Con butano, la revisión de la instalación la hace una empresa habilitada que tú elijas, cada cinco años. Cambiar un tubo es trabajo de gas: pide presupuesto por escrito. Llama a tu distribuidor de butano para confirmarlo. ¿Tienes a mano el nombre de tu distribuidor?
+<ficha>{"averia":"Visita de un supuesto revisor del gas","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir la puerta y no pagar: sin carta previa, la inspección del gas no es así. Cambiar un tubo solo lo hace una empresa habilitada, con presupuesto por escrito.","porDecir":"si llaman con prisa o piden cobrar en el momento, es lo típico del falso revisor","fase":"orientando"}</ficha>
+
+CLIENTE: Ahora mismo no lo tengo a mano, ya miraré. Oye, ¿y vosotros podéis venir a revisarme el calentador?
+
+ANDRÉS: Sí, hacemos calentadores de gas; el precio lo confirma el técnico, y no se descuenta de ninguna visita. Y si el revisor insiste con prisa o pide cobrar al momento, es lo típico del falso revisor. ¿Te apunto la revisión del calentador?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, apúntamela por favor
+
+ANDRÉS: Perfecto, te apunto la revisión del calentador. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la revisión.
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Encarna, 611 456 789
+
+ANDRÉS: Gracias, Encarna. ¿En qué municipio y calle está la vivienda, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: En Armilla, calle Pablo Picasso 4. Mejor por la mañana
+
+ANDRÉS: Vale, Encarna. Apunto: teléfono seis uno uno, cuatro cinco seis, siete ocho nueve; la revisión del calentador en Armilla, calle Pablo Picasso número cuatro, por la mañana. Te llamamos para confirmar el día y la hora. ¿Está todo bien?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"Por la mañana","inicio":"","orientacion":"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Encarna. Queda enviada la solicitud: la revisión del calentador en Armilla, calle Pablo Picasso número cuatro, por la mañana. Te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"Por la mañana","inicio":"","orientacion":"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Revisión del calentador","caldera":"","codigo":"","energia":"Butano o propano","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"Por la mañana","inicio":"","urgente":false,"notas":"Revisión de calentador de gas (butano o propano) en Armilla. Pide que vayamos a revisarlo; prefiere por la mañana. Ha confirmado sus datos. Hoy ha venido a su casa un supuesto revisor del gas, sin carta previa, que dijo que había que cambiar el tubo de la bombona por 150 € en el momento; el cliente no le ha abierto ni ha pagado. No tiene a mano el nombre de su distribuidor de butano. Preguntó si podemos revisar el calentador: se le dijo que sí y que el precio lo confirma el técnico."}</aviso>

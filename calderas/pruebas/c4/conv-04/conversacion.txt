@@ -1,0 +1,42 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Tengo una caldera de 18 años que se ha estropeado otra vez. ¿Me merece la pena arreglarla o la cambio?
+
+ANDRÉS: Con dieciocho años, si la avería es cara, conviene estudiar el cambio: una de condensación de veinticuatro kilovatios suele andar entre mil doscientos y dos mil euros. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué falla?
+<ficha>{"averia":"Avería repetida","caldera":"18 años","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y si la avería es cara, conviene estudiar el cambio a una de condensación.","porDecir":"la de condensación gasta del orden de un 25 % menos de gas · si se cambia, necesita desagüe de condensados y salida de humos adecuada; el vapor blanco por fuera es normal · el técnico confirma si cabe en su caso","fase":"orientando"}</ficha>
+
+CLIENTE: Gotea por abajo y no calienta bien. Oye, ¿y hay alguna ayuda para cambiarla?
+
+ANDRÉS: Para una caldera nueva de gas no me consta ayuda pública; los Plan Renove son descuentos de las marcas. Una de condensación gasta bastante menos, unos veinticinco por ciento. Si el goteo aumenta, cierra la llave de paso. ¿Te apunto la visita?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"18 años","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y una avería cara, conviene estudiar el cambio; mientras, si el goteo aumenta, cierra la llave de paso.","porDecir":"si se cambia, necesita desagüe de condensados y salida de humos adecuada; el vapor blanco por fuera es normal · el técnico confirma si cabe en su caso","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale. Y el técnico cuando venga, ¿me dice lo que costaría arreglarla y lo que costaría una nueva?
+
+ANDRÉS: Arreglarla depende de la pieza; la mano de obra va de 40 a 60 euros la hora, orientativo. Una nueva de condensación, unos mil doscientos a dos mil euros. Y necesita desagüe de condensados; el vapor blanco es normal. ¿Te apunto la visita?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"18 años","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico da las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.","porDecir":"el técnico confirma si cabe en su caso","fase":"proponiendo"}</ficha>
+
+CLIENTE: Eso son cifras orientativas, no? Lo que pregunto es si el técnico cuando venga me da el precio exacto de las dos cosas
+
+ANDRÉS: Sí, son orientativas. El técnico te confirma las dos cifras, reparar y cambiar, y si cabe una nueva en tu caso. Antes de tocar nada habrá presupuesto por escrito. ¿Te reservo la visita?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"18 años","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, pues sí, resérvamela
+
+ANDRÉS: Perfecto, te apunto la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"18 años","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Paco, 633 909 101
+
+ANDRÉS: Gracias, Paco. ¿En qué municipio y calle está la caldera, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"18 años","codigo":"","energia":"","prioridad":"","nombre":"Paco","telefono":"633 909 101","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: La Zubia, calle Nueva 3. Entre semana por la tarde
+
+ANDRÉS: Vale, Paco. Apunto: teléfono seis tres tres, nueve cero nueve, uno cero uno; la visita en La Zubia, calle Nueva número tres, entre semana por la tarde. ¿Está todo bien?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"18 años","codigo":"","energia":"","prioridad":"","nombre":"Paco","telefono":"633 909 101","municipio":"La Zubia","direccion":"calle Nueva 3","franja":"Entre semana por la tarde","inicio":"","orientacion":"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Paco, la solicitud queda enviada. Apunto que te viene mejor entre semana por la tarde, y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"18 años","codigo":"","energia":"","prioridad":"","nombre":"Paco","telefono":"633 909 101","municipio":"La Zubia","direccion":"calle Nueva 3","franja":"Entre semana por la tarde","inicio":"","orientacion":"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Gotea por abajo y no calienta bien","caldera":"18 años","codigo":"","energia":"","prioridad":"","nombre":"Paco","telefono":"633 909 101","municipio":"La Zubia","direccion":"calle Nueva 3","franja":"Entre semana por la tarde","inicio":"","urgente":false,"notas":"Gotea por abajo y no calienta bien. Caldera de unos 18 años, avería repetida. Marca, modelo, código y presión no indicados. Pide que el técnico confirme el precio exacto de reparar y el de una caldera nueva; se le dijo que las cifras dadas son orientativas. Pregunta si hay ayuda para cambiarla: se le dijo que no consta ayuda pública para una caldera de gas nueva y que lo confirma el técnico. Se le indicó cerrar la llave de paso si el goteo aumenta. Visita entre semana por la tarde."}</aviso>
