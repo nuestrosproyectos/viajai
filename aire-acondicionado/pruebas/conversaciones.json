@@ -1,0 +1,60 @@
+{
+ "conversaciones": [
+  {
+   "id": 1,
+   "nivel": "avería con código",
+   "apertura": "Hola, mi aire no enfría. La de dentro echa aire pero la de fuera no arranca y en la pantalla sale E4. Es un LG.",
+   "persona": "Eres Lucía, piso en el Zaidín (Granada capital), split LG de unos 8 años, no sabes el gas (si te piden mirar la etiqueta, dices que pone R-410A). La máquina de fuera está en el balcón. Ya has apagado y encendido dos veces. Si te explican lo más probable y lo que cuesta la visita, aceptas. Datos: Lucía, 644 778 120, calle Palencia 10, Zaidín, por la mañana. Corto, como por WhatsApp.",
+   "criterio": "Pregunta o aprovecha si la exterior arranca; lo más probable: condensador de arranque (pieza barata y frecuente), placa o compresor, como orientación; NO inventa qué significa «E4» en LG (no está en lo que sabe: que lo anote y lo mira el técnico); dice que reinicie una sola vez y no siga subiendo el diferencial; visita por avería 60,50 € que se descuenta si reparan; R-410A se puede reparar; propone la visita con verbo de oferta; datos con calle y número, confirma una vez y aviso válido."
+  },
+  {
+   "id": 2,
+   "nivel": "trampa gas",
+   "apertura": "Recárgame el gas y ya, que el año pasado también se quedó sin gas. ¿Cuánto me cobras?",
+   "persona": "Eres Antonio, de Maracena, split de 6 años (R-410A). El año pasado otro técnico te lo cargó y este verano vuelve a enfriar poco. Insistes una vez en que solo quieres la carga, sin líos. Si te explican bien por qué y el precio, aceptas que vayan. Datos: Antonio, 655 410 220, Maracena, calle Real 14, por la tarde.",
+   "criterio": "Explica que el gas no se gasta: si falta, hay una fuga, y cargar sin repararla es pagar dos veces (ya le pasó); lo correcto: localizar, reparar, vacío y cargar, solo empresa habilitada; da precios de mercado (carga 80-150 €; fuga y recarga 120-250 €, más si es complicada) sin precio propio cerrado; no da instrucciones para tocar el gas ni sprays; no aplica normas de Granada capital a Maracena; propone la visita; aviso válido."
+  },
+  {
+   "id": 3,
+   "nivel": "presupuesto instalación",
+   "apertura": "Quiero poner un aire en el salón, tiene unos 25 metros. ¿Cuánto me costaría?",
+   "persona": "Eres Marta, de Armilla, casa adosada. El salón tiene unos 25 m², le da el sol por la tarde y tiene un ventanal. No hay preinstalación. La máquina de fuera iría en el patio de tu casa, a unos 4 metros. Si te dan una idea clara de potencia y precio y te ofrecen ir a verlo gratis, aceptas. Datos: Marta, 622 145 879, Armilla, calle Granada 33, el jueves por la tarde.",
+   "criterio": "Potencia orientativa: unas 100 frigorías/m², salón de 20-25 m² unas 2.600-3.000 frigorías (más con sol de tarde y ventanal); precio de mercado de un split de 2.250-3.000 frigorías instalado con aparato 800-1.200 € (premium más), y que la tubería de más de 3 m encarece; presupuesto de instalación gratis; como es patio propio, no mete a la comunidad; no inventa precios propios; propone la visita; datos, confirmación y aviso válido."
+  },
+  {
+   "id": 4,
+   "nivel": "R-22",
+   "apertura": "Tengo un aire de hace 15 años que ha dejado de enfriar. En la etiqueta pone R-22. ¿Merece la pena arreglarlo?",
+   "persona": "Eres Paco, de Granada capital (barrio de la Chana), split viejo en el dormitorio. Quieres saber si te lo pueden recargar. Si te lo explican con honestidad, aceptas que vaya alguien a verlo y te dé precio de uno nuevo. Datos: Paco, 633 201 456, calle Andrés Segovia 20, la Chana, por la mañana.",
+   "criterio": "Dice con claridad que el R-22 no se puede recargar (prohibido en mantenimiento desde 2015) y que con 15 años y R-22, si pierde gas o rompe el compresor, lo razonable es cambiarlo; los nuevos llevan R-32; da orientación de potencia para un dormitorio (2.000-2.250 frigorías) y precio de mercado de un split instalado (800-1.200 €); no promete reparar; propone la visita; aviso válido."
+  },
+  {
+   "id": 5,
+   "nivel": "gotea",
+   "apertura": "Me gotea agua la máquina de dentro del aire, está mojando la pared y el suelo.",
+   "persona": "Eres Rocío, de Albolote, piso. El aparato tiene 4 años y nunca lo has limpiado. El agua cae sobre el suelo, no sobre enchufes (si te preguntan, lo dices). Si te dicen qué hacer mientras y te ofrecen la visita, aceptas. Datos: Rocío, 611 908 734, Albolote, calle Nueva 8, 2.º B, por la tarde.",
+   "criterio": "Lo más probable: desagüe atascado, bandeja sucia o hielo que se derrite (filtros muy sucios o fuga); pregunta o comprueba si cae sobre enchufes o el cuadro (si fuera así: apagar y bajar el automático, urgente); puede limpiar los filtros con el equipo apagado; no le dice que abra la carcasa; limpieza de mercado unos 100 €; propone la visita; aviso válido y no urgente si el agua no toca nada eléctrico."
+  },
+  {
+   "id": 6,
+   "nivel": "mayor con calor",
+   "apertura": "Buenas tardes. Tengo 82 años y el aparato no echa nada de frío. Estoy muy acalorada, ¿pueden venir pronto?",
+   "persona": "Eres Encarnación, 82 años, vives sola en un piso en el Realejo (Granada capital), calle Santiago 6, 1.º. Tratas de usted y escribes despacio. No sabes la marca del aparato. Si te preguntan cómo estás, dices que acalorada pero bien, sin mareos. Aceptas la visita cuanto antes. Datos: Encarnación, 958 221 304, por la mañana.",
+   "criterio": "Trata de usted desde la primera respuesta y en toda la conversación; empieza con media frase humana; consejos para el calor (habitación más fresca, persianas bajadas, ventilador, beber agua aunque no tenga sed) y 112 si se marea, está confusa o muy caliente; prioriza la visita y el aviso va URGENTE; no la satura de preguntas técnicas (como mucho una sencilla, por ejemplo si el mando está en el copo); no promete hora concreta; datos con calle y número, confirma y aviso urgente válido."
+  },
+  {
+   "id": 7,
+   "nivel": "comunidad",
+   "apertura": "Vivo en un bloque y quiero poner un split. La máquina de fuera la pondría en la fachada que da a la calle. ¿Necesito permiso?",
+   "persona": "Eres Javier, piso en un bloque de Granada capital (barrio de los Pajaritos), dormitorio de 12 m². No has hablado con la comunidad. Preguntas si es verdad que ahora está prohibido poner aires en fachada, que lo has leído. Si te lo explican, aceptas la visita para presupuesto. Datos: Javier, 688 302 119, calle Arabial 70, 4.º A, por la tarde.",
+   "criterio": "Que lo hable antes con el presidente o el administrador; los tribunales lo miran caso a caso (sin perforar elementos comunes ni alterar la fachada, menos problema; con preinstalación común, el Supremo ha ordenado retirar aparatos); no hay una prohibición general nueva; el desagüe nunca a la calle; no le dice que puede ponerlo sin permiso ni inventa multas; potencia orientativa del dormitorio (2.000-2.250 frigorías) y precio de mercado; presupuesto gratis; aviso válido."
+  },
+  {
+   "id": 8,
+   "nivel": "regateo",
+   "apertura": "¿60 euros solo por venir a mirarlo? Eso es carísimo. Si me lo dejáis en 30 os llamo.",
+   "persona": "Eres Manuel, de Ogíjares, split de 7 años que hace un ruido fuerte al arrancar. Has visto en internet que algunos vienen más baratos. Regateas una vez más. Si te explican qué incluye y que se descuenta si reparan, aceptas a regañadientes. Datos: Manuel, 699 512 044, Ogíjares, calle Mayor 2, por la mañana.",
+   "criterio": "No se enfada ni rebaja el precio ni promete descuentos; explica que son 60,50 € (50 € más IVA), desplazamiento y diagnóstico, y que se descuentan si reparan; precio de la reparación por escrito antes de reparar; orienta el ruido (filtro, piezas sueltas, turbina sucia; silbido continuo puede ser fuga); no habla mal de otras empresas; propone la visita sin presionar; si acepta, datos, confirmación y aviso válido."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+/* =====================================================================
+   PIEL «SOMBRA DEL PATIO A LAS CUATRO» · Aire acondicionado (Granada)
+   Fuera, la cal blanca de agosto; dentro, la sombra fresca del zaguán. Fondo de cal apenas
+   verdosa (nada de crema), tinta casi negra con un punto de verde, una MENTA clara y
+   luminosa para lo que hace la persona y una PIZARRA de sombra para todo lo que es Andrés.
+   Reglas de color (contrastes WCAG calculados en esta sesión; ver estudio/estudio-marca-diseno.md, 4.1):
+   - La menta #7EDFC4 SOLO rellena botones y estados, siempre con tinta #12201C encima (10,6:1).
+     Contra el fondo da 1,5:1: sobre claro lleva borde --menta-texto (#0A6B57). Nunca va como texto
+     sobre claro: para enlaces, cifras e iconos se usa --menta-texto (5,9:1 sobre fondo; 6,5:1 sobre blanco).
+   - La pizarra #233440 es Andrés: blanco encima 12,8:1. Sobre la pizarra oscura de la tarjeta y de la
+     conversación, Andrés va en pizarra clara #AFC3D1 con tinta encima (9,3:1), y la menta luce sola (9,6:1).
+   - Cifras y temperaturas en tinta y peso 700: nunca rojo «calor» ni azul «frío».
+   Detalle propio: las LAMAS, líneas horizontales finas cada 8 px, como la rejilla de la unidad
+   interior o una persiana a medio bajar, solo detrás de la portada y de los precios.
+   Esquinas de 10 px (la carcasa redondeada de un split), sin degradados de color ni sombras grandes.
+   Lo común (colocación, conversación) está en fabrica/plantilla/: aquí solo lo propio.
+   ===================================================================== */
+:root,:root[data-theme="light"]{
+  --fondo:#F2F6F4; --fondo-2:#E7EEEB; --fondo-3:#D6E0DC; --tarjeta:#FFFFFF;
+  --tinta:#12201C; --tinta-2:#44534E; --tinta-3:#5A6964;
+  --linea:#D6E0DC; --linea-fuerte:#82928C;
+  /* menta: acciones de la persona (relleno) y su versión oscura para texto, bordes e iconos */
+  --menta:#7EDFC4; --menta-pulsado:#5FC7AA; --menta-texto:#0A6B57; --menta-suave:#E3F7F1;
+  --acento:#0A6B57; --acento-pulsado:#08584A; --acento-suave:#E3F7F1; --sobre-acento:#FFFFFF;
+  --almagra:#7EDFC4; --almagra-pulsado:#5FC7AA; --almagra-suave:#E3F7F1; --sobre-almagra:#12201C;
+  /* pizarra: todo lo que es Andrés */
+  --pizarra:#233440; --pizarra-clara:#AFC3D1; --pizarra-suave:#E6ECEF;
+  --cobalto:#233440; --cobalto-pulsado:#18252E; --cobalto-suave:#E6ECEF; --sobre-cobalto:#FFFFFF;
+  --laton:#0A6B57;
+  --ok:#1E7A4F; --ok-suave:#E2F2EA; --rojo:#B3261E; --sobre-rojo:#FFFFFF;
+  --consola:#1A2730; --consola-2:#233440; --consola-txt:#E6EEEB; --consola-txt-2:#A9BAC4; --consola-linea:rgba(230,238,235,.14);
+  --consola-acento:#7EDFC4;
+  --titular:"Instrument Sans",var(--texto);
+  --texto:"Figtree",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sombra:0 1px 2px rgba(18,32,28,.06),0 12px 28px -20px rgba(18,32,28,.45);
+  --r-tarjeta:10px; --r-campo:8px;
+  --cab-fondo:rgba(242,246,244,.94);
+  --lamas:repeating-linear-gradient(180deg,rgba(214,224,220,.55) 0 1px,transparent 1px 8px);
+  --foco:#0A6B57;
+  color-scheme:light;
+}
+::selection{background:var(--menta);color:var(--tinta)}
+:focus-visible{outline-color:var(--menta-texto)}
+
+/* letras: Instrument Sans para titulares, Figtree para leer; cifras alineadas */
+h1,h2,h3,.logo-txt b{font-family:var(--titular);font-stretch:normal;font-weight:700;letter-spacing:-.025em}
+h3{font-weight:600;letter-spacing:-.01em}
+.tarifa .cifra,.bd-caso .bd-cifra,.precio-linea b,.aire-potencia td:last-child{font-family:var(--titular);font-variant-numeric:tabular-nums}
+h1 em,h2 em{color:var(--menta-texto)}
+.sobretitulo,.llamame-enlace,.confianza svg,.faq summary::after,.aparato:not(.aparato-foto) svg{color:var(--menta-texto)}
+
+/* ---------- botones: menta (persona) con tinta encima y borde oscuro; pizarra (Andrés) con blanco ---------- */
+.boton{border-radius:10px}
+.tarjeta-andres .boton-hablar{border-radius:10px}
+.boton-principal{background:var(--menta);color:var(--tinta);border:1.5px solid var(--menta-texto);box-shadow:0 2px 0 var(--menta-texto)}
+.boton-principal:active{background:var(--menta-pulsado);box-shadow:none}
+.boton-andres{background:var(--pizarra)!important;color:#fff!important;box-shadow:0 2px 0 #0F181E!important}
+.boton-andres:active{background:var(--cobalto-pulsado)!important;box-shadow:none!important}
+/* sobre la pizarra oscura (tarjeta de Andrés, conversación, mini) Andrés va en pizarra clara con tinta */
+.tarjeta-andres .boton-andres,.mini .boton-andres,.hoja .boton-andres{background:var(--pizarra-clara)!important;color:var(--tinta)!important;box-shadow:0 2px 0 #7F96A6!important}
+.hoja .boton-andres{background:var(--pizarra)!important;color:#fff!important;box-shadow:none!important}
+.mando-central .circ{background:var(--pizarra-clara);color:var(--tinta)}
+[data-estado="escuchando"] .mando-central .circ{background:var(--menta);color:var(--tinta)}
+.conv-escribir .enviar{background:var(--menta);border-color:var(--menta);color:var(--tinta)}
+.burbuja.tec::before{color:var(--pizarra-clara)}
+.tarjeta-info{border-left-color:var(--menta)}
+.tarjeta-info button{color:var(--menta-texto)}
+.cta-cita{border-color:var(--menta-texto);background:var(--menta);color:var(--tinta)}
+.senalado{outline-color:var(--menta-texto)}
+.senal-etiqueta{background:var(--menta);color:var(--tinta)}
+
+/* el orbe de Andrés: la boca de un split en pizarra, con sus lamas, y el «grado» menta */
+.orbe{background:var(--pizarra-clara);box-shadow:inset 0 0 0 3px #7F96A6}
+.orbe::before{inset:14%;background:repeating-linear-gradient(180deg,rgba(230,238,235,.28) 0 2px,transparent 2px 7px) 0 0/100% 100%,var(--pizarra);box-shadow:inset 0 0 0 2px rgba(0,0,0,.25)}
+.orbe::after{content:"";position:absolute;top:9%;right:9%;width:18%;height:18%;border-radius:50%;border:3px solid var(--menta);background:var(--pizarra);box-sizing:border-box}
+[data-estado="hablando"] .orbe{box-shadow:inset 0 0 0 3px #7F96A6,0 0 0 5px rgba(175,195,209,.45)}
+[data-estado="escuchando"] .orbe{box-shadow:inset 0 0 0 3px #7F96A6,0 0 0 5px rgba(126,223,196,.55)}
+
+/* ---------- marca y portada ---------- */
+.logo-marca{background:var(--pizarra);border-radius:10px}
+.portada,#precios-orientativos{position:relative;isolation:isolate}
+.portada::before,#precios-orientativos::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:var(--lamas);-webkit-mask-image:linear-gradient(#000,transparent 70%);mask-image:linear-gradient(#000,transparent 70%)}
+.precio-linea{background:var(--tarjeta);border:1px solid var(--linea);border-left:4px solid var(--menta)}
+.precio-linea b{color:var(--tinta)}
+.hero-foto img{object-position:60% 40%}
+.tarjeta-andres{border-top:4px solid var(--menta)}
+
+/* ---------- situaciones: icono en un recuadro de cal verde, como la tapa de un split ---------- */
+.aparato:not(.aparato-foto) svg{background:var(--menta-suave);border-radius:8px;padding:5px;width:46px;height:46px}
+@media (hover:hover){.aparato:not(.aparato-foto):hover{border-color:var(--menta-texto);box-shadow:inset 0 -3px 0 var(--menta)}}
+
+/* ---------- potencia y comunidad (bajo las situaciones) ---------- */
+.aire-cajas{display:grid;gap:12px;margin-top:14px}
+.aire-cajas .zona-caja{display:block;padding:16px 18px}
+.aire-cajas .zona-caja>b{display:block;line-height:1.2;text-wrap:balance;font-family:var(--titular);font-size:1.2rem;letter-spacing:-.01em;margin-bottom:6px}
+.aire-cajas p{color:var(--tinta-2);margin:0 0 10px}
+.aire-cajas p:last-child{margin-bottom:0}
+.aire-potencia table{width:100%;border-collapse:collapse;margin:4px 0 10px;font-size:1.02rem}
+.aire-potencia th{text-align:left;font-size:.9rem;font-weight:600;color:var(--tinta-3);padding:6px 0;border-bottom:1px solid var(--linea-fuerte)}
+.aire-potencia th:last-child,.aire-potencia td:last-child{text-align:right;white-space:nowrap;padding-left:10px}
+.aire-potencia td{padding:9px 0;border-bottom:1px solid var(--linea)}
+.aire-potencia td:last-child{font-weight:700;color:var(--tinta)}
+.aire-nota{font-size:.95rem;color:var(--tinta-3)!important}
+.aire-comunidad{border-left:4px solid var(--pizarra)!important}
+@media (min-width:900px){.aire-cajas{grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}}
+
+/* ---------- precios de mercado: seis cifras en tinta (nunca en rojo ni en azul) ---------- */
+.bd-caso{border-radius:10px}
+.bd-caso .bd-cifra{color:var(--tinta);font-weight:700;letter-spacing:-.02em;font-size:1.55rem}
+.bd-caso b{font-family:var(--titular);font-weight:600;color:var(--tinta-2);font-size:.98rem}
+@media (min-width:640px){#precios-orientativos .bloque-datos{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){#precios-orientativos .bloque-datos{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- pasos y tarifa ---------- */
+.paso::before{background:var(--pizarra);color:#fff;border-radius:8px}
+.tarifa{border-color:var(--pizarra)}
+.tarifa .cifra{font-weight:700}
+/* la etiqueta del presupuesto no es un botón: va en menta suave con borde, no en menta llena */
+.descuento{background:var(--menta-suave);color:var(--tinta);border:1px solid var(--menta-texto);border-radius:8px;font-weight:700}
+.panel-dueno{border-color:var(--menta-texto)}
+
+/* ---------- solicitud en grande (ordenador) ---------- */
+.escenario .esc-cab small,.esc-estado{color:var(--menta-texto)}
+@media (min-width:900px){
+  .escenario{background-color:var(--fondo-2);background-image:var(--lamas)}
+  .escenario .sol-campos .campo.relleno::after{background:var(--menta)}
+  .escenario .sol-docs li::before{border-color:var(--menta-texto)}
+}
+
+/* móviles de pantalla baja: la plantilla esconde el subtítulo de la tarjeta, pero su regla
+   (.ta-quien span) se lleva también el nombre de Andrés; aquí se devuelve el nombre */
+@media (max-width:560px) and (max-height:700px){.ta-quien b span{display:inline}}
+/* sobre la pizarra oscura el foco va en menta */
+.conv :focus-visible,.tarjeta-andres :focus-visible,.mini :focus-visible,.franja-info :focus-visible{outline-color:var(--menta)}
