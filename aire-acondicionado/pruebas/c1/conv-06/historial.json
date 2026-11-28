@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Gracias, Encarnación. Con calor en casa, la visita se adelanta. Mientras, si la de fuera no arranca, suele ser el condensador, una pieza barata. ¿Me dice la calle, el número, el municipio y si le viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No enfría; calor en casa con una persona de 82 años; urgente\",\"exterior\":\"\",\"nombre\":\"Encarnación\",\"telefono\":\"958 221 304\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mientras, baje las persianas, ponga un ventilador y beba agua; si se marea o se confunde, llame al 112. La visita se adelanta por el calor.\",\"porDecir\":\"la visita por avería, de sesenta euros con cincuenta, se descuenta si reparamos\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Encarnación. Con calor en casa, la visita se adelanta. Mientras, si la de fuera no arranca, suele ser el condensador, una pieza barata. ¿Me dice la calle, el número, el municipio y si le viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No enfría; calor en casa con una persona de 82 años; urgente\",\"exterior\":\"\",\"nombre\":\"Encarnación\",\"telefono\":\"958 221 304\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mientras, baje las persianas, ponga un ventilador y beba agua; si se marea o se confunde, llame al 112. La visita se adelanta por el calor.\",\"porDecir\":\"la visita por avería, de sesenta euros con cincuenta, se descuenta si reparamos\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vivo en la calle Santiago número 6, primero, en el Realejo, Granada. Por la mañana me viene mejor, gracias"
  }
 ]

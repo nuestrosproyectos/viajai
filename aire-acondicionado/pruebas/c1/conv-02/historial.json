@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Sesenta euros con cincuenta por la visita, que se descuentan si reparamos. Sin buscar la fuga, el gas se iría igual por el mismo sitio, y si la etiqueta pone R-22, ese gas ya no se recarga. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"el precio cerrado va por escrito tras la visita\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Sesenta euros con cincuenta por la visita, que se descuentan si reparamos. Sin buscar la fuga, el gas se iría igual por el mismo sitio, y si la etiqueta pone R-22, ese gas ya no se recarga. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"el precio cerrado va por escrito tras la visita\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, si es así tiene sentido. Resérvame la visita, por la tarde"
  }
 ]

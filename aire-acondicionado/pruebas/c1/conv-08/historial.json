@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Entiendo que el precio te pese. No hacemos rebajas y no comparo con otras empresas, pero el precio de la reparación se da por escrito antes de tocar nada. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Entiendo que el precio te pese. No hacemos rebajas y no comparo con otras empresas, pero el precio de la reparación se da por escrito antes de tocar nada. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Bueno, vale, si se descuenta de la reparación... Resérvamela por la mañana"
  }
 ]

@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Con ocho años, suele compensar reparar, sobre todo si es el condensador o la placa. Mientras tanto, limpia los filtros cada dos semanas en verano si se usa mucho. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría; la máquina de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el código E4 y reiniciar solo una vez; con 8 años suele compensar reparar; el técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"comprobar que el mando esté en modo frío\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Con ocho años, suele compensar reparar, sobre todo si es el condensador o la placa. Mientras tanto, limpia los filtros cada dos semanas en verano si se usa mucho. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría; la máquina de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el código E4 y reiniciar solo una vez; con 8 años suele compensar reparar; el técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"comprobar que el mando esté en modo frío\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, me parece bien. Por la mañana mejor"
  }
 ]

@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "No hay una prohibición general nueva de aires en fachada. Lo que sí existe es que, si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No hay prohibición general nueva de aires en fachada; hablarlo antes con el presidente o el administrador; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"el desagüe lo conduce el técnico, nunca a la calle ni al vecino\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "No hay una prohibición general nueva de aires en fachada. Lo que sí existe es que, si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada. ¿Te reservo la visita por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No hay prohibición general nueva de aires en fachada; hablarlo antes con el presidente o el administrador; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"el desagüe lo conduce el técnico, nunca a la calle ni al vecino\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, ya me queda más claro. Pues resérvame la visita para el presupuesto, por la tarde"
  }
 ]
