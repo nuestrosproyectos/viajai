@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Ha venido un señor de la compañía del gas que dice que tiene que revisarme la caldera hoy, que es obligatorio todos los años. ¿Le abro?
+
+ANDRÉS: No le abras. La inspección del gas es cada cinco años, avisa por carta y se cobra en la factura. No existe una revisión anual obligatoria del gas. Comprueba en el teléfono de tu factura y no pagues nada. ¿Te llegó antes alguna carta?
+<ficha>{"averia":"Le piden revisar la caldera hoy","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir; la inspección del gas es cada cinco años, avisa por carta y se cobra en la factura.","porDecir":"comprueba en el teléfono de tu factura, no pagues y, si insiste o te da mala espina, avisa a la policía · la revisión de la caldera es otra cosa: cada dos años si es de gas, y la hace una empresa habilitada que eliges tú","fase":"orientando"}</ficha>
+<mostrar>gas</mostrar>
+
+CLIENTE: No, carta no me ha llegado ninguna. Y quiere cambiarme el tubo de la bombona y cobrarme 150 euros ahora mismo. No le abro entonces. Vosotros podríais revisarme el calentador?
+
+ANDRÉS: Si insiste o te da mala espina, avisa a la policía. Sí, hacemos calentadores; los pequeños se revisan cada cinco años, salvo que el manual pida menos. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te la apunto?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir ni pagar al supuesto revisor; si insiste, avisar a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.","porDecir":"la revisión de la caldera es otra cosa: cada dos años si es de gas, y la hace una empresa habilitada que eliges tú","fase":"proponiendo"}</ficha>
+
+CLIENTE: Bueno, vale, apúntemela entonces
+
+ANDRÉS: Perfecto, se la apunto. Y recuerde que la revisión de la caldera es otra cosa: si es de gas, cada dos años, y la hace una empresa habilitada. Solo para llamarle y organizar la visita, ¿me dice su nombre y un teléfono?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir ni pagar al supuesto revisor; si insiste, avisar a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Encarna, 611 456 789
+
+ANDRÉS: Gracias, Encarna. Lo apunto para que el técnico revise el calentador. ¿En qué municipio y en qué calle vive, y le viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No abrir ni pagar al supuesto revisor; si insiste, avisar a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: En Armilla, calle Pablo Picasso 4. Por la mañana mejor
+
+ANDRÉS: Perfecto, Encarna. Le repito: teléfono seis uno uno, cuatro cinco seis, siete ocho nueve; revisión del calentador en calle Pablo Picasso 4, Armilla, por la mañana. En la revisión le damos certificado, que conviene guardar. ¿Está todo bien?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"por la mañana","inicio":"","orientacion":"No abra ni pague al supuesto revisor; si insiste, avise a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está todo bien
+
+ANDRÉS: Listo, Encarna, la solicitud queda enviada; le llamamos para confirmar la hora, por la mañana. ¿Necesita algo más?
+<ficha>{"averia":"Revisión del calentador","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"por la mañana","inicio":"","orientacion":"No abra ni pague al supuesto revisor; si insiste, avise a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Revisión del calentador","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Encarna","telefono":"611 456 789","municipio":"Armilla","direccion":"calle Pablo Picasso 4","franja":"por la mañana","inicio":"","urgente":false,"notas":"Quiere la revisión de su calentador. Ha mencionado una bombona, sin indicar el tipo de energía. Hoy ha venido a casa un señor de la compañía del gas que quería revisar la caldera, cambiar el tubo de la bombona y cobrar 150 € en el momento. No le ha abierto y no ha pagado. No le llegó ninguna carta antes. Preguntó si hacemos calentadores: se le dijo que sí. Prefiere la visita por la mañana."}</aviso>

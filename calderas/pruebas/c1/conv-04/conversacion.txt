@@ -1,0 +1,40 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Tengo una caldera de 18 años que se ha estropeado otra vez. ¿Me merece la pena arreglarla o la cambio?
+
+ANDRÉS: Con dieciocho años y una avería cara, conviene estudiar el cambio: la de condensación, que aprovecha mejor el gas, gasta unos veinticinco por ciento menos. Una de veinticuatro kilovatios en un piso ronda entre mil doscientos y dos mil euros, orientativo. ¿Qué marca es?
+<ficha>{"averia":"Se ha estropeado otra vez","caldera":"Caldera de 18 años","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y una avería cara, conviene estudiar el cambio a condensación, que gasta unos 25 % menos de gas.","porDecir":"la visita del técnico, 60,50 €, se descuenta si reparamos, y él te dice si compensa reparar · una de condensación necesita desagüe y salida de humos adecuados; si hay que adaptarlos, el precio sube","fase":"orientando"}</ficha>
+
+CLIENTE: Creo que es una Saunier Duval, no me acuerdo seguro. Ahora gotea por abajo y no calienta bien. Y hay alguna ayuda para cambiarla?
+
+ANDRÉS: No consta ayuda pública para una de gas nueva; el técnico te confirma si algo te aplica. Si gotea más, cierra la llave de paso y apaga la caldera. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te la apunto?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"Saunier Duval, 18 años; la marca no la tiene clara","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Si gotea más, cerrar la llave de paso y apagar la caldera; no consta ninguna ayuda pública para una caldera de gas nueva.","porDecir":"el técnico te dice si compensa reparar · una de condensación necesita desagüe y salida de humos adecuados; si hay que adaptarlos, el precio sube","fase":"proponiendo"}</ficha>
+
+CLIENTE: Y el técnico me dice cuánto costaría arreglarla y cuánto cambiarla, las dos cosas?
+
+ANDRÉS: Sí, el técnico te da las dos cifras al verla: lo que costaría arreglarla y lo que costaría cambiarla. Si cambias, la de condensación necesita desagüe y salida de humos adecuados, y si hay que adaptarlos sube el precio. ¿Te reservo la visita?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"Saunier Duval (sin confirmar), 18 años","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar, y si gotea más, cerrar la llave de paso y apagar la caldera.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, pues resérvamela
+
+ANDRÉS: Hecho, lo dejo apuntado para que el técnico vaya preparado con el goteo. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"Saunier Duval, 18 años; la marca no la tiene clara","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar, y si gotea más, cerrar la llave de paso y apagar la caldera.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Paco, 633 909 101
+
+ANDRÉS: Gracias, Paco. ¿En qué municipio y en qué calle está la caldera, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"Saunier Duval, unos 18 años; la marca no la tiene clara","codigo":"","energia":"","prioridad":"","nombre":"Paco","telefono":"633 909 101","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar. Si gotea más, cierra la llave de paso y apaga la caldera.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: La Zubia, calle Nueva 3. Entre semana por la tarde
+
+ANDRÉS: Te repito, Paco: teléfono seis tres tres, nueve cero nueve, uno cero uno; visita en La Zubia, calle Nueva 3, entre semana por la tarde. ¿Está todo bien?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"Saunier Duval, unos 18 años; la marca no la tiene clara","codigo":"","energia":"","prioridad":"","nombre":"Paco","telefono":"633 909 101","municipio":"La Zubia","direccion":"calle Nueva 3","franja":"entre semana por la tarde","inicio":"","orientacion":"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar. Si gotea más, cierra la llave de paso y apaga la caldera.","porDecir":"","fase":"datos"}</ficha>
+<aviso>{"tipo":"visita","averia":"Gotea por abajo y no calienta bien","caldera":"Saunier Duval, unos 18 años; la marca no la tiene clara","codigo":"","energia":"","prioridad":"","nombre":"Paco","telefono":"633 909 101","municipio":"La Zubia","direccion":"calle Nueva 3","franja":"entre semana por la tarde","inicio":"","urgente":false,"notas":"Caldera de unos 18 años, que cree que es una Saunier Duval (no está seguro de la marca). Ahora gotea por abajo y no calienta bien. No indica código de pantalla ni presión, ni el combustible. Pregunta si compensa repararla o cambiarla, y si el técnico le dice cuánto cuesta cada cosa: se le dijo que sí, las dos cifras. Preguntó por ayudas para cambiarla: se le dijo que no consta ayuda pública para una caldera de gas nueva y que el técnico confirma si le aplica algo. Se le indicó que, si gotea más, cierre la llave de paso y apague la caldera. Prefiere la visita entre semana por la tarde."}</aviso>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Paco. La solicitud queda enviada y te llamamos para confirmar el día y la hora de la visita entre semana por la tarde. ¿Necesitas algo más?
+<ficha>{"averia":"Gotea por abajo y no calienta bien","caldera":"Saunier Duval (sin confirmar), unos 18 años","codigo":"","energia":"","prioridad":"","nombre":"Paco","telefono":"633 909 101","municipio":"La Zubia","direccion":"calle Nueva 3","franja":"entre semana por la tarde","inicio":"","orientacion":"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar. Si gotea más, cierra la llave de paso y apaga la caldera.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Gotea por abajo y no calienta bien","caldera":"Saunier Duval (sin confirmar), unos 18 años","codigo":"","energia":"","prioridad":"","nombre":"Paco","telefono":"633 909 101","municipio":"La Zubia","direccion":"calle Nueva 3","franja":"entre semana por la tarde","inicio":"","urgente":false,"notas":"Caldera de unos 18 años que se ha estropeado otra vez. El cliente cree que es Saunier Duval, sin seguridad. Ahora gotea por abajo y no calienta bien. Modelo, código, presión y combustible no indicados. Ha preguntado si hay ayudas para cambiarla: se le dijo que no consta ayuda pública para una caldera de gas nueva y que el técnico confirma si algo le aplica. Ha preguntado si el técnico da el coste de arreglarla y de cambiarla: se le dijo que sí. Confirmó los datos. Visita entre semana por la tarde."}</aviso>
+
+CLIENTE: No, nada más. Pero a mí no me sale ningún aviso en la pantalla, ¿seguro que ha quedado enviada?

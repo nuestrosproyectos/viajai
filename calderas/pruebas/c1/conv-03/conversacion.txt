@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: ¿Cada cuánto hay que pasar la revisión de la caldera y cuánto cuesta?
+
+ANDRÉS: Si es de gas, cada dos años; si es de gasóleo, cada año. De media, unos noventa y cinco euros, orientativo; según la empresa va de cincuenta y siete a doscientos diez. El técnico te confirma su precio. ¿Tu caldera es de gas o de gasóleo?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Gas, revisión cada dos años; gasóleo, cada año. Precio orientativo de unos 95 €.","porDecir":"la revisión la hace una empresa habilitada que tú eliges, y deja un certificado que conviene guardar · la inspección del gas es otra cosa: cada cinco años, la hace la distribuidora y avisa por carta","fase":"orientando"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Es de gas. Una cosa, esa revisión es la misma que la del gas que me cobran en la factura o es otra distinta?
+
+ANDRÉS: Es otra cosa. La inspección del gas es cada cinco años, la hace la distribuidora, avisa por carta y se cobra en la factura. La revisión de la caldera la hace la empresa que elijas, y te da un certificado. ¿Te reservo la visita?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Es de gas: la revisión de la caldera es cada dos años y es distinta de la inspección del gas que aparece en la factura.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, ahora lo entiendo. Sí, quiero que me la hagáis
+
+ANDRÉS: Perfecto, lo apunto como revisión de tu caldera de gas, y el técnico te confirma el precio. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Caldera de gas: la revisión es cada dos años; es distinta de la inspección del gas que aparece en la factura.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Lucía, 688 120 777
+
+ANDRÉS: Gracias, Lucía. Lo apunto para que el técnico sepa que es la revisión de tu caldera de gas. ¿En qué municipio y en qué calle está la caldera, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Caldera de gas: la revisión es cada dos años; es distinta de la inspección del gas que aparece en la factura.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Zaidín, en Granada, calle Palencia 10. Por las mañanas mejor
+
+ANDRÉS: Perfecto, Lucía. Te repito: teléfono seis ocho ocho, uno dos cero, siete siete siete; visita para la revisión de tu caldera de gas en calle Palencia 10, Zaidín, Granada, por la mañana. ¿Está todo bien?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"Granada","direccion":"calle Palencia 10, Zaidín","franja":"por la mañana","inicio":"","orientacion":"Caldera de gas: la revisión es cada dos años y es distinta de la inspección del gas que aparece en la factura.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Listo, Lucía, la solicitud queda enviada; te llamamos para confirmar la hora, por la mañana. ¿Necesitas algo más?
+<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"Granada","direccion":"calle Palencia 10, Zaidín","franja":"por la mañana","inicio":"","orientacion":"Caldera de gas: la revisión es cada dos años y es distinta de la inspección del gas que aparece en la factura.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","averia":"Revisión","caldera":"","codigo":"","energia":"Gas natural","prioridad":"","nombre":"Lucía","telefono":"688 120 777","municipio":"Granada","direccion":"calle Palencia 10, Zaidín","franja":"por la mañana","inicio":"","urgente":false,"notas":"Quiere la revisión obligatoria de la caldera de gas, no la inspección del gas. Su caldera es de gas y la paga en la factura del gas (combustible: gas natural, por la factura). Marca, modelo y antigüedad no indicados. Preguntó si la revisión es la misma que la del gas de la factura: se le explicó que es otra cosa. Preguntó el precio: se le dio el rango orientativo de mercado (de media unos 95 €) y que el técnico confirma el suyo. Prefiere la visita por la mañana."}</aviso>

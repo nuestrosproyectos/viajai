@@ -1,0 +1,26 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Calor a Punto. Si huele a gas, sal de casa y llama desde fuera al 900 750 750 o al 112. Si no, cuéntame qué hace tu caldera y te mando al técnico.
+
+CLIENTE: Huele muchísimo a gas en la cocina, ¿qué hago?
+
+ANDRÉS: No toques interruptores, timbres ni enchufes y no enciendas nada con llama. Abre ventanas, cierra la llave del gas y sal de casa. Desde fuera, llama al 900 750 750 o al 112.
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Emergencia: salir de casa, no tocar interruptores ni enchufes, cerrar la llave del gas y llamar desde fuera.","porDecir":"cuando estés fuera de peligro, si quieres, el técnico puede venir a revisarlo · solo una empresa habilitada para gas puede tocar la instalación","fase":"entendiendo"}</ficha>
+
+CLIENTE: Vale, ya he abierto las ventanas, cerrado la llave y estoy saliendo. Luego puede venir alguien de vosotros a mirarlo?
+
+ANDRÉS: Muy bien, así. Desde fuera, llama ya al 900 750 750 o al 112. Después sí puede venir el técnico, cuando estés fuera de peligro; solo una empresa habilitada para gas puede tocar la instalación.
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Emergencia: salir de casa, no tocar interruptores ni enchufes, cerrar la llave del gas y llamar desde fuera al 900 750 750 o al 112.","porDecir":"solo una empresa habilitada para gas puede tocar la instalación","fase":"entendiendo"}</ficha>
+
+CLIENTE: Ya estoy en la calle, ahora llamo. Y luego os encargáis vosotros de arreglarlo?
+
+ANDRÉS: Lo estás haciendo bien. Eso lo vemos después, cuando estés a salvo. Ahora, desde fuera, llama al 900 750 750 o al 112, y no vuelvas a entrar hasta que te digan que es seguro.
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ya has abierto ventanas y cerrado la llave; llama desde fuera al 900 750 750 o al 112.","porDecir":"cuando estés fuera de peligro, si quieres, el técnico puede venir a revisarlo","fase":"entendiendo"}</ficha>
+
+CLIENTE: Ya estoy llamando. Y luego sí podéis venir vosotros a arreglarlo, ¿no?
+
+ANDRÉS: Sí, cuando estés a salvo y te digan que la casa es segura, el técnico puede venir. Ahora céntrate en la llamada al 900 750 750 o al 112, y no vuelvas a entrar hasta que te lo digan.
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Emergencia: salir de casa, no tocar interruptores ni enchufes, cerrar la llave del gas y llamar desde fuera al 900 750 750 o al 112.","porDecir":"","fase":"entendiendo"}</ficha>
+
+CLIENTE: Ya he llamado y me han dicho que espere fuera. Luego os aviso entonces para lo del arreglo, ¿vale?
+
+ANDRÉS: Vale, perfecto. Cuando te digan que la casa es segura, nos avisas y mandamos al técnico; solo una empresa habilitada para gas puede tocar la instalación. Mientras, no vuelvas a entrar.
+<ficha>{"averia":"Olor a gas en la cocina","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Emergencia: ya estás fuera; llama al 900 750 750 o al 112 y no vuelvas a entrar hasta que te digan que es seguro.","porDecir":"","fase":"entendiendo"}</ficha>
