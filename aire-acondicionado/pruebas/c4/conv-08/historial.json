@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Ogíjares, calle Mayor 2. Por la mañana"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Manuel. Te apunto la visita por avería: teléfono seis nueve nueve, cinco uno dos, cero cuatro cuatro; calle Mayor, número dos, en Ogíjares, y por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"hace un golpeteo fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"calle Mayor 2\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Golpeteo fuerte al arrancar: lo más probable son piezas sueltas o la turbina sucia; la visita por avería cuesta 60,50 € y se descuenta si reparamos\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Manuel. Te apunto la visita por avería: teléfono seis nueve nueve, cinco uno dos, cero cuatro cuatro; calle Mayor, número dos, en Ogíjares, y por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"hace un golpeteo fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"calle Mayor 2\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Golpeteo fuerte al arrancar: lo más probable son piezas sueltas o la turbina sucia; la visita por avería cuesta 60,50 € y se descuenta si reparamos\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

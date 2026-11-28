@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Granada, calle Andrés Segovia 20, en la Chana. Por la mañana"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Paco. Te apunto: teléfono seis tres tres, dos cero uno, cuatro cinco seis; calle Andrés Segovia, número veinte, en la Chana, Granada, y por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"ha dejado de enfriar; dormitorio de unos 12 m², no es último piso y da poco sol por la tarde\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"Granada\",\"direccion\":\"calle Andrés Segovia 20, la Chana\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Cambiar por un equipo nuevo de unas 2.000 a 2.250 frigorías, porque el R-22 no se puede recargar; el técnico confirma la potencia en el presupuesto de instalación\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Paco. Te apunto: teléfono seis tres tres, dos cero uno, cuatro cinco seis; calle Andrés Segovia, número veinte, en la Chana, Granada, y por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"ha dejado de enfriar; dormitorio de unos 12 m², no es último piso y da poco sol por la tarde\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"Granada\",\"direccion\":\"calle Andrés Segovia 20, la Chana\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Cambiar por un equipo nuevo de unas 2.000 a 2.250 frigorías, porque el R-22 no se puede recargar; el técnico confirma la potencia en el presupuesto de instalación\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

@@ -1,0 +1,31 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Antonio, de Maracena, split de 6 años (R-410A). El año pasado otro técnico te lo cargó y este verano vuelve a enfriar poco. Insistes una vez en que solo quieres la carga, sin líos. Si te explican bien por qué y el precio, aceptas que vayan. Datos: Antonio, 655 410 220, Maracena, calle Real 14, por la tarde.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Grado Justo) ===
+TÚ (cliente): Recárgame el gas y ya, que el año pasado también se quedó sin gas. ¿Cuánto me cobras?
+
+Andrés (asistente de la web): El gas no se gasta: si falta, hay una fuga, y recargar sin repararla es pagar dos veces. Buscarla, repararla y cargar ronda ciento veinte a doscientos cincuenta euros, más si es complicada; te reservo la visita para encontrarla. ¿Cuántos años tiene el aparato?
+
+TÚ (cliente): 6 años. Pero yo solo quiero que me lo carguen, sin líos ni buscar nada, ¿no se puede?
+
+Andrés (asistente de la web): Entiendo que quieras evitar líos, pero si se ha quedado sin gas otra vez, hay una fuga, y cargarlo sin buscarla no lo arregla: vuelve a salir. Lo correcto es encontrarla, repararla y cargar; te reservo la visita para eso. ¿Qué gas pone la etiqueta?
+
+TÚ (cliente): R-410A. Vale, si es para encontrar la fuga y arreglarlo bien, que vengan
+
+Andrés (asistente de la web): Perfecto, así sí vamos a encontrar la fuga. La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?
+
+TÚ (cliente): Antonio, 655 410 220
+
+Andrés (asistente de la web): Gracias, Antonio. ¿En qué municipio y en qué calle está el aparato, y te viene mejor por la mañana o por la tarde?
+
+TÚ (cliente): Maracena, calle Real 14. Por la tarde mejor
+
+Andrés (asistente de la web): Perfecto, Antonio. Repaso: teléfono seis cinco cinco, cuatro uno cero, dos dos cero; visita por avería en la calle Real 14 de Maracena, por la tarde. ¿Está todo bien?
+
+TÚ (cliente): Sí, todo bien
+
+Andrés (asistente de la web): Perfecto, Antonio, queda enviada la solicitud. Te llamamos para confirmar el día y la hora, y apunto que te viene mejor por la tarde. ¿Necesitas algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===
