@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Lo primero es hablarlo con el presidente o el administrador, porque los tribunales lo miran caso a caso; no hay una prohibición general nueva. En la visita el técnico mira dónde iría. ¿Cuántos metros tiene la habitación?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en un piso de bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad.\",\"porDecir\":\"sin perforar elementos comunes ni alterar la fachada suele haber menos problema · si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada · el desagüe lo conduce el técnico · potencia y precio orientativos según los metros\",\"fase\":\"entendiendo\"}</ficha>",
   "original": "Lo primero es hablarlo con el presidente o el administrador, porque los tribunales lo miran caso a caso; no hay una prohibición general nueva. En la visita el técnico mira dónde iría. ¿Cuántos metros tiene la habitación?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en un piso de bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad.\",\"porDecir\":\"sin perforar elementos comunes ni alterar la fachada suele haber menos problema · si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada · el desagüe lo conduce el técnico · potencia y precio orientativos según los metros\",\"fase\":\"entendiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "12 metros. Pero he leído que ahora está prohibido poner aires en la fachada, ¿es verdad?"
  }
 ]

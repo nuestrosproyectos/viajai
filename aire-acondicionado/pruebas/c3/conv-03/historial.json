@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Para 25 metros, lo habitual es un equipo de unas 2.600 a 3.000 frigorías, o sea, lo que pide la habitación. Instalado con aparato, suele andar entre 800 y 1.200 euros de mercado. El presupuesto de la instalación es gratis. ¿Te reservo la visita?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.\",\"porDecir\":\"solo la mano de obra básica ronda los 220 a 300 euros · lo que encarece la instalación: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Para 25 metros, lo habitual es un equipo de unas 2.600 a 3.000 frigorías, o sea, lo que pide la habitación. Instalado con aparato, suele andar entre 800 y 1.200 euros de mercado. El presupuesto de la instalación es gratis. ¿Te reservo la visita?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.\",\"porDecir\":\"solo la mano de obra básica ronda los 220 a 300 euros · lo que encarece la instalación: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, me parece bien. Sí, reserva la visita"
  }
 ]
