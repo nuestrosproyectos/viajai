@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Vale, Encarna. Apunto: teléfono seis uno uno, cuatro cinco seis, siete ocho nueve; la revisión del calentador en Armilla, calle Pablo Picasso número cuatro, por la mañana. Te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"Armilla\",\"direccion\":\"calle Pablo Picasso 4\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Vale, Encarna. Apunto: teléfono seis uno uno, cuatro cinco seis, siete ocho nueve; la revisión del calentador en Armilla, calle Pablo Picasso número cuatro, por la mañana. Te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"Armilla\",\"direccion\":\"calle Pablo Picasso 4\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]

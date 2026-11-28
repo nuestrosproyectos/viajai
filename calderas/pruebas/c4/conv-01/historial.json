@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Vale, Carmen. Apunto: teléfono seis cuatro cuatro, siete siete ocho, uno dos cero; visita en Armilla, calle Real número doce, segundo B, por la mañana, preferiblemente el jueves. Te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227; la presión en 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"Por la mañana, preferiblemente el jueves\",\"inicio\":\"\",\"orientacion\":\"Hay gas en la cocina y la presión es normal: lo más probable es el electrodo o el desagüe atascado; el técnico va con la pieza probable.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Vale, Carmen. Apunto: teléfono seis cuatro cuatro, siete siete ocho, uno dos cero; visita en Armilla, calle Real número doce, segundo B, por la mañana, preferiblemente el jueves. Te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227; la presión en 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"Armilla\",\"direccion\":\"calle Real 12, 2.º B\",\"franja\":\"Por la mañana, preferiblemente el jueves\",\"inicio\":\"\",\"orientacion\":\"Hay gas en la cocina y la presión es normal: lo más probable es el electrodo o el desagüe atascado; el técnico va con la pieza probable.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]

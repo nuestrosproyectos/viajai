@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Vale, Lucía: apunto teléfono seis ocho ocho, uno dos cero, siete siete siete; la revisión en Granada, calle Palencia número diez, Zaidín, por la mañana. Te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10 (Zaidín)\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas natural: la revisión es cada dos años y la última fue hace 3; hay que hacerla con certificado que se guarda.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Vale, Lucía: apunto teléfono seis ocho ocho, uno dos cero, siete siete siete; la revisión en Granada, calle Palencia número diez, Zaidín, por la mañana. Te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10 (Zaidín)\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas natural: la revisión es cada dos años y la última fue hace 3; hay que hacerla con certificado que se guarda.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]
