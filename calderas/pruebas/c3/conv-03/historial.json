@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Sí, todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Lucía, queda enviada la solicitud para la revisión: apunto que te viene mejor por la mañana y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"Unos 6 años\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"La última revisión fue hace 3 años; en gas toca cada dos, así que conviene hacerla ya.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Lucía, queda enviada la solicitud para la revisión: apunto que te viene mejor por la mañana y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"Unos 6 años\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"La última revisión fue hace 3 años; en gas toca cada dos, así que conviene hacerla ya.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"averia\":\"Revisión\",\"caldera\":\"Gas natural, unos 6 años\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Quiere la revisión de la caldera de gas natural, de unos 6 años; la última revisión fue hace 3 años. Preguntó cada cuánto toca y cuánto cuesta; se le dijo que en gas es cada dos años y que la media ronda los 95 € (orientativo, el técnico confirma el suyo). Preguntó si es lo mismo que la inspección cobrada en la factura del gas; se le explicó que no. Marca y modelo no indicados. Prefiere por la mañana.\"}</aviso>"
  }
 ]

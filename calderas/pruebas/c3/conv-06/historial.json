@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "En Huétor Vega, calle Granada 7, bajo. Por la mañana, si puede ser cuanto antes. Gracias."
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Manuel. Teléfono seis cinco cinco, dos dos dos, tres tres tres; en Huétor Vega, calle Granada número 7, bajo; por la mañana y cuanto antes, como prioridad. Le llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (creo); en la pantalla sale algo que no logra leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"Huétor Vega\",\"direccion\":\"calle Granada 7, bajo\",\"franja\":\"por la mañana, cuanto antes\",\"inicio\":\"\",\"orientacion\":\"Presión baja (0,3). Con la caldera fría, rellénela con el grifo de llenado hasta entre 1 y 1,5 bar y ciérrelo bien. Si no encuentra el grifo, el técnico se lo indica; si alguien de casa puede fotografiar la pantalla, mejor.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Manuel. Teléfono seis cinco cinco, dos dos dos, tres tres tres; en Huétor Vega, calle Granada número 7, bajo; por la mañana y cuanto antes, como prioridad. Le llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (creo); en la pantalla sale algo que no logra leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"Huétor Vega\",\"direccion\":\"calle Granada 7, bajo\",\"franja\":\"por la mañana, cuanto antes\",\"inicio\":\"\",\"orientacion\":\"Presión baja (0,3). Con la caldera fría, rellénela con el grifo de llenado hasta entre 1 y 1,5 bar y ciérrelo bien. Si no encuentra el grifo, el técnico se lo indica; si alguien de casa puede fotografiar la pantalla, mejor.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
