@@ -1,0 +1,20 @@
+{
+  "campaign_name": "tecnicos_electrodomesticos_barcelona",
+  "niche_label": "reparación de electrodomésticos",
+  "city_label": "Barcelona",
+  "search_terms": ["reparación de electrodomésticos", "servicio técnico de lavadoras", "reparación de frigoríficos", "técnico de electrodomésticos"],
+  "locations": ["Barcelona, Spain"],
+  "country_code": "ES",
+  "language": "es",
+  "timezone": "Europe/Madrid",
+  "business_hours_start": "09:00",
+  "business_hours_end": "19:00",
+  "max_places_per_search": 50,
+  "whatsapp_number": "34657515151",
+  "whatsapp_prefill_template": "Hola, he visto vuestro correo sobre avisos de {niche_label} en {city_label} ({business_name}). ¿Me contáis cómo funciona? [Ref: {lead_ref}]",
+  "offer_context": "Tenemos clientes particulares en Barcelona que nos piden reparar sus electrodomésticos (lavadoras, frigoríficos, lavavajillas, hornos...) y necesitamos técnicos de la zona para atenderlos. El cliente nos paga la visita por adelantado, así que cuando te pasamos el aviso ya está comprometido. El desplazamiento lo cobramos nosotros; la reparación la presupuestas y la cobras tú, entera: sin comisiones, sin cuotas de alta y sin permanencia. Tú eliges qué avisos aceptas según tu zona y tu agenda.",
+  "category_filter": ["electrodom", "lavadora", "frigor", "lavavajilla"],
+  "send_weekdays": [1, 2, 3, 4, 5],
+  "followup_1_days": 3,
+  "followup_2_days": 7
+}
