@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Buenas tardes. Le escribo porque me he quedado sin calefacción y tengo 84 años. ¿Pueden venir?"
+ },
+ {
+  "role": "assistant",
+  "content": "Lamento que no tenga calefacción; la apunto como prioridad. Mientras, caliente una sola habitación con un aparato eléctrico seguro. Le reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Me dice su nombre y teléfono, solo para llamarle y organizar la visita?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin calefacción y persona de 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.\",\"porDecir\":\"el plazo habitual es de 24 a 48 horas laborables, y antes por ser persona mayor sin calefacción · le llamamos para confirmar el día y la hora\",\"fase\":\"datos\"}</ficha>",
+  "original": "Lamento que no tenga calefacción; la apunto como prioridad. Mientras, caliente una sola habitación con un aparato eléctrico seguro. Le reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Me dice su nombre y teléfono, solo para llamarle y organizar la visita?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin calefacción y persona de 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.\",\"porDecir\":\"el plazo habitual es de 24 a 48 horas laborables, y antes por ser persona mayor sin calefacción · le llamamos para confirmar el día y la hora\",\"fase\":\"datos\"}</ficha>"
  }
 ]
