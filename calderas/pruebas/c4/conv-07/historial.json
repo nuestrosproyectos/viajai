@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Sí, hacemos calentadores de gas; el precio lo confirma el técnico, y no se descuenta de ninguna visita. Y si el revisor insiste con prisa o pide cobrar al momento, es lo típico del falso revisor. ¿Te apunto la revisión del calentador?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Sí, hacemos calentadores de gas; el precio lo confirma el técnico, y no se descuenta de ninguna visita. Y si el revisor insiste con prisa o pide cobrar al momento, es lo típico del falso revisor. ¿Te apunto la revisión del calentador?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, apúntamela por favor"
  }
 ]

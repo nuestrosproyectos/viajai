@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Con una foto de la pantalla basta, puede mandarla con el botón de la cámara. Las visitas son en horario laborable, no de noche ni festivos, pero usted va delante en la agenda. ¿Le reservo la visita?\n<ficha>{\"averia\":\"Radiadores fríos; sí hay agua caliente\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3; código de la pantalla pendiente de foto\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja, en 0,3: rellenar con la caldera fría hasta uno coma cinco bar y cerrar el grifo; si los radiadores siguen fríos, revisar el termostato y el modo verano.\",\"porDecir\":\"le llamamos para confirmar el día y la hora\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Con una foto de la pantalla basta, puede mandarla con el botón de la cámara. Las visitas son en horario laborable, no de noche ni festivos, pero usted va delante en la agenda. ¿Le reservo la visita?\n<ficha>{\"averia\":\"Radiadores fríos; sí hay agua caliente\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3; código de la pantalla pendiente de foto\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja, en 0,3: rellenar con la caldera fría hasta uno coma cinco bar y cerrar el grifo; si los radiadores siguen fríos, revisar el termostato y el modo verano.\",\"porDecir\":\"le llamamos para confirmar el día y la hora\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, por favor, resérvemela cuanto antes. Gracias."
  }
 ]

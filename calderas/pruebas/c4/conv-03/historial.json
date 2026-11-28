@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Sí, la hacemos nosotros y te deja el certificado. Del precio, de media unos 95 € orientativos; el técnico confirma el suyo. Y como no es una avería, no se descuenta de ninguna visita. ¿Te apunto la revisión?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas natural: la revisión es cada dos años y la última fue hace 3; hay que hacerla con certificado que se guarda.\",\"porDecir\":\"un instalador independiente suele cobrar entre 65 y 145 €\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Sí, la hacemos nosotros y te deja el certificado. Del precio, de media unos 95 € orientativos; el técnico confirma el suyo. Y como no es una avería, no se descuenta de ninguna visita. ¿Te apunto la revisión?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas natural: la revisión es cada dos años y la última fue hace 3; hay que hacerla con certificado que se guarda.\",\"porDecir\":\"un instalador independiente suele cobrar entre 65 y 145 €\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, apúntamela"
  }
 ]
