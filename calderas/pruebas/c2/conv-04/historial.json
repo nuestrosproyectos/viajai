@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Paco, ya tengo tu teléfono. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, no seguro; unos 18 años\",\"codigo\":\"Ninguno en pantalla\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años, goteo y poca calefacción, lo más probable es una fuga; el técnico confirma si conviene reparar o cambiar, la cifra exacta de la nueva y si hay alguna ayuda. El cambio a condensación ronda los 1.200 a 2.000 € orientativo.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Paco, ya tengo tu teléfono. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, no seguro; unos 18 años\",\"codigo\":\"Ninguno en pantalla\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años, goteo y poca calefacción, lo más probable es una fuga; el técnico confirma si conviene reparar o cambiar, la cifra exacta de la nueva y si hay alguna ayuda. El cambio a condensación ronda los 1.200 a 2.000 € orientativo.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "La Zubia, calle Nueva 3. Entre semana por la tarde"
  }
 ]

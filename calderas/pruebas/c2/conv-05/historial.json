@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Rosa, y me alegra que ya estés fuera. Repito tus datos: teléfono seis cinco cinco, dos cero cuatro, tres uno ocho; visita urgente en Granada, Camino de Ronda 85, tercero A, cuanto antes. ¿Está todo bien?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda 85, 3.º A\",\"franja\":\"Cuanto antes, por la mañana o por la tarde\",\"inicio\":\"\",\"orientacion\":\"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla. Quiere que vayamos cuanto antes.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Rosa, y me alegra que ya estés fuera. Repito tus datos: teléfono seis cinco cinco, dos cero cuatro, tres uno ocho; visita urgente en Granada, Camino de Ronda 85, tercero A, cuanto antes. ¿Está todo bien?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda 85, 3.º A\",\"franja\":\"Cuanto antes, por la mañana o por la tarde\",\"inicio\":\"\",\"orientacion\":\"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla. Quiere que vayamos cuanto antes.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien. Por favor que vengan cuanto antes"
  }
 ]

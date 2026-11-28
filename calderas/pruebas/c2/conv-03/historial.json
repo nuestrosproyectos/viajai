@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Perfecto, Lucía. Repito tus datos: teléfono seis ocho ocho, uno dos cero, siete siete siete; revisión de tu caldera de gas natural en calle Palencia 10, Zaidín, Granada, por la mañana. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Revisión de gas natural cada dos años; la última fue hace tres años. De media unos 95 € orientativo. La inspección de la distribuidora es otra cosa, cada cinco años y en la factura del gas.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Lucía. Repito tus datos: teléfono seis ocho ocho, uno dos cero, siete siete siete; revisión de tu caldera de gas natural en calle Palencia 10, Zaidín, Granada, por la mañana. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Revisión de gas natural cada dos años; la última fue hace tres años. De media unos 95 € orientativo. La inspección de la distribuidora es otra cosa, cada cinco años y en la factura del gas.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, está todo bien"
  }
 ]
