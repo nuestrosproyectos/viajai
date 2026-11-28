@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Vale, lo apago y pongo un cubo. Sí, resérvame la visita, por la tarde"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, por la tarde. Mientras, no toques la máquina y vacía el cubo con cuidado. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, por la tarde. Mientras, no toques la máquina y vacía el cubo con cuidado. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

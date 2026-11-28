@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Vale, ya me queda más claro. Pues resérvame la visita para el presupuesto, por la tarde"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, por la tarde. La visita para el presupuesto de la instalación es gratis, y el desagüe lo conduce el técnico, nunca a la calle ni al vecino. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, por la tarde. La visita para el presupuesto de la instalación es gratis, y el desagüe lo conduce el técnico, nunca a la calle ni al vecino. Es solo para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
