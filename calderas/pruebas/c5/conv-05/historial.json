@@ -56,5 +56,10 @@
  {
   "role": "user",
   "content": "Granada, Camino de Ronda 85. Por la tarde mejor, gracias"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Rosa. Apunto: teléfono seis cinco cinco, dos cero cuatro, tres uno ocho; visita en Camino de Ronda 85, Granada, por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda 85\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Ya has ventilado, cerrado la llave del gas y salido, y has llamado a la distribuidora. Después, el técnico revisa la caldera y los aparatos cuando la distribuidora diga que es seguro.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Rosa. Apunto: teléfono seis cinco cinco, dos cero cuatro, tres uno ocho; visita en Camino de Ronda 85, Granada, por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda 85\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Ya has ventilado, cerrado la llave del gas y salido, y has llamado a la distribuidora. Después, el técnico revisa la caldera y los aparatos cuando la distribuidora diga que es seguro.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
