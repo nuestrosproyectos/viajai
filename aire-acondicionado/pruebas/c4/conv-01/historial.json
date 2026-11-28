@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Lucía, 644 778 120"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Lucía. ¿En qué municipio, calle y número está el aparato, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años, R-410A\",\"problema\":\"no enfría; la de dentro echa aire pero la de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y que el técnico revise el condensador de arranque o la placa; el R-410A se puede reparar; visita por avería\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Lucía. ¿En qué municipio, calle y número está el aparato, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años, R-410A\",\"problema\":\"no enfría; la de dentro echa aire pero la de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y que el técnico revise el condensador de arranque o la placa; el R-410A se puede reparar; visita por avería\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

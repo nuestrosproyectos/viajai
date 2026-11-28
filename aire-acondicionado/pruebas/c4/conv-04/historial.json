@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Paco, 633 201 456"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Paco. Así el técnico ve el aparato y calcula bien la potencia. ¿En qué municipio, calle y número está la casa, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"ha dejado de enfriar; dormitorio de unos 12 m², no es último piso y da poco sol por la tarde\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Cambiar por un equipo nuevo de unas 2.000 a 2.250 frigorías, porque el R-22 no se puede recargar; el técnico confirma la potencia en el presupuesto de instalación\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Paco. Así el técnico ve el aparato y calcula bien la potencia. ¿En qué municipio, calle y número está la casa, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"ha dejado de enfriar; dormitorio de unos 12 m², no es último piso y da poco sol por la tarde\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Cambiar por un equipo nuevo de unas 2.000 a 2.250 frigorías, porque el R-22 no se puede recargar; el técnico confirma la potencia en el presupuesto de instalación\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Manuel, 699 512 044"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Manuel. Lo apunto para el técnico: el golpeteo al arrancar. ¿En qué municipio, calle y número está el aparato, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"hace un golpeteo fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Golpeteo fuerte al arrancar: lo más probable son piezas sueltas o la turbina sucia; la visita por avería cuesta 60,50 € y se descuenta si reparamos\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Manuel. Lo apunto para el técnico: el golpeteo al arrancar. ¿En qué municipio, calle y número está el aparato, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"hace un golpeteo fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Golpeteo fuerte al arrancar: lo más probable son piezas sueltas o la turbina sucia; la visita por avería cuesta 60,50 € y se descuenta si reparamos\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

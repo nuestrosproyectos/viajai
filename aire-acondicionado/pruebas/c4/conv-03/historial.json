@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Marta, 622 145 879"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Marta. Con el patio a cuatro metros, el técnico mira por dónde van los tubos. ¿En qué municipio, calle y número está la casa, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso\",\"exterior\":\"Patio de tu casa, a unos 4 metros del salón\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un split para el salón, de unas tres mil frigorías por el sol de tarde y el ventanal; presupuesto con la visita del técnico, que es gratis\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Marta. Con el patio a cuatro metros, el técnico mira por dónde van los tubos. ¿En qué municipio, calle y número está la casa, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso\",\"exterior\":\"Patio de tu casa, a unos 4 metros del salón\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un split para el salón, de unas tres mil frigorías por el sol de tarde y el ventanal; presupuesto con la visita del técnico, que es gratis\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

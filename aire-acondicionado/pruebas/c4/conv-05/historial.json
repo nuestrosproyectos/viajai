@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Rocío, 611 908 734"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Rocío. Lo apunto para que el técnico mire el desagüe y los filtros. ¿En qué municipio, calle y número está el aparato, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"4 años\",\"problema\":\"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, o hielo por filtros sucios, y la visita lo confirma\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Rocío. Lo apunto para que el técnico mire el desagüe y los filtros. ¿En qué municipio, calle y número está el aparato, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"4 años\",\"problema\":\"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, o hielo por filtros sucios, y la visita lo confirma\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
