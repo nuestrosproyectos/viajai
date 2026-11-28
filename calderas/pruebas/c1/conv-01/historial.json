@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Carmen, 644 778 120"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Carmen. Lo apunto para que el técnico sepa dónde ir. ¿En qué municipio y en qué calle vives, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearmar una sola vez y no insistir.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Carmen. Lo apunto para que el técnico sepa dónde ir. ¿En qué municipio y en qué calle vives, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Carmen\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearmar una sola vez y no insistir.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

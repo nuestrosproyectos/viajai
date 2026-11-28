@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Vale, pues resérvamela"
+ },
+ {
+  "role": "assistant",
+  "content": "Hecho, lo dejo apuntado para que el técnico vaya preparado con el goteo. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, 18 años; la marca no la tiene clara\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar, y si gotea más, cerrar la llave de paso y apagar la caldera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Hecho, lo dejo apuntado para que el técnico vaya preparado con el goteo. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, 18 años; la marca no la tiene clara\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar, y si gotea más, cerrar la llave de paso y apagar la caldera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

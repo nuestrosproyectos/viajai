@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Javi, 633 111 444"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Javi. Ya lo tengo apuntado. ¿En qué municipio y en qué calle está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 €, desplazamiento y diagnóstico, y se descuenta si reparamos; no se cambia ninguna pieza sin presupuesto por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Javi. Ya lo tengo apuntado. ¿En qué municipio y en qué calle está la caldera, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita cuesta 60,50 €, desplazamiento y diagnóstico, y se descuenta si reparamos; no se cambia ninguna pieza sin presupuesto por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
