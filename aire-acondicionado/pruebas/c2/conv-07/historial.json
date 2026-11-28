@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Vale, entonces no está prohibido. Reserva la visita para el presupuesto"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te apunto la visita, que es gratis. Y ojo: si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere poner un split en un piso de bloque\",\"exterior\":\"Fachada que da a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.\",\"porDecir\":\"El desagüe lo conduce el técnico\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te apunto la visita, que es gratis. Y ojo: si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere poner un split en un piso de bloque\",\"exterior\":\"Fachada que da a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.\",\"porDecir\":\"El desagüe lo conduce el técnico\",\"fase\":\"datos\"}</ficha>"
  }
 ]

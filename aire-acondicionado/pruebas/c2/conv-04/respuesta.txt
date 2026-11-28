@@ -1,2 +1,0 @@
-Gracias, Paco. Si lo que falla es el condensador, el ventilador, la sonda o el desagüe, casi siempre compensa reparar. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
-<ficha>{"que":"Valorar si reparar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.","porDecir":"","fase":"datos"}</ficha>

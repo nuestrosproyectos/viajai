@@ -1,2 +1,0 @@
-Gracias, Marta. Y si te da el sol por la tarde o es el último piso, sube un poco la potencia. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
-<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere enfriar el salón, unos 25 m²","exterior":"","nombre":"Marta","telefono":"622 145 879","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.","porDecir":"","fase":"datos"}</ficha>
