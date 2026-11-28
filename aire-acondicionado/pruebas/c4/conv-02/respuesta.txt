@@ -1,0 +1,2 @@
+Gracias, Antonio. ¿En qué municipio y en qué calle está el aparato, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"6 años, R-410A","problema":"se queda sin gas; el año pasado también se quedó sin gas","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita por avería sirve para encontrarla","porDecir":"","fase":"datos"}</ficha>
