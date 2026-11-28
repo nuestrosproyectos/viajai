@@ -217,7 +217,8 @@ p{margin:0}
 .trampa{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 
 .panel-dueno{margin-top:22px;background:var(--tarjeta);border:2px solid var(--laton);border-radius:16px;padding:16px}
-.envol-tabla{overflow-x:auto}
+.envol-tabla{overflow-x:auto;max-width:100%;min-width:0}
+@media (max-width:640px){.tabla-avisos thead{display:none}.tabla-avisos tr{display:block;border-bottom:1px solid var(--linea);padding:8px 0}.tabla-avisos td{display:block;border:0;padding:2px 0;overflow-wrap:anywhere}}
 .tabla-avisos{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:10px}
 .tabla-avisos th,.tabla-avisos td{text-align:left;border-bottom:1px solid var(--linea);padding:8px;vertical-align:top}
 
@@ -757,7 +758,7 @@ h1 em,h2 em,.subrayado{font-style:normal;color:var(--acento);background:none}
   <div class="envol">
     <div class="hero-a">
       <p class="sobretitulo entra">Servicio técnico de calderas · <span data-n="ciudad">Granada</span></p>
-      <p class="urgencia urgencia-arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><b>¿Huele a gas?</b> No toques interruptores, abre ventanas, cierra la llave y sal de casa. Desde fuera, llama al <a href="tel:+34900750750">900&nbsp;750&nbsp;750</a> (urgencias de gas, gratis) o al <a href="tel:112">112</a>.</span><a class="boton boton-principal" data-tel href="tel:+34958000000">Llámanos</a></p>
+      <p class="urgencia urgencia-arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><b>¿Huele a gas?</b> No toques interruptores, abre ventanas, cierra la llave y sal de casa. Desde fuera, llama al <a href="tel:+34900750750">900&nbsp;750&nbsp;750</a> (urgencias de gas, gratis) o al <a href="tel:112">112</a>.</span></p>
       <h1 id="titular" aria-label="Ponemos a punto tu caldera y tu calefacción en Granada, con el precio de la visita dicho antes de ir"><span class="titular-fijo">Ponemos a punto</span> <span class="gira" id="gira" aria-hidden="true"><span class="gira-pieza"><em>tu caldera</em></span></span></h1>
       <p class="entrada entra" style="--i:1">Cuéntale a Andrés qué hace tu caldera o el código que sale en la pantalla: te dice qué mirar ahora mismo y te reserva al técnico, con el precio de la visita dicho antes de ir.</p>
       <p class="precio-linea entra" style="--i:2"><span>Visita y diagnóstico: <b id="precioLinea">60,50 €</b>.</span> <span>Se descuentan si reparamos.</span></p>

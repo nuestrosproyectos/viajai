@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Para un salón de 25 metros, unas 2.600 a 3.000 frigorías, y un split instalado con el aparato suele costar entre 800 y 1.200 euros, orientativo. La visita es gratis y te reservo una. ¿Dónde iría la de fuera, balcón o fachada?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Visita gratis para ver la pared y el sitio de la máquina de fuera, y dar el precio cerrado por escrito.\",\"porDecir\":\"si la máquina de fuera va en la fachada a la calle, hablarlo antes con el presidente o el administrador · la tubería de más de tres metros y la altura encarecen la instalación\",\"fase\":\"orientando\"}</ficha>",
   "original": "Para un salón de 25 metros, unas 2.600 a 3.000 frigorías, y un split instalado con el aparato suele costar entre 800 y 1.200 euros, orientativo. La visita es gratis y te reservo una. ¿Dónde iría la de fuera, balcón o fachada?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Visita gratis para ver la pared y el sitio de la máquina de fuera, y dar el precio cerrado por escrito.\",\"porDecir\":\"si la máquina de fuera va en la fachada a la calle, hablarlo antes con el presidente o el administrador · la tubería de más de tres metros y la altura encarecen la instalación\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "En el patio de mi casa, a unos 4 metros del salón"
  }
 ]

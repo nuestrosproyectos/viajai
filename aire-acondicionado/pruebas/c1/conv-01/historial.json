@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Con la de fuera parada, lo más probable es el condensador de arranque, una pieza barata, o la placa electrónica. Anota el E cuatro y te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. ¿Cuántos años tiene?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG\",\"problema\":\"No enfría; la máquina de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el código E4 antes de quitar la corriente y reiniciar solo una vez; la visita del técnico puede revisar el condensador de arranque o la placa.\",\"porDecir\":\"limpiar los filtros cada dos semanas en verano si se usa mucho · comprobar que el mando esté en modo frío\",\"fase\":\"orientando\"}</ficha>",
   "original": "Con la de fuera parada, lo más probable es el condensador de arranque, una pieza barata, o la placa electrónica. Anota el E cuatro y te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. ¿Cuántos años tiene?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG\",\"problema\":\"No enfría; la máquina de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el código E4 antes de quitar la corriente y reiniciar solo una vez; la visita del técnico puede revisar el condensador de arranque o la placa.\",\"porDecir\":\"limpiar los filtros cada dos semanas en verano si se usa mucho · comprobar que el mando esté en modo frío\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Unos 8 años"
  }
 ]

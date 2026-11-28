@@ -220,7 +220,8 @@ p{margin:0}
 .trampa{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 
 .panel-dueno{margin-top:22px;background:var(--tarjeta);border:2px solid var(--laton);border-radius:16px;padding:16px}
-.envol-tabla{overflow-x:auto}
+.envol-tabla{overflow-x:auto;max-width:100%;min-width:0}
+@media (max-width:640px){.tabla-avisos thead{display:none}.tabla-avisos tr{display:block;border-bottom:1px solid var(--linea);padding:8px 0}.tabla-avisos td{display:block;border:0;padding:2px 0;overflow-wrap:anywhere}}
 .tabla-avisos{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:10px}
 .tabla-avisos th,.tabla-avisos td{text-align:left;border-bottom:1px solid var(--linea);padding:8px;vertical-align:top}
 

@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Lo más probable es el desagüe atascado o la bandeja sucia; si hay hielo, suele ser filtro muy sucio o fuga de gas. Te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. ¿El agua llega a algún enchufe?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lo más probable es el desagüe atascado o la bandeja sucia; si el agua llega a un enchufe o al cuadro, apagar y bajar el automático del aire.\",\"porDecir\":\"si el agua cae sobre enchufes o el cuadro, es urgente · el agua del desagüe nunca debe caer a la calle ni al vecino\",\"fase\":\"orientando\"}</ficha>",
   "original": "Lo más probable es el desagüe atascado o la bandeja sucia; si hay hielo, suele ser filtro muy sucio o fuga de gas. Te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. ¿El agua llega a algún enchufe?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lo más probable es el desagüe atascado o la bandeja sucia; si el agua llega a un enchufe o al cuadro, apagar y bajar el automático del aire.\",\"porDecir\":\"si el agua cae sobre enchufes o el cuadro, es urgente · el agua del desagüe nunca debe caer a la calle ni al vecino\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "No, cae al suelo, enchufes no hay cerca. Mientras tanto qué hago, ¿lo apago?"
  }
 ]

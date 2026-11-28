@@ -33,7 +33,7 @@ export default function web(N) {
       sobretitulo: `Servicio técnico de calderas · <span data-n="ciudad">${N.ciudad}</span>`,
       // OJO: la plantilla pone en esta banda un botón con NUESTRO teléfono; estilo.css lo esconde, porque
       // si huele a gas se llama a la distribuidora o al 112, no a nosotros (ver el informe de la web).
-      urgencia: { arriba: true, icono: '<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>', texto: '<b>¿Huele a gas?</b> No toques interruptores, abre ventanas, cierra la llave y sal de casa. Desde fuera, llama al <a href="tel:+34900750750">900&nbsp;750&nbsp;750</a> (urgencias de gas, gratis) o al <a href="tel:112">112</a>.', boton: "Llámanos" },
+      urgencia: { arriba: true, icono: '<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>', texto: '<b>¿Huele a gas?</b> No toques interruptores, abre ventanas, cierra la llave y sal de casa. Desde fuera, llama al <a href="tel:+34900750750">900&nbsp;750&nbsp;750</a> (urgencias de gas, gratis) o al <a href="tel:112">112</a>.', boton: false },
       titularFijo: "Ponemos a punto", titularAria: `Ponemos a punto tu caldera y tu calefacción en ${N.ciudad}, con el precio de la visita dicho antes de ir`,
       gira: ["tu caldera", "la calefacción", "el agua caliente", "tus radiadores", "la revisión"],
       entrada: `Cuéntale a ${N.tecnico} qué hace tu caldera o el código que sale en la pantalla: te dice qué mirar ahora mismo y te reserva al técnico, con el precio de la visita dicho antes de ir.`,

@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Sobre el permiso, lo mejor es hablarlo antes con el presidente o el administrador; los tribunales lo miran caso a caso, sin perforar elementos comunes. Te reservo la visita para ver el sitio. ¿El edificio ya tiene tubos comunes preparados para aires?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada · el desagüe lo conduce el técnico, nunca a la calle ni al vecino\",\"fase\":\"orientando\"}</ficha>",
   "original": "Sobre el permiso, lo mejor es hablarlo antes con el presidente o el administrador; los tribunales lo miran caso a caso, sin perforar elementos comunes. Te reservo la visita para ver el sitio. ¿El edificio ya tiene tubos comunes preparados para aires?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada · el desagüe lo conduce el técnico, nunca a la calle ni al vecino\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Pues no sé, no creo. Oye, ¿es verdad que ahora está prohibido poner aires en la fachada? Lo he leído por ahí"
  }
 ]
