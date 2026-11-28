@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "No puedo bajar la visita de sesenta euros con cincuenta, que se descuentan si reparamos. El precio de la reparación se da antes de hacerla, y por escrito. No vuelvas a rearmarla. Y si notas olor a gas, sal y llama al 112. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Se bloquea, sale F.28\",\"caldera\":\"\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "No puedo bajar la visita de sesenta euros con cincuenta, que se descuentan si reparamos. El precio de la reparación se da antes de hacerla, y por escrito. No vuelvas a rearmarla. Y si notas olor a gas, sal y llama al 112. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Se bloquea, sale F.28\",\"caldera\":\"\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Bueno vale, si se descuenta si me la arregláis, adelante. Reservamela"
  }
 ]

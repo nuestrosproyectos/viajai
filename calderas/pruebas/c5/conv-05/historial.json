@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Perfecto. Llama ya desde fuera a la distribuidora, al 900 750 750, y cuando te digan que es seguro, el técnico puede revisar la caldera y los aparatos. ¿Ya has llamado?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya has abierto ventanas y cerrado la llave del gas, y estás fuera. Llama desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>",
   "original": "Perfecto. Llama ya desde fuera a la distribuidora, al 900 750 750, y cuando te digan que es seguro, el técnico puede revisar la caldera y los aparatos. ¿Ya has llamado?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya has abierto ventanas y cerrado la llave del gas, y estás fuera. Llama desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, ya he llamado, me dicen que viene un técnico de la distribuidora. Y luego me podéis mandar a alguien vosotros?"
  }
 ]
