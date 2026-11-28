@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Con mucho gusto, se la apunto como prioridad. ¿Me dice su nombre y un teléfono? Es solo para llamarle y organizar la visita cuanto antes.\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (creo); en la pantalla sale algo que no logra leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja (0,3). Con la caldera fría, rellénela con el grifo de llenado hasta entre 1 y 1,5 bar y ciérrelo bien. Si no encuentra el grifo, el técnico se lo indica; si alguien de casa puede fotografiar la pantalla, mejor.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Con mucho gusto, se la apunto como prioridad. ¿Me dice su nombre y un teléfono? Es solo para llamarle y organizar la visita cuanto antes.\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (creo); en la pantalla sale algo que no logra leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja (0,3). Con la caldera fría, rellénela con el grifo de llenado hasta entre 1 y 1,5 bar y ciérrelo bien. Si no encuentra el grifo, el técnico se lo indica; si alguien de casa puede fotografiar la pantalla, mejor.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Me llamo Manuel y mi teléfono es el 655 222 333. Gracias."
  }
 ]
