@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Marta. Apunto el teléfono: seis dos dos, uno cuatro cinco, ocho siete nueve. Para la visita, ¿en qué municipio y barrio está la casa, y cuál es la calle con el número?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"Patio propio, a unos 4 metros del salón\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Visita gratis para ver la pared y el patio y dar el precio cerrado por escrito; el patio es propio, no común, así que no hace falta hablarlo con la comunidad.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Marta. Apunto el teléfono: seis dos dos, uno cuatro cinco, ocho siete nueve. Para la visita, ¿en qué municipio y barrio está la casa, y cuál es la calle con el número?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"Patio propio, a unos 4 metros del salón\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Visita gratis para ver la pared y el patio y dar el precio cerrado por escrito; el patio es propio, no común, así que no hace falta hablarlo con la comunidad.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Armilla, calle Granada 33"
  }
 ]

@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Lucía. Apunto el teléfono: seis cuatro cuatro, siete siete ocho, uno dos cero. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría; la máquina de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Anotar el código E4 y reiniciar solo una vez; con 8 años suele compensar reparar; el técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Lucía. Apunto el teléfono: seis cuatro cuatro, siete siete ocho, uno dos cero. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría; la máquina de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Anotar el código E4 y reiniciar solo una vez; con 8 años suele compensar reparar; el técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Granada capital, barrio Zaidín, calle Palencia 10"
  }
 ]

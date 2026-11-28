@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Paco. Apunto el teléfono: seis tres tres, dos cero uno, cuatro cinco seis. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar; la de fuera arranca\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Paco. Apunto el teléfono: seis tres tres, dos cero uno, cuatro cinco seis. Para la visita, ¿en qué municipio y barrio estás, y cuál es la calle con el número?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar; la de fuera arranca\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Granada, barrio de la Chana, calle Andrés Segovia 20"
  }
 ]
