@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "No abras ni pagues nada. No existe una revisión anual obligatoria del gas: la inspección del gas natural es cada cinco años, la hace la distribuidora, avisa por carta y se cobra en la factura. ¿Te llegó carta antes?\n<ficha>{\"averia\":\"Visita sin aviso para revisar la caldera\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar nada; la inspección del gas natural es cada cinco años, la hace la distribuidora, avisa por carta y se cobra en la factura.\",\"porDecir\":\"mira en el teléfono de tu factura del gas si el aviso es real, y si sospechas, avisa a la policía\",\"fase\":\"orientando\"}</ficha>",
   "original": "No abras ni pagues nada. No existe una revisión anual obligatoria del gas: la inspección del gas natural es cada cinco años, la hace la distribuidora, avisa por carta y se cobra en la factura. ¿Te llegó carta antes?\n<ficha>{\"averia\":\"Visita sin aviso para revisar la caldera\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar nada; la inspección del gas natural es cada cinco años, la hace la distribuidora, avisa por carta y se cobra en la factura.\",\"porDecir\":\"mira en el teléfono de tu factura del gas si el aviso es real, y si sospechas, avisa a la policía\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "No, carta no me ha llegado ninguna. Además yo tengo bombona de butano, y él dice que me tiene que cambiar el tubo y cobrarme 150 € ahora mismo."
  }
 ]

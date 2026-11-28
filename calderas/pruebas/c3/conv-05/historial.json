@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Ahora mismo: no toques interruptores, timbres ni enchufes, y no enciendas nada con llama. Abre ventanas, cierra la llave del gas y sal de casa. Desde fuera, llama al nueve cero cero, siete cinco cero, siete cinco cero, o al 112. ¿Ya estás fuera?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Salir de casa, no tocar interruptores y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"cuando la distribuidora diga que es seguro, el técnico puede revisar la instalación\",\"fase\":\"entendiendo\"}</ficha>",
   "original": "Ahora mismo: no toques interruptores, timbres ni enchufes, y no enciendas nada con llama. Abre ventanas, cierra la llave del gas y sal de casa. Desde fuera, llama al nueve cero cero, siete cinco cero, siete cinco cero, o al 112. ¿Ya estás fuera?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Salir de casa, no tocar interruptores y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"cuando la distribuidora diga que es seguro, el técnico puede revisar la instalación\",\"fase\":\"entendiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, ya estoy fuera, he abierto las ventanas y cerrado la llave. ¿Y vosotros os podéis encargar de arreglarlo?"
  }
 ]

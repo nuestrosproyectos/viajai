@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Entiendo que te parezca mucho. Son sesenta euros con cincuenta, e incluyen el desplazamiento del técnico y el diagnóstico; si reparamos, se descuentan de la factura, y no puedo rebajarlo. Si te interesa, te reservo la visita: ¿qué pasa con tu caldera?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita son 60,50 €, desplazamiento y diagnóstico, y se descuentan si reparamos.\",\"porDecir\":\"la mano de obra de mercado va de 40 a 60 € la hora, con mínimo una hora, orientativo · el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas\",\"fase\":\"orientando\"}</ficha>\n<mostrar>precios</mostrar>",
   "original": "Entiendo que te parezca mucho. Son sesenta euros con cincuenta, e incluyen el desplazamiento del técnico y el diagnóstico; si reparamos, se descuentan de la factura, y no puedo rebajarlo. Si te interesa, te reservo la visita: ¿qué pasa con tu caldera?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita son 60,50 €, desplazamiento y diagnóstico, y se descuentan si reparamos.\",\"porDecir\":\"la mano de obra de mercado va de 40 a 60 € la hora, con mínimo una hora, orientativo · el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas\",\"fase\":\"orientando\"}</ficha>\n<mostrar>precios</mostrar>"
+ },
+ {
+  "role": "user",
+  "content": "Es una Vaillant y me sale el F.28, ya la he rearmado tres veces y vuelve. Pues mira, ¿no me lo puedes dejar en 45 siquiera?"
  }
 ]
