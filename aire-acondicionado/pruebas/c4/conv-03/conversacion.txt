@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Quiero poner un aire en el salón, tiene unos 25 metros. ¿Cuánto me costaría?
+
+ANDRÉS: Un salón de veinticinco metros pide entre dos mil seiscientas y tres mil frigorías, la potencia del frío. Instalado, de mercado ronda ochocientos a mil doscientos euros, y la visita para el presupuesto es gratis. ¿Da al sol por la tarde o es último piso?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"salón de 25 m²","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un split para el salón, de entre 2.600 y 3.000 frigorías; pedir el presupuesto de instalación con visita del técnico, que es gratis","porDecir":"los equipos nuevos llevan R-32, que se usa con normalidad · lo que encarece: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, le da el sol por la tarde y tiene un ventanal grande. Es una casa adosada, no es último piso
+
+ANDRÉS: Con sol de tarde y ventanal, tiraría hacia tres mil frigorías. Los equipos nuevos llevan R-32, que se usa con normalidad. Te reservo la visita para el presupuesto; ¿dónde iría la máquina de fuera: balcón, fachada, patio o azotea?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un split para el salón, hacia las tres mil frigorías por el sol de tarde y el ventanal; pedir el presupuesto con la visita del técnico","porDecir":"lo que encarece: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva","fase":"proponiendo"}</ficha>
+
+CLIENTE: En el patio de mi casa, a unos 4 metros del salón
+
+ANDRÉS: Con la máquina en el patio, lo que más encarece suele ser una tubería de más de tres metros o una línea eléctrica nueva. ¿Te reservo la visita del presupuesto, que es gratis?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso","exterior":"Patio de tu casa, a unos 4 metros del salón","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un split para el salón, de unas tres mil frigorías por el sol de tarde y el ventanal; pedir el presupuesto con la visita del técnico, que es gratis","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, sí, resérvala
+
+ANDRÉS: Perfecto, te reservo la visita para el presupuesto, que es gratis. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso","exterior":"Patio de tu casa, a unos 4 metros del salón","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un split para el salón, de unas tres mil frigorías por el sol de tarde y el ventanal; pedir el presupuesto con la visita del técnico, que es gratis","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Marta, 622 145 879
+
+ANDRÉS: Gracias, Marta. Con el patio a cuatro metros, el técnico mira por dónde van los tubos. ¿En qué municipio, calle y número está la casa, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso","exterior":"Patio de tu casa, a unos 4 metros del salón","nombre":"Marta","telefono":"622 145 879","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un split para el salón, de unas tres mil frigorías por el sol de tarde y el ventanal; presupuesto con la visita del técnico, que es gratis","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Armilla, calle Granada 33. El jueves por la tarde si puede ser
+
+ANDRÉS: Perfecto, Marta. Te apunto: teléfono seis dos dos, uno cuatro cinco, ocho siete nueve; calle Granada, número treinta y tres, en Armilla, y que te viene mejor el jueves por la tarde. En Armilla hay sus propias ordenanzas, que el técnico comprueba. ¿Está todo bien?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso","exterior":"Patio de tu casa, a unos 4 metros del salón","nombre":"Marta","telefono":"622 145 879","municipio":"Armilla","direccion":"calle Granada 33","franja":"jueves por la tarde","inicio":"","orientacion":"Un split para el salón, de unas tres mil frigorías por el sol de tarde y el ventanal; presupuesto con la visita del técnico, que es gratis","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo correcto
+
+ANDRÉS: Perfecto, Marta. La solicitud queda enviada: apunto que te viene mejor el jueves por la tarde y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso","exterior":"Patio de tu casa, a unos 4 metros del salón","nombre":"Marta","telefono":"622 145 879","municipio":"Armilla","direccion":"calle Granada 33","franja":"jueves por la tarde","inicio":"","orientacion":"Un split para el salón, de unas tres mil frigorías por el sol de tarde y el ventanal; presupuesto de instalación con la visita del técnico, que es gratis","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Instalar aire nuevo","equipo":"","problema":"salón de 25 m², sol por la tarde, ventanal grande; casa adosada, no es último piso","exterior":"Patio de la casa, a unos 4 metros del salón","nombre":"Marta","telefono":"622 145 879","municipio":"Armilla","direccion":"calle Granada 33","franja":"jueves por la tarde","inicio":"","urgente":false,"notas":"Presupuesto de instalación de un split para un salón de unos 25 m² (orientativo, unas tres mil frigorías por el sol de tarde y el ventanal). Casa adosada, no es último piso. La máquina de fuera iría en el patio, a unos 4 metros del salón. Municipio: Armilla. Prefiere el jueves por la tarde."}</aviso>

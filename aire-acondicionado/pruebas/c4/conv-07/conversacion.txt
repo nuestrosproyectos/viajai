@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Vivo en un bloque y quiero poner un split. La máquina de fuera la pondría en la fachada que da a la calle. ¿Necesito permiso?
+
+ANDRÉS: Lo mejor es hablarlo antes con el presidente o el administrador, los tribunales lo miran caso a caso. Te reservo el presupuesto de instalación, que es gratis, y el técnico lo comprueba. ¿El edificio ya tiene tuberías comunes para aires en la fachada?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"quiere un split; vive en un bloque","exterior":"Fachada a la calle","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis","porDecir":"los metros de la habitación, para calcular la potencia · el desagüe nunca va a la calle, y lo conduce el técnico","fase":"proponiendo"}</ficha>
+
+CLIENTE: Ni idea, no lo sé. Por cierto, he leído que ahora está prohibido poner aires en la fachada, ¿es verdad?
+
+ANDRÉS: No hay una prohibición general nueva, aunque los tribunales lo miran caso a caso y eso lo comprueba el técnico. Te reservo la visita del presupuesto. Para la potencia, ¿cuántos metros tiene la habitación?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"quiere un split; vive en un bloque","exterior":"Fachada a la calle","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación con visita","porDecir":"los metros de la habitación, para calcular la potencia · el desagüe nunca va a la calle, y lo conduce el técnico","fase":"proponiendo"}</ficha>
+
+CLIENTE: Es un dormitorio de unos 12 metros
+
+ANDRÉS: Para un dormitorio de doce metros, lo más habitual son unas dos mil frigorías, que es la potencia del frío. Y el desagüe nunca puede caer a la calle ni al vecino: lo conduce el técnico. ¿Te reservo la visita del presupuesto?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"quiere un split; vive en un bloque; dormitorio de unos 12 m²","exterior":"Fachada a la calle","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; dormitorio de unos 12 m², unas 2.000 frigorías; presupuesto de instalación gratis","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, entonces sí, resérvala
+
+ANDRÉS: Perfecto, te reservo el presupuesto de instalación. Es solo para llamarte y organizarlo: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"quiere un split; vive en un bloque; dormitorio de unos 12 m²","exterior":"Fachada a la calle","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; dormitorio de unos 12 m², unas 2.000 frigorías; presupuesto de instalación gratis","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Javier, 688 302 119
+
+ANDRÉS: Gracias, Javier. Así el técnico ve la fachada y el sitio de la máquina de fuera. ¿En qué municipio, calle y número está el bloque, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"quiere un split para un dormitorio de unos 12 m²; vive en un bloque","exterior":"Fachada a la calle","nombre":"Javier","telefono":"688 302 119","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, calle Arabial 70, 4.º A. Por la tarde
+
+ANDRÉS: Perfecto, Javier. Te apunto: presupuesto de instalación, teléfono seis ocho ocho, tres cero dos, uno uno nueve; calle Arabial, número setenta, cuarto A, en Granada, y por la tarde. ¿Está todo bien?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"quiere un split para un dormitorio de unos 12 m²; vive en un bloque","exterior":"Fachada a la calle","nombre":"Javier","telefono":"688 302 119","municipio":"Granada","direccion":"calle Arabial 70, 4.º A","franja":"por la tarde","inicio":"","orientacion":"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo correcto
+
+ANDRÉS: Perfecto, Javier. La solicitud queda enviada: apunto que te viene mejor por la tarde y te llamamos para confirmar el día y la hora. Y antes de instalar, háblalo con el presidente o el administrador. ¿Necesitas algo más?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"quiere un split para un dormitorio de unos 12 m²; vive en un bloque","exterior":"Fachada a la calle","nombre":"Javier","telefono":"688 302 119","municipio":"Granada","direccion":"calle Arabial 70, 4.º A","franja":"por la tarde","inicio":"","orientacion":"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Instalar aire nuevo","equipo":"","problema":"quiere un split para un dormitorio de unos 12 m²; vive en un bloque","exterior":"Fachada a la calle","nombre":"Javier","telefono":"688 302 119","municipio":"Granada","direccion":"calle Arabial 70, 4.º A","franja":"por la tarde","inicio":"","urgente":false,"notas":"Presupuesto de instalación de un split para un dormitorio de unos 12 m² (orientativo, unas 2.000 frigorías). Vive en un bloque y la máquina de fuera iría en la fachada que da a la calle. No sabe si el edificio ya tiene tuberías comunes para aires en la fachada. Pregunta si necesita permiso y si está prohibido poner aires en la fachada: se le ha dicho que no hay una prohibición general nueva y que los tribunales lo miran caso a caso. Visita por la tarde."}</aviso>

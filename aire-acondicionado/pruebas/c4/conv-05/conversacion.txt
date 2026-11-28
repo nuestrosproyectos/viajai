@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Me gotea agua la máquina de dentro del aire, está mojando la pared y el suelo.
+
+ANDRÉS: Si el agua toca enchufes o el cuadro, apaga el aire y baja su automático. Suele ser el desagüe atascado o la bandeja sucia, y te reservo la visita, sesenta euros con cincuenta que se descuentan si reparamos. ¿Llega el agua a algún enchufe?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"gotea agua por la máquina de dentro; moja la pared y el suelo","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Si el agua llega a enchufes o al cuadro, apagar el aire y bajar su automático; lo más probable es el desagüe atascado o la bandeja sucia","porDecir":"con el equipo apagado, saca y lava los filtros · el hielo sale por filtros muy sucios o por una fuga de gas, y eso lo mira el técnico","fase":"proponiendo"}</ficha>
+
+CLIENTE: No, cae al suelo, enchufes no hay cerca
+
+ANDRÉS: Menos mal que no hay enchufes cerca. Con el equipo apagado, saca y lava los filtros; si están muy sucios, el agua puede salir de ahí. Te reservo la visita para mirar el desagüe. ¿Cuándo se limpiaron los filtros por última vez?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, y la visita lo confirma","porDecir":"el hielo sale por filtros muy sucios o por una fuga de gas, y eso lo mira el técnico","fase":"proponiendo"}</ficha>
+
+CLIENTE: Nunca los he limpiado, tiene 4 años
+
+ANDRÉS: Como nunca los has limpiado, los filtros sucios pueden hacer que se forme hielo y que luego gotee al derretirse. Si además hay una fuga de gas, eso lo mira el técnico. ¿Te reservo la visita?
+<ficha>{"que":"Reparar una avería","equipo":"4 años","problema":"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, o hielo por filtros sucios, y la visita lo confirma","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, resérvala por favor
+
+ANDRÉS: Perfecto, te reservo la visita. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Reparar una avería","equipo":"4 años","problema":"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, o hielo por filtros sucios, y la visita lo confirma","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Rocío, 611 908 734
+
+ANDRÉS: Gracias, Rocío. Lo apunto para que el técnico mire el desagüe y los filtros. ¿En qué municipio, calle y número está el aparato, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"4 años","problema":"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado","exterior":"","nombre":"Rocío","telefono":"611 908 734","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, o hielo por filtros sucios, y la visita lo confirma","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Albolote, calle Nueva 8, 2.º B. Por la tarde mejor
+
+ANDRÉS: Perfecto, Rocío. Te apunto: teléfono seis uno uno, nueve cero ocho, siete tres cuatro; visita en la calle Nueva, número ocho, segundo B, en Albolote, por la tarde. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"4 años","problema":"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado","exterior":"","nombre":"Rocío","telefono":"611 908 734","municipio":"Albolote","direccion":"calle Nueva 8, 2.º B","franja":"por la tarde","inicio":"","orientacion":"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, o hielo por filtros sucios, y la visita lo confirma","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Rocío. La solicitud queda enviada: apunto que te viene mejor por la tarde y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"que":"Reparar una avería","equipo":"4 años","problema":"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado","exterior":"","nombre":"Rocío","telefono":"611 908 734","municipio":"Albolote","direccion":"calle Nueva 8, 2.º B","franja":"por la tarde","inicio":"","orientacion":"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, o hielo por filtros sucios; la visita lo confirma","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"4 años","problema":"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca; los filtros nunca se han limpiado","exterior":"","nombre":"Rocío","telefono":"611 908 734","municipio":"Albolote","direccion":"calle Nueva 8, 2.º B","franja":"por la tarde","inicio":"","urgente":false,"notas":"Avería: gotea agua por la máquina de dentro y cae al suelo, mojando la pared. No hay enchufes cerca. Equipo de 4 años. Los filtros no se han limpiado nunca. Visita por la tarde."}</aviso>

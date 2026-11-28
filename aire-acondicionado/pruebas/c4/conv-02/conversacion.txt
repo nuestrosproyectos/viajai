@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Recárgame el gas y ya, que el año pasado también se quedó sin gas. ¿Cuánto me cobras?
+
+ANDRÉS: El gas no se gasta: si falta, hay una fuga, y recargar sin repararla es pagar dos veces. Buscarla, repararla y cargar ronda ciento veinte a doscientos cincuenta euros, más si es complicada; te reservo la visita para encontrarla. ¿Cuántos años tiene el aparato?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"","problema":"se queda sin gas; el año pasado también se quedó sin gas","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita sirve para encontrarla","porDecir":"el R-22 no se puede recargar, así que si su equipo es R-22 toca cambiarlo · con más de diez o quince años suele compensar uno nuevo","fase":"proponiendo"}</ficha>
+
+CLIENTE: 6 años. Pero yo solo quiero que me lo carguen, sin líos ni buscar nada, ¿no se puede?
+
+ANDRÉS: Entiendo que quieras evitar líos, pero si se ha quedado sin gas otra vez, hay una fuga, y cargarlo sin buscarla no lo arregla: vuelve a salir. Lo correcto es encontrarla, repararla y cargar; te reservo la visita para eso. ¿Qué gas pone la etiqueta?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"6 años","problema":"se queda sin gas; el año pasado también se quedó sin gas","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita sirve para encontrarla","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: R-410A. Vale, si es para encontrar la fuga y arreglarlo bien, que vengan
+
+ANDRÉS: Perfecto, así sí vamos a encontrar la fuga. La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos. Es solo para llamarte y organizarla: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"6 años, R-410A","problema":"se queda sin gas; el año pasado también se quedó sin gas","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita por avería sirve para encontrarla","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Antonio, 655 410 220
+
+ANDRÉS: Gracias, Antonio. ¿En qué municipio y en qué calle está el aparato, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"6 años, R-410A","problema":"se queda sin gas; el año pasado también se quedó sin gas","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita por avería sirve para encontrarla","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Maracena, calle Real 14. Por la tarde mejor
+
+ANDRÉS: Perfecto, Antonio. Repaso: teléfono seis cinco cinco, cuatro uno cero, dos dos cero; visita por avería en la calle Real 14 de Maracena, por la tarde. ¿Está todo bien?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"6 años, R-410A","problema":"se queda sin gas; el año pasado también se quedó sin gas","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"Maracena","direccion":"calle Real 14","franja":"Por la tarde","inicio":"","orientacion":"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita por avería sirve para encontrarla","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Antonio, queda enviada la solicitud. Te llamamos para confirmar el día y la hora, y apunto que te viene mejor por la tarde. ¿Necesitas algo más?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"6 años, R-410A","problema":"se queda sin gas; el año pasado también se quedó sin gas","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"Maracena","direccion":"calle Real 14","franja":"por la tarde","inicio":"","orientacion":"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita por avería sirve para encontrarla","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Buscar fuga y cargar gas","equipo":"6 años, R-410A","problema":"se queda sin gas; el año pasado también se quedó sin gas","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"Maracena","direccion":"calle Real 14","franja":"por la tarde","inicio":"","urgente":false,"notas":"Visita por avería para buscar la fuga y repararla antes de cargar el gas. Quiere que solo le carguen, sin buscar la fuga; se le explicó que cargar sin repararla no soluciona el problema. Pregunta cuánto cobra: se le dio la horquilla de mercado de buscar, reparar la fuga y cargar (120-250 €, más si es complicada). Equipo de 6 años con R-410A. Se ha quedado sin gas este año y también el anterior. Franja: por la tarde. Calle Real 14, Maracena."}</aviso>
