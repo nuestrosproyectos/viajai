@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Vale, Manuel. Te llamamos al seis nueve nueve, cinco uno dos, cero cuatro cuatro para confirmar el día y la hora, por la mañana, en calle Mayor, número dos, Ogíjares. ¿Está todo bien?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares, centro del pueblo\",\"direccion\":\"Calle Mayor 2\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Vale, Manuel. Te llamamos al seis nueve nueve, cinco uno dos, cero cuatro cuatro para confirmar el día y la hora, por la mañana, en calle Mayor, número dos, Ogíjares. ¿Está todo bien?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares, centro del pueblo\",\"direccion\":\"Calle Mayor 2\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]
