@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Perfecto, te reservo la visita. No vamos nunca sin cita, y recibes factura. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Se bloquea, sale F.28\",\"caldera\":\"\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, te reservo la visita. No vamos nunca sin cita, y recibes factura. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Se bloquea, sale F.28\",\"caldera\":\"\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Javi, 633 111 444"
  }
 ]

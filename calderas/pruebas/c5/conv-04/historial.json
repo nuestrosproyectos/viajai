@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Paco. Ya tengo cómo llamarte. ¿En qué municipio y en qué calle y número está la vivienda, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería así, conviene que el técnico compare reparar frente a cambiar por una de condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Paco. Ya tengo cómo llamarte. ¿En qué municipio y en qué calle y número está la vivienda, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería así, conviene que el técnico compare reparar frente a cambiar por una de condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "La Zubia, calle Nueva 3. Entre semana por la tarde"
  }
 ]
