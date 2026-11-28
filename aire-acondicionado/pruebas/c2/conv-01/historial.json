@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Si dentro sopla y fuera no arranca, lo más probable es el condensador de arranque, la pieza que pone en marcha el motor y es barata. Anota el E4 antes de tocar nada. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG\",\"problema\":\"La de dentro sopla, la de fuera no arranca, código E4 en pantalla\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"Si tiene más de diez o quince años, suele compensar cambiarlo · Limpiar los filtros de dentro cada dos semanas en verano si se usa mucho\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>",
   "original": "Si dentro sopla y fuera no arranca, lo más probable es el condensador de arranque, la pieza que pone en marcha el motor y es barata. Anota el E4 antes de tocar nada. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG\",\"problema\":\"La de dentro sopla, la de fuera no arranca, código E4 en pantalla\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"Si tiene más de diez o quince años, suele compensar cambiarlo · Limpiar los filtros de dentro cada dos semanas en verano si se usa mucho\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, sí, reserva la visita por favor"
  }
 ]

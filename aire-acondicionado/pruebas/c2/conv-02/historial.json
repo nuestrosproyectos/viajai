@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Recargar sin repararla es pagar dos veces: si se quedó sin gas, hay una fuga. Buscarla, repararla y recargar suele ir, orientativamente, de ciento veinte a doscientos cincuenta euros, más si es complicada. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"que\":\"Cargar gas\",\"equipo\":\"\",\"problema\":\"Se le ha quedado sin gas; también se quedó el año pasado\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.\",\"porDecir\":\"Lo correcto es localizar la fuga, repararla, hacer vacío y cargar · Solo una empresa habilitada en gases fluorados puede cargarlo, y nosotros lo somos\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>",
   "original": "Recargar sin repararla es pagar dos veces: si se quedó sin gas, hay una fuga. Buscarla, repararla y recargar suele ir, orientativamente, de ciento veinte a doscientos cincuenta euros, más si es complicada. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"que\":\"Cargar gas\",\"equipo\":\"\",\"problema\":\"Se le ha quedado sin gas; también se quedó el año pasado\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.\",\"porDecir\":\"Lo correcto es localizar la fuga, repararla, hacer vacío y cargar · Solo una empresa habilitada en gases fluorados puede cargarlo, y nosotros lo somos\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>"
+ },
+ {
+  "role": "user",
+  "content": "Ya, pero yo solo quiero que me la carguen, sin líos. ¿No se puede?"
  }
 ]

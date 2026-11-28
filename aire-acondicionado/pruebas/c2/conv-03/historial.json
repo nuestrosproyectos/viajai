@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Para veinticinco metros, lo habitual es un equipo de unas dos mil seiscientas a tres mil frigorías, que instalado con el aparato suele costar entre ochocientos y mil doscientos euros, orientativo. La visita para el presupuesto es gratis: ¿te reservo una?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere enfriar el salón, unos 25 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.\",\"porDecir\":\"Lo que más lo encarece: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva · Sol por la tarde o último piso cambian la potencia que necesita\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>presupuesto</mostrar>",
   "original": "Para veinticinco metros, lo habitual es un equipo de unas dos mil seiscientas a tres mil frigorías, que instalado con el aparato suele costar entre ochocientos y mil doscientos euros, orientativo. La visita para el presupuesto es gratis: ¿te reservo una?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere enfriar el salón, unos 25 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.\",\"porDecir\":\"Lo que más lo encarece: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva · Sol por la tarde o último piso cambian la potencia que necesita\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>presupuesto</mostrar>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, perfecto, reserva la visita"
  }
 ]
