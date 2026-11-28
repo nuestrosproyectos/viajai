@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Vale, entonces sí, reserva la visita para el presupuesto"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, lo apunto; es solo para llamarte y organizar la visita. Si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada, así que habla antes con el presidente o el administrador. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Habitación de 12 m² en un piso de bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; sin perforar elementos comunes suele haber menos problema.\",\"porDecir\":\"el desagüe lo conduce el técnico · potencia y precio orientativos según los metros\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, lo apunto; es solo para llamarte y organizar la visita. Si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada, así que habla antes con el presidente o el administrador. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Habitación de 12 m² en un piso de bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; sin perforar elementos comunes suele haber menos problema.\",\"porDecir\":\"el desagüe lo conduce el técnico · potencia y precio orientativos según los metros\",\"fase\":\"datos\"}</ficha>"
  }
 ]

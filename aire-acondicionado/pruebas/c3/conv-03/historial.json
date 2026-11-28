@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Marta, 622 145 879"
+ },
+ {
+  "role": "assistant",
+  "content": "Marta, lo que encarece una instalación es la tubería de más de tres metros, la altura, los muros de hormigón o piedra y la línea eléctrica nueva. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Marta, lo que encarece una instalación es la tubería de más de tres metros, la altura, los muros de hormigón o piedra y la línea eléctrica nueva. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
