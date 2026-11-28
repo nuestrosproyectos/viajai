@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "La relleno hasta 1,5 y a los dos días está en 0,5. Y cuánto me va a costar arreglarlo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Eso apunta a una fuga. Suele ser el vaso de expansión, el depósito que mantiene la presión, unos 250 euros, o la válvula de seguridad, de 100 a 300 euros, con pieza y mano de obra, orientativo. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"Baja de 1,5 a 0,5 bar en dos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Eso apunta a una fuga. Suele ser el vaso de expansión, el depósito que mantiene la presión, unos 250 euros, o la válvula de seguridad, de 100 a 300 euros, con pieza y mano de obra, orientativo. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"Baja de 1,5 a 0,5 bar en dos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

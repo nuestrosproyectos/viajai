@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Muchas gracias. La aguja marca 0,3, creo. El agua caliente sí me sale, pero los radiadores están fríos."
+ },
+ {
+  "role": "assistant",
+  "content": "Con 0,3 bar, y con la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico, que vendrá antes por su edad. ¿Me dice su nombre y teléfono? Es solo para llamarle.\n<ficha>{\"averia\":\"Radiadores fríos, con agua caliente\",\"caldera\":\"\",\"codigo\":\"La aguja en 0,3, creo\",\"energia\":\"\",\"prioridad\":\"Persona de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.\",\"porDecir\":\"el plazo habitual es de 24 a 48 horas laborables · las visitas son en horario laborable, no de noche ni en fin de semana\",\"fase\":\"datos\"}</ficha>",
+  "original": "Con 0,3 bar, y con la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico, que vendrá antes por su edad. ¿Me dice su nombre y teléfono? Es solo para llamarle.\n<ficha>{\"averia\":\"Radiadores fríos, con agua caliente\",\"caldera\":\"\",\"codigo\":\"La aguja en 0,3, creo\",\"energia\":\"\",\"prioridad\":\"Persona de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.\",\"porDecir\":\"el plazo habitual es de 24 a 48 horas laborables · las visitas son en horario laborable, no de noche ni en fin de semana\",\"fase\":\"datos\"}</ficha>"
  }
 ]

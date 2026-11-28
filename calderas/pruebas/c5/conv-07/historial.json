@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "No, no me llegó ninguna carta. Dice que me cambia el tubo de la bombona y que son 150 euros ahora mismo. No le voy a abrir. Vosotros podríais revisarme el calentador?"
+ },
+ {
+  "role": "assistant",
+  "content": "Bien hecho: la inspección avisa antes por carta, y tú no la recibiste. Si insiste, avisa a la policía. Para el calentador sí podemos: un técnico lo revisa y te da certificado. ¿Te apunto la revisión?\n<ficha>{\"averia\":\"Visita de un supuesto revisor del gas\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes. No llegó ninguna carta.\",\"porDecir\":\"con butano o propano, la instalación también se revisa cada cinco años, con empresa habilitada elegida por el cliente\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Bien hecho: la inspección avisa antes por carta, y tú no la recibiste. Si insiste, avisa a la policía. Para el calentador sí podemos: un técnico lo revisa y te da certificado. ¿Te apunto la revisión?\n<ficha>{\"averia\":\"Visita de un supuesto revisor del gas\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes. No llegó ninguna carta.\",\"porDecir\":\"con butano o propano, la instalación también se revisa cada cinco años, con empresa habilitada elegida por el cliente\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

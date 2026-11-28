@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Ahora gotea por abajo y no calienta bien. Si hay que cambiarla, cuánto cuesta una nueva? Y hay ayudas?"
+ },
+ {
+  "role": "assistant",
+  "content": "Una de condensación de 24 kW en un piso suele costar entre 1.200 y 2.000 euros, orientativo. Para una caldera nueva de gas no me consta ayuda pública. ¿Te reservo la visita para que el técnico te dé las dos cifras?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería así, conviene que el técnico compare reparar frente a cambiar por una de condensación.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Una de condensación de 24 kW en un piso suele costar entre 1.200 y 2.000 euros, orientativo. Para una caldera nueva de gas no me consta ayuda pública. ¿Te reservo la visita para que el técnico te dé las dos cifras?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería así, conviene que el técnico compare reparar frente a cambiar por una de condensación.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

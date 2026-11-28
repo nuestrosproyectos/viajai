@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Pues aunque sea 45 y cerramos. Llevo tres veces rearmando la caldera y me sale el F.28 otra vez"
+ },
+ {
+  "role": "assistant",
+  "content": "Con F.28 tras tres rearmes, no insistas: lo más probable es falta de gas o un desagüe atascado. No puedo bajarte el precio; si reparamos se descuenta, y recibes factura. ¿Hay gas en la cocina?\n<ficha>{\"averia\":\"Se bloquea, sale F.28\",\"caldera\":\"\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.\",\"porDecir\":\"el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Con F.28 tras tres rearmes, no insistas: lo más probable es falta de gas o un desagüe atascado. No puedo bajarte el precio; si reparamos se descuenta, y recibes factura. ¿Hay gas en la cocina?\n<ficha>{\"averia\":\"Se bloquea, sale F.28\",\"caldera\":\"\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.\",\"porDecir\":\"el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

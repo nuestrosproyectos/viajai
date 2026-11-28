@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Gas natural. Y esa revisión es la misma que la del gas que me cobran en la factura?"
+ },
+ {
+  "role": "assistant",
+  "content": "No son lo mismo: la inspección de la distribuidora es cada cinco años, avisa por carta y se cobra en la factura. Un instalador independiente suele cobrar la revisión entre 65 y 145 euros, orientativo. ¿Te apunto la revisión?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La revisión de gas natural es cada dos años y deja certificado que hay que guardar; la inspección de la distribuidora es otra cosa.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "No son lo mismo: la inspección de la distribuidora es cada cinco años, avisa por carta y se cobra en la factura. Un instalador independiente suele cobrar la revisión entre 65 y 145 euros, orientativo. ¿Te apunto la revisión?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La revisión de gas natural es cada dos años y deja certificado que hay que guardar; la inspección de la distribuidora es otra cosa.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
