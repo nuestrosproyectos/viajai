@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "¿Y el técnico me dirá cuánto sería la nueva exacta y si hay alguna ayuda cuando venga?"
+ },
+ {
+  "role": "assistant",
+  "content": "Eso lo confirma el técnico: te da las dos cifras, reparar y cambiar, y la exacta de la nueva. De ayudas, lo apunto para que te lo confirme. ¿Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, no seguro; unos 18 años\",\"codigo\":\"Ninguno en pantalla\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años, goteo y poca calefacción, lo más probable es una fuga; el técnico confirma si conviene reparar o cambiar, la cifra exacta de la nueva y si hay alguna ayuda. El cambio a condensación ronda los 1.200 a 2.000 € orientativo.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Eso lo confirma el técnico: te da las dos cifras, reparar y cambiar, y la exacta de la nueva. De ayudas, lo apunto para que te lo confirme. ¿Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval, no seguro; unos 18 años\",\"codigo\":\"Ninguno en pantalla\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años, goteo y poca calefacción, lo más probable es una fuga; el técnico confirma si conviene reparar o cambiar, la cifra exacta de la nueva y si hay alguna ayuda. El cambio a condensación ronda los 1.200 a 2.000 € orientativo.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

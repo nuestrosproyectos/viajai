@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Rosa, 655 204 318. Ya estoy fuera de casa"
+ },
+ {
+  "role": "assistant",
+  "content": "Qué bien que ya estés fuera; no vuelvas a entrar hasta que lo revise el técnico. Te apunto la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿En qué municipio y calle estás, y por la mañana o por la tarde?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Qué bien que ya estés fuera; no vuelvas a entrar hasta que lo revise el técnico. Te apunto la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿En qué municipio y calle estás, y por la mañana o por la tarde?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya fuera de casa, con ventanas abiertas y la llave del gas cerrada: el técnico revisa la instalación; solo una empresa habilitada para gas puede tocarla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
