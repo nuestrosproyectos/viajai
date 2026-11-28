@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Perfecto, Paco. Te apunto: teléfono seis tres tres, dos cero uno, cuatro cinco seis; calle Andrés Segovia 20, en la Chana, Granada, por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Valorar si reparar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"Granada\",\"direccion\":\"Calle Andrés Segovia 20, La Chana\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Paco. Te apunto: teléfono seis tres tres, dos cero uno, cuatro cinco seis; calle Andrés Segovia 20, en la Chana, Granada, por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Valorar si reparar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"Granada\",\"direccion\":\"Calle Andrés Segovia 20, La Chana\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, está todo bien"
  }
 ]

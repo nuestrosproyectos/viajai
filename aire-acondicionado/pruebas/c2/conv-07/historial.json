@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Javier. Y el desagüe, en un bloque, lo conduce el técnico en la visita. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere poner un split en un piso de bloque\",\"exterior\":\"Fachada que da a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Javier. Y el desagüe, en un bloque, lo conduce el técnico en la visita. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere poner un split en un piso de bloque\",\"exterior\":\"Fachada que da a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Granada, en los Pajaritos, calle Arabial 70, 4.º A. Mejor por la tarde"
  }
 ]

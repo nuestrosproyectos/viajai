@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Perfecto, Rocío. Te apunto: teléfono seis uno uno, nueve cero ocho, siete tres cuatro; calle Nueva 8, 2.º B, en Albolote, por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo; cae al suelo, no hay enchufes cerca\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"Albolote\",\"direccion\":\"Calle Nueva 8, 2.º B\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Revisar el desagüe y la bandeja; si el agua llega a enchufes o al cuadro, apagar y bajar el automático del aire.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Rocío. Te apunto: teléfono seis uno uno, nueve cero ocho, siete tres cuatro; calle Nueva 8, 2.º B, en Albolote, por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo; cae al suelo, no hay enchufes cerca\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"Albolote\",\"direccion\":\"Calle Nueva 8, 2.º B\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Revisar el desagüe y la bandeja; si el agua llega a enchufes o al cuadro, apagar y bajar el automático del aire.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]
