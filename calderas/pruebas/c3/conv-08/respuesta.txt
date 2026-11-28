@@ -1,0 +1,2 @@
+Gracias, Javi, ya lo tengo. ¿En qué municipio, calle y número está la caldera, y te viene mejor por la mañana o por la tarde?
+<ficha>{"averia":"Se bloquea con F.28","caldera":"Vaillant","codigo":"F.28","energia":"","prioridad":"","nombre":"Javi","telefono":"633 111 444","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Quiere la visita. Con F.28 que vuelve tras tres rearmes: no volver a rearmar, es de llama.","porDecir":"","fase":"datos"}</ficha>
