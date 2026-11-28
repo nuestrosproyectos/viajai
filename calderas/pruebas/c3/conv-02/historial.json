@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Ahora mismo marca 0,5, la relleno hasta 1,5 y a los días vuelve a bajar. ¿Cuánto me va a costar la reparación más o menos?"
+ },
+ {
+  "role": "assistant",
+  "content": "Orientativamente, el vaso cuesta unos doscientos cincuenta euros, y la válvula de seguridad, de cien a trescientos, con pieza y mano de obra. Lo que más lo cambia es cuál de las dos es, y te reservo la visita. ¿Qué marca y modelo tiene?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"la aguja en 0,5; la relleno hasta 1,5 y a los días vuelve a bajar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si baja en días, suele ser fuga o vaso sin carga.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Orientativamente, el vaso cuesta unos doscientos cincuenta euros, y la válvula de seguridad, de cien a trescientos, con pieza y mano de obra. Lo que más lo cambia es cuál de las dos es, y te reservo la visita. ¿Qué marca y modelo tiene?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"la aguja en 0,5; la relleno hasta 1,5 y a los días vuelve a bajar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Si baja en días, suele ser fuga o vaso sin carga.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Marca 1,2"
+ },
+ {
+  "role": "assistant",
+  "content": "Esa presión está bien. Lo más probable es falta de gas o el encendido, o el tubito de desagüe del agua condensada, que si se hiela corta la llama. Te reservo la visita. ¿Hay gas en la cocina o queda gas en la bombona?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227; presión 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión bien (1,2 bar). Reinicia una sola vez; si vuelve a bloquearse, no insistas.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Esa presión está bien. Lo más probable es falta de gas o el encendido, o el tubito de desagüe del agua condensada, que si se hiela corta la llama. Te reservo la visita. ¿Hay gas en la cocina o queda gas en la bombona?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227; presión 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión bien (1,2 bar). Reinicia una sola vez; si vuelve a bloquearse, no insistas.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

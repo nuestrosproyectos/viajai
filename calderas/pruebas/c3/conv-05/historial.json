@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, ya estoy fuera, he abierto las ventanas y cerrado la llave. ¿Y vosotros os podéis encargar de arreglarlo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Sí, el técnico puede revisar la instalación cuando la distribuidora diga que es seguro, y hasta entonces no enciendas nada. ¿Ya has llamado al nueve cero cero, siete cinco cero, siete cinco cero?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Salir de casa, no tocar interruptores y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Sí, el técnico puede revisar la instalación cuando la distribuidora diga que es seguro, y hasta entonces no enciendas nada. ¿Ya has llamado al nueve cero cero, siete cinco cero, siete cinco cero?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Salir de casa, no tocar interruptores y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

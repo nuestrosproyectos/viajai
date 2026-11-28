@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Muchas gracias. La aguja del reloj está en el 0,3, creo. Y en la pantallita sale algo, pero no sé lo que quiere decir."
+ },
+ {
+  "role": "assistant",
+  "content": "Cero coma tres es presión baja. Con la caldera fría, puede rellenarla con el grifo de llenado hasta entre uno y un bar y medio, y cerrarlo bien. Le reservo la visita. ¿Me dice qué letras y números salen en la pantalla?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (creo); en la pantalla sale algo que no sabe leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja: con la caldera fría puede rellenarla hasta entre uno y un bar y medio y cerrar bien el grifo.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Cero coma tres es presión baja. Con la caldera fría, puede rellenarla con el grifo de llenado hasta entre uno y un bar y medio, y cerrarlo bien. Le reservo la visita. ¿Me dice qué letras y números salen en la pantalla?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (creo); en la pantalla sale algo que no sabe leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja: con la caldera fría puede rellenarla hasta entre uno y un bar y medio y cerrar bien el grifo.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
