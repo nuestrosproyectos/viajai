@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Perfecto, te apunto la visita. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y si tu aire tiene más de diez o quince años, suele compensar cambiarlo más que repararlo.\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG\",\"problema\":\"La de dentro sopla, la de fuera no arranca, código E4 en pantalla\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"Limpiar los filtros de dentro cada dos semanas en verano si se usa mucho\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, te apunto la visita. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y si tu aire tiene más de diez o quince años, suele compensar cambiarlo más que repararlo.\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG\",\"problema\":\"La de dentro sopla, la de fuera no arranca, código E4 en pantalla\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.\",\"porDecir\":\"Limpiar los filtros de dentro cada dos semanas en verano si se usa mucho\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Lucía, 644 778 120"
  }
 ]

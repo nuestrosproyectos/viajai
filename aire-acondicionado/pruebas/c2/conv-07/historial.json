@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "No hay una prohibición general nueva; los tribunales lo miran caso a caso. Sin perforar elementos comunes ni alterar la fachada suele haber menos problema. ¿Te reservo la visita del técnico, que es gratis?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere poner un split en un piso de bloque\",\"exterior\":\"Fachada que da a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.\",\"porDecir\":\"Si ya hay preinstalación común, el Supremo ha ordenado retirar aparatos de fachada · El desagüe lo conduce el técnico\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>comunidad</mostrar>",
   "original": "No hay una prohibición general nueva; los tribunales lo miran caso a caso. Sin perforar elementos comunes ni alterar la fachada suele haber menos problema. ¿Te reservo la visita del técnico, que es gratis?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere poner un split en un piso de bloque\",\"exterior\":\"Fachada que da a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.\",\"porDecir\":\"Si ya hay preinstalación común, el Supremo ha ordenado retirar aparatos de fachada · El desagüe lo conduce el técnico\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>comunidad</mostrar>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, entonces no está prohibido. Reserva la visita para el presupuesto"
  }
 ]

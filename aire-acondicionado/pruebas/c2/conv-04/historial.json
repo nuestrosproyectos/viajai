@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Perfecto, te apunto la visita. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y con quince años, si el compresor o la placa no tienen repuesto, suele compensar uno nuevo.\n<ficha>{\"que\":\"Valorar si reparar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.\",\"porDecir\":\"Condensador, ventilador, sonda o desagüe casi siempre compensa reparar\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, te apunto la visita. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y con quince años, si el compresor o la placa no tienen repuesto, suele compensar uno nuevo.\n<ficha>{\"que\":\"Valorar si reparar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.\",\"porDecir\":\"Condensador, ventilador, sonda o desagüe casi siempre compensa reparar\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Paco, 633 201 456"
  }
 ]
