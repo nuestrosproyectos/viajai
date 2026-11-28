@@ -1,2 +1,0 @@
-Gracias, Antonio. Y mientras llega el técnico, no uses sprays de recarga. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
-<ficha>{"que":"Buscar fuga y cargar gas","equipo":"","problema":"Se le ha quedado sin gas; también se quedó el año pasado","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.","porDecir":"","fase":"datos"}</ficha>
