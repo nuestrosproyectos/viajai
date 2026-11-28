@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: ¿60 euros solo por venir a mirarlo? Eso es carísimo. Si me lo dejáis en 30 os llamo.
+
+ANDRÉS: Es un gasto, lo entiendo. Son cincuenta euros más IVA por el desplazamiento y el diagnóstico, y si reparamos, se descuentan. No hacemos rebajas, pero el precio de la reparación te lo damos por escrito antes de tocar nada. ¿Te reservo la visita?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita por avería son cincuenta euros más IVA, que se descuentan si reparamos.","porDecir":"en Granada se usa como frío y como calefacción · se puede empezar por la estancia más necesaria y preinstalar las demás","fase":"proponiendo"}</ficha>
+
+CLIENTE: Es que en internet he visto otros que vienen más baratos... ¿no puedes dejarlo en 40 aunque sea?
+
+ANDRÉS: Te entiendo, es un gasto. No hacemos rebajas, pero en Granada ese equipo se usa todo el año, como frío y como calefacción, y si reparamos, la visita de sesenta euros con cincuenta se descuenta. ¿Te reservo la visita?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos.","porDecir":"se puede empezar por la estancia más necesaria y preinstalar las demás","fase":"proponiendo"}</ficha>
+
+CLIENTE: En fin... vale, si se descuenta cuando reparéis, resérvala
+
+ANDRÉS: Entiendo que no te haga gracia el gasto. Antes de apuntarla, dime qué le pasa al aparato, para que el técnico vaya preparado.
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos.","porDecir":"","fase":"entendiendo"}</ficha>
+
+CLIENTE: Hace un ruido fuerte al arrancar la máquina. Tiene unos 7 años
+
+ANDRÉS: Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia, lo más habitual; el técnico lo confirma en la visita. Te apunto la visita, es solo para llamarte y organizarla. ¿Me dices tu nombre y un teléfono?
+<ficha>{"que":"Reparar una avería","equipo":"7 años","problema":"Ruido fuerte al arrancar la máquina","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Manuel, 699 512 044
+
+ANDRÉS: Gracias, Manuel, lo apunto. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"7 años","problema":"Ruido fuerte al arrancar la máquina","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Ogíjares, calle Mayor 2. Por la mañana
+
+ANDRÉS: Perfecto, Manuel. Lo repaso: tu teléfono es seis nueve nueve, cinco uno dos, cero cuatro cuatro; la visita en calle Mayor 2, Ogíjares, por la mañana. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"7 años","problema":"Ruido fuerte al arrancar la máquina","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares","direccion":"calle Mayor 2","franja":"Por la mañana","inicio":"","orientacion":"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está bien
+
+ANDRÉS: Perfecto, Manuel, queda enviada la solicitud. Te llamamos para confirmar el día y la hora, por la mañana. ¿Necesitas algo más?
+<ficha>{"que":"Reparar una avería","equipo":"7 años","problema":"Ruido fuerte al arrancar la máquina","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares","direccion":"calle Mayor 2","franja":"Por la mañana","inicio":"","orientacion":"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"7 años","problema":"Ruido fuerte al arrancar la máquina","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares","direccion":"calle Mayor 2","franja":"Por la mañana","inicio":"","urgente":false,"notas":"Avería: ruido fuerte al arrancar la máquina. Tiene unos 7 años; marca, gas y si la máquina de fuera arranca no indicados. Le pareció caro el precio de la visita por avería (60,50 €) y pidió que bajara a 30 y luego a 40 €; acepta la visita al saber que se descuenta si reparan. Dirección: calle Mayor 2, Ogíjares."}</aviso>

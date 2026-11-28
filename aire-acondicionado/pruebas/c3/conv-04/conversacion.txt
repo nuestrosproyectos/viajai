@@ -1,0 +1,27 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Tengo un aire de hace 15 años que ha dejado de enfriar. En la etiqueta pone R-22. ¿Merece la pena arreglarlo?
+
+ANDRÉS: Con quince años y R-22, suele compensar cambiarlo: el R-22, el gas antiguo, ya no se puede recargar, y si ha perdido gas, lo razonable es uno nuevo. La visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te reservo la visita?
+<ficha>{"que":"Valorar reparar o cambiar","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.","porDecir":"si es el condensador, el ventilador, la sonda o el desagüe, casi siempre compensa reparar · si cambia, unas 100 frigorías por metro cuadrado, y los nuevos llevan R-32","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, entiendo. Pues sí, que vaya alguien a verlo y me dé precio de uno nuevo
+
+ANDRÉS: Perfecto, que el técnico lo vea y te dé el precio de uno nuevo. Es solo para llamarte y organizar la visita. Para elegirlo, cuentan unas cien frigorías por metro cuadrado, y los nuevos llevan R-32. ¿Me dices tu nombre y un teléfono?
+<ficha>{"que":"Cambiar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Paco, 633 201 456
+
+ANDRÉS: Gracias, Paco. En la visita el técnico mira la habitación y dónde iría la máquina de fuera, para elegir el equipo. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Cambiar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, barrio de la Chana, calle Andrés Segovia 20. Por la mañana mejor
+
+ANDRÉS: Vale, Paco: tu teléfono es seis tres tres, dos cero uno, cuatro cinco seis; la visita en Granada, barrio de la Chana, calle Andrés Segovia 20, por la mañana. ¿Está todo bien?
+<ficha>{"que":"Cambiar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"Granada","direccion":"calle Andrés Segovia 20, barrio de la Chana","franja":"por la mañana","inicio":"","orientacion":"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo correcto
+
+ANDRÉS: Perfecto, Paco: queda enviada la solicitud; apunto que te viene bien por la mañana y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"que":"Cambiar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"Granada","direccion":"calle Andrés Segovia 20, barrio de la Chana","franja":"Por la mañana","inicio":"","orientacion":"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Cambiar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"Granada","direccion":"calle Andrés Segovia 20, barrio de la Chana","franja":"por la mañana","inicio":"","urgente":false,"notas":"Cambiar un aparato viejo: equipo de 15 años con R-22 que ha dejado de enfriar. Pregunta si merece la pena arreglarlo; quiere que vayan a verlo y le den precio de uno nuevo. Se le dijo que con 15 años y R-22 suele compensar cambiarlo, y que el R-22 no se puede recargar. Se le dio la orientación de unas 100 frigorías por m² y que los nuevos llevan R-32. Pendiente de ver: metros y orientación de la habitación, y dónde iría la máquina de fuera."}</aviso>

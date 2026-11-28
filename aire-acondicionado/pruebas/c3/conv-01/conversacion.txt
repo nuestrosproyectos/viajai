@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Hola, mi aire no enfría. La de dentro echa aire pero la de fuera no arranca y en la pantalla sale E4. Es un LG.
+
+ANDRÉS: Si dentro sopla y fuera no arranca, lo más probable es el condensador de arranque, una pieza barata, o la placa. Anota la E cuatro antes de quitar la corriente. ¿Cuántos años tiene el aparato?
+<ficha>{"que":"Reparar una avería","equipo":"LG","problema":"No enfría, la de dentro sopla y la de fuera no arranca, código E4","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Anotar el código E4 antes de quitar la corriente; lo más probable, el condensador de arranque o la placa.","porDecir":"el precio de la reparación se da por escrito antes de reparar · cuándo se limpiaron los filtros · el técnico interpreta el código según el modelo","fase":"entendiendo"}</ficha>
+
+CLIENTE: Unos 8 años
+
+ANDRÉS: Con ocho años, si es el condensador, casi siempre compensa repararlo. La visita por avería cuesta sesenta euros con cincuenta, que se descuentan si reparamos, y el precio de la reparación va por escrito antes de hacerla. ¿Te reservo la visita?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría, la de dentro sopla y la de fuera no arranca, código E4","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.","porDecir":"cuándo se limpiaron los filtros · el técnico interpreta el código según el modelo","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, sí, resérvamela
+
+ANDRÉS: Perfecto, te apunto la visita; es solo para llamarte y organizarla. Mientras, mira cuándo se limpiaron los filtros: si hace tiempo, pueden estar sucios y enfriar menos. ¿Me dices tu nombre y un teléfono?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría, la de dentro sopla y la de fuera no arranca, código E4","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.","porDecir":"el técnico interpreta el código según el modelo","fase":"datos"}</ficha>
+
+CLIENTE: Lucía, 644 778 120
+
+ANDRÉS: Gracias, Lucía, lo apunto. El técnico mirará ese código según el modelo. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría, la de dentro sopla y la de fuera no arranca, código E4","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, calle Palencia 10, en el Zaidín. Por la mañana mejor
+
+ANDRÉS: Perfecto, Lucía. Lo repaso: tu teléfono es seis cuatro cuatro, siete siete ocho, uno dos cero; la visita en calle Palencia 10, Zaidín, Granada, por la mañana. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría, la de dentro sopla y la de fuera no arranca, código E4","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"Granada","direccion":"calle Palencia 10, Zaidín","franja":"Por la mañana","inicio":"","orientacion":"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Lucía. Queda enviada la solicitud: te llamamos para confirmar el día y la hora de la visita, por la mañana. ¿Necesitas algo más?
+<ficha>{"que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría, la de dentro sopla y la de fuera no arranca, código E4","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"Granada","direccion":"calle Palencia 10, Zaidín","franja":"Por la mañana","inicio":"","orientacion":"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"LG, 8 años","problema":"No enfría, la de dentro sopla y la de fuera no arranca, código E4","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"Granada","direccion":"calle Palencia 10, Zaidín","franja":"Por la mañana","inicio":"","urgente":false,"notas":"Avería: la de dentro sopla y la de fuera no arranca; código E4 en pantalla. LG, unos 8 años. No ha dicho el tipo de gas ni cuándo se limpiaron los filtros. Dirección: calle Palencia 10, Zaidín, Granada. Prefiere por la mañana."}</aviso>

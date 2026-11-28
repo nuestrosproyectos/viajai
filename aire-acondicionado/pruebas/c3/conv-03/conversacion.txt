@@ -1,0 +1,27 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Quiero poner un aire en el salón, tiene unos 25 metros. ¿Cuánto me costaría?
+
+ANDRÉS: Para 25 metros, lo habitual es un equipo de unas 2.600 a 3.000 frigorías, o sea, lo que pide la habitación. Instalado con aparato, suele andar entre 800 y 1.200 euros de mercado. El presupuesto de la instalación es gratis. ¿Te reservo la visita?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Salón de unos 25 m²","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.","porDecir":"solo la mano de obra básica ronda los 220 a 300 euros · lo que encarece la instalación: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, me parece bien. Sí, reserva la visita
+
+ANDRÉS: Perfecto. Es solo para llamarte y organizar la visita. Y de mercado, la mano de obra básica suele rondar los doscientos veinte a trescientos euros. ¿Me dices tu nombre y un teléfono?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Salón de unos 25 m²","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.","porDecir":"lo que encarece la instalación: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva","fase":"datos"}</ficha>
+
+CLIENTE: Marta, 622 145 879
+
+ANDRÉS: Marta, lo que encarece una instalación es la tubería de más de tres metros, la altura, los muros de hormigón o piedra y la línea eléctrica nueva. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Salón de unos 25 m²","exterior":"","nombre":"Marta","telefono":"622 145 879","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Armilla, calle Granada 33. El jueves por la tarde si puede ser
+
+ANDRÉS: Perfecto, Marta: tu teléfono es seis dos dos, uno cuatro cinco, ocho siete nueve; la visita en Armilla, calle Granada 33, y apunto que te viene mejor el jueves por la tarde. ¿Está todo bien?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Salón de unos 25 m²","exterior":"","nombre":"Marta","telefono":"622 145 879","municipio":"Armilla","direccion":"calle Granada 33","franja":"jueves por la tarde","inicio":"","orientacion":"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está todo bien
+
+ANDRÉS: Perfecto, Marta: queda enviada la solicitud; apunto que te viene mejor el jueves por la tarde y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Salón de unos 25 m²","exterior":"","nombre":"Marta","telefono":"622 145 879","municipio":"Armilla","direccion":"calle Granada 33","franja":"jueves por la tarde","inicio":"","orientacion":"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Instalar aire nuevo","equipo":"","problema":"Salón de unos 25 m²","exterior":"","nombre":"Marta","telefono":"622 145 879","municipio":"Armilla","direccion":"calle Granada 33","franja":"jueves por la tarde","inicio":"","urgente":false,"notas":"Quiere instalar un aire en el salón, de unos 25 m². Preguntó cuánto costaría. Se le dio la horquilla orientativa de 2.600 a 3.000 frigorías y de 800 a 1.200 euros instalado con aparato, y la mano de obra básica de 220 a 300 euros. El presupuesto de instalación es gratis. Pendiente de ver el caso: metros confirmados por el cliente, sin datos de orientación, sol, preinstalación ni ubicación de la máquina de fuera."}</aviso>
