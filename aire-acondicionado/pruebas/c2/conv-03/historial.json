@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Sí, todo correcto"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Marta, queda enviada la solicitud. Apunto que te viene mejor el jueves por la tarde y te llamamos para confirmar la hora. ¿Necesitas algo más?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere enfriar el salón, unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"Calle Granada 33\",\"franja\":\"Jueves por la tarde\",\"inicio\":\"\",\"orientacion\":\"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Marta, queda enviada la solicitud. Apunto que te viene mejor el jueves por la tarde y te llamamos para confirmar la hora. ¿Necesitas algo más?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere enfriar el salón, unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"Calle Granada 33\",\"franja\":\"Jueves por la tarde\",\"inicio\":\"\",\"orientacion\":\"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere enfriar el salón, unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"Calle Granada 33\",\"franja\":\"Jueves por la tarde\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Presupuesto de instalación de aire en el salón, unos 25 m². Orientativo: 2.600-3.000 frigorías; aparato instalado del orden de 800-1.200 €, orientativo. Pregunta cuánto costaría y pidió la visita. No ha dicho orientación, sol por la tarde, piso, preinstalación ni dónde iría la máquina de fuera. Prefiere el jueves por la tarde. Confirmó los datos.\"}</aviso>"
  }
 ]

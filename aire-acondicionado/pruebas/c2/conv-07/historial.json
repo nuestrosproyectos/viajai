@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Granada, en los Pajaritos, calle Arabial 70, 4.º A. Mejor por la tarde"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Javier. Te apunto: teléfono seis ocho ocho, tres cero dos, uno uno nueve; calle Arabial 70, 4.º A, en los Pajaritos, Granada, por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere poner un split en un piso de bloque\",\"exterior\":\"Fachada que da a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"Granada\",\"direccion\":\"Calle Arabial 70, 4.º A, Pajaritos\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Javier. Te apunto: teléfono seis ocho ocho, tres cero dos, uno uno nueve; calle Arabial 70, 4.º A, en los Pajaritos, Granada, por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Quiere poner un split en un piso de bloque\",\"exterior\":\"Fachada que da a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"Granada\",\"direccion\":\"Calle Arabial 70, 4.º A, Pajaritos\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
