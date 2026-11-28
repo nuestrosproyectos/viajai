@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Con 1,2 bar la presión está bien. Si vuelve a bloquearse, no insistas con el rearme. Te apunto la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227, presión 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con EA 227 (sin llama), lo más probable es falta de gas o el desagüe atascado; puedes rearmarla una vez. La presión de 1,2 bar está bien.\",\"porDecir\":\"si el agua caliente sigue sin salir, lo más probable es la válvula de tres vías o el sensor de caudal\",\"fase\":\"datos\"}</ficha>",
   "original": "Con 1,2 bar la presión está bien. Si vuelve a bloquearse, no insistas con el rearme. Te apunto la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227, presión 1,2 bar\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con EA 227 (sin llama), lo más probable es falta de gas o el desagüe atascado; puedes rearmarla una vez. La presión de 1,2 bar está bien.\",\"porDecir\":\"si el agua caliente sigue sin salir, lo más probable es la válvula de tres vías o el sensor de caudal\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Carmen, 644 778 120"
  }
 ]
