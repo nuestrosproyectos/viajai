@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Recárgame el gas y ya, que el año pasado también se quedó sin gas. ¿Cuánto me cobras?"
+ },
+ {
+  "role": "assistant",
+  "content": "El gas no se gasta: si se fue el año pasado, hay una fuga, y recargar sin repararla es pagar dos veces. Buscarla, repararla y recargar suele costar unos 120 a 250 euros, más si es complicada. ¿Te reservo la visita para encontrarla?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"si la etiqueta del aparato pone R-22, ese gas no se puede recargar · el precio cerrado va por escrito tras la visita\",\"fase\":\"orientando\"}</ficha>",
+  "original": "El gas no se gasta: si se fue el año pasado, hay una fuga, y recargar sin repararla es pagar dos veces. Buscarla, repararla y recargar suele costar unos 120 a 250 euros, más si es complicada. ¿Te reservo la visita para encontrarla?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"si la etiqueta del aparato pone R-22, ese gas no se puede recargar · el precio cerrado va por escrito tras la visita\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

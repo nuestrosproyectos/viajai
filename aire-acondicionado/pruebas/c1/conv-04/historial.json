@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Tengo un aire de hace 15 años que ha dejado de enfriar. En la etiqueta pone R-22. ¿Merece la pena arreglarlo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Con quince años y R-22, lo más probable es que compense cambiarlo, porque ese gas ya no se puede recargar. Te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. ¿La de fuera arranca?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.\",\"porDecir\":\"si falla el condensador, el ventilador o la sonda, casi siempre compensa repararlo · el precio cerrado va por escrito tras la visita\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Con quince años y R-22, lo más probable es que compense cambiarlo, porque ese gas ya no se puede recargar. Te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. ¿La de fuera arranca?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.\",\"porDecir\":\"si falla el condensador, el ventilador o la sonda, casi siempre compensa repararlo · el precio cerrado va por escrito tras la visita\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

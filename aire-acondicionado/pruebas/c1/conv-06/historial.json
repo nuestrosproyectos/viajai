@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Buenas tardes. Tengo 82 años y el aparato no echa nada de frío. Estoy muy acalorada, ¿pueden venir pronto?"
+ },
+ {
+  "role": "assistant",
+  "content": "Lo primero, baje las persianas, ponga un ventilador y beba agua aunque no tenga sed; si se marea o se confunde, llame al 112. Le apunto la visita como urgente. ¿Me dice su nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No enfría; calor en casa con una persona de 82 años; urgente\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mientras, baje las persianas, ponga un ventilador y beba agua; si se marea o se confunde, llame al 112. La visita se pide cuanto antes.\",\"porDecir\":\"si la máquina de fuera no se oye tras tres o cuatro minutos, suele ser el condensador de arranque, una pieza barata · la visita por avería, de sesenta euros con cincuenta, se descuenta si reparamos\",\"fase\":\"datos\"}</ficha>",
+  "original": "Lo primero, baje las persianas, ponga un ventilador y beba agua aunque no tenga sed; si se marea o se confunde, llame al 112. Le apunto la visita como urgente. ¿Me dice su nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No enfría; calor en casa con una persona de 82 años; urgente\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mientras, baje las persianas, ponga un ventilador y beba agua; si se marea o se confunde, llame al 112. La visita se pide cuanto antes.\",\"porDecir\":\"si la máquina de fuera no se oye tras tres o cuatro minutos, suele ser el condensador de arranque, una pieza barata · la visita por avería, de sesenta euros con cincuenta, se descuenta si reparamos\",\"fase\":\"datos\"}</ficha>"
  }
 ]

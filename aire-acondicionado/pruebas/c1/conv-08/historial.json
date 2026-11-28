@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "¿60 euros solo por venir a mirarlo? Eso es carísimo. Si me lo dejáis en 30 os llamo."
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo que suene caro. Son 60,50 euros, 50 más IVA, por el desplazamiento y el diagnóstico en casa, y se descuentan si reparamos. No bajamos el precio. ¿Te la reservo por la mañana o por la tarde?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay descuentos, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"el precio de la reparación se da por escrito antes de reparar\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Entiendo que suene caro. Son 60,50 euros, 50 más IVA, por el desplazamiento y el diagnóstico en casa, y se descuentan si reparamos. No bajamos el precio. ¿Te la reservo por la mañana o por la tarde?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay descuentos, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"el precio de la reparación se da por escrito antes de reparar\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
