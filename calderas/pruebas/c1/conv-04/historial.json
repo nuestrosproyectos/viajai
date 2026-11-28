@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Sí, el técnico te da las dos cifras al verla: lo que costaría arreglarla y lo que costaría cambiarla. Si cambias, la de condensación necesita desagüe y salida de humos adecuados, y si hay que adaptarlos sube el precio. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval (sin confirmar), 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar, y si gotea más, cerrar la llave de paso y apagar la caldera.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Sí, el técnico te da las dos cifras al verla: lo que costaría arreglarla y lo que costaría cambiarla. Si cambias, la de condensación necesita desagüe y salida de humos adecuados, y si hay que adaptarlos sube el precio. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Saunier Duval (sin confirmar), 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara conviene estudiar el cambio; el técnico da las dos cifras, arreglar y cambiar, y si gotea más, cerrar la llave de paso y apagar la caldera.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, pues resérvamela"
  }
 ]

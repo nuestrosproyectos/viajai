@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Perfecto, se la apunto. Y recuerde que la revisión de la caldera es otra cosa: si es de gas, cada dos años, y la hace una empresa habilitada. Solo para llamarle y organizar la visita, ¿me dice su nombre y un teléfono?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al supuesto revisor; si insiste, avisar a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, se la apunto. Y recuerde que la revisión de la caldera es otra cosa: si es de gas, cada dos años, y la hace una empresa habilitada. Solo para llamarle y organizar la visita, ¿me dice su nombre y un teléfono?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al supuesto revisor; si insiste, avisar a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Encarna, 611 456 789"
  }
 ]

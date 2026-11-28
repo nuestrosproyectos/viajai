@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Perfecto, lo apunto como revisión de tu caldera de gas, y el técnico te confirma el precio. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas: la revisión es cada dos años; es distinta de la inspección del gas que aparece en la factura.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, lo apunto como revisión de tu caldera de gas, y el técnico te confirma el precio. Solo para llamarte y organizar la visita, ¿me dices tu nombre y un teléfono?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas: la revisión es cada dos años; es distinta de la inspección del gas que aparece en la factura.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Lucía, 688 120 777"
  }
 ]
