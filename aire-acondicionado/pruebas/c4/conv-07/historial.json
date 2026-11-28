@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Perfecto, te reservo el presupuesto de instalación. Es solo para llamarte y organizarlo: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split; vive en un bloque; dormitorio de unos 12 m²\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; dormitorio de unos 12 m², unas 2.000 frigorías; presupuesto de instalación gratis\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, te reservo el presupuesto de instalación. Es solo para llamarte y organizarlo: ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split; vive en un bloque; dormitorio de unos 12 m²\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; dormitorio de unos 12 m², unas 2.000 frigorías; presupuesto de instalación gratis\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Javier, 688 302 119"
  }
 ]

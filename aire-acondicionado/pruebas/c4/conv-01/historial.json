@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Perfecto, te reservo la visita. Para llamarte y organizarla, ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años, R-410A\",\"problema\":\"no enfría; la de dentro echa aire pero la de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y que el técnico revise el condensador de arranque o la placa; reservar la visita por avería\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, te reservo la visita. Para llamarte y organizarla, ¿me dices tu nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años, R-410A\",\"problema\":\"no enfría; la de dentro echa aire pero la de fuera no arranca; código E4\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anotar el E4 y que el técnico revise el condensador de arranque o la placa; reservar la visita por avería\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Lucía, 644 778 120"
  }
 ]
