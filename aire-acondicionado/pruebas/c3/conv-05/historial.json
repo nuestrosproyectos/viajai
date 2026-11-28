@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Eso es buena señal: si no cae sobre enchufes, no es urgente, y si hace falta limpieza a fondo, ronda los cien euros de mercado. ¿Te la reservo ya o esperas a ver si mejora al lavar los filtros?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo; no cae a ningún enchufe\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lavar los filtros con el equipo apagado; si sigue goteando, lo más probable es el desagüe atascado o la bandeja sucia.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Eso es buena señal: si no cae sobre enchufes, no es urgente, y si hace falta limpieza a fondo, ronda los cien euros de mercado. ¿Te la reservo ya o esperas a ver si mejora al lavar los filtros?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo; no cae a ningún enchufe\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lavar los filtros con el equipo apagado; si sigue goteando, lo más probable es el desagüe atascado o la bandeja sucia.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Mejor resérvamela ya, no quiero que me siga mojando la pared"
  }
 ]

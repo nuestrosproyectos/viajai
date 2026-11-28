@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Gracias, Antonio. Si la etiqueta pone R-22, ese gas ya no se puede recargar, y en la visita lo miramos. ¿En qué municipio y en qué calle y número es, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Falta de gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Recargar sin buscar la fuga es pagar dos veces; lo correcto es localizarla, repararla, hacer vacío y cargar.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Antonio. Si la etiqueta pone R-22, ese gas ya no se puede recargar, y en la visita lo miramos. ¿En qué municipio y en qué calle y número es, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Falta de gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Recargar sin buscar la fuga es pagar dos veces; lo correcto es localizarla, repararla, hacer vacío y cargar.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Maracena, calle Real 14, por la tarde. El mío es R-410A por cierto"
  }
 ]

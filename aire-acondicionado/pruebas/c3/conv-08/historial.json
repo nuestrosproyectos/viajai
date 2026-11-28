@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Entiendo que no te haga gracia el gasto. Antes de apuntarla, dime qué le pasa al aparato, para que el técnico vaya preparado.\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos.\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>",
   "original": "Entiendo que no te haga gracia el gasto. Antes de apuntarla, dime qué le pasa al aparato, para que el técnico vaya preparado.\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería son sesenta euros con cincuenta, que se descuentan si reparamos.\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Hace un ruido fuerte al arrancar la máquina. Tiene unos 7 años"
  }
 ]
