@@ -1,0 +1,27 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Paco, de Granada capital (barrio de la Chana), split viejo en el dormitorio. Quieres saber si te lo pueden recargar. Si te lo explican con honestidad, aceptas que vaya alguien a verlo y te dé precio de uno nuevo. Datos: Paco, 633 201 456, calle Andrés Segovia 20, la Chana, por la mañana.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Grado Justo) ===
+TÚ (cliente): Tengo un aire de hace 15 años que ha dejado de enfriar. En la etiqueta pone R-22. ¿Merece la pena arreglarlo?
+
+Andrés (asistente de la web): Con quince años y R-22, suele compensar cambiarlo: el R-22, el gas antiguo, ya no se puede recargar, y si ha perdido gas, lo razonable es uno nuevo. La visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te reservo la visita?
+
+TÚ (cliente): Vale, entiendo. Pues sí, que vaya alguien a verlo y me dé precio de uno nuevo
+
+Andrés (asistente de la web): Perfecto, que el técnico lo vea y te dé el precio de uno nuevo. Es solo para llamarte y organizar la visita. Para elegirlo, cuentan unas cien frigorías por metro cuadrado, y los nuevos llevan R-32. ¿Me dices tu nombre y un teléfono?
+
+TÚ (cliente): Paco, 633 201 456
+
+Andrés (asistente de la web): Gracias, Paco. En la visita el técnico mira la habitación y dónde iría la máquina de fuera, para elegir el equipo. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?
+
+TÚ (cliente): Granada, barrio de la Chana, calle Andrés Segovia 20. Por la mañana mejor
+
+Andrés (asistente de la web): Vale, Paco: tu teléfono es seis tres tres, dos cero uno, cuatro cinco seis; la visita en Granada, barrio de la Chana, calle Andrés Segovia 20, por la mañana. ¿Está todo bien?
+
+TÚ (cliente): Sí, todo correcto
+
+Andrés (asistente de la web): Perfecto, Paco: queda enviada la solicitud; apunto que te viene bien por la mañana y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===

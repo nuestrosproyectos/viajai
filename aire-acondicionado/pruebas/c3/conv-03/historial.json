@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Sí, está todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Marta: queda enviada la solicitud; apunto que te viene mejor el jueves por la tarde y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"calle Granada 33\",\"franja\":\"jueves por la tarde\",\"inicio\":\"\",\"orientacion\":\"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Marta: queda enviada la solicitud; apunto que te viene mejor el jueves por la tarde y te llamamos para confirmar el día y la hora. ¿Necesitas algo más?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"calle Granada 33\",\"franja\":\"jueves por la tarde\",\"inicio\":\"\",\"orientacion\":\"Para el salón, un equipo de unas 2.600 a 3.000 frigorías; la visita para el presupuesto es gratis.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"calle Granada 33\",\"franja\":\"jueves por la tarde\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Quiere instalar un aire en el salón, de unos 25 m². Preguntó cuánto costaría. Se le dio la horquilla orientativa de 2.600 a 3.000 frigorías y de 800 a 1.200 euros instalado con aparato, y la mano de obra básica de 220 a 300 euros. El presupuesto de instalación es gratis. Pendiente de ver el caso: metros confirmados por el cliente, sin datos de orientación, sol, preinstalación ni ubicación de la máquina de fuera.\"}</aviso>"
  }
 ]

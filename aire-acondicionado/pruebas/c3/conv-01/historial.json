@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Granada, calle Palencia 10, en el Zaidín. Por la mañana mejor"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Lucía. Lo repaso: tu teléfono es seis cuatro cuatro, siete siete ocho, uno dos cero; la visita en calle Palencia 10, Zaidín, Granada, por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría, la de dentro sopla y la de fuera no arranca, código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Lucía. Lo repaso: tu teléfono es seis cuatro cuatro, siete siete ocho, uno dos cero; la visita en calle Palencia 10, Zaidín, Granada, por la mañana. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"LG, 8 años\",\"problema\":\"No enfría, la de dentro sopla y la de fuera no arranca, código E4\",\"exterior\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"644 778 120\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Anota el código E4 antes de quitar la corriente; con 8 años, si es el condensador, casi siempre compensa repararlo.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
