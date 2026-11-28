@@ -60,3 +60,5 @@ Una herramienta para crear, para cualquier negocio, una web como Reparo y Herenc
 
 ## 28-11-2026 · Juan: dos webs nuevas, calderas y aire acondicionado (Granada), en vez de dejar Reparo para publicar
 - En marcha: conocimiento con fuentes (calderas/conocimiento, aire-acondicionado/conocimiento) y estudio de competencia, marca y diseño (*/estudio/). Después: marca con dominios, crear con la fábrica, cerebro (casos), fotos de Pexels, pruebas de conversaciones como las demás.
+- Dominios comprobados el 28-11-2026 (Shopify): calderas → «Calor a Punto» calorapunto.es y .com libres (elegida provisional), «Radiador Feliz» .es y .com libres; ocupados: llamaazul.es, buentiro.com, casatemplada.es. Aire → «Grado Justo» gradojusto.es y .com libres (elegida provisional; vale también para las dos), «Aire de Sierra» y «Patio Fresco» .es y .com libres; ocupado buenasombra.es. Falta la OEPM. Decide Juan.
+- Precio de la visita de calderas y aire: 60,50 € descontables como en Reparo (PENDIENTE de Juan).
