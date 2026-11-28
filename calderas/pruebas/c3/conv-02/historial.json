@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Perfecto, Antonio. Teléfono seis dos dos, tres cero cero, cuatro uno cinco; en Maracena, calle Ancha número 5; y te viene mejor por la tarde, así que te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"Baxi, unos 8 años; modelo exacto no lo sabe\",\"codigo\":\"la aguja en 0,5; la relleno hasta 1,5 y a los días vuelve a bajar\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"622 300 415\",\"municipio\":\"Maracena\",\"direccion\":\"calle Ancha 5\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Si baja en días tras rellenar, lo más probable es fuga o vaso sin carga. Rellenar con la caldera fría es seguro.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Antonio. Teléfono seis dos dos, tres cero cero, cuatro uno cinco; en Maracena, calle Ancha número 5; y te viene mejor por la tarde, así que te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"Baxi, unos 8 años; modelo exacto no lo sabe\",\"codigo\":\"la aguja en 0,5; la relleno hasta 1,5 y a los días vuelve a bajar\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"622 300 415\",\"municipio\":\"Maracena\",\"direccion\":\"calle Ancha 5\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Si baja en días tras rellenar, lo más probable es fuga o vaso sin carga. Rellenar con la caldera fría es seguro.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, está todo bien"
  }
 ]

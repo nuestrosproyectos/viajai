@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Perfecto, Encarna. Teléfono seis uno uno, cuatro cinco seis, siete ocho nueve; en Armilla, calle Pablo Picasso número 4; y te viene mejor por la mañana, así que te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión del calentador de butano\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"Armilla\",\"direccion\":\"calle Pablo Picasso 4\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Encarna. Teléfono seis uno uno, cuatro cinco seis, siete ocho nueve; en Armilla, calle Pablo Picasso número 4; y te viene mejor por la mañana, así que te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión del calentador de butano\",\"caldera\":\"Calentador de butano\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"Encarna\",\"telefono\":\"611 456 789\",\"municipio\":\"Armilla\",\"direccion\":\"calle Pablo Picasso 4\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Calentador pequeño: revisión cada cinco años, salvo que el manual pida menos; el precio lo confirma el técnico. No abrir ni pagar a quien llame del gas sin carta.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]

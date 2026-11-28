@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Perfecto, Paco. Teléfono seis tres tres, nueve cero nueve, uno cero uno; en La Zubia, calle Nueva número 3; y te viene mejor entre semana por la tarde, así que te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"La Zubia\",\"direccion\":\"calle Nueva 3\",\"franja\":\"entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Gotea y no calienta bien con 18 años: la visita dice si compensa reparar o cambiar a condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Paco. Teléfono seis tres tres, nueve cero nueve, uno cero uno; en La Zubia, calle Nueva número 3; y te viene mejor entre semana por la tarde, así que te llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"De 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"La Zubia\",\"direccion\":\"calle Nueva 3\",\"franja\":\"entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Gotea y no calienta bien con 18 años: la visita dice si compensa reparar o cambiar a condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo correcto"
  }
 ]
