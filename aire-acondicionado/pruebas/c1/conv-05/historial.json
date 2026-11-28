@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Perfecto, Rocío. Apunto en Albolote, calle Nueva, número ocho, segundo B, por la tarde, y el teléfono seis uno uno, nueve cero ocho, siete tres cuatro. ¿En qué barrio de Albolote está la calle?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"Albolote\",\"direccion\":\"Calle Nueva 8, 2.º B\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Rocío. Apunto en Albolote, calle Nueva, número ocho, segundo B, por la tarde, y el teléfono seis uno uno, nueve cero ocho, siete tres cuatro. ¿En qué barrio de Albolote está la calle?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"Albolote\",\"direccion\":\"Calle Nueva 8, 2.º B\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Barrio no sé, es el centro de Albolote, calle Nueva 8, 2.º B"
  }
 ]

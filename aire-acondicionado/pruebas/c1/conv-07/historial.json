@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Perfecto, Javier. Apunto en Granada, barrio de los Pajaritos, calle Arabial, número setenta, cuarto A, por la tarde, y el teléfono seis ocho ocho, tres cero dos, uno uno nueve. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"Granada, barrio de los Pajaritos\",\"direccion\":\"Calle Arabial 70, 4.º A\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Javier. Apunto en Granada, barrio de los Pajaritos, calle Arabial, número setenta, cuarto A, por la tarde, y el teléfono seis ocho ocho, tres cero dos, uno uno nueve. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Split en una habitación\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"Granada, barrio de los Pajaritos\",\"direccion\":\"Calle Arabial 70, 4.º A\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; la visita mira si hay preinstalación común y dónde iría la máquina de fuera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo correcto"
  }
 ]

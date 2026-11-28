@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Perfecto, Paco. Apunto en Granada, barrio de la Chana, calle Andrés Segovia, número veinte, por la mañana, y el teléfono seis tres tres, dos cero uno, cuatro cinco seis. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar; la de fuera arranca\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"Granada, barrio de la Chana\",\"direccion\":\"Calle Andrés Segovia 20\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Paco. Apunto en Granada, barrio de la Chana, calle Andrés Segovia, número veinte, por la mañana, y el teléfono seis tres tres, dos cero uno, cuatro cinco seis. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar; la de fuera arranca\",\"exterior\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 201 456\",\"municipio\":\"Granada, barrio de la Chana\",\"direccion\":\"Calle Andrés Segovia 20\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Valorar si compensa reparar o cambiar: con R-22 y más de 10-15 años, lo más probable es cambiarlo, salvo que falle una pieza barata.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]

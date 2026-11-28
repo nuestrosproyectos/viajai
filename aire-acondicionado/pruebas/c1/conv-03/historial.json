@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Marta. Armilla, calle Granada, número treinta y tres, por la tarde, y el teléfono seis dos dos, uno cuatro cinco, ocho siete nueve. La visita es gratis y el precio cerrado llega por escrito. ¿En qué barrio de Armilla está la calle?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"Patio propio, a unos 4 metros del salón\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"Calle Granada 33\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Visita gratis para ver la pared y el patio, y dar el precio cerrado por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Marta. Armilla, calle Granada, número treinta y tres, por la tarde, y el teléfono seis dos dos, uno cuatro cinco, ocho siete nueve. La visita es gratis y el precio cerrado llega por escrito. ¿En qué barrio de Armilla está la calle?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Salón de unos 25 m²\",\"exterior\":\"Patio propio, a unos 4 metros del salón\",\"nombre\":\"Marta\",\"telefono\":\"622 145 879\",\"municipio\":\"Armilla\",\"direccion\":\"Calle Granada 33\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Visita gratis para ver la pared y el patio, y dar el precio cerrado por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "No sé el barrio, es una zona de casas adosadas, calle Granada 33. Si puede ser el jueves por la tarde"
  }
 ]

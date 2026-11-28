@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Manuel. Apunto en Ogíjares, calle Mayor, número dos, por la mañana, y el teléfono seis nueve nueve, cinco uno dos, cero cuatro cuatro. ¿En qué barrio de Ogíjares está la calle?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"Calle Mayor 2\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Manuel. Apunto en Ogíjares, calle Mayor, número dos, por la mañana, y el teléfono seis nueve nueve, cinco uno dos, cero cuatro cuatro. ¿En qué barrio de Ogíjares está la calle?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"Calle Mayor 2\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"La visita por avería cuesta 60,50 euros y se descuenta si reparamos; no hay rebajas, pero el precio de la reparación se da por escrito antes de repararla.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Barrio no sé, es el centro de Ogíjares, calle Mayor 2"
  }
 ]
