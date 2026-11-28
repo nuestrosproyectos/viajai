@@ -1,1 +1,5 @@
 */pruebas/_cambio/
+
+# Solicitudes del teléfono: datos personales de clientes
+avisos-telefono.jsonl
+*.jsonl.bak

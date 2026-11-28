@@ -16,6 +16,7 @@ import json
 import logging
 import os
 import re
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -38,33 +39,73 @@ from livekit.agents.utils import is_given
 from livekit.agents.voice import room_io
 from livekit.plugins import anthropic, cartesia, deepgram, elevenlabs, google, inworld, noise_cancellation, silero
 
-from apuntador import apuntar, tema_de, configurar
+from apuntador import Apuntador, apuntar, tema_de, configurar
 from decir import juntar_cifras, para_voz
 
 load_dotenv()
 log = logging.getLogger("fabrica")
 
-AQUI = Path(os.getenv("WEB_AGENTE", Path(__file__).parent))
-INSTRUCCIONES = (AQUI / "instrucciones.txt").read_text(encoding="utf-8")
-SALUDO = (AQUI / "saludo.txt").read_text(encoding="utf-8").strip()
-WEB = json.loads((AQUI / "web.json").read_text(encoding="utf-8"))
-ASISTENTE = WEB["asistente"]
-configurar(WEB)
-
-# Manual por turno (opcional): solo si la web trae conocimiento.json y manual.py (como Reparo)
-MANUAL = None
-if (AQUI / "conocimiento.json").exists():
-    try:
-        from manual import Manual
-        MANUAL = Manual(AQUI / "conocimiento.json")
-    except ImportError:
-        log.warning("hay conocimiento.json pero no manual.py: el agente sigue sin manual por turno")
-
-CAMPOS_ORDEN = tuple(c["id"] for c in WEB["campos"])
-CAMPOS = set(CAMPOS_ORDEN)
-OBLIGATORIOS = tuple(WEB.get("obligatorios", ["nombre", "telefono"]))
-DEL_CASO = tuple(c["id"] for c in WEB["campos"] if c.get("grupo") == "caso")
 DE_CONTACTO = ("nombre", "telefono", "direccion", "municipio", "franja")
+
+
+@dataclass
+class Negocio:
+    """Todo lo propio de una web (lo genera  node fabrica/construir.mjs <web>  en <web>/agente/).
+    En la web hay un negocio por agente; por teléfono, un mismo número puede atender varios."""
+    carpeta: Path
+    instrucciones: str
+    saludo: str
+    web: dict
+    manual: object = None
+    apuntador: Apuntador = field(default=None)
+
+    @property
+    def id(self) -> str:
+        return self.web.get("web") or self.carpeta.parent.name
+
+    @property
+    def campos_orden(self) -> tuple[str, ...]:
+        return tuple(c["id"] for c in self.web["campos"])
+
+    @property
+    def campos(self) -> set[str]:
+        return set(self.campos_orden)
+
+    @property
+    def obligatorios(self) -> tuple[str, ...]:
+        return tuple(self.web.get("obligatorios", ["nombre", "telefono"]))
+
+    @property
+    def del_caso(self) -> tuple[str, ...]:
+        return tuple(c["id"] for c in self.web["campos"] if c.get("grupo") == "caso")
+
+
+def cargar_negocio(carpeta: Path | str) -> Negocio:
+    carpeta = Path(carpeta)
+    web = json.loads((carpeta / "web.json").read_text(encoding="utf-8"))
+    manual = None
+    # Manual por turno (opcional): solo si la web trae conocimiento.json y manual.py (como Reparo)
+    if (carpeta / "conocimiento.json").exists():
+        try:
+            from manual import Manual
+            manual = Manual(carpeta / "conocimiento.json")
+        except ImportError:
+            log.warning("hay conocimiento.json pero no manual.py: el agente sigue sin manual por turno")
+    return Negocio(carpeta=carpeta,
+                   instrucciones=(carpeta / "instrucciones.txt").read_text(encoding="utf-8"),
+                   saludo=(carpeta / "saludo.txt").read_text(encoding="utf-8").strip(),
+                   web=web, manual=manual, apuntador=Apuntador(web))
+
+
+# El negocio de la web (modo de siempre). Por teléfono, telefono.py carga los suyos con cargar_negocio.
+AQUI = Path(os.getenv("WEB_AGENTE", Path(__file__).parent))
+NEGOCIO = cargar_negocio(AQUI) if (AQUI / "web.json").exists() else None
+if NEGOCIO:
+    # Nombres de antes (los usa ensayo.py)
+    INSTRUCCIONES, SALUDO, WEB, MANUAL = NEGOCIO.instrucciones, NEGOCIO.saludo, NEGOCIO.web, NEGOCIO.manual
+    ASISTENTE = WEB["asistente"]
+    CAMPOS_ORDEN, CAMPOS, OBLIGATORIOS, DEL_CASO = NEGOCIO.campos_orden, NEGOCIO.campos, NEGOCIO.obligatorios, NEGOCIO.del_caso
+    configurar(WEB)
 # Se añade a cada turno (no se guarda en la conversación): sin él, el asistente se alargaba a 40-65 palabras.
 # La voz es el 83 % del coste de una llamada (medido el 22-11-2026): hablar menos es lo que abarata.
 RECORDATORIO = ("[Recuerda (no lo leas): contesta en UNA o dos frases cortas, COMO MUCHO 18 PALABRAS en total "
@@ -113,10 +154,8 @@ def crear_llm():
     return ClaudeRapido(model=os.getenv("LLM_MODELO", "claude-haiku-5-5"), caching="ephemeral", max_tokens=300)
 
 
-VOZ = ASISTENTE.get("voz") or {}
-
-
-def crear_tts():
+def crear_tts(neg: Negocio | None = None):
+    VOZ = ((neg or NEGOCIO).web["asistente"].get("voz") or {}) if (neg or NEGOCIO) else {}
     proveedor = os.getenv("TTS_PROVEEDOR", "elevenlabs").lower()  # decisión de Juan: la mejor voz (Inworld, opción barata)
     if proveedor == "elevenlabs":
         # Ajustes elegidos por Juan de oído (22-11-2026): con los de fábrica sonaba robótica.
@@ -142,28 +181,32 @@ def crear_tts():
     )
 
 
-def crear_filtro_ruido():
+def crear_filtro_ruido(telefono: bool = False):
     """Filtro de ruido de LiveKit Cloud (incluido en el plan, sin coste extra).
     BVC quita el ruido Y las voces de fondo (calle, bar, tele): Andrés solo oye a quien le habla.
     NC quita solo el ruido. "no" lo desactiva (si algún día degradara la voz en pruebas)."""
     modo = os.getenv("FILTRO_RUIDO", "bvc").lower()
     if modo == "no":
         return None
+    if telefono:
+        # Llamadas de teléfono: modelo de LiveKit pensado para el sonido del teléfono (8 kHz)
+        return noise_cancellation.NC() if modo == "nc" else noise_cancellation.BVCTelephony()
     return noise_cancellation.NC() if modo == "nc" else noise_cancellation.BVC()
 
 
-def crear_stt():
+def crear_stt(palabras: list[str] | None = None):
     # Las "palabras clave" de Deepgram se cobran aparte (unos 0,0013 $ por minuto), pero oír bien
     # "Balay" o "Teka" decide el diagnóstico y la venta: compensa de sobra.
     extra = {}
     if os.getenv("DEEPGRAM_PALABRAS_CLAVE", "1") == "1":  # activadas: ~0,004 $ por llamada para entender bien las marcas
-        extra["keyterm"] = WEB.get("palabrasClave") or [WEB["marca"]]
+        extra["keyterm"] = palabras or (NEGOCIO.web.get("palabrasClave") or [NEGOCIO.web["marca"]])
     return deepgram.STT(model="nova-3", language="es", smart_format=True, **extra)
 
 
 class Tecnico(Agent):
-    def __init__(self) -> None:
-        super().__init__(instructions=INSTRUCCIONES)
+    def __init__(self, neg: Negocio | None = None, instrucciones: str | None = None, chat_ctx: llm.ChatContext | None = None) -> None:
+        self.neg = neg or NEGOCIO
+        super().__init__(instructions=instrucciones or self.neg.instrucciones, chat_ctx=chat_ctx)
         self.cliente: str | None = None  # identidad del visitante en la sala
         self.enviado = False
         self.dando_datos = False  # el cliente ya ha dado su teléfono: no cortar en seco
@@ -194,7 +237,7 @@ class Tecnico(Agent):
             if "telefono" in self.datos:
                 t = self.datos["telefono"]
                 partes.append(f"Si lees el teléfono en voz alta, cópialo EXACTAMENTE así, sin recolocar cifras: {t[:3]} {t[3:6]} {t[6:]}.")
-            faltan = [c for c in dict.fromkeys(OBLIGATORIOS + ("franja",)) if c in CAMPOS and c not in self.datos]
+            faltan = [c for c in dict.fromkeys(self.neg.obligatorios + ("franja",)) if c in self.neg.campos and c not in self.datos]
             if faltan:
                 partes.append("Para la solicitud faltan: " + ", ".join(faltan) + ". Pídelos de uno en uno.")
             elif not self.enviado:
@@ -217,8 +260,8 @@ class Tecnico(Agent):
         (el 22-11-2026 pasó de «secadora Balay» a «lavadora Miele»)."""
         turnos = self._turnos(chat_ctx)
         notas = []
-        if MANUAL and turnos and turnos[-1]["role"] == "user":
-            consulta = MANUAL.buscar(turnos)["texto"]
+        if self.neg.manual and turnos and turnos[-1]["role"] == "user":
+            consulta = self.neg.manual.buscar(turnos)["texto"]
             if consulta:
                 notas.append(consulta)
         estado = self._nota_estado()
@@ -256,8 +299,8 @@ class Tecnico(Agent):
 
     async def _apuntar(self, turnos: list[dict]) -> None:
         try:
-            r = await apuntar(turnos, dict(self.datos))
-            nuevos ={c: r[c] for c in CAMPOS_ORDEN if c in r and not (c in self.datos and self._mismo(self.datos[c], r[c]))}
+            r = await self.neg.apuntador.apuntar(turnos, dict(self.datos))
+            nuevos = {c: r[c] for c in self.neg.campos_orden if c in r and not (c in self.datos and self._mismo(self.datos[c], r[c]))}
             for campo, valor in nuevos.items():
                 if campo in DE_CONTACTO and not self.formulario_visto:
                     self.formulario_visto = True
@@ -270,10 +313,10 @@ class Tecnico(Agent):
                     log.warning("no se pudo apuntar %s: %s", campo, e)
                 if campo == "telefono":
                     self.dando_datos = True
-            if r.get("confirmado") and not self.enviado and all(c in self.datos for c in OBLIGATORIOS):
-                notas = "; ".join(f"{c}: {self.datos[c]}" for c in DEL_CASO if c in self.datos)
+            if r.get("confirmado") and not self.enviado and all(c in self.datos for c in self.neg.obligatorios):
+                notas = "; ".join(f"{c}: {self.datos[c]}" for c in self.neg.del_caso if c in self.datos)
                 try:
-                    res = await self._rpc("enviar", {"tipo": r.get("tipo", WEB["tipos"][0]), "urgente": bool(r.get("urgente")), "notas": notas})
+                    res = await self._rpc("enviar", {"tipo": r.get("tipo", self.neg.web["tipos"][0]), "urgente": bool(r.get("urgente")), "notas": notas})
                     log.info("ENVIAR solicitud -> %s", str(res)[:120])
                     if str(res).startswith("ok"):
                         self.enviado, self.aviso = True, str(res)[2:].strip(" :.-")
@@ -299,7 +342,7 @@ class Tecnico(Agent):
 
     async def senalar_tema(self, texto: str) -> None:
         """Enseña en la web la parte de la que Andrés acaba de hablar (precios, garantía, plazo, zona)."""
-        destino = tema_de(texto)
+        destino = self.neg.apuntador.tema_de(texto)
         if destino:
             await self._senalar(destino)
 
@@ -339,11 +382,13 @@ class Tecnico(Agent):
             campo: uno de los campos de la solicitud que dicen tus instrucciones (nombre, telefono, municipio, franja…)
             valor: el dato tal como debe quedar escrito
         """
-        if campo not in CAMPOS:
-            raise ToolError(f"Campo desconocido. Usa uno de: {', '.join(sorted(CAMPOS))}")
+        if campo not in self.neg.campos:
+            raise ToolError(f"Campo desconocido. Usa uno de: {', '.join(sorted(self.neg.campos))}")
         if campo == "telefono" and valor.strip():
             self.dando_datos = True
-        return await self._rpc("rellenar", {"campo": campo, "valor": valor})
+        r = await self._rpc("rellenar", {"campo": campo, "valor": valor})
+        self.datos[campo] = valor
+        return r
 
     @function_tool()
     async def enviar_solicitud(self, context: RunContext, tipo: str, urgente: bool, notas: str) -> str:
@@ -379,14 +424,26 @@ servidor = AgentServer()
 async def sesion(ctx: JobContext) -> None:
     await ctx.connect()
     participante = await ctx.wait_for_participant()
-
     tecnico = Tecnico()
-    tecnico.cliente = participante.identity
+    await atender(ctx, participante, primero=tecnico, tecnico=tecnico, saludo=SALUDO)
+
+
+async def atender(ctx: JobContext, participante, primero: Agent, tecnico: "Tecnico | None", saludo: str,
+                  telefono: bool = False, neg_voz: Negocio | None = None, palabras: list[str] | None = None) -> None:
+    """Atiende una conversación de voz entera (web o teléfono): silencios, pausas, duración máxima y despedida.
+    primero: el agente que contesta al principio (el técnico, o la recepción del teléfono que le pasa la
+    llamada al técnico del negocio que toca). tecnico: el técnico si ya se sabe (None hasta el pase)."""
+    actual: dict[str, Tecnico | None] = {"t": None}
+
+    def preparar(t: "Tecnico") -> None:
+        t.cliente = participante.identity
+        t.al_despedirse = _al_despedirse
+        actual["t"] = t
 
     voz = AgentSession(
-        stt=crear_stt(),
+        stt=crear_stt(palabras),
         llm=crear_llm(),
-        tts=crear_tts(),
+        tts=crear_tts(neg_voz),
         vad=silero.VAD.load(),
         turn_handling={
             # Detección de fin de turno: "v1-mini" corre en el propio servidor (gratis); "v1" se cobra en la nube de LiveKit
@@ -419,16 +476,21 @@ async def sesion(ctx: JobContext) -> None:
 
         async def _por_si_acaso() -> None:  # si Andrés no llegara a contestar, se despide igualmente
             await asyncio.sleep(12)
-            await _colgar("despedida", f"Gracias por llamar a {WEB['marca']}. ¡Hasta luego!")
+            t = actual["t"]
+            await _colgar("despedida", f"Gracias por llamar a {t.neg.web['marca']}. ¡Hasta luego!" if t else "Gracias por llamar. ¡Hasta luego!")
         asyncio.create_task(_por_si_acaso())
 
-    tecnico.al_despedirse = _al_despedirse
+    if tecnico:
+        preparar(tecnico)
+    if hasattr(primero, "al_pasar"):
+        primero.al_pasar = preparar
 
     @voz.on("conversation_item_added")
     def _tras_hablar(ev) -> None:
         if getattr(ev.item, "type", None) != "message" or ev.item.role != "assistant" or colgando:
             return
-        asyncio.create_task(tecnico.senalar_tema(ev.item.text_content or ""))
+        if actual["t"] and not telefono:
+            asyncio.create_task(actual["t"].senalar_tema(ev.item.text_content or ""))
         if despedida_pendiente:
             nonlocal_colgar()
 
@@ -512,8 +574,8 @@ async def sesion(ctx: JobContext) -> None:
         voz.say("Ya estás de vuelta. Seguimos donde lo dejamos.", allow_interruptions=True)
 
     @ctx.room.on("participant_attributes_changed")
-    def _atributos(cambios: dict, participante) -> None:
-        if participante.identity != tecnico.cliente or "pausa" not in cambios:
+    def _atributos(cambios: dict, p) -> None:
+        if p.identity != participante.identity or "pausa" not in cambios:
             return
         if cambios["pausa"]:
             _pausar("pausa larga", PAUSA_MAX_SEG)
@@ -521,13 +583,22 @@ async def sesion(ctx: JobContext) -> None:
             _reanudar()
 
     @ctx.room.on("participant_disconnected")
-    def _se_va(participante) -> None:
-        if participante.identity == tecnico.cliente:
-            _pausar("se cortó la conexión", ESPERA_VUELTA_SEG)
+    def _se_va(p) -> None:
+        if p.identity != participante.identity:
+            return
+        if telefono:
+            # Por teléfono, si se va es que ha colgado: no hay a quien esperar
+            nonlocal colgando
+            if not colgando:
+                colgando = True
+                log.info("el cliente ha colgado")
+                asyncio.create_task(cerrar_sala("el cliente colgó"))
+            return
+        _pausar("se cortó la conexión", ESPERA_VUELTA_SEG)
 
     @ctx.room.on("participant_connected")
-    def _vuelve(participante) -> None:
-        if participante.identity == tecnico.cliente:
+    def _vuelve(p) -> None:
+        if p.identity == participante.identity:
             _reanudar()
 
     async def _cuenta_silencio() -> None:
@@ -553,21 +624,23 @@ async def sesion(ctx: JobContext) -> None:
                 activo += 1
         if colgando:
             return
-        if tecnico.dando_datos and not tecnico.enviado:
+        t = actual["t"]
+        if t and t.dando_datos and not t.enviado:
             # está dando sus datos: no se le corta, se le da un poco más de tiempo para terminar
             await asyncio.sleep(AVISO_ANTES_SEG + PRORROGA_DATOS_MIN * 60)
         else:
             await voz.say("Te comento que nos queda poco tiempo de llamada; si quieres, dejamos ya tu visita apuntada.", allow_interruptions=True)
             await asyncio.sleep(AVISO_ANTES_SEG)
-        await _colgar("duración máxima", "Tengo que ir cerrando la llamada. Si te falta algo, déjalo en el formulario de la web y te llamamos. ¡Un saludo!")
+        await _colgar("duración máxima", "Tengo que ir cerrando la llamada. Si te falta algo, vuelve a llamar cuando quieras. ¡Un saludo!" if telefono
+                      else "Tengo que ir cerrando la llamada. Si te falta algo, déjalo en el formulario de la web y te llamamos. ¡Un saludo!")
 
-    filtro = crear_filtro_ruido()
+    filtro = crear_filtro_ruido(telefono)
     # close_on_disconnect=False: si se corta la conexión no se cierra la sesión; se le espera (ver _se_va)
     opciones = room_io.RoomOptions(close_on_disconnect=False, audio_input=room_io.AudioInputOptions(noise_cancellation=filtro)) if filtro \
         else room_io.RoomOptions(close_on_disconnect=False)
-    await voz.start(agent=tecnico, room=ctx.room, room_options=opciones)
+    await voz.start(agent=primero, room=ctx.room, room_options=opciones)
     asyncio.create_task(_limite_duracion())
-    await voz.say(SALUDO, allow_interruptions=True)
+    await voz.say(saludo, allow_interruptions=True)
 
 
 if __name__ == "__main__":

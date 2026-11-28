@@ -1,0 +1,19 @@
+# Imagen de Andrés por TELÉFONO (un solo número para varios negocios). Construir desde la raíz del repositorio:
+#   docker build -f fabrica/plantilla/agente/Dockerfile.telefono -t andres-telefono .
+# Qué negocios atiende: TELEFONO_WEBS en las variables del despliegue (p. ej. calderas,aire-acondicionado).
+FROM python:3.13-slim
+ENV PYTHONUNBUFFERED=1
+WORKDIR /app/fabrica/plantilla/agente
+COPY fabrica/plantilla/agente/requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY fabrica/plantilla/agente/agente.py fabrica/plantilla/agente/decir.py fabrica/plantilla/agente/apuntador.py fabrica/plantilla/agente/telefono.py ./
+# Las carpetas <web>/agente de todas las webs (las genera node fabrica/construir.mjs --todas)
+COPY accidentes-trafico/agente /app/accidentes-trafico/agente
+COPY aire-acondicionado/agente /app/aire-acondicionado/agente
+COPY calderas/agente /app/calderas/agente
+COPY fontaneria/agente /app/fontaneria/agente
+COPY herencias/agente /app/herencias/agente
+COPY placas-solares/agente /app/placas-solares/agente
+COPY reformas/agente /app/reformas/agente
+RUN python -m livekit.agents download-files
+CMD ["python", "telefono.py", "start"]

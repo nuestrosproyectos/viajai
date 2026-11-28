@@ -17,15 +17,34 @@ import anthropic
 
 log = logging.getLogger("fabrica")
 
-CAMPOS: tuple[str, ...] = ()
-TIPOS: tuple[str, ...] = ("visita", "llamada")
-SISTEMA = ""
-TEMAS: list[tuple[str, re.Pattern]] = []
+class Apuntador:
+    """El apuntador de UN negocio. Por teléfono, un mismo número atiende varios negocios a la vez
+    (calderas, aire…), así que cada llamada usa el apuntador del negocio que le toca."""
+
+    def __init__(self, web: dict) -> None:
+        self.CAMPOS, self.TIPOS, self.SISTEMA, self.TEMAS = _preparar(web)
+
+    async def apuntar(self, turnos: list[dict], ya: dict | None = None) -> dict:
+        return await _apuntar(self, turnos, ya)
+
+    def tema_de(self, texto: str) -> str:
+        return _tema_de(self.TEMAS, texto)
+
+
+class _Global:
+    """El apuntador de la web (modo de siempre): se configura una vez con configurar(web)."""
+    CAMPOS: tuple[str, ...] = ()
+    TIPOS: tuple[str, ...] = ("visita", "llamada")
+    SISTEMA = ""
+    TEMAS: list[tuple[str, re.Pattern]] = []
 
 
 def configurar(web: dict) -> None:
     """Prepara el apuntador con los campos, tipos y criterios de urgencia de la web."""
-    global CAMPOS, TIPOS, SISTEMA, TEMAS
+    _Global.CAMPOS, _Global.TIPOS, _Global.SISTEMA, _Global.TEMAS = _preparar(web)
+
+
+def _preparar(web: dict):
     CAMPOS = tuple(c["id"] for c in web["campos"])
     TIPOS = tuple(web.get("tipos") or ("visita", "llamada"))
     asis = web["asistente"]["nombre"].upper()
@@ -52,6 +71,7 @@ MUY IMPORTANTE: los datos salen solo de las frases del CLIENTE. Lo que dice {asi
         ("zona", re.compile(r"\b(zona|llegamos a|área metropolitana|provincia)\b", re.I)),
     ]
     TEMAS = [(d, p) for d, p in candidatos if d in destinos]
+    return CAMPOS, TIPOS, SISTEMA, TEMAS
 
 
 _cliente: anthropic.AsyncAnthropic | None = None
@@ -65,6 +85,10 @@ def _api() -> anthropic.AsyncAnthropic:
 
 
 async def apuntar(turnos: list[dict], ya: dict | None = None) -> dict:
+    return await _apuntar(_Global, turnos, ya)
+
+
+async def _apuntar(cfg, turnos: list[dict], ya: dict | None = None) -> dict:
     """turnos: [{"role": "user"|"assistant", "content": str}]. ya: lo que ya está en pantalla.
     Devuelve el JSON del apuntador ({} si falla: nunca tumba la llamada)."""
     guion = "\n".join(("CLIENTE: " if t["role"] == "user" else "ASISTENTE: ") + t["content"].strip() for t in turnos[-24:] if t["content"].strip())
@@ -76,7 +100,7 @@ async def apuntar(turnos: list[dict], ya: dict | None = None) -> dict:
             model=os.getenv("APUNTADOR_MODELO", "claude-haiku-5-5"),
             max_tokens=400,
             thinking={"type": "disabled"},
-            system=[{"type": "text", "text": SISTEMA, "cache_control": {"type": "ephemeral"}}],
+            system=[{"type": "text", "text": cfg.SISTEMA, "cache_control": {"type": "ephemeral"}}],
             messages=[{"role": "user", "content": "CONVERSACIÓN:\n" + guion + "\n\nDevuelve el JSON."}],
         )
         texto = "".join(b.text for b in r.content if b.type == "text")
@@ -85,12 +109,12 @@ async def apuntar(turnos: list[dict], ya: dict | None = None) -> dict:
     except Exception as e:
         log.warning("apuntador: no ha contestado bien (%s)", e)
         return {}
-    return limpiar(datos, turnos)
+    return limpiar(datos, turnos, cfg)
 
 
-def limpiar(datos: dict, turnos: list[dict]) -> dict:
+def limpiar(datos: dict, turnos: list[dict], cfg=_Global) -> dict:
     limpio = {}
-    for c in CAMPOS:
+    for c in cfg.CAMPOS:
         v = datos.get(c)
         if isinstance(v, (str, int)) and str(v).strip() and str(v).strip().lower() not in ("null", "none", "desconocido", "-"):
             limpio[c] = str(v).strip()
@@ -104,14 +128,18 @@ def limpiar(datos: dict, turnos: list[dict]) -> dict:
             limpio["telefono"] = cifras
         else:
             del limpio["telefono"]
-    limpio["tipo"] = datos.get("tipo") if datos.get("tipo") in TIPOS else TIPOS[0]
+    limpio["tipo"] = datos.get("tipo") if datos.get("tipo") in cfg.TIPOS else cfg.TIPOS[0]
     for c in ("urgente", "confirmado", "se_despide"):
         limpio[c] = datos.get(c) is True
     return limpio
 
 
 def tema_de(texto: str) -> str:
-    for destino, patron in TEMAS:
+    return _tema_de(_Global.TEMAS, texto)
+
+
+def _tema_de(temas, texto: str) -> str:
+    for destino, patron in temas:
         if patron.search(texto):
             return destino
     return ""

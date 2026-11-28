@@ -42,6 +42,7 @@ Una herramienta para crear, para cualquier negocio, una web como Reparo y Herenc
 - OEPM y EUIPO: sin comprobar en las cuatro marcas (hacerlo a mano en el Localizador de marcas).
 - Autores de varias fotos de Pexels: sin apuntar (pexels.com bloqueado).
 - Llamada de voz real: sin probar.
+- Teléfono (28-11-2026, Juan): Andrés en el móvil de Juan (Orange) con desvío a un número de Zadarma; saludo «Hola, soy Andrés, el técnico virtual. ¿Qué te pasa?»; un número para todos los negocios (recepción que pasa al negocio). Hecho `fabrica/plantilla/agente/telefono.py` + guía `fabrica/TELEFONO.md`; probado sin llamada real (17/17). Falta: claves, número y prueba real (con OK de Juan).
 
 ## Pendiente (al cerrar el 27-11-2026)
 - Juan: datos reales de cada negocio (teléfonos, horarios, precios propios, garantías, años), OEPM de las 4 marcas, revisión de cada `revision-profesional.md` por el profesional del sector.
