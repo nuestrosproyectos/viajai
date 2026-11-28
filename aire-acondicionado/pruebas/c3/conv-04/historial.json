@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Tengo un aire de hace 15 años que ha dejado de enfriar. En la etiqueta pone R-22. ¿Merece la pena arreglarlo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Con quince años y R-22, suele compensar cambiarlo: el R-22, el gas antiguo, ya no se puede recargar, y si ha perdido gas, lo razonable es uno nuevo. La visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te reservo la visita?\n<ficha>{\"que\":\"Valorar reparar o cambiar\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.\",\"porDecir\":\"si es el condensador, el ventilador, la sonda o el desagüe, casi siempre compensa reparar · si cambia, unas 100 frigorías por metro cuadrado, y los nuevos llevan R-32\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Con quince años y R-22, suele compensar cambiarlo: el R-22, el gas antiguo, ya no se puede recargar, y si ha perdido gas, lo razonable es uno nuevo. La visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te reservo la visita?\n<ficha>{\"que\":\"Valorar reparar o cambiar\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.\",\"porDecir\":\"si es el condensador, el ventilador, la sonda o el desagüe, casi siempre compensa reparar · si cambia, unas 100 frigorías por metro cuadrado, y los nuevos llevan R-32\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

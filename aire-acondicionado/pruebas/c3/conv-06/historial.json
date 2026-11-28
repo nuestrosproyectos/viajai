@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Buenas tardes. Tengo 82 años y el aparato no echa nada de frío. Estoy muy acalorada, ¿pueden venir pronto?"
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo, con este calor. Busque la habitación más fresca y beba agua; si se marea o se confunde, llame al 112. Por el calor, la intentamos antes. La visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Se la reservo?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"El aparato no echa frío; usted tiene 82 años y mucho calor en casa\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"Lo antes posible, por el calor\",\"orientacion\":\"Busque la habitación más fresca y beba agua; si se marea o se confunde, llame al 112.\",\"porDecir\":\"persianas bajadas y ventilador\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Entiendo, con este calor. Busque la habitación más fresca y beba agua; si se marea o se confunde, llame al 112. Por el calor, la intentamos antes. La visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Se la reservo?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"El aparato no echa frío; usted tiene 82 años y mucho calor en casa\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"Lo antes posible, por el calor\",\"orientacion\":\"Busque la habitación más fresca y beba agua; si se marea o se confunde, llame al 112.\",\"porDecir\":\"persianas bajadas y ventilador\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

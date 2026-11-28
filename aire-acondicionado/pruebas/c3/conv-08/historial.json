@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "¿60 euros solo por venir a mirarlo? Eso es carísimo. Si me lo dejáis en 30 os llamo."
+ },
+ {
+  "role": "assistant",
+  "content": "Es un gasto, lo entiendo. Son cincuenta euros más IVA por el desplazamiento y el diagnóstico, y si reparamos, se descuentan. No hacemos rebajas, pero el precio de la reparación te lo damos por escrito antes de tocar nada. ¿Te reservo la visita?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería son cincuenta euros más IVA, que se descuentan si reparamos.\",\"porDecir\":\"en Granada se usa como frío y como calefacción · se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Es un gasto, lo entiendo. Son cincuenta euros más IVA por el desplazamiento y el diagnóstico, y si reparamos, se descuentan. No hacemos rebajas, pero el precio de la reparación te lo damos por escrito antes de tocar nada. ¿Te reservo la visita?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería son cincuenta euros más IVA, que se descuentan si reparamos.\",\"porDecir\":\"en Granada se usa como frío y como calefacción · se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
