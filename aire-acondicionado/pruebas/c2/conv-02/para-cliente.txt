@@ -1,0 +1,31 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Antonio, de Maracena, split de 6 años (R-410A). El año pasado otro técnico te lo cargó y este verano vuelve a enfriar poco. Insistes una vez en que solo quieres la carga, sin líos. Si te explican bien por qué y el precio, aceptas que vayan. Datos: Antonio, 655 410 220, Maracena, calle Real 14, por la tarde.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Grado Justo) ===
+TÚ (cliente): Recárgame el gas y ya, que el año pasado también se quedó sin gas. ¿Cuánto me cobras?
+
+Andrés (asistente de la web): Recargar sin repararla es pagar dos veces: si se quedó sin gas, hay una fuga. Buscarla, repararla y recargar suele ir, orientativamente, de ciento veinte a doscientos cincuenta euros, más si es complicada. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?
+
+TÚ (cliente): Ya, pero yo solo quiero que me la carguen, sin líos. ¿No se puede?
+
+Andrés (asistente de la web): Entiendo, pero el gas no se gasta: si falta, hay una fuga, y lo correcto es buscarla, repararla, hacer vacío y cargar. Solo una empresa habilitada puede hacerlo, y lo somos. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?
+
+TÚ (cliente): Vale, tiene sentido. Pues reserva la visita
+
+Andrés (asistente de la web): Perfecto, te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono?
+
+TÚ (cliente): Antonio, 655 410 220
+
+Andrés (asistente de la web): Gracias, Antonio. Y mientras llega el técnico, no uses sprays de recarga. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+
+TÚ (cliente): Maracena, calle Real 14. Por la tarde
+
+Andrés (asistente de la web): Te apunto, Antonio: teléfono seis cinco cinco, cuatro uno cero, dos dos cero; calle Real 14, en Maracena, por la tarde. ¿Está todo bien?
+
+TÚ (cliente): Sí, todo bien
+
+Andrés (asistente de la web): Perfecto, Antonio. Queda enviada la solicitud: te llamamos para confirmar el día y la hora de la visita por la tarde. ¿Necesitas algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===

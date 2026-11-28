@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Ogíjares, calle Mayor 2. Por la mañana"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Manuel. Te confirmo: teléfono seis nueve nueve, cinco uno dos, cero cuatro cuatro; calle Mayor 2, en Ogíjares, por la mañana. Y si el ruido es de suciedad, una limpieza anual suele rondar los cien euros de mercado. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Hace un ruido fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"Calle Mayor 2\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Ruido fuerte al arrancar: lo más probable son piezas sueltas, el filtro o la turbina sucia; si es un silbido continuo, puede ser una fuga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Manuel. Te confirmo: teléfono seis nueve nueve, cinco uno dos, cero cuatro cuatro; calle Mayor 2, en Ogíjares, por la mañana. Y si el ruido es de suciedad, una limpieza anual suele rondar los cien euros de mercado. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Hace un ruido fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"Ogíjares\",\"direccion\":\"Calle Mayor 2\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Ruido fuerte al arrancar: lo más probable son piezas sueltas, el filtro o la turbina sucia; si es un silbido continuo, puede ser una fuga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

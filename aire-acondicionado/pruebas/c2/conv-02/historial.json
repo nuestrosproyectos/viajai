@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Sí, todo bien"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Antonio. Queda enviada la solicitud: te llamamos para confirmar el día y la hora de la visita por la tarde. ¿Necesitas algo más?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se le ha quedado sin gas; también se quedó el año pasado\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena\",\"direccion\":\"Calle Real 14\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>(registrado)</aviso>",
+  "original": "Perfecto, Antonio. Queda enviada la solicitud: te llamamos para confirmar el día y la hora de la visita por la tarde. ¿Necesitas algo más?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se le ha quedado sin gas; también se quedó el año pasado\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena\",\"direccion\":\"Calle Real 14\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.\",\"porDecir\":\"\",\"fase\":\"registrado\"}</ficha>\n<aviso>{\"tipo\":\"visita\",\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se le ha quedado sin gas; también se quedó el año pasado\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena\",\"direccion\":\"Calle Real 14\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"urgente\":false,\"notas\":\"Pidió solo que le cargaran el gas. Tras explicarle que hay que buscar la fuga, reparar y hacer vacío antes de cargar, acepta la visita. Se ha quedado sin gas este año y también el anterior. Preguntó cuánto cobramos: se le dio la horquilla orientativa de buscar la fuga, reparar y recargar (120-250 €, más si es complicada). Marca, años, gas y si la máquina de fuera arranca: no dichos. Quiere visita por la tarde, en Maracena, calle Real 14.\"}</aviso>"
  }
 ]
