@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Recárgame el gas y ya, que el año pasado también se quedó sin gas. ¿Cuánto me cobras?
+
+ANDRÉS: Recargar sin repararla es pagar dos veces: si se quedó sin gas, hay una fuga. Buscarla, repararla y recargar suele ir, orientativamente, de ciento veinte a doscientos cincuenta euros, más si es complicada. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?
+<ficha>{"que":"Cargar gas","equipo":"","problema":"Se le ha quedado sin gas; también se quedó el año pasado","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.","porDecir":"Lo correcto es localizar la fuga, repararla, hacer vacío y cargar · Solo una empresa habilitada en gases fluorados puede cargarlo, y nosotros lo somos","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Ya, pero yo solo quiero que me la carguen, sin líos. ¿No se puede?
+
+ANDRÉS: Entiendo, pero el gas no se gasta: si falta, hay una fuga, y lo correcto es buscarla, repararla, hacer vacío y cargar. Solo una empresa habilitada puede hacerlo, y lo somos. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?
+<ficha>{"que":"Cargar gas","equipo":"","problema":"Se le ha quedado sin gas; también se quedó el año pasado","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, tiene sentido. Pues reserva la visita
+
+ANDRÉS: Perfecto, te reservo la visita, de sesenta euros con cincuenta que se descuentan si reparamos. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"","problema":"Se le ha quedado sin gas; también se quedó el año pasado","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Antonio, 655 410 220
+
+ANDRÉS: Gracias, Antonio. Y mientras llega el técnico, no uses sprays de recarga. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"","problema":"Se le ha quedado sin gas; también se quedó el año pasado","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Maracena, calle Real 14. Por la tarde
+
+ANDRÉS: Te apunto, Antonio: teléfono seis cinco cinco, cuatro uno cero, dos dos cero; calle Real 14, en Maracena, por la tarde. ¿Está todo bien?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"","problema":"Se le ha quedado sin gas; también se quedó el año pasado","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"Maracena","direccion":"Calle Real 14","franja":"Por la tarde","inicio":"","orientacion":"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Antonio. Queda enviada la solicitud: te llamamos para confirmar el día y la hora de la visita por la tarde. ¿Necesitas algo más?
+<ficha>{"que":"Buscar fuga y cargar gas","equipo":"","problema":"Se le ha quedado sin gas; también se quedó el año pasado","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"Maracena","direccion":"Calle Real 14","franja":"Por la tarde","inicio":"","orientacion":"Localizar y reparar la fuga antes de cargar; la visita del técnico la busca.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Buscar fuga y cargar gas","equipo":"","problema":"Se le ha quedado sin gas; también se quedó el año pasado","exterior":"","nombre":"Antonio","telefono":"655 410 220","municipio":"Maracena","direccion":"Calle Real 14","franja":"Por la tarde","inicio":"","urgente":false,"notas":"Pidió solo que le cargaran el gas. Tras explicarle que hay que buscar la fuga, reparar y hacer vacío antes de cargar, acepta la visita. Se ha quedado sin gas este año y también el anterior. Preguntó cuánto cobramos: se le dio la horquilla orientativa de buscar la fuga, reparar y recargar (120-250 €, más si es complicada). Marca, años, gas y si la máquina de fuera arranca: no dichos. Quiere visita por la tarde, en Maracena, calle Real 14."}</aviso>

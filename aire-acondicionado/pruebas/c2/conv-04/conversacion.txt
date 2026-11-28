@@ -1,0 +1,28 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Tengo un aire de hace 15 años que ha dejado de enfriar. En la etiqueta pone R-22. ¿Merece la pena arreglarlo?
+
+ANDRÉS: El R-22 no se puede recargar desde 2015: si pierde gas o se rompe el compresor, lo razonable es cambiarlo. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuenta si reparamos, para valorarlo?
+<ficha>{"que":"Valorar si reparar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.","porDecir":"Con 10 o 15 años, si el compresor o la placa no tienen repuesto, suele compensar uno nuevo · Condensador, ventilador, sonda o desagüe casi siempre compensa reparar","fase":"proponiendo"}</ficha>
+<mostrar>gas</mostrar>
+
+CLIENTE: Vale, entiendo. Que venga alguien a verlo y me diga lo que cuesta uno nuevo, reserva la visita
+
+ANDRÉS: Perfecto, te apunto la visita. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y con quince años, si el compresor o la placa no tienen repuesto, suele compensar uno nuevo.
+<ficha>{"que":"Valorar si reparar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.","porDecir":"Condensador, ventilador, sonda o desagüe casi siempre compensa reparar","fase":"datos"}</ficha>
+
+CLIENTE: Paco, 633 201 456
+
+ANDRÉS: Gracias, Paco. Si lo que falla es el condensador, el ventilador, la sonda o el desagüe, casi siempre compensa reparar. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Valorar si reparar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, en la Chana, calle Andrés Segovia 20. Por la mañana
+
+ANDRÉS: Perfecto, Paco. Te apunto: teléfono seis tres tres, dos cero uno, cuatro cinco seis; calle Andrés Segovia 20, en la Chana, Granada, por la mañana. ¿Está todo bien?
+<ficha>{"que":"Valorar si reparar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"Granada","direccion":"Calle Andrés Segovia 20, La Chana","franja":"Por la mañana","inicio":"","orientacion":"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está todo bien
+
+ANDRÉS: Perfecto, Paco, queda enviada la solicitud. Apunto que te viene mejor por la mañana y te llamamos para confirmar el día y la hora de la visita. ¿Necesitas algo más?
+<ficha>{"que":"Valorar si reparar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"Granada","direccion":"Calle Andrés Segovia 20, La Chana","franja":"Por la mañana","inicio":"","orientacion":"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Valorar si reparar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"Paco","telefono":"633 201 456","municipio":"Granada","direccion":"Calle Andrés Segovia 20, La Chana","franja":"Por la mañana","inicio":"","urgente":false,"notas":"Aparato de 15 años con R-22 que ha dejado de enfriar; la etiqueta pone R-22. Se le dijo que el R-22 no se puede recargar y que, si pierde gas o rompe el compresor, lo razonable es cambiarlo. Quiere la visita para que el técnico valore si compensa reparar o cambiar. No ha dicho marca, si la máquina de fuera arranca, código ni dónde está la máquina de fuera. Confirmó los datos; prefiere por la mañana."}</aviso>

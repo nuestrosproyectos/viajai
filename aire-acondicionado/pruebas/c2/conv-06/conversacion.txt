@@ -1,0 +1,23 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Buenas tardes. Tengo 82 años y el aparato no echa nada de frío. Estoy muy acalorada, ¿pueden venir pronto?
+
+ANDRÉS: Con este calor, busque la habitación más fresca, beba agua aunque no tenga sed y, si se marea o se confunde, llame al 112. Le apunto la visita urgente, sesenta euros con cincuenta que se descuentan si reparamos: ¿me dice su nombre y un teléfono?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"No echa nada de frío; hace mucho calor en casa y tiene 82 años","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.","porDecir":"Persianas bajadas y ventilador, mientras llega el técnico · Mirar que el mando esté en copo, que es el modo de frío","fase":"datos"}</ficha>
+<mostrar>plazo</mostrar>
+
+CLIENTE: Gracias, hijo. Me llamo Encarnación y mi teléfono es el 958 221 304. Estoy acalorada pero bien, sin mareos.
+
+ANDRÉS: Gracias, Encarnación. Con el calor, la visita va antes; mientras, baje las persianas y ponga el ventilador. ¿En qué municipio y calle vive, y le viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"No echa nada de frío; hace mucho calor en casa y tiene 82 años","exterior":"","nombre":"Encarnación","telefono":"958 221 304","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.","porDecir":"Mirar que el mando esté en copo, que es el modo de frío","fase":"datos"}</ficha>
+
+CLIENTE: Vivo en Granada, en el Realejo, calle Santiago número 6, primero. Por la mañana me viene mejor, hijo.
+
+ANDRÉS: Mientras, si el mando está en copo, que es el modo de frío, compruébelo. Le repito: Encarnación, teléfono nueve cinco ocho, dos dos uno, tres cero cuatro, calle Santiago número seis, primero, en el Realejo, por la mañana. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"No echa nada de frío; hace mucho calor en casa y tiene 82 años","exterior":"","nombre":"Encarnación","telefono":"958 221 304","municipio":"Granada","direccion":"Realejo, calle Santiago número 6, primero","franja":"Por la mañana","inicio":"","orientacion":"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, hijo, todo está bien. Gracias
+
+ANDRÉS: Perfecto, Encarnación. Su solicitud, marcada como urgente, ya queda enviada: le llamamos para confirmar el día y la hora, por la mañana. ¿Necesita algo más?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"No echa nada de frío; hace mucho calor en casa y tiene 82 años","exterior":"","nombre":"Encarnación","telefono":"958 221 304","municipio":"Granada","direccion":"Realejo, calle Santiago número 6, primero","franja":"Por la mañana","inicio":"","orientacion":"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"","problema":"No echa nada de frío; hace mucho calor en casa","exterior":"","nombre":"Encarnación","telefono":"958 221 304","municipio":"Granada","direccion":"Realejo, calle Santiago número 6, primero","franja":"Por la mañana","inicio":"","urgente":true,"notas":"El aparato no echa nada de frío. Hace mucho calor en casa. Quien escribe tiene 82 años y dice que está con calor pero bien, sin mareos. Pide que vengan pronto. No dice marca, años ni gas del aparato; no sabe si la máquina de fuera arranca ni hay código. Vivienda: Realejo, calle Santiago número 6, primero. Prefiere por la mañana. No ha mandado fotos."}</aviso>

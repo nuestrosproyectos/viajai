@@ -1,0 +1,38 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: ¿60 euros solo por venir a mirarlo? Eso es carísimo. Si me lo dejáis en 30 os llamo.
+
+ANDRÉS: Entiendo que parezca mucho, pero cubre el desplazamiento y el diagnóstico en tu casa, y se descuenta si reparamos. No bajamos precios: el de la reparación te llega por escrito antes de hacer nada. ¿Te reservo la visita de sesenta euros con cincuenta?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita por avería se descuenta si reparamos; el precio de la reparación va por escrito antes de hacer nada.","porDecir":"Desglosar: aparato, mano de obra y metros · En Granada el aire sirve de frío y de calefacción · Se puede empezar por la estancia más necesaria y preinstalar las demás","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: En internet he visto algunos más baratos. ¿No me lo podéis dejar en 40 aunque sea?
+
+ANDRÉS: Lo que sí puedo decirte es que si reparamos, esos sesenta euros con cincuenta se descuentan del arreglo, así que no es un gasto extra. No puedo rebajarla. ¿Te reservo la visita?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita por avería se descuenta si reparamos; el precio de la reparación va por escrito antes de hacer nada.","porDecir":"En Granada el aire sirve de frío y de calefacción · Se puede empezar por la estancia más necesaria y preinstalar las demás","fase":"proponiendo"}</ficha>
+
+CLIENTE: Bueno, vale, qué remedio. Reserva la visita
+
+ANDRÉS: Perfecto, te apunto la visita, de sesenta euros con cincuenta que se descuentan si reparamos. En Granada, además, el aire sirve de calefacción en invierno. Antes, ¿qué le pasa al aparato: no enfría, gotea o hace ruido?
+<ficha>{"que":"","equipo":"","problema":"","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"La visita por avería se descuenta si reparamos; el precio de la reparación va por escrito antes de hacer nada.","porDecir":"Se puede empezar por la estancia más necesaria y preinstalar las demás","fase":"entendiendo"}</ficha>
+
+CLIENTE: Hace un ruido fuerte al arrancar
+
+ANDRÉS: Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; si es un silbido continuo, puede ser una fuga. Solo es para llamarte y organizar la visita: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Hace un ruido fuerte al arrancar","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ruido fuerte al arrancar: lo más probable son piezas sueltas, el filtro o la turbina sucia; si es un silbido continuo, puede ser una fuga.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Manuel, 699 512 044
+
+ANDRÉS: Gracias, Manuel. Mientras, mira si los filtros de dentro están sucios, con el aire apagado. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Hace un ruido fuerte al arrancar","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Ruido fuerte al arrancar: lo más probable son piezas sueltas, el filtro o la turbina sucia; si es un silbido continuo, puede ser una fuga.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Ogíjares, calle Mayor 2. Por la mañana
+
+ANDRÉS: Perfecto, Manuel. Te confirmo: teléfono seis nueve nueve, cinco uno dos, cero cuatro cuatro; calle Mayor 2, en Ogíjares, por la mañana. Y si el ruido es de suciedad, una limpieza anual suele rondar los cien euros de mercado. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Hace un ruido fuerte al arrancar","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares","direccion":"Calle Mayor 2","franja":"Por la mañana","inicio":"","orientacion":"Ruido fuerte al arrancar: lo más probable son piezas sueltas, el filtro o la turbina sucia; si es un silbido continuo, puede ser una fuga.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Manuel, queda enviada la solicitud de la visita por la mañana, de sesenta euros con cincuenta que se descuentan si reparamos. Te llamamos para confirmar la hora. ¿Necesitas algo más?
+<ficha>{"que":"Reparar una avería","equipo":"","problema":"Hace un ruido fuerte al arrancar","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares","direccion":"Calle Mayor 2","franja":"Por la mañana","inicio":"","orientacion":"Ruido fuerte al arrancar: lo más probable son piezas sueltas, el filtro o la turbina sucia; si es un silbido continuo, puede ser una fuga.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"","problema":"Hace un ruido fuerte al arrancar","exterior":"","nombre":"Manuel","telefono":"699 512 044","municipio":"Ogíjares","direccion":"Calle Mayor 2","franja":"Por la mañana","inicio":"","urgente":false,"notas":"Avería: hace un ruido fuerte al arrancar. No dice si la máquina de fuera arranca, ni años, marca, gas o códigos. Quiere la visita por avería (60,50 €, se descuenta si reparamos); antes pidió que la bajáramos a 40 € y no se le hizo. Prefiere por la mañana. Compara con precios de internet."}</aviso>

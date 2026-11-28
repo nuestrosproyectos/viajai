@@ -1,0 +1,28 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Hola, mi aire no enfría. La de dentro echa aire pero la de fuera no arranca y en la pantalla sale E4. Es un LG.
+
+ANDRÉS: Si dentro sopla y fuera no arranca, lo más probable es el condensador de arranque, la pieza que pone en marcha el motor y es barata. Anota el E4 antes de tocar nada. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuentan si reparamos?
+<ficha>{"que":"Reparar una avería","equipo":"LG","problema":"La de dentro sopla, la de fuera no arranca, código E4 en pantalla","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.","porDecir":"Si tiene más de diez o quince años, suele compensar cambiarlo · Limpiar los filtros de dentro cada dos semanas en verano si se usa mucho","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Vale, sí, reserva la visita por favor
+
+ANDRÉS: Perfecto, te apunto la visita. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y si tu aire tiene más de diez o quince años, suele compensar cambiarlo más que repararlo.
+<ficha>{"que":"Reparar una avería","equipo":"LG","problema":"La de dentro sopla, la de fuera no arranca, código E4 en pantalla","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.","porDecir":"Limpiar los filtros de dentro cada dos semanas en verano si se usa mucho","fase":"datos"}</ficha>
+
+CLIENTE: Lucía, 644 778 120
+
+ANDRÉS: Gracias, Lucía. Y en verano, limpia los filtros de dentro cada dos semanas si lo usas mucho, que un filtro sucio lo fuerza. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Reparar una avería","equipo":"LG","problema":"La de dentro sopla, la de fuera no arranca, código E4 en pantalla","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, en el Zaidín, calle Palencia 10. Por la mañana mejor
+
+ANDRÉS: Perfecto, Lucía. Te apunto: teléfono seis cuatro cuatro, siete siete ocho, uno dos cero; calle Palencia 10, en el Zaidín, Granada, por la mañana. Hasta la visita, no reinicies el aire más de una vez. ¿Está todo bien?
+<ficha>{"que":"Reparar una avería","equipo":"LG","problema":"La de dentro sopla, la de fuera no arranca, código E4 en pantalla","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"Granada","direccion":"Calle Palencia 10, Zaidín","franja":"Por la mañana","inicio":"","orientacion":"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Lucía, queda enviada la solicitud. Apunto que te viene mejor por la mañana y te llamamos para confirmar el día y la hora de la visita. Hasta entonces, no reinicies el aire más de una vez. ¿Necesitas algo más?
+<ficha>{"que":"Reparar una avería","equipo":"LG","problema":"La de dentro sopla, la de fuera no arranca, código E4 en pantalla","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"Granada","direccion":"Calle Palencia 10, Zaidín","franja":"Por la mañana","inicio":"","orientacion":"Anotar el E4 y no reiniciar más de una vez; la visita del técnico revisa el condensador de arranque o la placa.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Reparar una avería","equipo":"LG","problema":"La de dentro sopla, la de fuera no arranca, código E4 en pantalla","exterior":"","nombre":"Lucía","telefono":"644 778 120","municipio":"Granada","direccion":"Calle Palencia 10, Zaidín","franja":"Por la mañana","inicio":"","urgente":false,"notas":"Avería de aire LG: la de dentro sopla y la de fuera no arranca; código E4 en pantalla, anotado. Pide no reiniciar más de una vez. No ha dicho años del aparato ni gas. Revisar condensador de arranque o placa. Visita en calle Palencia 10, Zaidín, Granada, por la mañana. Quiere que le llamemos para confirmar día y hora. No preguntó precios; se le dio la visita por avería de 60,50 €, que se descuenta si repara."}</aviso>

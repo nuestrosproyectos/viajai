@@ -1,0 +1,34 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Vivo en un bloque y quiero poner un split. La máquina de fuera la pondría en la fachada que da a la calle. ¿Necesito permiso?
+
+ANDRÉS: Lo primero es hablarlo con el presidente o el administrador de la comunidad, porque la fachada es de todos los vecinos; los tribunales lo miran caso a caso. La visita para el presupuesto es gratis, y el técnico lo confirma allí: ¿te reservo una?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere poner un split en un piso de bloque","exterior":"Fachada que da a la calle","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.","porDecir":"Sin perforar elementos comunes ni alterar la fachada suele haber menos problema · Si ya hay preinstalación común, el Supremo ha ordenado retirar aparatos de fachada · No hay una prohibición general nueva de aires en fachada · El desagüe lo conduce el técnico","fase":"proponiendo"}</ficha>
+<mostrar>comunidad</mostrar>
+
+CLIENTE: Es que he leído que ahora está prohibido poner aires en la fachada, ¿es verdad?
+
+ANDRÉS: No hay una prohibición general nueva; los tribunales lo miran caso a caso. Sin perforar elementos comunes ni alterar la fachada suele haber menos problema. ¿Te reservo la visita del técnico, que es gratis?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere poner un split en un piso de bloque","exterior":"Fachada que da a la calle","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.","porDecir":"Si ya hay preinstalación común, el Supremo ha ordenado retirar aparatos de fachada · El desagüe lo conduce el técnico","fase":"proponiendo"}</ficha>
+<mostrar>comunidad</mostrar>
+
+CLIENTE: Vale, entonces no está prohibido. Reserva la visita para el presupuesto
+
+ANDRÉS: Perfecto, te apunto la visita, que es gratis. Y ojo: si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere poner un split en un piso de bloque","exterior":"Fachada que da a la calle","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.","porDecir":"El desagüe lo conduce el técnico","fase":"datos"}</ficha>
+
+CLIENTE: Javier, 688 302 119
+
+ANDRÉS: Gracias, Javier. Y el desagüe, en un bloque, lo conduce el técnico en la visita. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere poner un split en un piso de bloque","exterior":"Fachada que da a la calle","nombre":"Javier","telefono":"688 302 119","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Granada, en los Pajaritos, calle Arabial 70, 4.º A. Mejor por la tarde
+
+ANDRÉS: Perfecto, Javier. Te apunto: teléfono seis ocho ocho, tres cero dos, uno uno nueve; calle Arabial 70, 4.º A, en los Pajaritos, Granada, por la tarde. ¿Está todo bien?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere poner un split en un piso de bloque","exterior":"Fachada que da a la calle","nombre":"Javier","telefono":"688 302 119","municipio":"Granada","direccion":"Calle Arabial 70, 4.º A, Pajaritos","franja":"Por la tarde","inicio":"","orientacion":"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien
+
+ANDRÉS: Perfecto, Javier. Queda enviada la solicitud: te llamamos para confirmar el día y la hora de la visita de presupuesto, por la tarde. ¿Necesitas algo más?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere poner un split en un piso de bloque","exterior":"Fachada que da a la calle","nombre":"Javier","telefono":"688 302 119","municipio":"Granada","direccion":"Calle Arabial 70, 4.º A, Pajaritos","franja":"Por la tarde","inicio":"","orientacion":"Hablarlo antes con el presidente o el administrador; el técnico confirma si la máquina cabe en la fachada.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Instalar aire nuevo","equipo":"","problema":"Quiere poner un split en un piso de bloque","exterior":"Fachada que da a la calle","nombre":"Javier","telefono":"688 302 119","municipio":"Granada","direccion":"Calle Arabial 70, 4.º A, Pajaritos","franja":"Por la tarde","inicio":"","urgente":false,"notas":"Visita de presupuesto para instalar un split en un piso de bloque. La máquina de fuera iría en la fachada que da a la calle. Preguntó si necesita permiso: se le indicó que lo hable antes con el presidente o el administrador, que los tribunales lo miran caso a caso y que no hay una prohibición general nueva de aires en fachada. Se le explicó que, si el edificio ya tiene preinstalación común, el Supremo ha ordenado retirar aparatos de fachada. Metros y orientación de la habitación, si hay preinstalación y marca: no dichos. Quiere visita por la tarde, en Pajaritos (Granada), calle Arabial 70, 4.º A."}</aviso>

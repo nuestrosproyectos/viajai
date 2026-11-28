@@ -1,0 +1,28 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Grado Justo. Cuéntame qué le pasa a tu aire o qué habitación quieres enfriar y te digo lo más probable, lo que suele costar y te reservo la visita del técnico.
+
+CLIENTE: Quiero poner un aire en el salón, tiene unos 25 metros. ¿Cuánto me costaría?
+
+ANDRÉS: Para veinticinco metros, lo habitual es un equipo de unas dos mil seiscientas a tres mil frigorías, que instalado con el aparato suele costar entre ochocientos y mil doscientos euros, orientativo. La visita para el presupuesto es gratis: ¿te reservo una?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere enfriar el salón, unos 25 m²","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.","porDecir":"Lo que más lo encarece: tubería de más de tres metros, altura, muros de hormigón o piedra y línea eléctrica nueva · Sol por la tarde o último piso cambian la potencia que necesita","fase":"proponiendo"}</ficha>
+<mostrar>presupuesto</mostrar>
+
+CLIENTE: Vale, perfecto, reserva la visita
+
+ANDRÉS: Perfecto, te apunto la visita, que es gratis. Solo es para llamarte y organizarla: ¿me dices tu nombre y un teléfono? Y lo que más encarece la instalación es la tubería de más de tres metros, o un muro de hormigón o piedra.
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere enfriar el salón, unos 25 m²","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.","porDecir":"Sol por la tarde o último piso cambian la potencia que necesita","fase":"datos"}</ficha>
+
+CLIENTE: Marta, 622 145 879
+
+ANDRÉS: Gracias, Marta. Y si te da el sol por la tarde o es el último piso, sube un poco la potencia. ¿En qué municipio y calle estás, y te viene mejor por la mañana o por la tarde?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere enfriar el salón, unos 25 m²","exterior":"","nombre":"Marta","telefono":"622 145 879","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Armilla, calle Granada 33. Mejor el jueves por la tarde
+
+ANDRÉS: Perfecto, Marta. Te apunto: teléfono seis dos dos, uno cuatro cinco, ocho siete nueve; calle Granada 33, en Armilla, y que te viene mejor el jueves por la tarde. ¿Está todo bien?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere enfriar el salón, unos 25 m²","exterior":"","nombre":"Marta","telefono":"622 145 879","municipio":"Armilla","direccion":"Calle Granada 33","franja":"Jueves por la tarde","inicio":"","orientacion":"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo correcto
+
+ANDRÉS: Perfecto, Marta, queda enviada la solicitud. Apunto que te viene mejor el jueves por la tarde y te llamamos para confirmar la hora. ¿Necesitas algo más?
+<ficha>{"que":"Instalar aire nuevo","equipo":"","problema":"Quiere enfriar el salón, unos 25 m²","exterior":"","nombre":"Marta","telefono":"622 145 879","municipio":"Armilla","direccion":"Calle Granada 33","franja":"Jueves por la tarde","inicio":"","orientacion":"Un equipo de unas dos mil seiscientas a tres mil frigorías; el técnico mira la habitación, el sol y dónde iría la máquina de fuera.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"visita","que":"Instalar aire nuevo","equipo":"","problema":"Quiere enfriar el salón, unos 25 m²","exterior":"","nombre":"Marta","telefono":"622 145 879","municipio":"Armilla","direccion":"Calle Granada 33","franja":"Jueves por la tarde","inicio":"","urgente":false,"notas":"Presupuesto de instalación de aire en el salón, unos 25 m². Orientativo: 2.600-3.000 frigorías; aparato instalado del orden de 800-1.200 €, orientativo. Pregunta cuánto costaría y pidió la visita. No ha dicho orientación, sol por la tarde, piso, preinstalación ni dónde iría la máquina de fuera. Prefiere el jueves por la tarde. Confirmó los datos."}</aviso>
