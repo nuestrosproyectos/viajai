@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Si es de gas, cada dos años; si es de gasóleo, cada año. De media cuesta unos noventa y cinco euros, orientativo, aunque va de cincuenta y siete a doscientos diez según la empresa. ¿Tu caldera es de gas o de gasóleo?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión cada dos años si es de gas, cada año si es de gasóleo; de media unos 95 € orientativo, según la empresa.\",\"porDecir\":\"la revisión deja un certificado que hay que guardar · la inspección del gas es otra cosa: cada cinco años, la hace la distribuidora y se cobra en la factura\",\"fase\":\"orientando\"}</ficha>",
   "original": "Si es de gas, cada dos años; si es de gasóleo, cada año. De media cuesta unos noventa y cinco euros, orientativo, aunque va de cincuenta y siete a doscientos diez según la empresa. ¿Tu caldera es de gas o de gasóleo?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión cada dos años si es de gas, cada año si es de gasóleo; de media unos 95 € orientativo, según la empresa.\",\"porDecir\":\"la revisión deja un certificado que hay que guardar · la inspección del gas es otra cosa: cada cinco años, la hace la distribuidora y se cobra en la factura\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Es de gas natural. Oye, ¿esta revisión es la misma que la del gas que me cobran en la factura?"
  }
 ]

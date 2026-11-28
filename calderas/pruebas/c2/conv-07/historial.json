@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "No abras. La inspección del gas es cada cinco años, avisa por carta y se cobra en la factura. Compruébalo en el teléfono de tu factura y no pagues. ¿Te reservo la visita del técnico, sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"averia\":\"Visita de alguien de la compañía del gas que pide revisar la caldera hoy\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar; comprobar en el teléfono de la factura. La inspección del gas es cada cinco años, avisada por carta y cobrada en la factura.\",\"porDecir\":\"si sospecha, avise a la policía · la revisión de la caldera es distinta: si es de gas, cada dos años, con certificado que hay que guardar\",\"fase\":\"orientando\"}</ficha>",
   "original": "No abras. La inspección del gas es cada cinco años, avisa por carta y se cobra en la factura. Compruébalo en el teléfono de tu factura y no pagues. ¿Te reservo la visita del técnico, sesenta euros con cincuenta, que se descuentan si reparamos?\n<ficha>{\"averia\":\"Visita de alguien de la compañía del gas que pide revisar la caldera hoy\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar; comprobar en el teléfono de la factura. La inspección del gas es cada cinco años, avisada por carta y cobrada en la factura.\",\"porDecir\":\"si sospecha, avise a la policía · la revisión de la caldera es distinta: si es de gas, cada dos años, con certificado que hay que guardar\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, pues no le abro, a mí no me llegó ninguna carta. Oye, ¿vosotros podríais revisarme el calentador? Es de bombona de butano."
  }
 ]
