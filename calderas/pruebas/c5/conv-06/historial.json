@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "No sé hacerlo, mejor que lo haga el técnico. Me llamo Manuel y mi teléfono es el 655 222 333. Gracias."
+ },
+ {
+  "role": "assistant",
+  "content": "Hace bien en dejarlo al técnico. Lo habitual es en 24 a 48 horas laborables, y por su edad, antes. ¿En qué municipio y calle y número está la vivienda, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Radiadores fríos, con agua caliente\",\"caldera\":\"\",\"codigo\":\"La aguja en 0,3, creo\",\"energia\":\"\",\"prioridad\":\"Persona de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.\",\"porDecir\":\"las visitas son en horario laborable, no de noche ni en fin de semana\",\"fase\":\"datos\"}</ficha>",
+  "original": "Hace bien en dejarlo al técnico. Lo habitual es en 24 a 48 horas laborables, y por su edad, antes. ¿En qué municipio y calle y número está la vivienda, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Radiadores fríos, con agua caliente\",\"caldera\":\"\",\"codigo\":\"La aguja en 0,3, creo\",\"energia\":\"\",\"prioridad\":\"Persona de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.\",\"porDecir\":\"las visitas son en horario laborable, no de noche ni en fin de semana\",\"fase\":\"datos\"}</ficha>"
  }
 ]

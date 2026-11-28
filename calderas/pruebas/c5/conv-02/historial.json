@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Vale, un rango me vale. Y la visita son 60,50 que se descuentan si la arregláis, no? Pues adelante, reservamela"
+ },
+ {
+  "role": "assistant",
+  "content": "Sí, son sesenta euros con cincuenta, y se descuentan si reparamos. Perfecto, te reservo la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"Baja de 1,5 a 0,5 bar en dos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Sí, son sesenta euros con cincuenta, y se descuentan si reparamos. Perfecto, te reservo la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"Baja de 1,5 a 0,5 bar en dos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

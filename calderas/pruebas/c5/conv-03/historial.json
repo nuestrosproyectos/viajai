@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Vale, ahora lo entiendo. Sí, apúntame la revisión, que la última me la hicieron hace 3 años"
+ },
+ {
+  "role": "assistant",
+  "content": "Vale. Con gas toca cada dos años, así que tres años ya pasa de lo que toca; mejor no esperar. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la revisión.\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La revisión de gas natural es cada dos años y deja certificado que hay que guardar; la última fue hace tres años. La inspección de la distribuidora es otra cosa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Vale. Con gas toca cada dos años, así que tres años ya pasa de lo que toca; mejor no esperar. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la revisión.\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La revisión de gas natural es cada dos años y deja certificado que hay que guardar; la última fue hace tres años. La inspección de la distribuidora es otra cosa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

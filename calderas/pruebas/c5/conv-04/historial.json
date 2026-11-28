@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Vale, pues reservame la visita para que me den las dos cifras"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te reservo la visita para que el técnico te dé las dos cifras. Mientras, no toques la caldera por dentro. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería así, conviene que el técnico compare reparar frente a cambiar por una de condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te reservo la visita para que el técnico te dé las dos cifras. Mientras, no toques la caldera por dentro. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"Unos 18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería así, conviene que el técnico compare reparar frente a cambiar por una de condensación.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
