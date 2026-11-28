@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Manuel. Ya tengo su nombre y su teléfono, y lo apunto como prioridad. ¿En qué municipio, calle y número está la caldera, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (creo); en la pantalla sale algo que no logra leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja (0,3). Con la caldera fría, rellénela con el grifo de llenado hasta entre 1 y 1,5 bar y ciérrelo bien. Si no encuentra el grifo, el técnico se lo indica; si alguien de casa puede fotografiar la pantalla, mejor.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Manuel. Ya tengo su nombre y su teléfono, y lo apunto como prioridad. ¿En qué municipio, calle y número está la caldera, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"Presión en 0,3 (creo); en la pantalla sale algo que no logra leer\",\"energia\":\"\",\"prioridad\":\"Usted, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Presión baja (0,3). Con la caldera fría, rellénela con el grifo de llenado hasta entre 1 y 1,5 bar y ciérrelo bien. Si no encuentra el grifo, el técnico se lo indica; si alguien de casa puede fotografiar la pantalla, mejor.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "En Huétor Vega, calle Granada 7, bajo. Por la mañana, si puede ser cuanto antes. Gracias."
  }
 ]

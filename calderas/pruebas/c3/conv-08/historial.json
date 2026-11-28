@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Perfecto, Javi. Te apunto la visita con estos datos: teléfono seis tres tres, uno uno uno, cuatro cuatro cuatro; avenida de la Diputación 7, en Atarfe, y por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Se bloquea con F.28\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"Atarfe\",\"direccion\":\"Avenida de la Diputación 7\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Quiere la visita. Con F.28 que vuelve tras tres rearmes: no volver a rearmar, es de llama.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Javi. Te apunto la visita con estos datos: teléfono seis tres tres, uno uno uno, cuatro cuatro cuatro; avenida de la Diputación 7, en Atarfe, y por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Se bloquea con F.28\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"Atarfe\",\"direccion\":\"Avenida de la Diputación 7\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Quiere la visita. Con F.28 que vuelve tras tres rearmes: no volver a rearmar, es de llama.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, está todo bien"
  }
 ]
