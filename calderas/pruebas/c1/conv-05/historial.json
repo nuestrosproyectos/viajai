@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Vale, ya he abierto las ventanas, cerrado la llave y estoy saliendo. Luego puede venir alguien de vosotros a mirarlo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Muy bien, así. Desde fuera, llama ya al 900 750 750 o al 112. Después sí puede venir el técnico, cuando estés fuera de peligro; solo una empresa habilitada para gas puede tocar la instalación.\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Emergencia: salir de casa, no tocar interruptores ni enchufes, cerrar la llave del gas y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"solo una empresa habilitada para gas puede tocar la instalación\",\"fase\":\"entendiendo\"}</ficha>",
+  "original": "Muy bien, así. Desde fuera, llama ya al 900 750 750 o al 112. Después sí puede venir el técnico, cuando estés fuera de peligro; solo una empresa habilitada para gas puede tocar la instalación.\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Emergencia: salir de casa, no tocar interruptores ni enchufes, cerrar la llave del gas y llamar desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"solo una empresa habilitada para gas puede tocar la instalación\",\"fase\":\"entendiendo\"}</ficha>"
  }
 ]

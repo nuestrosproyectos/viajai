@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí hay gas, la cocina funciona bien. Es gas natural, no bombona"
+ },
+ {
+  "role": "assistant",
+  "content": "Con gas, lo más probable es el desagüe de condensados, el tubo que saca el agua de la caldera, atascado o congelado. Rearma una sola vez; si vuelve a bloquearse, no insistas, y mándame una foto de la etiqueta. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearmar una sola vez y no insistir.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Con gas, lo más probable es el desagüe de condensados, el tubo que saca el agua de la caldera, atascado o congelado. Rearma una sola vez; si vuelve a bloquearse, no insistas, y mándame una foto de la etiqueta. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hay gas, así que lo más probable es el desagüe de condensados atascado o congelado; rearmar una sola vez y no insistir.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

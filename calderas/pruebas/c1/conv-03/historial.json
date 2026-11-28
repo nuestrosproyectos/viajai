@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Es de gas. Una cosa, esa revisión es la misma que la del gas que me cobran en la factura o es otra distinta?"
+ },
+ {
+  "role": "assistant",
+  "content": "Es otra cosa. La inspección del gas es cada cinco años, la hace la distribuidora, avisa por carta y se cobra en la factura. La revisión de la caldera la hace la empresa que elijas, y te da un certificado. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Es de gas: la revisión de la caldera es cada dos años y es distinta de la inspección del gas que aparece en la factura.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Es otra cosa. La inspección del gas es cada cinco años, la hace la distribuidora, avisa por carta y se cobra en la factura. La revisión de la caldera la hace la empresa que elijas, y te da un certificado. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Es de gas: la revisión de la caldera es cada dos años y es distinta de la inspección del gas que aparece en la factura.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

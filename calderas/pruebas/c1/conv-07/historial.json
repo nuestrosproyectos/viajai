@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "No, carta no me ha llegado ninguna. Y quiere cambiarme el tubo de la bombona y cobrarme 150 euros ahora mismo. No le abro entonces. Vosotros podríais revisarme el calentador?"
+ },
+ {
+  "role": "assistant",
+  "content": "Si insiste o te da mala espina, avisa a la policía. Sí, hacemos calentadores; los pequeños se revisan cada cinco años, salvo que el manual pida menos. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te la apunto?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al supuesto revisor; si insiste, avisar a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.\",\"porDecir\":\"la revisión de la caldera es otra cosa: cada dos años si es de gas, y la hace una empresa habilitada que eliges tú\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Si insiste o te da mala espina, avisa a la policía. Sí, hacemos calentadores; los pequeños se revisan cada cinco años, salvo que el manual pida menos. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te la apunto?\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar al supuesto revisor; si insiste, avisar a la policía. El calentador de gas pequeño se revisa cada cinco años, salvo que el manual pida menos.\",\"porDecir\":\"la revisión de la caldera es otra cosa: cada dos años si es de gas, y la hace una empresa habilitada que eliges tú\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
