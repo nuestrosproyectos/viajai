@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "No hay una prohibición general nueva, aunque los tribunales lo miran caso a caso y eso lo comprueba el técnico. Te reservo la visita del presupuesto. Para la potencia, ¿cuántos metros tiene la habitación?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split; vive en un bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación con visita\",\"porDecir\":\"los metros de la habitación, para calcular la potencia · el desagüe nunca va a la calle, y lo conduce el técnico\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "No hay una prohibición general nueva, aunque los tribunales lo miran caso a caso y eso lo comprueba el técnico. Te reservo la visita del presupuesto. Para la potencia, ¿cuántos metros tiene la habitación?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split; vive en un bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación con visita\",\"porDecir\":\"los metros de la habitación, para calcular la potencia · el desagüe nunca va a la calle, y lo conduce el técnico\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Es un dormitorio de unos 12 metros"
  }
 ]

@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "No tengo margen para bajarla ni puedo comparar con otros. Un ruido al arrancar suele ser una pieza suelta o la turbina sucia, y eso lo mira el técnico. Te reservo la visita; ¿es un golpeteo o un silbido continuo?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"hace un ruido fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ruido al arrancar: lo más probable son piezas sueltas o la turbina sucia; el técnico lo confirma en la visita por avería de 60,50 €, que se descuenta si reparamos\",\"porDecir\":\"un silbido continuo puede ser una fuga de gas, y eso lo mira el técnico\",\"fase\":\"entendiendo\"}</ficha>",
   "original": "No tengo margen para bajarla ni puedo comparar con otros. Un ruido al arrancar suele ser una pieza suelta o la turbina sucia, y eso lo mira el técnico. Te reservo la visita; ¿es un golpeteo o un silbido continuo?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"hace un ruido fuerte al arrancar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ruido al arrancar: lo más probable son piezas sueltas o la turbina sucia; el técnico lo confirma en la visita por avería de 60,50 €, que se descuenta si reparamos\",\"porDecir\":\"un silbido continuo puede ser una fuga de gas, y eso lo mira el técnico\",\"fase\":\"entendiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Es como un golpeteo fuerte al arrancar. Y no hay manera de dejarlo en 50? Es que me parece mucho solo por mirarlo"
  }
 ]

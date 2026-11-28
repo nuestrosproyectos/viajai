@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Menos mal que no hay enchufes cerca. Con el equipo apagado, saca y lava los filtros; si están muy sucios, el agua puede salir de ahí. Te reservo la visita para mirar el desagüe. ¿Cuándo se limpiaron los filtros por última vez?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, y la visita lo confirma\",\"porDecir\":\"el hielo sale por filtros muy sucios o por una fuga de gas, y eso lo mira el técnico\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Menos mal que no hay enchufes cerca. Con el equipo apagado, saca y lava los filtros; si están muy sucios, el agua puede salir de ahí. Te reservo la visita para mirar el desagüe. ¿Cuándo se limpiaron los filtros por última vez?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"gotea agua por la máquina de dentro; moja la pared y el suelo, no hay enchufes cerca\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con el equipo apagado, sacar y lavar los filtros; lo más probable es el desagüe atascado o la bandeja sucia, y la visita lo confirma\",\"porDecir\":\"el hielo sale por filtros muy sucios o por una fuga de gas, y eso lo mira el técnico\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Nunca los he limpiado, tiene 4 años"
  }
 ]

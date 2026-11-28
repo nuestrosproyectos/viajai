@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Un dormitorio de doce metros pide unas dos mil doscientas frigorías, y un equipo así instalado ronda ochocientos a mil doscientos euros de mercado, orientativo. Te reservo la visita para el presupuesto; ¿la habitación da al sol por la tarde o es último piso?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"ha dejado de enfriar; dormitorio de unos 12 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Cambiar por un equipo nuevo de unas 2.000 a 2.250 frigorías; el técnico confirma la potencia en el presupuesto de instalación\",\"porDecir\":\"los nuevos llevan R-32, que se usa con normalidad\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Un dormitorio de doce metros pide unas dos mil doscientas frigorías, y un equipo así instalado ronda ochocientos a mil doscientos euros de mercado, orientativo. Te reservo la visita para el presupuesto; ¿la habitación da al sol por la tarde o es último piso?\n<ficha>{\"que\":\"Cambiar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"ha dejado de enfriar; dormitorio de unos 12 m²\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Cambiar por un equipo nuevo de unas 2.000 a 2.250 frigorías; el técnico confirma la potencia en el presupuesto de instalación\",\"porDecir\":\"los nuevos llevan R-32, que se usa con normalidad\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "No es último piso, y sol por la tarde le da poco"
  }
 ]
