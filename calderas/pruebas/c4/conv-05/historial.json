@@ -65,5 +65,10 @@
  {
   "role": "user",
   "content": "El 45, tercero B"
+ },
+ {
+  "role": "assistant",
+  "content": "Vale, Rosa, te apunto la visita: teléfono seis cinco cinco, dos cero cuatro, tres uno ocho; en Granada, Camino de Ronda cuarenta y cinco, tercero B, por la mañana o por la tarde, lo que te venga bien. ¿Está todo bien?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda 45, tercero B\",\"franja\":\"Por la mañana o por la tarde, le da igual\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave del gas y está fuera; ha llamado al 900 750 750 o al 112 y ya vienen de camino.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Vale, Rosa, te apunto la visita: teléfono seis cinco cinco, dos cero cuatro, tres uno ocho; en Granada, Camino de Ronda cuarenta y cinco, tercero B, por la mañana o por la tarde, lo que te venga bien. ¿Está todo bien?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda 45, tercero B\",\"franja\":\"Por la mañana o por la tarde, le da igual\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave del gas y está fuera; ha llamado al 900 750 750 o al 112 y ya vienen de camino.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
