@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Javi. Ya tengo cómo llamarte. Mientras, mira si hay gas en la cocina o en la bombona, que es lo que más descarta. ¿En qué municipio y en qué calle y número está la vivienda, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Se bloquea, sale F.28\",\"caldera\":\"\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Javi. Ya tengo cómo llamarte. Mientras, mira si hay gas en la cocina o en la bombona, que es lo que más descarta. ¿En qué municipio y en qué calle y número está la vivienda, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Se bloquea, sale F.28\",\"caldera\":\"\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No volver a rearmar; con F.28 lo más probable es falta de gas o un desagüe atascado. El técnico lo revisa.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Atarfe, avenida de la Diputación 7. Por la tarde"
  }
 ]
