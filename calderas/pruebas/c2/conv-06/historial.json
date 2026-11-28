@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Manuel, le confirmo: teléfono seis cinco cinco, dos dos dos, tres tres tres; visita en calle Granada 7, bajo, en Huétor Vega, por la mañana y cuanto antes. Le llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"Huétor Vega\",\"direccion\":\"Calle Granada 7, bajo\",\"franja\":\"Por la mañana\",\"inicio\":\"Cuanto antes\",\"orientacion\":\"Sin calefacción y quien escribe tiene 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Manuel, le confirmo: teléfono seis cinco cinco, dos dos dos, tres tres tres; visita en calle Granada 7, bajo, en Huétor Vega, por la mañana y cuanto antes. Le llamamos para confirmar el día y la hora. ¿Está todo bien?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Quien escribe, de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"Huétor Vega\",\"direccion\":\"Calle Granada 7, bajo\",\"franja\":\"Por la mañana\",\"inicio\":\"Cuanto antes\",\"orientacion\":\"Sin calefacción y quien escribe tiene 84 años: prioridad de agenda; mientras, una sola habitación caldeada con un aparato eléctrico seguro.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien. Muchas gracias, hijo."
  }
 ]
