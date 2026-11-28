@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Zaidín, en Granada, calle Palencia 10. Por las mañanas mejor"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, Lucía. Te repito: teléfono seis ocho ocho, uno dos cero, siete siete siete; visita para la revisión de tu caldera de gas en calle Palencia 10, Zaidín, Granada, por la mañana. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas: la revisión es cada dos años y es distinta de la inspección del gas que aparece en la factura.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, Lucía. Te repito: teléfono seis ocho ocho, uno dos cero, siete siete siete; visita para la revisión de tu caldera de gas en calle Palencia 10, Zaidín, Granada, por la mañana. ¿Está todo bien?\n<ficha>{\"averia\":\"Revisión\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Gas natural\",\"prioridad\":\"\",\"nombre\":\"Lucía\",\"telefono\":\"688 120 777\",\"municipio\":\"Granada\",\"direccion\":\"calle Palencia 10, Zaidín\",\"franja\":\"por la mañana\",\"inicio\":\"\",\"orientacion\":\"Caldera de gas: la revisión es cada dos años y es distinta de la inspección del gas que aparece en la factura.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
