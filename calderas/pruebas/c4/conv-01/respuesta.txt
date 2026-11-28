@@ -1,0 +1,2 @@
+Perfecto, te apunto la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.
+<ficha>{"averia":"Sin agua caliente","caldera":"Junkers","codigo":"EA 227; la presión en 1,2 bar","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Hay gas en la cocina, así que lo más probable es el electrodo o el desagüe atascado; el técnico va con la pieza probable.","porDecir":"","fase":"datos"}</ficha>
