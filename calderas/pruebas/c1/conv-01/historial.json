@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Con EA 227 no hay llama: lo más probable es falta de gas, un desagüe atascado o la válvula de gas. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Hay gas en la cocina o queda en la bombona?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mirar si hay gas en la cocina o en la bombona; lo más probable es falta de gas, desagüe atascado o válvula de gas.\",\"porDecir\":\"rearmar una sola vez y, si vuelve a bloquearse, no insistir · una foto de la pantalla o de la etiqueta ayuda al técnico\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Con EA 227 no hay llama: lo más probable es falta de gas, un desagüe atascado o la válvula de gas. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Hay gas en la cocina o queda en la bombona?\n<ficha>{\"averia\":\"Sin agua caliente\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mirar si hay gas en la cocina o en la bombona; lo más probable es falta de gas, desagüe atascado o válvula de gas.\",\"porDecir\":\"rearmar una sola vez y, si vuelve a bloquearse, no insistir · una foto de la pantalla o de la etiqueta ayuda al técnico\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí hay gas, la cocina funciona bien. Es gas natural, no bombona"
  }
 ]
