@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Barrio no sé, es el centro del pueblo, calle Real 14"
+ },
+ {
+  "role": "assistant",
+  "content": "Vale, Antonio. Repaso: te llamamos al 655 410 220 para organizar la visita por la tarde, en calle Real, número 14, centro de Maracena. ¿Está todo bien?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena, centro del pueblo\",\"direccion\":\"Calle Real 14\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Vale, Antonio. Repaso: te llamamos al 655 410 220 para organizar la visita por la tarde, en calle Real, número 14, centro de Maracena. ¿Está todo bien?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena, centro del pueblo\",\"direccion\":\"Calle Real 14\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

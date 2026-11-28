@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Barrio no sé, es el centro de Albolote, calle Nueva 8, 2.º B"
+ },
+ {
+  "role": "assistant",
+  "content": "Vale, Rocío. Te llamamos al seis uno uno, nueve cero ocho, siete tres cuatro para confirmar el día y la hora, por la tarde, en calle Nueva, número ocho, segundo B, Albolote. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"Albolote, centro del pueblo\",\"direccion\":\"Calle Nueva 8, 2.º B\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Vale, Rocío. Te llamamos al seis uno uno, nueve cero ocho, siete tres cuatro para confirmar el día y la hora, por la tarde, en calle Nueva, número ocho, segundo B, Albolote. ¿Está todo bien?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"Albolote, centro del pueblo\",\"direccion\":\"Calle Nueva 8, 2.º B\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Apagar con el mando, poner un cubo bajo el goteo y no tocar la máquina; el técnico revisa el desagüe y la bandeja.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
