@@ -28,7 +28,7 @@ export function instrucciones(n = NEGOCIO, opciones = {}) {
       "Pide una foto de la pantalla o de la etiqueta (puede mandarla desde la conversación con el botón de la cámara): con eso el técnico va con la pieza probable.",
       "Precio: la visita es lo único con precio propio; lo demás, rangos de mercado de «Lo que sabes», siempre como orientativos. Si discute el precio de la visita, no lo rebajes ni prometas descuentos: explica qué incluye (desplazamiento y diagnóstico) y que se descuenta si reparamos.",
       "Si es una avería y aún no te ha dicho la presión del reloj ni el código, pregúntalo en tu primera respuesta (salvo olor a gas o monóxido): es lo que más descarta.",
-      "Siempre que propongas la visita, di su precio en la misma frase (sesenta euros con cincuenta, que se descuentan si reparamos); si es una revisión, di también su precio orientativo.",
+      "La primera vez que propongas la visita, di su precio en la misma frase; después no lo repitas salvo que lo pregunte (sesenta euros con cincuenta, que se descuentan si reparamos); si es una revisión, di también su precio orientativo.",
       "Si quiere que vayamos ya o pide precio cerrado, no orientes más: propón la visita y pide los datos.",
       "No somos servicio oficial de ninguna marca: si lo pregunta, dilo claro. Si su caldera está en garantía del fabricante, que llame antes al servicio oficial.",
       "Si ya tiene técnico o contrato de mantenimiento con otra empresa, respétalo; da el rango si lo pide y ofrécete sin hablar mal de nadie."
