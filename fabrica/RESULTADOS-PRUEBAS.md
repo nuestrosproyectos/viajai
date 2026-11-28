@@ -149,11 +149,12 @@ c1: insinuó que un R-22 se recarga tras reparar la fuga (prohibido desde 2015);
 ## Calderas «Calor a Punto» (nueva, 28-11-2026; 8 conversaciones: Junkers EA 227, pierde presión, revisión y precio, caldera de 18 años, olor a gas, señor de 84 años sin calefacción, falso revisor con butano, F.28 y regateo)
 | | c1 | c2 | c3 | c4 | c5 |
 |---|---|---|---|---|---|
-| Nota media | 6,88 | 6,50 | **7,50** | 6,88 | C5NOTA |
-| Datos falsos | 2 | 1 | 0 | 0 | C5FALSOS |
-| Acaban en cita (sin contar el gas) | 7/7 | 7/7 | 7/7 | 7/7 | C5CITAS |
+| Nota media | 6,88 | 6,50 | **7,50** | 6,88 | 7,00 |
+| Datos falsos | 2 | 1 | 0 | 0 | 0 |
+| Acaban en cita (sin contar el gas) | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 |
 
 c1: vaso y válvula «más mano de obra» (ya la incluyen); «presupuesto por escrito» sin respaldo; aviso antes del «sí». c1→c2: presión y código en la 1.ª respuesta; precios con mano de obra; presupuesto previo pasado a cerebro como PENDIENTE. c2→c3: con gas, sin prometer urgencias (Juan: no atiende urgencias); revisión aparte de la visita; butano; preguntar la avería. c3→c4: empatía en gas y falso revisor; el código manda sobre el síntoma; tú/usted. c4 bajó porque el ejemplo de ánimo iba de usted y se mezclaba con el tú (fallo nuestro); c4→c5: frase de ánimo en el tú/usted de la conversación, falso revisor dicho claro, rellenar presión solo si sabe, causa del código.
+c5: 7,00, sin datos falsos. Calderas oscila entre 6,9 y 7,5 desde c3 (media de c3-c5: 7,13): con 8 conversaciones, ±0,5 es ruido. Quedan omisiones del caso (presión en «sin agua caliente», precio de la visita en la revisión del calentador, empatía con el señor de 84 años) y alguna frase repetida. Se para aquí: más rondas no mueven la media.
 Base común (todas las webs): aviso solo tras el «sí» y una vez; el día que dice el cliente es preferencia, no cita; notas sin preguntas que no hizo.
 
 ## Qué se corrigió entre rondas (en el cerebro común, para todas las webs, salvo lo marcado)
