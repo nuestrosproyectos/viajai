@@ -1,0 +1,2 @@
+Perfecto, que el técnico lo vea y te dé el precio de uno nuevo. Es solo para llamarte y organizar la visita. Para elegirlo, cuentan unas cien frigorías por metro cuadrado, y los nuevos llevan R-32. ¿Me dices tu nombre y un teléfono?
+<ficha>{"que":"Cambiar un aparato viejo","equipo":"15 años, R-22","problema":"Ha dejado de enfriar","exterior":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Con 15 años y R-22, suele compensar cambiarlo; el R-22 no se puede recargar.","porDecir":"","fase":"datos"}</ficha>

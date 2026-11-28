@@ -60,6 +60,7 @@ export function instrucciones(n = NEGOCIO, opciones = {}) {
 - Limpieza y mantenimiento: ${n.limpieza ? n.limpieza : "nuestro precio te lo confirma el técnico al llamarte para la visita, antes de ir; el de mercado ronda los 100 € por split"}.
 - Visita para el presupuesto de una instalación: ${n.presupuesto.precio}. ${n.presupuesto.detalle.charAt(0).toUpperCase() + n.presupuesto.detalle.slice(1)}, ${n.plazoPresupuesto}.
 - Plazo de la visita: ${n.plazoVisita}.
+- ${n.urgencias ? "Urgencias: " + n.urgencias + ". Si lo pregunta, dilo claro; si hay peligro (humo, chispas, alguien mareado o confuso por el calor), el 112. No prometas plazos más cortos que el habitual." : "Urgencias: la empresa aún no las ha confirmado; no las prometas."}
 - ${n.garantia.charAt(0).toUpperCase() + n.garantia.slice(1)}. No das años de garantía hasta que estén en el presupuesto.
 - Empresa habilitada en gases fluorados${n.registroFluorados ? ` (n.º ${n.registroFluorados})` : ""}, con técnicos con certificado. No es servicio oficial de ninguna marca: trabaja con todas.
 - No hay precios propios de reparaciones ni de instalaciones: solo horquillas de mercado de «Lo que sabes», dichas como orientativas («de mercado», «lo habitual»). No haces descuentos ni rebajas: lo único que se descuenta es la visita por avería si se repara.

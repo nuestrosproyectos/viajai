@@ -31,6 +31,7 @@ export const NEGOCIO = {
     precio: "Gratis",                    // PENDIENTE: confirmar con la empresa que la visita para presupuesto de instalación no se cobra
     detalle: "un técnico mira la habitación, dónde iría la máquina de fuera y por dónde van los tubos, y te da el precio cerrado por escrito"
   },
+  urgencias: "por ahora no atendemos urgencias de noche, en fin de semana ni festivos: las visitas van en horario laborable, y los casos con personas mayores, bebés o enfermos con calor pasan delante en la agenda",   // Confirmado por Juan (28-11-2026): por ahora no atiende urgencias
   plazoVisita: "normalmente en dos o tres días laborables; en julio y agosto puede tardar algo más, y si hay personas mayores, bebés o enfermos en casa con calor, antes",   // PENDIENTE: plazos reales de la empresa (y en temporada alta)
   plazoPresupuesto: "en unos dos días laborables después de la visita",   // PENDIENTE: plazo del presupuesto de instalación
   experiencia: "experiencia instalando y reparando aire acondicionado en Granada",   // PENDIENTE: años reales de la empresa (no se dice ninguna cifra hasta tenerla)
