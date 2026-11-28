@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Buenas tardes. Le escribo porque me he quedado sin calefacción y tengo 84 años. ¿Pueden venir?"
+ },
+ {
+  "role": "assistant",
+  "content": "Sí, le damos prioridad por sus 84 años. Mientras, caliente una sola habitación con un aparato eléctrico seguro. Le reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué presión marca el reloj?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Persona de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 84 años y sin calefacción, la visita va con prioridad; mientras, una sola habitación caldeada con un aparato eléctrico seguro.\",\"porDecir\":\"el plazo habitual es de 24 a 48 horas laborables, antes por su edad · las visitas son en horario laborable, no de noche ni en fin de semana\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Sí, le damos prioridad por sus 84 años. Mientras, caliente una sola habitación con un aparato eléctrico seguro. Le reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué presión marca el reloj?\n<ficha>{\"averia\":\"Sin calefacción\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"Persona de 84 años\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 84 años y sin calefacción, la visita va con prioridad; mientras, una sola habitación caldeada con un aparato eléctrico seguro.\",\"porDecir\":\"el plazo habitual es de 24 a 48 horas laborables, antes por su edad · las visitas son en horario laborable, no de noche ni en fin de semana\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

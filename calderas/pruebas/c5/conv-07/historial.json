@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Ha venido un señor de la compañía del gas que dice que tiene que revisarme la caldera hoy, que es obligatorio todos los años. ¿Le abro?"
+ },
+ {
+  "role": "assistant",
+  "content": "Bien hecho al preguntar: tiene toda la pinta del falso revisor. No existe una revisión anual obligatoria del gas, y la inspección es cada cinco años, con carta previa. No abras ni pagues; llama al teléfono de tu factura. ¿Te avisó antes por carta?\n<ficha>{\"averia\":\"Visita de un supuesto revisor del gas\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes.\",\"porDecir\":\"si sospechas, avisa a la policía · con butano o propano, la instalación también se revisa cada cinco años, con empresa habilitada elegida por el cliente\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Bien hecho al preguntar: tiene toda la pinta del falso revisor. No existe una revisión anual obligatoria del gas, y la inspección es cada cinco años, con carta previa. No abras ni pagues; llama al teléfono de tu factura. ¿Te avisó antes por carta?\n<ficha>{\"averia\":\"Visita de un supuesto revisor del gas\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No abrir ni pagar; la inspección del gas es cada cinco años y avisa por carta antes.\",\"porDecir\":\"si sospechas, avisa a la policía · con butano o propano, la instalación también se revisa cada cinco años, con empresa habilitada elegida por el cliente\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

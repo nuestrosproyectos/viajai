@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "60 euros solo por venir me parece un robo. Otro me cobra 30. ¿Me lo dejáis en 30?"
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo que te parezca mucho, pero no puedo rebajarla. La visita incluye el desplazamiento y el diagnóstico, y si reparamos, esos sesenta euros con cincuenta se descuentan de la factura. ¿Te reservo la visita?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Reservar la visita: 60,50 €, que se descuentan si reparamos.\",\"porDecir\":\"no vamos nunca sin cita, y recibes factura · el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Entiendo que te parezca mucho, pero no puedo rebajarla. La visita incluye el desplazamiento y el diagnóstico, y si reparamos, esos sesenta euros con cincuenta se descuentan de la factura. ¿Te reservo la visita?\n<ficha>{\"averia\":\"\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Reservar la visita: 60,50 €, que se descuentan si reparamos.\",\"porDecir\":\"no vamos nunca sin cita, y recibes factura · el precio de la reparación se da antes de hacerla, y por escrito si hay que cambiar piezas\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

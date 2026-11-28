@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Hola, tengo calefacción pero no me sale agua caliente. Es una Junkers y en la pantalla pone EA 227."
+ },
+ {
+  "role": "assistant",
+  "content": "Con un EA 227 falla la llama: lo más probable es falta de gas o un desagüe atascado. Rearma una sola vez y no insistas. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Hay gas en la cocina?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rearmar una sola vez; si vuelve a bloquearse, no insistir.\",\"porDecir\":\"si fuera la válvula de tres vías, más de 350 € orientativo\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Con un EA 227 falla la llama: lo más probable es falta de gas o un desagüe atascado. Rearma una sola vez y no insistas. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Hay gas en la cocina?\n<ficha>{\"averia\":\"Sin agua caliente, con calefacción\",\"caldera\":\"Junkers\",\"codigo\":\"EA 227\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rearmar una sola vez; si vuelve a bloquearse, no insistir.\",\"porDecir\":\"si fuera la válvula de tres vías, más de 350 € orientativo\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
