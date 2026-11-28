@@ -56,5 +56,10 @@
  {
   "role": "user",
   "content": "Granada, en el Camino de Ronda. Mañana o tarde me da igual"
+ },
+ {
+  "role": "assistant",
+  "content": "Vale, Rosa, anoto que te da igual por la mañana o por la tarde. ¿Qué número tiene la vivienda en el Camino de Ronda?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda\",\"franja\":\"Por la mañana o por la tarde, le da igual\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave del gas y está fuera; ha llamado al 900 750 750 o al 112 y ya vienen de camino.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Vale, Rosa, anoto que te da igual por la mañana o por la tarde. ¿Qué número tiene la vivienda en el Camino de Ronda?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Rosa\",\"telefono\":\"655 204 318\",\"municipio\":\"Granada\",\"direccion\":\"Camino de Ronda\",\"franja\":\"Por la mañana o por la tarde, le da igual\",\"inicio\":\"\",\"orientacion\":\"Olor a gas: ya ha abierto ventanas, cerrado la llave del gas y está fuera; ha llamado al 900 750 750 o al 112 y ya vienen de camino.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

@@ -56,5 +56,10 @@
  {
   "role": "user",
   "content": "La Zubia, calle Nueva 3. Entre semana por la tarde"
+ },
+ {
+  "role": "assistant",
+  "content": "Vale, Paco. Apunto: teléfono seis tres tres, nueve cero nueve, uno cero uno; la visita en La Zubia, calle Nueva número tres, entre semana por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"La Zubia\",\"direccion\":\"calle Nueva 3\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Vale, Paco. Apunto: teléfono seis tres tres, nueve cero nueve, uno cero uno; la visita en La Zubia, calle Nueva número tres, entre semana por la tarde. ¿Está todo bien?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Paco\",\"telefono\":\"633 909 101\",\"municipio\":\"La Zubia\",\"direccion\":\"calle Nueva 3\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
