@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Perfecto, Javier. Te apunto: presupuesto de instalación, teléfono seis ocho ocho, tres cero dos, uno uno nueve; calle Arabial, número setenta, cuarto A, en Granada, y por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split para un dormitorio de unos 12 m²; vive en un bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"Granada\",\"direccion\":\"calle Arabial 70, 4.º A\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Javier. Te apunto: presupuesto de instalación, teléfono seis ocho ocho, tres cero dos, uno uno nueve; calle Arabial, número setenta, cuarto A, en Granada, y por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split para un dormitorio de unos 12 m²; vive en un bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"Granada\",\"direccion\":\"calle Arabial 70, 4.º A\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo correcto"
  }
 ]
