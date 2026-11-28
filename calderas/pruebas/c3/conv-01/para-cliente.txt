@@ -1,0 +1,35 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Carmen, piso en Armilla con caldera de gas natural Junkers de unos 10 años. La presión está en 1,2. La cocina de gas funciona. Si te explican qué puede ser y el precio de la visita, aceptas. Datos: Carmen, 644 778 120, Armilla, calle Real 12, 2.º B, mejor jueves por la mañana. Corto, como por WhatsApp.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Calor a Punto) ===
+TÚ (cliente): Hola, tengo calefacción pero no me sale agua caliente. Es una Junkers y en la pantalla pone EA 227.
+
+Andrés (asistente de la web): Ese EA 227 de Junkers suele indicar falta de llama, lo más probable es el gas o el encendido. Reinicia una sola vez; si vuelve, no insistas. Te reservo la visita, sesenta euros con cincuenta, que se descuentan si reparamos. ¿Qué presión marca el reloj?
+
+TÚ (cliente): Marca 1,2
+
+Andrés (asistente de la web): Esa presión está bien. Lo más probable es falta de gas o el encendido, o el tubito de desagüe del agua condensada, que si se hiela corta la llama. Te reservo la visita. ¿Hay gas en la cocina o queda gas en la bombona?
+
+TÚ (cliente): Sí, la cocina de gas funciona bien
+
+Andrés (asistente de la web): Me alegra que la cocina tenga gas, así descartamos el suministro. Lo más probable ahora es el encendido, el electrodo o la válvula de gas, y eso lo ve el técnico con la pieza. ¿Te apunto la visita?
+
+TÚ (cliente): Vale, apúntame la visita
+
+Andrés (asistente de la web): Perfecto, te apunto la visita. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la visita.
+
+TÚ (cliente): Carmen, 644 778 120
+
+Andrés (asistente de la web): Gracias, Carmen. Ya tengo tu nombre y tu teléfono. Ahora dime en qué municipio, calle y número está la caldera, y si te viene mejor por la mañana o por la tarde.
+
+TÚ (cliente): Armilla, calle Real 12, 2.º B. Mejor el jueves por la mañana
+
+Andrés (asistente de la web): Perfecto, Carmen. Teléfono seis cuatro cuatro, siete siete ocho, uno dos cero; en Armilla, calle Real número 12, segundo B; y te viene mejor el jueves por la mañana, así que te llamamos para confirmar el día y la hora. ¿Está todo bien?
+
+TÚ (cliente): Sí, todo bien
+
+Andrés (asistente de la web): Perfecto, Carmen. Queda enviada tu solicitud de visita en Armilla, calle Real doce, segundo B, y que te viene mejor el jueves por la mañana. Te llamamos para confirmar el día y la hora. ¿Necesitas algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===
