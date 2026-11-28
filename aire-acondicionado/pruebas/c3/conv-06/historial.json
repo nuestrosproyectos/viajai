@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Muy bien, por el calor la pedimos antes. Solo es para llamarle y organizar la visita. Mientras, baje las persianas y ponga el ventilador. ¿Me dice su nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"El aparato no echa frío; tiene 82 años y mucho calor en casa\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"Lo antes posible, por el calor\",\"orientacion\":\"Busque la habitación más fresca y beba agua; si se marea o se confunde, llame al 112.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Muy bien, por el calor la pedimos antes. Solo es para llamarle y organizar la visita. Mientras, baje las persianas y ponga el ventilador. ¿Me dice su nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"El aparato no echa frío; tiene 82 años y mucho calor en casa\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"Lo antes posible, por el calor\",\"orientacion\":\"Busque la habitación más fresca y beba agua; si se marea o se confunde, llame al 112.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Encarnación, 958 221 304"
  }
 ]
