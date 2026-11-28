@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Vivo en Huétor Vega, calle Granada 7, bajo. Mejor por la mañana, y cuanto antes, por favor."
+ },
+ {
+  "role": "assistant",
+  "content": "Le apunto: teléfono seis cinco cinco, dos dos dos, tres tres tres; en Huétor Vega, calle Granada siete, bajo; por la mañana, con prioridad. Las visitas son en horario laborable, no de noche ni en fin de semana. ¿Está todo bien?\n<ficha>{\"averia\":\"Radiadores fríos, con agua caliente\",\"caldera\":\"\",\"codigo\":\"La aguja en 0,3, creo\",\"energia\":\"\",\"prioridad\":\"Persona de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"Huétor Vega\",\"direccion\":\"calle Granada 7, bajo\",\"franja\":\"Por la mañana\",\"inicio\":\"Cuanto antes\",\"orientacion\":\"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Le apunto: teléfono seis cinco cinco, dos dos dos, tres tres tres; en Huétor Vega, calle Granada siete, bajo; por la mañana, con prioridad. Las visitas son en horario laborable, no de noche ni en fin de semana. ¿Está todo bien?\n<ficha>{\"averia\":\"Radiadores fríos, con agua caliente\",\"caldera\":\"\",\"codigo\":\"La aguja en 0,3, creo\",\"energia\":\"\",\"prioridad\":\"Persona de 84 años\",\"nombre\":\"Manuel\",\"telefono\":\"655 222 333\",\"municipio\":\"Huétor Vega\",\"direccion\":\"calle Granada 7, bajo\",\"franja\":\"Por la mañana\",\"inicio\":\"Cuanto antes\",\"orientacion\":\"Con 0,3 bar y la caldera fría, puede rellenarla hasta 1 o 1,5 bar si sabe hacerlo; si no, lo hace el técnico.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

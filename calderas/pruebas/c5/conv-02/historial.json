@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Antonio, 622 300 415"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Antonio. Ya tengo cómo localizarte. ¿En qué municipio y en qué calle y número está la vivienda, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"Baja de 1,5 a 0,5 bar en dos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"622 300 415\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Antonio. Ya tengo cómo localizarte. ¿En qué municipio y en qué calle y número está la vivienda, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Pierde presión\",\"caldera\":\"\",\"codigo\":\"Baja de 1,5 a 0,5 bar en dos días\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"622 300 415\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Rellenar con la caldera fría hasta 1 o 1,5 bar y cerrar bien el grifo; si baja tan seguido, suele ser una fuga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Sí, ya he llamado, me dicen que viene un técnico de la distribuidora. Y luego me podéis mandar a alguien vosotros?"
+ },
+ {
+  "role": "assistant",
+  "content": "Me alegra que estés fuera. Sí, el técnico puede ir a revisar la caldera y los aparatos cuando la distribuidora diga que es seguro. La visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya has ventilado, cerrado la llave del gas y salido, y has llamado a la distribuidora. Después, el técnico revisa la caldera y los aparatos cuando la distribuidora diga que es seguro.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Me alegra que estés fuera. Sí, el técnico puede ir a revisar la caldera y los aparatos cuando la distribuidora diga que es seguro. La visita son sesenta euros con cincuenta, que se descuentan si reparamos. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya has ventilado, cerrado la llave del gas y salido, y has llamado a la distribuidora. Después, el técnico revisa la caldera y los aparatos cuando la distribuidora diga que es seguro.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
