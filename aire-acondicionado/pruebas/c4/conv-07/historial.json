@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Javier. Así el técnico ve la fachada y el sitio de la máquina de fuera. ¿En qué municipio, calle y número está el bloque, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split para un dormitorio de unos 12 m²; vive en un bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Javier. Así el técnico ve la fachada y el sitio de la máquina de fuera. ¿En qué municipio, calle y número está el bloque, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"quiere un split para un dormitorio de unos 12 m²; vive en un bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hablar antes con el presidente o el administrador de la comunidad; el técnico comprueba si se puede en la fachada; presupuesto de instalación gratis\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Granada, calle Arabial 70, 4.º A. Por la tarde"
  }
 ]

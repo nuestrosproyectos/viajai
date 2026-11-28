@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Perfecto, Antonio. Repaso: teléfono seis cinco cinco, cuatro uno cero, dos dos cero; visita por avería en la calle Real 14 de Maracena, por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"6 años, R-410A\",\"problema\":\"se queda sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena\",\"direccion\":\"calle Real 14\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita por avería sirve para encontrarla\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Antonio. Repaso: teléfono seis cinco cinco, cuatro uno cero, dos dos cero; visita por avería en la calle Real 14 de Maracena, por la tarde. ¿Está todo bien?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"6 años, R-410A\",\"problema\":\"se queda sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena\",\"direccion\":\"calle Real 14\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Buscar y reparar la fuga antes de cargar, porque el gas no se gasta; la visita por avería sirve para encontrarla\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien"
  }
 ]
