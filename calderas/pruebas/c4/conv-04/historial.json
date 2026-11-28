@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Eso son cifras orientativas, no? Lo que pregunto es si el técnico cuando venga me da el precio exacto de las dos cosas"
+ },
+ {
+  "role": "assistant",
+  "content": "Sí, son orientativas. El técnico te confirma las dos cifras, reparar y cambiar, y si cabe una nueva en tu caso. Antes de tocar nada habrá presupuesto por escrito. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Sí, son orientativas. El técnico te confirma las dos cifras, reparar y cambiar, y si cabe una nueva en tu caso. Antes de tocar nada habrá presupuesto por escrito. ¿Te reservo la visita?\n<ficha>{\"averia\":\"Gotea por abajo y no calienta bien\",\"caldera\":\"18 años\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con 18 años y una avería cara, conviene estudiar el cambio; el técnico confirma las dos cifras, reparar o cambiar. Mientras, si el goteo aumenta, cierra la llave de paso.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

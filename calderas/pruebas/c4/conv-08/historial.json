@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Javi, 633 111 444"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Javi. Y la factura va detallada, así sabes qué se ha hecho. ¿Me dices en qué municipio y calle es la visita, y si te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Código F.28 en una Vaillant\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin llama: no volver a rearmar; comprobar si hay gas en la cocina. El técnico va con la pieza probable.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Javi. Y la factura va detallada, así sabes qué se ha hecho. ¿Me dices en qué municipio y calle es la visita, y si te viene mejor por la mañana o por la tarde?\n<ficha>{\"averia\":\"Código F.28 en una Vaillant\",\"caldera\":\"Vaillant\",\"codigo\":\"F.28, rearmada tres veces\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"Javi\",\"telefono\":\"633 111 444\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin llama: no volver a rearmar; comprobar si hay gas en la cocina. El técnico va con la pieza probable.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

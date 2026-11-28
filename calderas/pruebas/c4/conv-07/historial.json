@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Sí, apúntamela por favor"
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, te apunto la revisión del calentador. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la revisión.\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, te apunto la revisión del calentador. ¿Me dices tu nombre y un teléfono? Es solo para llamarte y organizar la revisión.\n<ficha>{\"averia\":\"Revisión del calentador\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"Butano o propano\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Calentador de gas: lo revisa un técnico de Calor a Punto; el precio lo confirma el técnico y no se descuenta de una visita por avería.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
