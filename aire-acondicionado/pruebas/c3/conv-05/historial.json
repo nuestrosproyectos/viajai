@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Rocío, lo apunto. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo; no cae a ningún enchufe\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lavar los filtros con el equipo apagado; si sigue goteando, lo más probable es el desagüe atascado o la bandeja sucia.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Rocío, lo apunto. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro, moja la pared y el suelo; no cae a ningún enchufe\",\"exterior\":\"\",\"nombre\":\"Rocío\",\"telefono\":\"611 908 734\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lavar los filtros con el equipo apagado; si sigue goteando, lo más probable es el desagüe atascado o la bandeja sucia.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Albolote, calle Nueva 8, 2.º B. Por la tarde mejor"
  }
 ]

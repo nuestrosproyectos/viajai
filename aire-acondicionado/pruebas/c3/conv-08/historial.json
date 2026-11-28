@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Manuel, lo apunto. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"7 años\",\"problema\":\"Ruido fuerte al arrancar la máquina\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Manuel, lo apunto. ¿En qué municipio y calle es, y te viene mejor por la mañana o por la tarde?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"7 años\",\"problema\":\"Ruido fuerte al arrancar la máquina\",\"exterior\":\"\",\"nombre\":\"Manuel\",\"telefono\":\"699 512 044\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un ruido fuerte al arrancar suele ser una pieza suelta o la turbina sucia; lo confirma el técnico en la visita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ogíjares, calle Mayor 2. Por la mañana"
  }
 ]

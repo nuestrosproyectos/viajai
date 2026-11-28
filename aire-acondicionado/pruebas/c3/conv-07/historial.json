@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Perfecto, Javier: teléfono seis ocho ocho, tres cero dos, uno uno nueve; en Granada, calle Arabial 70, cuarto A, Los Pajaritos, por la tarde. Para 12 metros, el técnico hace el cálculo bueno de la potencia. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Habitación de 12 m² en un piso de bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"Granada\",\"direccion\":\"calle Arabial 70, 4.º A, Los Pajaritos\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; sin perforar elementos comunes suele haber menos problema.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, Javier: teléfono seis ocho ocho, tres cero dos, uno uno nueve; en Granada, calle Arabial 70, cuarto A, Los Pajaritos, por la tarde. Para 12 metros, el técnico hace el cálculo bueno de la potencia. ¿Está todo bien?\n<ficha>{\"que\":\"Instalar aire nuevo\",\"equipo\":\"\",\"problema\":\"Habitación de 12 m² en un piso de bloque\",\"exterior\":\"Fachada a la calle\",\"nombre\":\"Javier\",\"telefono\":\"688 302 119\",\"municipio\":\"Granada\",\"direccion\":\"calle Arabial 70, 4.º A, Los Pajaritos\",\"franja\":\"Por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hablarlo antes con el presidente o el administrador de la comunidad; sin perforar elementos comunes suele haber menos problema.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo correcto"
  }
 ]
