@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "¿60 euros solo por venir a mirarlo? Eso es carísimo. Si me lo dejáis en 30 os llamo."
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo que parezca mucho, pero cubre el desplazamiento y el diagnóstico en tu casa, y se descuenta si reparamos. No bajamos precios: el de la reparación te llega por escrito antes de hacer nada. ¿Te reservo la visita de sesenta euros con cincuenta?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería se descuenta si reparamos; el precio de la reparación va por escrito antes de hacer nada.\",\"porDecir\":\"Desglosar: aparato, mano de obra y metros · En Granada el aire sirve de frío y de calefacción · Se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>",
+  "original": "Entiendo que parezca mucho, pero cubre el desplazamiento y el diagnóstico en tu casa, y se descuenta si reparamos. No bajamos precios: el de la reparación te llega por escrito antes de hacer nada. ¿Te reservo la visita de sesenta euros con cincuenta?\n<ficha>{\"que\":\"\",\"equipo\":\"\",\"problema\":\"\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La visita por avería se descuenta si reparamos; el precio de la reparación va por escrito antes de hacer nada.\",\"porDecir\":\"Desglosar: aparato, mano de obra y metros · En Granada el aire sirve de frío y de calefacción · Se puede empezar por la estancia más necesaria y preinstalar las demás\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>"
  }
 ]

@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Buenas tardes. Tengo 82 años y el aparato no echa nada de frío. Estoy muy acalorada, ¿pueden venir pronto?"
+ },
+ {
+  "role": "assistant",
+  "content": "Con este calor, busque la habitación más fresca, beba agua aunque no tenga sed y, si se marea o se confunde, llame al 112. Le apunto la visita urgente, sesenta euros con cincuenta que se descuentan si reparamos: ¿me dice su nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No echa nada de frío; hace mucho calor en casa y tiene 82 años\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.\",\"porDecir\":\"Persianas bajadas y ventilador, mientras llega el técnico · Mirar que el mando esté en copo, que es el modo de frío\",\"fase\":\"datos\"}</ficha>\n<mostrar>plazo</mostrar>",
+  "original": "Con este calor, busque la habitación más fresca, beba agua aunque no tenga sed y, si se marea o se confunde, llame al 112. Le apunto la visita urgente, sesenta euros con cincuenta que se descuentan si reparamos: ¿me dice su nombre y un teléfono?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"No echa nada de frío; hace mucho calor en casa y tiene 82 años\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Urgente: calor en casa con una persona de 82 años. Habitación fresca, agua y 112 si se marea o se confunde; la visita va primero.\",\"porDecir\":\"Persianas bajadas y ventilador, mientras llega el técnico · Mirar que el mando esté en copo, que es el modo de frío\",\"fase\":\"datos\"}</ficha>\n<mostrar>plazo</mostrar>"
  }
 ]

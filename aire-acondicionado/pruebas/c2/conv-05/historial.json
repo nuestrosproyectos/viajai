@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Me gotea agua la máquina de dentro del aire, está mojando la pared y el suelo."
+ },
+ {
+  "role": "assistant",
+  "content": "Lo más probable es el desagüe atascado o la bandeja sucia; si cae sobre enchufes o el cuadro, apágalo y baja el automático del aire. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuenta si reparamos?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisar el desagüe y la bandeja; si el agua llega a enchufes o al cuadro, apagar y bajar el automático del aire.\",\"porDecir\":\"Si el agua viene de hielo, suele ser por filtros muy sucios o una fuga de gas · El agua del desagüe nunca debe caer a la calle ni al vecino\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>",
+  "original": "Lo más probable es el desagüe atascado o la bandeja sucia; si cae sobre enchufes o el cuadro, apágalo y baja el automático del aire. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuenta si reparamos?\n<ficha>{\"que\":\"Reparar una avería\",\"equipo\":\"\",\"problema\":\"Gotea agua por la máquina de dentro y moja la pared y el suelo\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisar el desagüe y la bandeja; si el agua llega a enchufes o al cuadro, apagar y bajar el automático del aire.\",\"porDecir\":\"Si el agua viene de hielo, suele ser por filtros muy sucios o una fuga de gas · El agua del desagüe nunca debe caer a la calle ni al vecino\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>"
  }
 ]

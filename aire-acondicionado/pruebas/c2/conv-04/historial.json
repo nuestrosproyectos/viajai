@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Tengo un aire de hace 15 años que ha dejado de enfriar. En la etiqueta pone R-22. ¿Merece la pena arreglarlo?"
+ },
+ {
+  "role": "assistant",
+  "content": "El R-22 no se puede recargar desde 2015: si pierde gas o se rompe el compresor, lo razonable es cambiarlo. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuenta si reparamos, para valorarlo?\n<ficha>{\"que\":\"Valorar si reparar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.\",\"porDecir\":\"Con 10 o 15 años, si el compresor o la placa no tienen repuesto, suele compensar uno nuevo · Condensador, ventilador, sonda o desagüe casi siempre compensa reparar\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>gas</mostrar>",
+  "original": "El R-22 no se puede recargar desde 2015: si pierde gas o se rompe el compresor, lo razonable es cambiarlo. ¿Te reservo la visita de sesenta euros con cincuenta, que se descuenta si reparamos, para valorarlo?\n<ficha>{\"que\":\"Valorar si reparar un aparato viejo\",\"equipo\":\"15 años, R-22\",\"problema\":\"Ha dejado de enfriar\",\"exterior\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No se puede recargar el R-22; el técnico en la visita valora si compensa cambiarlo por uno nuevo.\",\"porDecir\":\"Con 10 o 15 años, si el compresor o la placa no tienen repuesto, suele compensar uno nuevo · Condensador, ventilador, sonda o desagüe casi siempre compensa reparar\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>gas</mostrar>"
  }
 ]
