@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Muy bien hecho, sigue así. Cuando la distribuidora diga que es seguro, el técnico puede revisar la caldera y los aparatos; la instalación de gas solo la toca una empresa habilitada. ¿Ya has llamado desde fuera al 900 750 750?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya has abierto ventanas y cerrado la llave del gas, y estás saliendo. Llama desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>",
   "original": "Muy bien hecho, sigue así. Cuando la distribuidora diga que es seguro, el técnico puede revisar la caldera y los aparatos; la instalación de gas solo la toca una empresa habilitada. ¿Ya has llamado desde fuera al 900 750 750?\n<ficha>{\"averia\":\"Olor a gas en la cocina\",\"caldera\":\"\",\"codigo\":\"\",\"energia\":\"\",\"prioridad\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"direccion\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ya has abierto ventanas y cerrado la llave del gas, y estás saliendo. Llama desde fuera al 900 750 750 o al 112.\",\"porDecir\":\"\",\"fase\":\"entendiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "estoy fuera ya, ahora llamo. Y entonces vosotros vendríais después a revisarlo?"
  }
 ]
