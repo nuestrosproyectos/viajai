@@ -1,3 +1,0 @@
-Si es de gas, cada dos años; si es de gasóleo, cada año. De media, unos noventa y cinco euros, orientativo; según la empresa va de cincuenta y siete a doscientos diez. El técnico te confirma su precio. ¿Tu caldera es de gas o de gasóleo?
-<ficha>{"averia":"Revisión","caldera":"","codigo":"","energia":"","prioridad":"","nombre":"","telefono":"","municipio":"","direccion":"","franja":"","inicio":"","orientacion":"Gas, revisión cada dos años; gasóleo, cada año. Precio orientativo de unos 95 €.","porDecir":"la revisión la hace una empresa habilitada que tú eliges, y deja un certificado que conviene guardar · la inspección del gas es otra cosa: cada cinco años, la hace la distribuidora y avisa por carta","fase":"orientando"}</ficha>
-<mostrar>precios</mostrar>
