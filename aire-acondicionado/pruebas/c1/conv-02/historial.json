@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Maracena, calle Real 14"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Antonio. Te apunto en Maracena, calle Real, número catorce, por la tarde, y el teléfono seis cinco cinco, cuatro uno cero, dos dos cero. ¿En qué barrio de Maracena está la calle?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena\",\"direccion\":\"Calle Real 14\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Antonio. Te apunto en Maracena, calle Real, número catorce, por la tarde, y el teléfono seis cinco cinco, cuatro uno cero, dos dos cero. ¿En qué barrio de Maracena está la calle?\n<ficha>{\"que\":\"Buscar fuga y cargar gas\",\"equipo\":\"\",\"problema\":\"Se ha quedado sin gas; el año pasado también se quedó sin gas\",\"exterior\":\"\",\"nombre\":\"Antonio\",\"telefono\":\"655 410 220\",\"municipio\":\"Maracena\",\"direccion\":\"Calle Real 14\",\"franja\":\"por la tarde\",\"inicio\":\"\",\"orientacion\":\"No recargar sin buscar antes la fuga: la visita la localiza, la repara y después hace vacío y carga.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
