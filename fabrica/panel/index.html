@@ -1,0 +1,482 @@
+<title>Fábrica de webs Andrés</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800&family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
+<style>
+/* Mesa de control de la fábrica: resumen arriba, pestañas para montar webs por país y provincia, cola de trabajo y webs hechas. */
+:root{
+  --bg:#EEF0EF; --card:#FFFFFF; --fg:#16201E; --fg2:#4A5653; --line:#D3D9D7;
+  --accent:#0F5C55; --accent-fg:#FFFFFF; --accent-soft:#DCEBE8;
+  --ok:#1E7A4F; --ok-soft:#DDF1E6; --warn:#8A5A00; --warn-soft:#FBEFD5; --bad:#A3342A; --bad-soft:#F7E0DD; --info:#2A4F8F; --info-soft:#E1E9F7;
+  --t-display:"Archivo",ui-sans-serif,system-ui,sans-serif;
+  --t-body:"Atkinson Hyperlegible Next",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1514;--card:#18201F;--fg:#E8EEEC;--fg2:#AFBBB8;--line:#2C3735;--accent:#6CC7B9;--accent-fg:#0F1514;--accent-soft:#16302C;--ok:#6FD3A0;--ok-soft:#14301F;--warn:#F0C060;--warn-soft:#2E2512;--bad:#F08A7E;--bad-soft:#3A1C18;--info:#93B4EC;--info-soft:#18243A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1514;--card:#18201F;--fg:#E8EEEC;--fg2:#AFBBB8;--line:#2C3735;--accent:#6CC7B9;--accent-fg:#0F1514;--accent-soft:#16302C;--ok:#6FD3A0;--ok-soft:#14301F;--warn:#F0C060;--warn-soft:#2E2512;--bad:#F08A7E;--bad-soft:#3A1C18;--info:#93B4EC;--info-soft:#18243A;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.5 var(--t-body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1080px;margin:0 auto;padding-block:24px 72px;display:grid;gap:20px}
+h1,h2,h3{font-family:var(--t-display);font-stretch:112%;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,5vw,2.3rem);font-weight:800}
+h2{font-size:1.3rem;font-weight:800}
+h3{font-size:1.05rem;font-weight:700}
+p{margin:0}
+.ante{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+.intro{display:grid;gap:6px}.intro p:last-child{color:var(--fg2);max-width:70ch}
+.pestanas{display:flex;gap:6px;flex-wrap:wrap;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding-block:8px;z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.pestanas button{font:700 .95rem var(--t-body);border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.pestanas button[aria-selected="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.cuenta{font-variant-numeric:tabular-nums;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:0 8px;font-size:.8rem}
+.pestanas button[aria-selected="true"] .cuenta{background:var(--bg);color:var(--fg)}
+.vista{display:grid;gap:18px;min-width:0}
+.hoja{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:14px;min-width:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:2px}
+.kpi b{font:800 1.9rem/1 var(--t-display);font-stretch:112%;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--fg2);font-size:.9rem}
+.webs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.web{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:8px;align-content:start;min-width:0}
+.web .cab{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.web small{color:var(--fg2)}
+.nota{font:800 1.05rem var(--t-display);font-variant-numeric:tabular-nums;border-radius:6px;padding:1px 7px}
+.n-a{background:var(--ok-soft);color:var(--ok)}.n-m{background:var(--warn-soft);color:var(--warn)}.n-b{background:var(--bad-soft);color:var(--bad)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.p-cola{background:var(--info-soft);color:var(--info)}.p-marcha{background:var(--warn-soft);color:var(--warn)}.p-hecha{background:var(--ok-soft);color:var(--ok)}.p-pausa{background:var(--line);color:var(--fg2)}.p-no{background:var(--bad-soft);color:var(--bad)}
+a{color:var(--accent);font-weight:700}
+.pasos{display:grid;gap:14px}
+.paso{display:grid;gap:10px}
+.paso-t{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.paso-t .num{font:800 .85rem var(--t-display);color:var(--accent);font-variant-numeric:tabular-nums}
+.ayuda{color:var(--fg2);font-size:.92rem;max-width:70ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:.92rem;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:999px;padding:7px 12px;min-height:38px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.chip .mini{font-size:.75rem;font-weight:700;opacity:.85}
+.chip.hecho{border-style:dashed}
+.chip.noconv{color:var(--bad)}
+.chip.noconv[aria-pressed="true"]{background:var(--bad);color:var(--card);border-color:var(--bad)}
+.grupo{display:grid;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.grupo-t{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grupo-t b{font-size:.92rem}
+.enlace{font:700 .85rem var(--t-body);background:none;border:0;color:var(--accent);cursor:pointer;padding:4px 2px;text-decoration:underline}
+.paises{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.pais{font:inherit;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:10px 12px;cursor:pointer;display:grid;gap:2px;min-height:56px}
+.pais small{color:var(--fg2);font-size:.8rem}
+.pais[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.aviso{border-radius:10px;padding:10px 14px;font-size:.93rem}
+.a-warn{background:var(--warn-soft)}.a-info{background:var(--info-soft)}.a-bad{background:var(--bad-soft)}.a-ok{background:var(--ok-soft)}
+.campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+label{display:grid;gap:4px;font-size:.88rem;color:var(--fg2);font-weight:700}
+select,input[type=text]{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-height:44px;width:100%}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.resumen{display:grid;gap:10px;border:2px solid var(--accent);border-radius:12px;padding:16px;background:var(--card)}
+.resumen .grande{font:800 1.6rem/1.1 var(--t-display);font-stretch:112%;font-variant-numeric:tabular-nums}
+.fila{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.boton{font:700 1rem var(--t-body);border:0;border-radius:10px;padding:11px 18px;min-height:46px;cursor:pointer;background:var(--accent);color:var(--accent-fg)}
+.boton.sec{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.boton.peligro{background:var(--bad);color:var(--card)}
+.boton[disabled]{opacity:.45;cursor:default}
+.lista-combos{max-height:220px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:.9rem;display:grid;gap:2px;background:var(--bg)}
+.lista-combos .ya{color:var(--fg2);text-decoration:line-through}
+.cola{display:grid;gap:8px}
+.tarea{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;min-width:0}
+.tarea .orden{font:800 .9rem var(--t-display);color:var(--fg2);font-variant-numeric:tabular-nums;min-width:2.2em;text-align:right}
+.tarea .que{display:grid;gap:2px;min-width:0}
+.tarea .que small{color:var(--fg2);overflow-wrap:anywhere}
+.acciones{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.ico{font:700 .85rem var(--t-body);border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;min-width:38px;min-height:38px;padding:0 10px;cursor:pointer}
+.filtro-cola{display:flex;gap:6px;flex-wrap:wrap}
+.vacio{color:var(--fg2);font-size:.95rem;padding:14px;border:1px dashed var(--line);border-radius:10px;text-align:center}
+.voz{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:center}
+.escuchar{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--accent);cursor:pointer;display:grid;place-items:center}
+.escuchar svg{width:16px;height:16px}
+.op{font:inherit;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:9px 12px;min-height:46px;cursor:pointer;display:grid;gap:1px}
+.op small{color:var(--fg2);font-size:.82rem}
+.op[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.opciones{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.estado-db{font-size:.88rem;color:var(--fg2)}
+@media (max-width:560px){.tarea{grid-template-columns:auto 1fr}.acciones{grid-column:1/-1;justify-content:flex-start}}
+</style>
+
+<main>
+  <header class="intro">
+    <p class="ante">Area Internet · privado</p>
+    <h1>Fábrica de webs con Andrés</h1>
+    <p>Elige país, provincias y tipos de negocio, y mándalos a la cola. Claude va montando las webs de una en una, por orden. Las prueba con clientes simulados y te deja la vista previa aquí. No se compra ni se publica nada sin tu OK.</p>
+  </header>
+
+  <nav class="pestanas" role="tablist" aria-label="Secciones">
+    <button type="button" role="tab" id="t-panel" aria-selected="true" data-vista="panel">Resumen</button>
+    <button type="button" role="tab" id="t-montar" aria-selected="false" data-vista="montar">Montar webs</button>
+    <button type="button" role="tab" id="t-cola" aria-selected="false" data-vista="cola">Cola <span class="cuenta" id="cuentaCola">0</span></button>
+    <button type="button" role="tab" id="t-asistente" aria-selected="false" data-vista="asistente">Cambiar asistente</button>
+  </nav>
+
+  <!-- ============ RESUMEN ============ -->
+  <section class="vista" id="v-panel">
+    <div class="kpis">
+      <div class="kpi"><b id="kHechas">8</b><span>webs hechas y probadas</span></div>
+      <div class="kpi"><b id="kNota">7,6</b><span>nota media de Andrés (de 10)</span></div>
+      <div class="kpi"><b id="kCola">0</b><span>webs en la cola</span></div>
+      <div class="kpi"><b id="kMarcha">0</b><span>en marcha ahora</span></div>
+    </div>
+    <div class="hoja">
+      <div class="fila" style="justify-content:space-between"><h2>Webs hechas</h2><span class="estado-db">Nota: última ronda de 8 conversaciones de prueba</span></div>
+      <div class="webs" id="listaWebs"></div>
+    </div>
+    <div class="hoja">
+      <h2>Lo siguiente en la cola</h2>
+      <div class="cola" id="proximas"><p class="vacio">La cola está vacía. Ve a «Montar webs», elige país, provincias y negocios, y pulsa «Añadir a la cola».</p></div>
+    </div>
+  </section>
+
+  <!-- ============ MONTAR WEBS ============ -->
+  <section class="vista" id="v-montar" hidden>
+    <div class="hoja pasos">
+      <div class="paso">
+        <div class="paso-t"><span class="num">Paso 1</span><h2>País</h2></div>
+        <div class="paises" id="paises"></div>
+        <div id="notaPais"></div>
+      </div>
+
+      <div class="paso">
+        <div class="paso-t"><span class="num">Paso 2</span><h2 id="tituloRegiones">Provincias</h2>
+          <span class="fila"><button type="button" class="enlace" id="todasReg">Marcar todas</button><button type="button" class="enlace" id="ningunaReg">Quitar todas</button></span></div>
+        <p class="ayuda">Toca para marcar. Con el nombre del grupo marcas o quitas todo el grupo.</p>
+        <div id="regiones" class="pasos"></div>
+      </div>
+
+      <div class="paso">
+        <div class="paso-t"><span class="num">Paso 3</span><h2>Tipo de web</h2>
+          <span class="fila"><button type="button" class="enlace" id="mejores">Solo los mejores (nota 8 o más)</button><button type="button" class="enlace" id="ningunSec">Quitar todos</button></span></div>
+        <p class="ayuda">La cifra es la nota de potencial de dinero en España, de 1 a 10. En rojo, los que no conviene (sin anuncios, ticket bajo o ley en contra). Con borde discontinuo, los que ya están hechos en Granada.</p>
+        <div class="chips" id="sectores"></div>
+      </div>
+
+      <div class="paso">
+        <div class="paso-t"><span class="num">Paso 4</span><h2>Cómo serán</h2></div>
+        <div class="campos">
+          <label for="fAsistente">Nombre del asistente<input type="text" id="fAsistente" value="Andrés"></label>
+          <label for="fVoz">Voz<select id="fVoz"></select></label>
+          <label for="fTono">Tono<select id="fTono"><option>cercano, tranquilo y seguro</option><option>profesional y sereno</option><option>directo y resolutivo (urgencias)</option></select></label>
+          <label for="fFotos">Fotos<select id="fFotos"><option>De libre uso (Pexels, gratis)</option><option>Creadas con IA (te digo antes cuánto cuesta)</option><option>Huecos para fotos reales</option></select></label>
+          <label for="fCierre">Qué cierra Andrés<select id="fCierre"><option>Lo que toque al negocio</option><option>Visita a domicilio</option><option>Primera consulta</option><option>Cita en el local</option><option>Presupuesto o estudio</option><option>Venta</option></select></label>
+          <label for="fPrioridad">Prioridad<select id="fPrioridad"><option value="final">Al final de la cola</option><option value="primero">Antes que lo que ya hay</option></select></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="resumen" aria-live="polite">
+      <div class="fila" style="justify-content:space-between;align-items:baseline">
+        <h2>Lo que vas a pedir</h2>
+        <span class="grande" id="rTotal">0 webs</span>
+      </div>
+      <p id="rTexto" class="ayuda">Elige al menos una provincia y un tipo de web.</p>
+      <div id="rAvisos" class="pasos"></div>
+      <details id="rDetalle"><summary>Ver la lista</summary><div class="lista-combos" id="rLista"></div></details>
+      <div class="fila"><button type="button" class="boton" id="anadir" disabled>Añadir a la cola</button><span class="estado-db" id="estadoAnadir"></span></div>
+    </div>
+  </section>
+
+  <!-- ============ COLA ============ -->
+  <section class="vista" id="v-cola" hidden>
+    <div class="hoja">
+      <div class="fila" style="justify-content:space-between">
+        <h2>Cola de trabajo</h2>
+        <div class="filtro-cola" role="group" aria-label="Filtrar por estado" id="filtroCola"></div>
+      </div>
+      <p class="ayuda">Claude coge la primera «En cola», la monta, la prueba y la deja como «Hecha» con su vista previa. Sube o baja webs para cambiar el orden y pausa las que quieras dejar para más tarde.</p>
+      <div class="cola" id="listaCola"><p class="vacio">Cargando la cola…</p></div>
+    </div>
+  </section>
+
+  <!-- ============ ASISTENTE ============ -->
+  <section class="vista" id="v-asistente" hidden>
+    <div class="hoja" id="cambioAsistente"></div>
+  </section>
+</main>
+
+<script>
+/* ---------------------------------------------------------------- datos */
+const VOCES = [{"id":"HIYif4jehvc9P9A8DYbX","nombre":"Pablo","genero":"hombre","descripcion":"Cercano y claro, pensado para agentes de voz y atención al cliente"},{"id":"eZCjPaC4W7mcOOERqE5n","nombre":"Miquel","genero":"hombre","descripcion":"Ritmo tranquilo y seguro, cercano pero profesional"},{"id":"E3gU1I86D0XjvRrEszPm","nombre":"Daniel","genero":"hombre","descripcion":"Mediana edad, clara, cálida y convincente"},{"id":"eEyWolF7iBpMA65GbtAm","nombre":"Marcos","genero":"hombre","descripcion":"Cálida y suave, de atención al cliente"},{"id":"gc61tTk93h3LBXPxew2V","nombre":"Rafa","genero":"hombre","descripcion":"Tranquila y empática, entre cercanía y autoridad"},{"id":"7ilYbYb99yBZGMUUKSaf","nombre":"Alex","genero":"hombre","descripcion":"Unos 40 años, neutra, clara y calmada"},{"id":"m8dLaNJTf2Faapk51VKn","nombre":"Pablo Fernández","genero":"hombre","descripcion":"Conversacional, mediana edad"},{"id":"1eHrpOW5l98cxiSRjbzJ","nombre":"Raquel","genero":"mujer","descripcion":"Hecha para atención al cliente en España, joven"},{"id":"dNjJKg63Fr5AXwIdkATa","nombre":"Cristina","genero":"mujer","descripcion":"Empática, cálida y calmada"},{"id":"ERYLdjEaddaiN9sDjaMX","nombre":"Gabriela","genero":"mujer","descripcion":"Mediana edad, buena para conversación"},{"id":"2BJPFS2QZRUEpfkbclGy","nombre":"Sofía","genero":"mujer","descripcion":"Joven y cálida, para citas y centralita"},{"id":"UOIqAnmS11Reiei1Ytkc","nombre":"Carolina","genero":"mujer","descripcion":"Dulce y natural"},{"id":"iuYybvSfclFoJ9ab2Im6","nombre":"Estela","genero":"mujer","descripcion":"Conversacional, mediana edad"}];
+
+// Webs ya hechas (nota de la última ronda de 8 conversaciones; vista previa privada en claude.ai)
+const WEBS = [
+  { id:"accidentes-trafico", marca:"Accidente Claro", sector:16, que:"Abogados de accidentes de tráfico", region:"Granada", nota:8.00, url:"https://claude.ai/artifact/6DKbh3RuJEES6Va6mdRo6g" },
+  { id:"herencias", marca:"Herencial", sector:16, que:"Abogados de herencias", region:"Granada", nota:8.00, url:"https://claude.ai/artifact/Y6UYCcaroUy1GTbCjxxmAJ" },
+  { id:"reformas", marca:"Obra Redonda", sector:6, que:"Reformas", region:"Granada", nota:7.75, url:"https://claude.ai/artifact/5fu2zhpaHtyvJnqHJLv3Lx" },
+  { id:"placas-solares", marca:"Tejaluz", sector:7, que:"Placas solares", region:"Granada", nota:7.75, url:"https://claude.ai/artifact/VQ4sYVKEaqDyNaYmLkoN8m" },
+  { id:"aire-acondicionado", marca:"Grado Justo", sector:5, que:"Aire acondicionado", region:"Granada", nota:7.63, url:"https://claude.ai/artifact/KEZW8f1bDKFpu3xrEJcg55" },
+  { id:"fontaneria", marca:"Llave de Paso", sector:2, que:"Fontanería y desatascos", region:"Granada", nota:7.50, url:"https://claude.ai/artifact/7GJGrr2KbFtU6VpAMwr4kQ" },
+  { id:"reparacion", marca:"Reparo", sector:1, que:"Reparación de electrodomésticos", region:"Granada", nota:7.38, url:"https://claude.ai/artifact/DYurfeiT5q3jRYcS5p8MBw" },
+  { id:"calderas", marca:"Calor a Punto", sector:5, que:"Calderas", region:"Granada", nota:7.13, url:"https://claude.ai/artifact/Gs5VhNyJUkAKgTbwS9ETqo" }
+];
+
+// Los 36 sectores del informe de mercado (nota de potencial en España, 1-10). no: motivo por el que no conviene.
+const SECTORES = [
+ [1,"Reparación de electrodomésticos",9],[2,"Fontanería y desatascos",8],[3,"Cerrajería",6,"Google prohíbe sus anuncios en España"],[4,"Electricistas",6],
+ [5,"Aire acondicionado y calderas",8],[6,"Reformas",9],[7,"Placas solares",9],[8,"Control de plagas",6],[9,"Talleres mecánicos",7],
+ [10,"Lunas, neumáticos y grúa",5,"Deciden las aseguradoras"],[11,"Clínicas dentales",8],[12,"Medicina estética",7],[13,"Fisioterapia",5],[14,"Veterinarios",5],
+ [15,"Psicología",4,"Datos de salud y riesgo ante una crisis"],[16,"Abogados",8],[17,"Gestorías y asesorías",7],[18,"Inmobiliarias (captar vendedores)",8],
+ [19,"Hoteles",5,"Bookline y las agencias ya lo cubren"],[20,"Restaurantes",3,"Ticket bajo; ya hay reservas online"],[21,"Autoescuelas",6],[22,"Academias y oposiciones",7],
+ [23,"Gimnasios",5],[24,"Corredurías de seguros",6],[25,"Mudanzas",7],[26,"Limpieza",7],[27,"Cuidado de mayores",7],
+ [28,"Móviles y ordenadores",4,"Ticket bajo"],[29,"Ventanas, aluminio y toldos",8],[30,"Piscinas",6],[31,"Concesionarios y compraventa",6],
+ [32,"Ópticas y audífonos",7],[33,"Peluquerías y barberías",3,"Ticket bajo"],[34,"Bodas y eventos",6],[35,"Ayuntamientos",2,"Contratación pública lenta"],[36,"Luz, gas y fibra",3,"La Ley 10/2025 prohíbe atender solo con IA"]
+];
+
+const PAISES = {
+  espana: { nombre:"España", corto:"Primer país · euros", region:"Provincias", idioma:"español de España", moneda:"€",
+    nota:"El mercado de partida: sin barrera de idioma y con todo el conocimiento de Granada.", tipo:"a-ok",
+    grupos:{ "Andalucía":["Almería","Cádiz","Córdoba","Granada","Huelva","Jaén","Málaga","Sevilla"], "Aragón":["Huesca","Teruel","Zaragoza"], "Asturias":["Asturias"], "Baleares":["Illes Balears"], "Canarias":["Las Palmas","Santa Cruz de Tenerife"], "Cantabria":["Cantabria"], "Castilla-La Mancha":["Albacete","Ciudad Real","Cuenca","Guadalajara","Toledo"], "Castilla y León":["Ávila","Burgos","León","Palencia","Salamanca","Segovia","Soria","Valladolid","Zamora"], "Cataluña":["Barcelona","Girona","Lleida","Tarragona"], "Comunidad Valenciana":["Alicante","Castellón","Valencia"], "Extremadura":["Badajoz","Cáceres"], "Galicia":["A Coruña","Lugo","Ourense","Pontevedra"], "Madrid":["Madrid"], "Murcia":["Murcia"], "Navarra":["Navarra"], "País Vasco":["Álava","Bizkaia","Gipuzkoa"], "La Rioja":["La Rioja"], "Ceuta y Melilla":["Ceuta","Melilla"] } },
+  colombia: { nombre:"Colombia", corto:"Tu negocio nuevo · pesos", region:"Departamentos", idioma:"español de Colombia", moneda:"COP",
+    nota:"Para cada web, Claude investiga antes precios, leyes y competencia de Colombia, y Andrés habla con acento y trato de allí. Las notas de los sectores son de España: allí pueden cambiar.", tipo:"a-info",
+    grupos:{ "Andina":["Bogotá D.C.","Antioquia","Boyacá","Caldas","Cundinamarca","Huila","Norte de Santander","Quindío","Risaralda","Santander","Tolima"], "Caribe":["Atlántico","Bolívar","Cesar","Córdoba","La Guajira","Magdalena","Sucre","San Andrés y Providencia"], "Pacífico":["Cauca","Chocó","Nariño","Valle del Cauca"], "Orinoquía":["Arauca","Casanare","Meta","Vichada"], "Amazonía":["Amazonas","Caquetá","Guainía","Guaviare","Putumayo","Vaupés"] } },
+  mexico: { nombre:"México", corto:"3.º del informe · pesos", region:"Estados", idioma:"español de México", moneda:"MXN",
+    nota:"El país que más usa la voz y WhatsApp. Claude investiga precios y leyes de México antes de cada web; las notas de sector son de España.", tipo:"a-info",
+    grupos:{ "Norte":["Baja California","Baja California Sur","Chihuahua","Coahuila","Durango","Nuevo León","Sinaloa","Sonora","Tamaulipas"], "Centro":["Ciudad de México","Estado de México","Hidalgo","Morelos","Puebla","Querétaro","Tlaxcala"], "Occidente y Bajío":["Aguascalientes","Colima","Guanajuato","Jalisco","Michoacán","Nayarit","San Luis Potosí","Zacatecas"], "Sur y Sureste":["Campeche","Chiapas","Guerrero","Oaxaca","Quintana Roo","Tabasco","Veracruz","Yucatán"] } },
+  eeuu: { nombre:"EE. UU. (hispano)", corto:"2.º del informe · dólares", region:"Estados", idioma:"español latino (y opción en inglés)", moneda:"$",
+    nota:"El clic y el ticket más caros. Ojo: más riesgo legal (en California hay demandas por grabar conversaciones con asistentes de IA). Claude lo revisa antes de cada web.", tipo:"a-warn",
+    grupos:{ "Más población hispana":["California","Texas","Florida","Nueva York","Illinois","Arizona","Nueva Jersey","Colorado","Nuevo México","Nevada","Georgia","Carolina del Norte"] } },
+  portugal: { nombre:"Portugal", corto:"Cerca · euros", region:"Distritos", idioma:"portugués de Portugal", moneda:"€",
+    nota:"Misma ley de la UE y en euros, pero en portugués: hay que traducir el conocimiento y elegir una voz portuguesa.", tipo:"a-info",
+    grupos:{ "Norte":["Braga","Bragança","Porto","Viana do Castelo","Vila Real"], "Centro":["Aveiro","Castelo Branco","Coimbra","Guarda","Leiria","Viseu"], "Lisboa y Valle del Tajo":["Lisboa","Santarém","Setúbal"], "Sur":["Beja","Évora","Faro","Portalegre"], "Islas":["Açores","Madeira"] } },
+  reinounido: { nombre:"Reino Unido", corto:"4.º del informe · libras", region:"Regiones", idioma:"inglés británico", moneda:"£",
+    nota:"Todo en inglés: conocimiento, web y voz nuevos. Fuera de la UE: Claude revisa la ley británica de datos antes.", tipo:"a-warn",
+    grupos:{ "Inglaterra":["Londres","Sureste","Suroeste","Este","Midlands","Noroeste","Noreste","Yorkshire"], "Resto":["Escocia","Gales","Irlanda del Norte"] } }
+};
+
+/* ---------------------------------------------------------------- utilidades */
+const $ = s => document.querySelector(s);
+const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const coma = n => String(n.toFixed(n % 1 ? 2 : 0)).replace(".", ",").replace(/,(\d)0$/, ",$1");
+const claseNota = n => n >= 7.5 ? "n-a" : n >= 6.5 ? "n-m" : "n-b";
+const ESTADOS = { "en cola": ["p-cola", "En cola"], "en marcha": ["p-marcha", "En marcha"], "hecha": ["p-hecha", "Hecha"], "pausada": ["p-pausa", "Pausada"], "descartada": ["p-no", "Descartada"] };
+const pillEstado = e => { const [c, t] = ESTADOS[e] || ESTADOS["en cola"]; return `<span class="pill ${c}">${t}</span>`; };
+const nombreSector = id => (SECTORES.find(s => s[0] === id) || [0, "?"])[1];
+
+/* ---------------------------------------------------------------- pestañas */
+const VISTAS = ["panel", "montar", "cola", "asistente"];
+function mostrar(v) {
+  if (!VISTAS.includes(v)) v = "panel";
+  document.querySelectorAll(".pestanas button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.vista === v)));
+  VISTAS.forEach(x => $("#v-" + x).hidden = x !== v);
+}
+document.querySelectorAll(".pestanas button").forEach(b => b.addEventListener("click", () => { mostrar(b.dataset.vista); try { history.replaceState(null, "", "#" + b.dataset.vista); } catch {} }));
+window.addEventListener("hashchange", () => mostrar(location.hash.slice(1)));
+mostrar(location.hash.slice(1));
+
+/* ---------------------------------------------------------------- resumen: webs hechas */
+$("#listaWebs").innerHTML = WEBS.map(w => `
+  <article class="web">
+    <div class="cab"><h3>${esc(w.marca)}</h3><span class="nota ${claseNota(w.nota)}" title="Nota de Andrés en las pruebas">${coma(w.nota)}</span></div>
+    <small>${esc(w.que)} · ${esc(w.region)} · España</small>
+    <div class="fila" style="justify-content:space-between"><span class="pill p-hecha">Probada</span><a href="${esc(w.url)}" target="_blank" rel="noopener">Ver la web</a></div>
+  </article>`).join("");
+$("#kHechas").textContent = WEBS.length;
+$("#kNota").textContent = coma(Math.round(WEBS.reduce((a, w) => a + w.nota, 0) / WEBS.length * 10) / 10);
+
+/* ---------------------------------------------------------------- montar webs */
+const S = { pais: "espana", regiones: new Set(["Granada"]), sectores: new Set() };
+const hechoEn = (sector, region, pais) => pais === "espana" && WEBS.some(w => w.sector === sector && w.region === region);
+let cola = []; // encargos de la base de datos
+
+function pintarPaises() {
+  $("#paises").innerHTML = Object.entries(PAISES).map(([k, p]) => `<button type="button" class="pais" data-pais="${k}" aria-pressed="${S.pais === k}"><b>${esc(p.nombre)}</b><small>${esc(p.corto)}</small></button>`).join("");
+  document.querySelectorAll("[data-pais]").forEach(b => b.addEventListener("click", () => {
+    if (S.pais === b.dataset.pais) return;
+    S.pais = b.dataset.pais; S.regiones.clear(); pintarMontar();
+  }));
+  const p = PAISES[S.pais];
+  $("#notaPais").innerHTML = `<p class="aviso ${p.tipo}">${esc(p.nota)} Andrés hablará en ${esc(p.idioma)}.</p>`;
+}
+function pintarRegiones() {
+  const p = PAISES[S.pais];
+  $("#tituloRegiones").textContent = p.region;
+  $("#regiones").innerHTML = Object.entries(p.grupos).map(([g, rs]) => {
+    const todas = rs.every(r => S.regiones.has(r));
+    return `<div class="grupo"><div class="grupo-t"><b>${esc(g)}</b>${rs.length > 1 ? `<button type="button" class="enlace" data-grupo="${esc(g)}">${todas ? "Quitar" : "Marcar"} ${rs.length}</button>` : ""}</div>
+      <div class="chips">${rs.map(r => `<button type="button" class="chip" data-region="${esc(r)}" aria-pressed="${S.regiones.has(r)}">${esc(r)}</button>`).join("")}</div></div>`;
+  }).join("");
+  document.querySelectorAll("[data-region]").forEach(b => b.addEventListener("click", () => { const r = b.dataset.region; S.regiones.has(r) ? S.regiones.delete(r) : S.regiones.add(r); pintarRegiones(); pintarResumen(); }));
+  document.querySelectorAll("[data-grupo]").forEach(b => b.addEventListener("click", () => {
+    const rs = p.grupos[b.dataset.grupo], todas = rs.every(r => S.regiones.has(r));
+    rs.forEach(r => todas ? S.regiones.delete(r) : S.regiones.add(r)); pintarRegiones(); pintarResumen();
+  }));
+}
+function pintarSectores() {
+  $("#sectores").innerHTML = SECTORES.slice().sort((a, b) => b[2] - a[2] || a[0] - b[0]).map(([id, n, nota, no]) => {
+    const hecho = S.pais === "espana" && [...S.regiones].some(r => hechoEn(id, r, S.pais));
+    return `<button type="button" class="chip${no ? " noconv" : ""}${hecho ? " hecho" : ""}" data-sector="${id}" aria-pressed="${S.sectores.has(id)}" title="${esc(no || (hecho ? "Ya hay una web de esto en alguna provincia elegida" : ""))}">${esc(n)} <span class="mini">${nota}</span></button>`;
+  }).join("");
+  document.querySelectorAll("[data-sector]").forEach(b => b.addEventListener("click", () => { const id = Number(b.dataset.sector); S.sectores.has(id) ? S.sectores.delete(id) : S.sectores.add(id); pintarSectores(); pintarResumen(); }));
+}
+$("#todasReg").addEventListener("click", () => { Object.values(PAISES[S.pais].grupos).flat().forEach(r => S.regiones.add(r)); pintarRegiones(); pintarResumen(); });
+$("#ningunaReg").addEventListener("click", () => { S.regiones.clear(); pintarRegiones(); pintarResumen(); });
+$("#mejores").addEventListener("click", () => { S.sectores = new Set(SECTORES.filter(s => s[2] >= 8 && !s[3]).map(s => s[0])); pintarSectores(); pintarResumen(); });
+$("#ningunSec").addEventListener("click", () => { S.sectores.clear(); pintarSectores(); pintarResumen(); });
+$("#fVoz").innerHTML = VOCES.map(v => `<option value="${v.id}">${esc(v.nombre)} (${v.genero})</option>`).join("");
+
+function combinaciones() {
+  const out = [];
+  for (const s of S.sectores) for (const r of S.regiones) {
+    const ya = hechoEn(s, r, S.pais) || cola.some(e => e.pais === S.pais && e.sectorId === s && e.region === r && e.estado !== "descartada");
+    out.push({ sector: s, region: r, ya });
+  }
+  return out;
+}
+function pintarResumen() {
+  const c = combinaciones(), nuevas = c.filter(x => !x.ya), ya = c.length - nuevas.length;
+  const p = PAISES[S.pais];
+  $("#rTotal").textContent = `${nuevas.length} ${nuevas.length === 1 ? "web" : "webs"}`;
+  $("#rTexto").textContent = !c.length ? "Elige al menos una provincia y un tipo de web."
+    : `${S.sectores.size} ${S.sectores.size === 1 ? "tipo" : "tipos"} × ${S.regiones.size} ${S.regiones.size === 1 ? p.region.toLowerCase().replace(/s$/, "") : p.region.toLowerCase()} en ${p.nombre}${ya ? `. ${ya} ya ${ya === 1 ? "está hecha o en la cola" : "están hechas o en la cola"} y no se repite${ya === 1 ? "" : "n"}` : ""}.`;
+  const avisos = [];
+  const noConv = [...S.sectores].map(id => SECTORES.find(s => s[0] === id)).filter(s => s[3]);
+  if (noConv.length) avisos.push(["a-bad", `No conviene: ${noConv.map(s => `${s[1]} (${s[3].toLowerCase()})`).join("; ")}. Puedes pedirlas igual.`]);
+  if (nuevas.length > 20) avisos.push(["a-warn", `Son muchas: cada web lleva su investigación, su marca y sus pruebas. Claude las hace de una en una por orden; las verás ir pasando a «Hecha».`]);
+  if (S.pais !== "espana" && nuevas.length) avisos.push(["a-info", `Fuera de España, la primera web de ${p.nombre} lleva más trabajo: conocimiento, precios y leyes del país. Las siguientes reutilizan lo aprendido.`]);
+  if ($("#fFotos").value.startsWith("Creadas con IA") && nuevas.length) avisos.push(["a-warn", "Fotos con IA: antes de generar nada, Claude te dice cuánto cuesta y espera tu OK."]);
+  $("#rAvisos").innerHTML = avisos.map(([c, t]) => `<p class="aviso ${c}">${esc(t)}</p>`).join("");
+  $("#rLista").innerHTML = c.length ? c.map(x => `<div class="${x.ya ? "ya" : ""}">${esc(nombreSector(x.sector))} · ${esc(x.region)}${x.ya ? " (ya está)" : ""}</div>`).join("") : "<div>Sin combinaciones todavía.</div>";
+  $("#rDetalle").hidden = !c.length;
+  $("#anadir").disabled = !nuevas.length;
+  $("#anadir").textContent = nuevas.length ? `Añadir ${nuevas.length} a la cola` : "Añadir a la cola";
+}
+["#fFotos"].forEach(s => $(s).addEventListener("change", pintarResumen));
+function pintarMontar() { pintarPaises(); pintarRegiones(); pintarSectores(); pintarResumen(); }
+pintarMontar();
+
+/* ---------------------------------------------------------------- base de datos */
+const pDb = window.claude?.use ? window.claude.use("db") : Promise.resolve(null);
+let db = null;
+async function anadirACola() {
+  const st = $("#estadoAnadir"), b = $("#anadir");
+  db = db || await pDb;
+  if (!db) { st.textContent = "No puedo guardar desde aquí: abre la página con tu cuenta de claude.ai."; return; }
+  const nuevas = combinaciones().filter(x => !x.ya);
+  if (!nuevas.length) return;
+  b.disabled = true;
+  const prios = cola.map(e => Number(e.prioridad) || 0);
+  const primero = $("#fPrioridad").value === "primero";
+  let base = primero ? (prios.length ? Math.min(...prios) : 0) - nuevas.length - 1 : (prios.length ? Math.max(...prios) : 0) + 1;
+  const voz = VOCES.find(v => v.id === $("#fVoz").value) || VOCES[0];
+  const lote = new Date().toISOString().slice(0, 16);
+  const comun = { tipo: "web", pais: S.pais, paisNombre: PAISES[S.pais].nombre, idioma: PAISES[S.pais].idioma, asistente: $("#fAsistente").value.trim() || "Andrés",
+    voz: voz.id, vozNombre: voz.nombre, genero: voz.genero, tono: $("#fTono").value, fotos: $("#fFotos").value, cierre: $("#fCierre").value, estado: "en cola", lote };
+  let hechas = 0;
+  try {
+    for (const x of nuevas) {
+      st.textContent = `Guardando ${++hechas} de ${nuevas.length}…`;
+      await db.collection("encargos").add({ ...comun, sectorId: x.sector, sector: nombreSector(x.sector), region: x.region, prioridad: base++, creado: new Date().toISOString() });
+    }
+    st.textContent = `Hecho: ${nuevas.length} ${nuevas.length === 1 ? "web añadida" : "webs añadidas"} a la cola. Dile a Claude en el chat «sigue con la cola» y se pone con la primera.`;
+    S.sectores.clear(); pintarSectores(); pintarResumen();
+  } catch (e) {
+    st.textContent = e?.code === "permission_denied" ? "Solo tú, como dueño de la página, puedes añadir webs." : `Se guardaron ${hechas - 1} de ${nuevas.length}. Vuelve a pulsar para añadir las que faltan.`;
+    pintarResumen();
+  }
+}
+$("#anadir").addEventListener("click", anadirACola);
+
+/* ---------------------------------------------------------------- cola */
+let filtro = "activas";
+const FILTROS = { activas: "Pendientes", todas: "Todas", hecha: "Hechas", pausada: "Pausadas" };
+function pintarFiltros() {
+  $("#filtroCola").innerHTML = Object.entries(FILTROS).map(([k, t]) => `<button type="button" class="chip" data-filtro="${k}" aria-pressed="${filtro === k}">${t}</button>`).join("");
+  document.querySelectorAll("[data-filtro]").forEach(b => b.addEventListener("click", () => { filtro = b.dataset.filtro; pintarFiltros(); pintarCola(); }));
+}
+pintarFiltros();
+const ordenada = () => cola.slice().sort((a, b) => (["en marcha", "en cola", "pausada", "hecha", "descartada"].indexOf(a.estado) - ["en marcha", "en cola", "pausada", "hecha", "descartada"].indexOf(b.estado)) || (a.prioridad - b.prioridad));
+function filaTarea(e, i, conAcciones) {
+  const titulo = e.tipo === "cambiar asistente" ? `Asistente de ${e.web}: ${e.asistente} (voz ${e.vozNombre || ""})` : `${e.sector || "Web"} · ${e.region || e.ciudad || ""}`;
+  const sub = e.tipo === "cambiar asistente" ? "" : `${e.paisNombre || "España"} · ${e.asistente || "Andrés"}, voz ${e.vozNombre || "Pablo"} · ${e.fotos || ""}`;
+  const acc = !conAcciones ? "" : e.estado === "en cola" ? `<button type="button" class="ico" data-subir="${e._id}" aria-label="Subir">↑</button><button type="button" class="ico" data-bajar="${e._id}" aria-label="Bajar">↓</button><button type="button" class="ico" data-pausar="${e._id}">Pausar</button><button type="button" class="ico" data-quitar="${e._id}">Quitar</button>`
+    : e.estado === "pausada" ? `<button type="button" class="ico" data-reanudar="${e._id}">Reanudar</button><button type="button" class="ico" data-quitar="${e._id}">Quitar</button>` : "";
+  return `<div class="tarea" id="tarea-${e._id}"><span class="orden">${e.estado === "en cola" ? i : ""}</span>
+    <div class="que"><b>${esc(titulo)}</b><small>${esc(sub)}${e.nota ? " · " + esc(e.nota) : ""}</small>
+      <span class="fila">${pillEstado(e.estado)}${e.enlace && /^https:\/\//.test(e.enlace) ? `<a href="${esc(e.enlace)}" target="_blank" rel="noopener">Ver la web</a>` : ""}</span></div>
+    <div class="acciones">${acc}</div></div>`;
+}
+function pintarCola() {
+  const ord = ordenada();
+  let n = 0; const numeradas = ord.map(e => ({ e, i: e.estado === "en cola" ? ++n : 0 }));
+  const vis = numeradas.filter(({ e }) => filtro === "todas" || (filtro === "activas" ? ["en cola", "en marcha"].includes(e.estado) : e.estado === filtro));
+  $("#listaCola").innerHTML = vis.length ? vis.map(({ e, i }) => filaTarea(e, i, true)).join("")
+    : `<p class="vacio">${filtro === "activas" ? "No hay nada pendiente. Añade webs desde «Montar webs»." : "No hay webs en este estado."}</p>`;
+  const prox = numeradas.filter(({ e }) => ["en cola", "en marcha"].includes(e.estado)).slice(0, 5);
+  $("#proximas").innerHTML = prox.length ? prox.map(({ e, i }) => filaTarea(e, i, false)).join("") : `<p class="vacio">La cola está vacía. Ve a «Montar webs», elige país, provincias y negocios, y pulsa «Añadir a la cola».</p>`;
+  const enCola = cola.filter(e => e.estado === "en cola").length, enMarcha = cola.filter(e => e.estado === "en marcha").length;
+  $("#cuentaCola").textContent = enCola + enMarcha; $("#kCola").textContent = enCola; $("#kMarcha").textContent = enMarcha;
+  $("#kHechas").textContent = WEBS.length + cola.filter(e => e.estado === "hecha" && e.tipo !== "cambiar asistente").length;
+  enlazarAcciones();
+}
+async function cambiar(id, datos) { try { await db.collection("encargos").doc(id).update(datos); } catch (e) { avisoCola(e?.code === "permission_denied" ? "Solo el dueño puede cambiar la cola." : "No se pudo guardar el cambio. Prueba otra vez."); } }
+function avisoCola(t) { const p = document.createElement("p"); p.className = "aviso a-bad"; p.textContent = t; $("#listaCola").prepend(p); setTimeout(() => p.remove(), 6000); }
+function enlazarAcciones() {
+  const enCola = ordenada().filter(e => e.estado === "en cola");
+  const mover = (id, d) => { const i = enCola.findIndex(e => e._id === id), j = i + d; if (i < 0 || j < 0 || j >= enCola.length) return;
+    const a = enCola[i], b = enCola[j]; cambiar(a._id, { prioridad: b.prioridad }); cambiar(b._id, { prioridad: a.prioridad }); };
+  document.querySelectorAll("[data-subir]").forEach(b => b.addEventListener("click", () => mover(b.dataset.subir, -1)));
+  document.querySelectorAll("[data-bajar]").forEach(b => b.addEventListener("click", () => mover(b.dataset.bajar, 1)));
+  document.querySelectorAll("[data-pausar]").forEach(b => b.addEventListener("click", () => cambiar(b.dataset.pausar, { estado: "pausada" })));
+  document.querySelectorAll("[data-reanudar]").forEach(b => b.addEventListener("click", () => cambiar(b.dataset.reanudar, { estado: "en cola" })));
+  document.querySelectorAll("[data-quitar]").forEach(b => b.addEventListener("click", () => {
+    if (b.dataset.seguro) { db.collection("encargos").doc(b.dataset.quitar).delete().catch(() => avisoCola("No se pudo quitar. Prueba otra vez.")); return; }
+    b.dataset.seguro = "1"; b.textContent = "¿Seguro? Toca otra vez"; b.classList.add("boton", "peligro");
+    setTimeout(() => { if (document.body.contains(b)) { delete b.dataset.seguro; b.textContent = "Quitar"; b.classList.remove("boton", "peligro"); } }, 4000);
+  }));
+}
+pDb.then(d => {
+  db = d;
+  if (!d) { $("#listaCola").innerHTML = '<p class="vacio">Abre esta página con tu cuenta de claude.ai para ver y cambiar la cola.</p>'; return; }
+  const t = setTimeout(() => { $("#listaCola").innerHTML = '<p class="vacio">No he podido cargar la cola ahora. Recarga la página en un momento.</p>'; }, 10000);
+  d.collection("encargos").onSnapshot(snap => {
+    clearTimeout(t);
+    cola = snap.docs.map(x => ({ ...x.data(), _id: x.id })).map(e => ({ ...e, estado: e.estado === "recibido" ? "en cola" : (e.estado || "en cola"), prioridad: Number(e.prioridad ?? Date.parse(e.creado || 0) / 1e9) }));
+    pintarCola(); pintarResumen();
+  }, () => { clearTimeout(t); $("#listaCola").innerHTML = '<p class="vacio">No he podido cargar la cola ahora. Recarga la página en un momento.</p>'; });
+});
+
+/* ---------------------------------------------------------------- cambiar asistente */
+const ICONO_OIR = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+const ICONO_PARAR = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>';
+const audio = new Audio(); let sonando = null;
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-oir]"); if (!b) return;
+  if (sonando === b.dataset.oir) { audio.pause(); return; }
+  audio.src = "voces/" + b.dataset.oir + ".mp3"; audio.play().catch(() => {}); sonando = b.dataset.oir; pintarOir();
+});
+audio.addEventListener("pause", () => { sonando = null; pintarOir(); });
+audio.addEventListener("ended", () => { sonando = null; pintarOir(); });
+function pintarOir() { document.querySelectorAll("[data-oir]").forEach(b => { b.innerHTML = b.dataset.oir === sonando ? ICONO_PARAR : ICONO_OIR; b.setAttribute("aria-label", b.dataset.oir === sonando ? "Parar la muestra" : "Escuchar la muestra"); }); }
+const C = { web: "calderas", nombre: "Andrés", genero: "hombre", voz: "HIYif4jehvc9P9A8DYbX" };
+function pintarAsistente() {
+  const v = $("#cambioAsistente");
+  v.innerHTML = `
+    <h2>Cambiar el asistente de una web</h2>
+    <p class="ayuda">Cambia el nombre y la voz en un solo sitio. Claude lo aplica a la web, la vista previa, el agente de voz y las pruebas, y comprueba que no queda el nombre anterior en ningún sitio.</p>
+    <h3>¿Qué web?</h3>
+    <div class="opciones">${WEBS.map(w => `<button type="button" class="op" data-cweb="${w.id}" aria-pressed="${C.web === w.id}"><b>${esc(w.marca)}</b><small>${esc(w.que)}</small></button>`).join("")}</div>
+    <label for="cNombre">Nombre<input type="text" id="cNombre" value="${esc(C.nombre)}"></label>
+    <div class="chips">${["hombre", "mujer"].map(g => `<button type="button" class="chip" data-cgenero="${g}" aria-pressed="${C.genero === g}">${g === "hombre" ? "Hombre" : "Mujer"}</button>`).join("")}</div>
+    <div class="opciones">${VOCES.filter(x => x.genero === C.genero).map(x => `<div class="voz"><button type="button" class="escuchar" data-oir="${x.id}" aria-label="Escuchar la muestra">${ICONO_OIR}</button><button type="button" class="op" data-cvoz="${x.id}" aria-pressed="${C.voz === x.id}"><b>${esc(x.nombre)}</b><small>${esc(x.descripcion)}</small></button></div>`).join("")}</div>
+    <div class="fila"><button type="button" class="boton" id="cEnviar">Pedir el cambio</button><span class="estado-db" id="cEstado"></span></div>`;
+  pintarOir();
+  v.querySelectorAll("[data-cweb]").forEach(b => b.addEventListener("click", () => { C.web = b.dataset.cweb; C.nombre = $("#cNombre").value; pintarAsistente(); }));
+  v.querySelectorAll("[data-cgenero]").forEach(b => b.addEventListener("click", () => { C.genero = b.dataset.cgenero; C.nombre = $("#cNombre").value; C.voz = VOCES.find(x => x.genero === C.genero).id; pintarAsistente(); }));
+  v.querySelectorAll("[data-cvoz]").forEach(b => b.addEventListener("click", () => { C.voz = b.dataset.cvoz; v.querySelectorAll("[data-cvoz]").forEach(x => x.setAttribute("aria-pressed", String(x === b))); }));
+  $("#cEnviar").addEventListener("click", async () => {
+    const st = $("#cEstado"), d = db || await pDb;
+    if (!d) { st.textContent = "No puedo guardar desde aquí: abre la página con tu cuenta de claude.ai."; return; }
+    C.nombre = $("#cNombre").value.trim() || "Andrés";
+    const prios = cola.map(e => Number(e.prioridad) || 0);
+    try {
+      await d.collection("encargos").add({ tipo: "cambiar asistente", web: C.web, asistente: C.nombre, genero: C.genero, voz: C.voz, vozNombre: VOCES.find(x => x.id === C.voz)?.nombre, estado: "en cola", prioridad: (prios.length ? Math.min(...prios) : 0) - 1, creado: new Date().toISOString() });
+      st.textContent = "Pedido. Va el primero de la cola: díselo a Claude en el chat.";
+    } catch (e) { st.textContent = "No se ha podido guardar. Prueba otra vez en un momento."; }
+  });
+}
+pintarAsistente();
+</script>
