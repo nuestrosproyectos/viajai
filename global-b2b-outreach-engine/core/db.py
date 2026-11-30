@@ -194,7 +194,11 @@ def connect(db_path: Path | None = None) -> sqlite3.Connection:
 
 
 # Columnas añadidas después de la primera versión: se crean solas en bases de datos ya existentes.
-MIGRATIONS = (("leads", "social_links", "TEXT"),)
+MIGRATIONS = (
+    ("leads", "social_links", "TEXT"),
+    ("leads", "tax_id", "TEXT"),
+    ("leads", "entity_type", "TEXT"),
+)
 
 
 def init_db(conn: sqlite3.Connection) -> None:

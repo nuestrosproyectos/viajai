@@ -117,3 +117,65 @@ def ascii_slug(text: str) -> str:
     """Solo letras A-Z y dígitos, en mayúsculas y sin acentos."""
     normalized = unicodedata.normalize("NFKD", text)
     return re.sub(r"[^A-Z0-9]", "", normalized.encode("ascii", "ignore").decode().upper())
+
+
+# ── Sociedad o persona física ───────────────────────────────────────────────
+# En países como Portugal solo se puede escribir sin consentimiento a sociedades (Lei 41/2004, art. 13.º-A):
+# hay que distinguirlas de los autónomos. Se usa el número fiscal publicado en la web y, si no hay, la forma jurídica
+# del nombre. Ante la duda, «unknown»: quien exija sociedades no escribe a dudosos.
+COMPANY = "company"
+INDIVIDUAL = "individual"
+UNKNOWN = "unknown"
+
+_COMPANY_NAME_RE = re.compile(
+    r"(?:\b(?:lda|limitada|unipessoal|sociedade|sociedad|s\.\s?a\.|s\.\s?l\.(?:\s?u\.)?|slu|ltd|llc|gmbh|sarl|srl)\b"
+    r"|\bld\.?ª|(?-i:\bS\.?A\.?$|\bSA\b))",
+    re.IGNORECASE,
+)
+_PT_TAX_RE = re.compile(
+    r"(?:\b(?:NIF|NIPC|N\.\s?I\.\s?F\.|N\.\s?I\.\s?P\.\s?C\.|contribuinte|VAT|IVA)\b[^0-9]{0,30}(?:PT\s?)?"
+    r"(\d{3}\s?\d{3}\s?\d{3})\b|\bPT\s?(\d{9})\b)",
+    re.IGNORECASE,
+)
+
+
+def valid_pt_nif(number: str) -> bool:
+    """Dígito de control del NIF/NIPC portugués (módulo 11)."""
+    if not re.fullmatch(r"\d{9}", number):
+        return False
+    total = sum(int(digit) * (9 - index) for index, digit in enumerate(number[:8]))
+    check = 11 - total % 11
+    return (0 if check >= 10 else check) == int(number[8])
+
+
+def pt_entity_from_nif(number: str) -> str:
+    """Tipo de titular según el primer dígito del NIF portugués (Autoridade Tributária)."""
+    if number[0] in "123" or number[:2] == "45" or number[0] == "8":
+        return INDIVIDUAL  # 1-3: personas; 45: no residentes; 8: empresário em nome individual (antiguo)
+    if number[0] in "56" or number[:2] in {"71", "72", "77", "90", "91", "98", "99"}:
+        return COMPANY  # 5: pessoa coletiva; 6: administración; 9x: otras entidades colectivas
+    return UNKNOWN
+
+
+def find_tax_ids(text: str, country_code: str) -> list[str]:
+    """Números fiscales válidos que aparecen junto a «NIF», «NIPC», «contribuinte»... (solo Portugal por ahora)."""
+    if country_code.upper() != "PT":
+        return []
+    found: list[str] = []
+    for match in _PT_TAX_RE.finditer(text):
+        number = re.sub(r"\s", "", match.group(1) or match.group(2))
+        if valid_pt_nif(number) and number not in found:
+            found.append(number)
+    return found
+
+
+def classify_entity(business_name: str, tax_ids: list[str], country_code: str) -> tuple[str, str | None]:
+    """(tipo, número fiscal usado). El número fiscal manda sobre el nombre; si se contradicen, «unknown»."""
+    if country_code.upper() == "PT" and tax_ids:
+        kinds = {pt_entity_from_nif(number) for number in tax_ids}
+        if len(kinds) == 1:
+            return kinds.pop(), tax_ids[0]
+        return UNKNOWN, None
+    if _COMPANY_NAME_RE.search(business_name or ""):
+        return COMPANY, None
+    return UNKNOWN, None

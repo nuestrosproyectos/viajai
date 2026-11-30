@@ -22,7 +22,7 @@ from bs4 import BeautifulSoup
 from core import db
 from core.logs import get_logger, log
 from core.settings import get_settings
-from core.textutils import EMAIL_RE, host_of, is_free_email_domain, root_domain_of_host
+from core.textutils import EMAIL_RE, classify_entity, find_tax_ids, host_of, is_free_email_domain, root_domain_of_host
 
 logger = get_logger("enricher")
 
@@ -116,6 +116,7 @@ class EnrichResult:
     social_links: dict[str, str] = field(default_factory=dict)
     note: str = ""
     discarded: dict[str, int] = field(default_factory=dict)
+    tax_ids: list[str] = field(default_factory=list)
 
 
 # ── Redes sociales ──────────────────────────────────────────────────────────
@@ -399,6 +400,7 @@ async def crawl_site(
     strict_b2b_only: bool,
     mx_checker: MxChecker = has_mx,
     allow_private_hosts: bool = False,
+    country_code: str = "",
 ) -> EnrichResult:
     """Rastrea la home y las páginas de contacto/legales de un dominio y clasifica el resultado."""
     host = host_of(website)
@@ -444,6 +446,9 @@ async def crawl_site(
         result.has_whatsapp_link = result.has_whatsapp_link or detect_whatsapp(html)
         for network, link in extract_social_links(soup).items():
             result.social_links.setdefault(network, link)
+        for number in find_tax_ids(soup.get_text(" "), country_code):
+            if number not in result.tax_ids:
+                result.tax_ids.append(number)
         for email, via_mailto in extract_emails(html, soup):
             reason = reject_reason(email, strict_b2b_only)
             if reason:
@@ -510,7 +515,10 @@ def retry_delay(attempts: int) -> timedelta:
     return timedelta(minutes=min(30 * (2 ** max(attempts - 1, 0)), 48 * 60))
 
 
-def _save(conn: sqlite3.Connection, lead_id: int, attempts: int, result: EnrichResult | None, error: str) -> str:
+def _save(
+    conn: sqlite3.Connection, lead_id: int, attempts: int, result: EnrichResult | None, error: str,
+    business_name: str = "", country_code: str = "",
+) -> str:
     now = db.utcnow()
     with db.transaction(conn):
         if result is None:
@@ -520,16 +528,18 @@ def _save(conn: sqlite3.Connection, lead_id: int, attempts: int, result: EnrichR
                 (db.ERROR, attempts, db.iso(now + retry_delay(attempts)), error[:500], db.iso(now), lead_id, db.NEW, db.ERROR),
             )
             return db.ERROR
+        entity_type, tax_id = classify_entity(business_name, result.tax_ids, country_code)
         conn.execute(
             "UPDATE leads SET status=?, email=?, email_domain=?, email_type=?, source_url=?, has_contact_form=?, "
-            "has_whatsapp_link=?, services_summary=?, social_links=?, enrich_attempts=?, retry_after=NULL, last_error=?, updated_at=? "
+            "has_whatsapp_link=?, services_summary=?, social_links=?, enrich_attempts=?, retry_after=NULL, last_error=?, updated_at=?, "
+            "tax_id=?, entity_type=? "
             "WHERE id=? AND status IN (?, ?)",
             (
                 result.status, result.email, result.email.split("@")[1] if result.email else None,
                 result.email_type, result.source_url, int(result.has_contact_form),
                 int(result.has_whatsapp_link), result.services_summary,
                 json.dumps(result.social_links, ensure_ascii=False) if result.social_links else None, attempts,
-                result.note or None, db.iso(now), lead_id, db.NEW, db.ERROR,
+                result.note or None, db.iso(now), tax_id, entity_type, lead_id, db.NEW, db.ERROR,
             ),
         )
         return result.status
@@ -547,7 +557,7 @@ async def run_enrichment(
 ) -> EnrichStats:
     settings = get_settings()
     statuses = [db.NEW]
-    sql = "SELECT id, website, enrich_attempts FROM leads WHERE (status = ?"
+    sql = "SELECT id, website, enrich_attempts, business_name, country_code FROM leads WHERE (status = ?"
     params: list[object] = [db.NEW]
     if retry_errors:
         sql += " OR (status = ? AND (retry_after IS NULL OR retry_after <= ?))"
@@ -586,7 +596,8 @@ async def run_enrichment(
                     try:
                         async with asyncio.timeout(DOMAIN_TIMEOUT_SECONDS):
                             result = await crawl_site(
-                                client, str(lead["website"]), settings.strict_b2b_only, mx_checker, allow_private_hosts
+                                client, str(lead["website"]), settings.strict_b2b_only, mx_checker, allow_private_hosts,
+                                str(lead["country_code"] or ""),
                             )
                     except TimeoutError:
                         error = f"timeout: el dominio tardó más de {int(DOMAIN_TIMEOUT_SECONDS)} s"
@@ -594,7 +605,10 @@ async def run_enrichment(
                         error = str(exc)
                     except Exception as exc:  # una web rota no puede tumbar el lote entero
                         error = f"{type(exc).__name__}: {exc}"
-            status = _save(conn, int(lead["id"]), attempts, result, error)
+            status = _save(
+                conn, int(lead["id"]), attempts, result, error,
+                str(lead["business_name"] or ""), str(lead["country_code"] or ""),
+            )
             if status == db.ENRICHED:
                 stats.enriched += 1
             elif status == db.ERROR:

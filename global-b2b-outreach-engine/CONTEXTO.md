@@ -15,7 +15,7 @@ Léelo entero antes de tocar nada. Háblale a Juan siempre en español de Españ
 - Repositorio `nuestrosproyectos/viajai`, rama `claude/global-b2b-outreach-engine-usf73l`, carpeta `global-b2b-outreach-engine/`.
 - No hay pull request abierto (Juan no lo ha pedido).
 - `README.md` explica el uso; `deploy/INSTALL.md` es la guía de instalación en un servidor Ubuntu 24.04.
-- Pruebas: `python -m pytest tests -q` → 36 pasan. No llaman a ningún servicio externo.
+- Pruebas: `python -m pytest tests -q` → 39 pasan. No llaman a ningún servicio externo.
 
 ## Qué hay construido
 
@@ -72,3 +72,21 @@ Léelo entero antes de tocar nada. Háblale a Juan siempre en español de Españ
 ## Entorno en la nube
 
 En el entorno `viajai` se añadieron a la red permitida 23 dominios para las pruebas (17 webs de fontaneros, dos variantes con y sin `www`, `www.boe.es` y `www.aepd.es`). Se le ofreció quitarlos; no ha contestado.
+
+## Novedades 28–30/11/2026 (sesión en la nube)
+
+- **Cambio de negocio:** no son fontaneros. Juan genera con Google Ads (cuenta RENTACARS, 9973529260, ~100.000 €/mes, toda España)
+  avisos de reparación de electrodomésticos y los pasa a técnicos colaboradores. El técnico paga **36 € + IVA por aviso aceptado
+  (gama blanca) y 42 € + IVA (calderas y aire)**, se repare o no; la reparación la cobra él. Sin depósito (así funciona el mercado).
+  Barcelona, Valencia, Sevilla y Álava están pausadas por falta de técnicos (comprobado en Google Ads: gastaron en noviembre).
+- Campañas creadas: `tecnicos_electrodomesticos_barcelona`, `tecnicos_calderas_aire_barcelona` y
+  **`tecnicos_eletrodomesticos_lisboa` (la elegida por Juan para el primer envío)**.
+- **Portugal (verificado en el Diário da República y la CNPD):** solo se puede escribir sin consentimiento a sociedades, consultando
+  la lista de la DGC; a autónomos nada (ni email, ni mensajes, ni llamadas, tampoco con persona). Multas de 5.000 a 5.000.000 €.
+  Ver `investigacion/PORTUGAL_VERIFICADO.md`. Motor adaptado: `companies_only` + NIF/NIPC + `nif:` en la lista externa.
+- Recuento real (Apify): Lisboa + área + Oporto = 192 técnicos de electrodomésticos (46 sociedades, 29 autónomos, 117 por
+  comprobar) + 22 de climatización + 23 de gas. `investigacion/portugal_tecnicos.csv`.
+- Ranking mundial de países y canales: `investigacion/PAISES_RANKING.md`. WhatsApp e Instagram en frío: no (normas de Meta).
+- Marca y dominio de envío: sin decidir (Juan lo aparcó). Propuestas: tecnicoscolaboradores.com, avisosdetecnico.com...
+- Servidor: VPS Hostinger KVM 1, disco limpiado (97 % → 7 %), renovación automática quitada (caduca 18-09-2027).
+  El motor aún NO está instalado: falta el OK de Juan y las claves de Apify y Anthropic en el servidor.

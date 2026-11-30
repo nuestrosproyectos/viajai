@@ -55,6 +55,8 @@ class CampaignConfig(BaseModel):
     send_weekdays: list[int] = Field(default_factory=lambda: [1, 2, 3, 4, 5], min_length=1)
     followup_1_days: int = Field(default=3, ge=1, le=30)
     followup_2_days: int = Field(default=7, ge=2, le=60)
+    # Solo sociedades (obligatorio en Portugal sin consentimiento previo): los autónomos y los dudosos se descartan.
+    companies_only: bool = False
 
     @field_validator("country_code")
     @classmethod

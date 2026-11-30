@@ -184,6 +184,9 @@ SITES = {
                       '<a href="mailto:Info@Fontaneriaperez.test?subject=Hola">Escríbenos</a> juan.perez@fontaneriaperez.test</body></html>',
     "/free/": '<html><body><h1>Fontanero Paco</h1><a href="mailto:pacofontanero@gmail.com">mail</a> paco@hotmail.es</body></html>',
     "/nomx/": '<html><body><a href="mailto:info@sinmx.test">mail</a></body></html>',
+    "/pt/": '<html><body><h1>Reparação de eletrodomésticos</h1><a href="mailto:geral@tecnico.test">mail</a>'
+            '<footer>Técnico Lda · NIF/NIPC: 512 345 678 · Alojamento: PT500000000</footer></body></html>',
+    "/ptind/": '<html><body><a href="mailto:geral@outro.test">mail</a><p>Contribuinte n.º 123456789</p></body></html>',
     "/blocked/": None,
     "/challenge/": "<html><head><title>Un momento…</title></head><body>challenge-platform</body></html>",
 }
@@ -876,3 +879,58 @@ def test_example_env_values_count_as_missing(env, monkeypatch):
     assert set(settings.missing_legal_fields()) == {
         "COMPANY_NAME", "TAX_ID", "FISCAL_ADDRESS", "PRIVACY_URL", "PUBLIC_BASE_URL"}
     assert settings.anthropic_api_key == "" and settings.apify_token == "" and settings.webhook_secret == ""
+
+
+
+# ── Portugal: solo sociedades ───────────────────────────────────────────────
+
+
+def test_pt_tax_ids_and_entity_type():
+    from core import textutils as tu
+    assert tu.valid_pt_nif("512345678") and tu.valid_pt_nif("123456789") and not tu.valid_pt_nif("512345679")
+    assert tu.pt_entity_from_nif("512345678") == tu.COMPANY and tu.pt_entity_from_nif("123456789") == tu.INDIVIDUAL
+    assert tu.find_tax_ids("NIPC: 512 345 678 — PT500000000 — tel 212345678", "PT") == ["512345678", "500000000"]
+    assert tu.find_tax_ids("NIF 512345679 (dígito malo)", "PT") == [] and tu.find_tax_ids("NIF 512345678", "ES") == []
+    assert tu.classify_entity("Paulo Baptista", ["512345678"], "PT") == (tu.COMPANY, "512345678")
+    assert tu.classify_entity("Utilfrio Unipessoal, Lda", ["123456789"], "PT") == (tu.INDIVIDUAL, "123456789")  # manda el NIF
+    assert tu.classify_entity("X", ["512345678", "123456789"], "PT") == (tu.UNKNOWN, None)
+    assert tu.classify_entity("Nova Electro São Lázaro, Lda", [], "PT")[0] == tu.COMPANY
+    assert tu.classify_entity("Radiolux S.A.", [], "PT")[0] == tu.COMPANY
+    assert tu.classify_entity("Carlos Nóbrega", [], "PT")[0] == tu.UNKNOWN
+    assert tu.classify_entity("Sá Reparações", [], "PT")[0] == tu.UNKNOWN
+
+
+def test_enrichment_records_tax_id_and_entity(conn, site):
+    ids = [insert_lead(conn, "pt1", f"{site}/pt/", "Técnico Lisboa"), insert_lead(conn, "pt2", f"{site}/ptind/", "Outro")]
+    with db.transaction(conn):
+        conn.execute("UPDATE leads SET country_code = 'PT'")
+
+    async def ok(domain):
+        return True
+
+    asyncio.run(load("enricher").run_enrichment(conn, mx_checker=ok, allow_private_hosts=True))
+    rows = {row["id"]: row for row in conn.execute("SELECT * FROM leads")}
+    # Dos NIF de sociedad en la página (el propio y el del alojamiento): mismo tipo, se queda el primero.
+    assert (rows[ids[0]]["entity_type"], rows[ids[0]]["tax_id"]) == ("company", "512345678")
+    assert (rows[ids[1]]["entity_type"], rows[ids[1]]["tax_id"]) == ("individual", "123456789")
+
+
+def test_companies_only_blocks_individuals_in_generation_and_sending(conn, campaign, env):
+    pt = campaign.model_copy(update={"companies_only": True})
+    ids = [enriched_lead(conn, f"c{index}", f"Negocio {index}", f"info@negocio{index}.es", f"+3495822{index:04d}") for index in range(4)]
+    with db.transaction(conn):
+        for lead_id, kind in zip(ids, ("company", "company", "individual", None)):
+            conn.execute("UPDATE leads SET entity_type = ?, tax_id = ? WHERE id = ?",
+                         (kind, "512345678" if lead_id == ids[1] else None, lead_id))
+    stats = asyncio.run(load("copywriter").run_generation(conn, pt, llm=FakeLLM(GOOD)))
+    assert stats.candidates == 2  # el autónomo y el dudoso ni se redactan
+    assert [row["status"] for row in conn.execute("SELECT status FROM leads ORDER BY id")] == ["READY", "READY", "ENRICHED", "ENRICHED"]
+    with db.transaction(conn):
+        conn.execute("UPDATE outbox SET scheduled_at = '2026-01-01T00:00:00Z' WHERE step = 'email_1'")
+        conn.execute("UPDATE leads SET entity_type = 'unknown' WHERE id = ?", (ids[0],))  # cambió tras redactar
+    env.robinson_file.write_text("nif:512 345 678\n", encoding="utf-8")  # lista de oposición de la DGC
+    outbox = Outbox()
+    report = asyncio.run(engine_for(conn, make_accounts("a@envios.test"), Clock(TUESDAY_10), outbox).send_pass(live=True))
+    assert report.sent == 0 and report.cancelled == 2
+    reasons = sorted(row["error"] for row in conn.execute("SELECT error FROM outbox WHERE status = 'CANCELLED' AND step = 'email_1'"))
+    assert reasons == ["no_es_sociedad", "robinson:tax_id"]

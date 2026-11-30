@@ -20,7 +20,7 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env                       # claves y datos legales de tu empresa
 cp accounts.example.json accounts.json     # cuentas de correo desde las que se envía
-python -m pytest tests -q                  # 36 pruebas; no llaman a ningún servicio externo
+python -m pytest tests -q                  # 39 pruebas; no llaman a ningún servicio externo
 ```
 
 En `.env` son obligatorios `APIFY_TOKEN`, `ANTHROPIC_API_KEY`, los datos legales (`COMPANY_NAME`, `TAX_ID`, `FISCAL_ADDRESS`, `PRIVACY_URL`) y `PUBLIC_BASE_URL`, que es la dirección pública del servidor de bajas. Sin los datos legales el sistema se niega a redactar o enviar.
@@ -72,6 +72,7 @@ Una campaña es un JSON en `campaigns/`. Cambiar de nicho o de país es copiar e
 | `sender_name` *(opcional)* | Quién firma; por defecto `SENDER_NAME` del `.env` | `"Laura Martín"` |
 | `send_weekdays` *(opcional)* | Días de envío, 1 = lunes | `[1,2,3,4,5]` |
 | `followup_1_days` / `followup_2_days` *(opcional)* | Días tras el primer correo | `3` / `7` |
+| `companies_only` *(opcional)* | Solo escribe a sociedades. El motor lee el número fiscal de la web (en Portugal, NIF/NIPC con dígito de control) o la forma jurídica del nombre; autónomos y dudosos no se redactan ni se envían. **Obligatorio en Portugal** | `true` |
 
 Para abrir Málaga en reformas: copia el ejemplo, cambia `campaign_name`, `niche_label` a `"reformas"`, `city_label` a `"Málaga"`, los `search_terms`, `locations` a `["Málaga, Spain"]` y adapta `offer_context`. Para Francia, además `country_code: "FR"`, `language: "fr"`, `timezone: "Europe/Paris"`.
 
@@ -200,6 +201,7 @@ Dicho esto, con franqueza:
   - **Vía legal en España: primero el teléfono.** Las llamadas comerciales hechas por una persona a empresas, autónomos y profesionales se presumen lícitas (art. 5 de la Circular 1/2023 de la AEPD, en relación con el art. 19 LOPDGDD). En la llamada se pide permiso para enviar la información por correo o WhatsApp; con ese permiso, el envío ya está «expresamente autorizado» y este motor puede hacerlo. Las llamadas automáticas sin intervención humana (robots de voz) exigen consentimiento previo y no valen para esto.
 - **Francia, Portugal y Reino Unido** admiten prospección B2B por email con derecho de oposición, bajo condiciones (relación con la actividad del destinatario; en Reino Unido, no a autónomos).
 - **Alemania e Italia** exigen consentimiento previo también en B2B. No lances campañas allí sin asesoramiento local.
+- - **Portugal:** solo sociedades (`companies_only: true`) y consulta obligatoria de la lista de oposición de la DGC, que se pide gratis y se actualiza cada mes. Sus números fiscales se cargan en `external_robinson_blocklist.csv` con el prefijo `nif:` (por ejemplo `nif:501234567`).
 - Antes de enviar en España conviene cruzar con la Lista Robinson de Adigital y volcar el resultado en `external_robinson_blocklist.csv`.
 - Los textos legales de `config/compliance_templates.json` son una base sólida, no asesoramiento jurídico. Tu página de privacidad (`PRIVACY_URL`) debe describir este tratamiento.
 

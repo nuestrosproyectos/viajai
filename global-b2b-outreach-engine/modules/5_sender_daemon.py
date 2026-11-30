@@ -120,9 +120,10 @@ class RobinsonList:
     emails: set[str] = field(default_factory=set)
     domains: set[str] = field(default_factory=set)
     phones: set[str] = field(default_factory=set)
+    tax_ids: set[str] = field(default_factory=set)
     mtime: float = 0.0
 
-    def match(self, email_address: str, phone_e164: str | None) -> str | None:
+    def match(self, email_address: str, phone_e164: str | None, tax_id: str | None = None) -> str | None:
         email_address = email_address.lower()
         if email_address in self.emails:
             return "robinson:email"
@@ -130,11 +131,14 @@ class RobinsonList:
             return "robinson:domain"
         if phone_e164 and re.sub(r"\D", "", phone_e164) in self.phones:
             return "robinson:phone"
+        if tax_id and tax_id in self.tax_ids:
+            return "robinson:tax_id"
         return None
 
 
 def load_robinson(path: Path, previous: RobinsonList | None = None) -> RobinsonList:
-    """Carga external_robinson_blocklist.csv si existe: admite emails, dominios (@dominio.com) y teléfonos."""
+    """Carga external_robinson_blocklist.csv si existe: admite emails, dominios (@dominio.com), teléfonos y números
+    fiscales con el prefijo «nif:» (por ejemplo nif:501234567, para la lista de oposición de la DGC portuguesa)."""
     if not path.is_file():
         return RobinsonList()
     mtime = path.stat().st_mtime
@@ -147,7 +151,9 @@ def load_robinson(path: Path, previous: RobinsonList | None = None) -> RobinsonL
                 value = cell.strip().lower()
                 if not value or value.startswith("#"):
                     continue
-                if EMAIL_RE.fullmatch(value):
+                if value.startswith("nif:"):
+                    result.tax_ids.add(re.sub(r"\D", "", value[4:]))
+                elif EMAIL_RE.fullmatch(value):
                     result.emails.add(value)
                 elif value.startswith("@") and "." in value:
                     result.domains.add(value[1:])
@@ -518,7 +524,7 @@ class SenderEngine:
         if suppressed:
             return f"suppression:{suppressed}"
         self._robinson = load_robinson(self.settings.robinson_file, self._robinson)
-        return self._robinson.match(str(row["email"]), row["phone_e164"])
+        return self._robinson.match(str(row["email"]), row["phone_e164"], row["tax_id"])
 
     def _cancel(self, row: sqlite3.Row, reason: str) -> None:
         with db.transaction(self.conn):
@@ -533,6 +539,8 @@ class SenderEngine:
         block = self._compliance_block(row)
         if block:
             return "cancelled", block, None, campaign
+        if campaign.companies_only and row["entity_type"] != "company":
+            return "cancelled", "no_es_sociedad", None, campaign
         if not campaign.in_send_window(self._now()):
             local = campaign.local_now(self._now())
             return "wait", f"fuera de horario ({local:%a %H:%M} {campaign.timezone}; ventana {campaign.business_hours_start}-{campaign.business_hours_end})", None, campaign

@@ -1,0 +1,45 @@
+{
+  "campaign_name": "tecnicos_eletrodomesticos_lisboa",
+  "niche_label": "reparação de eletrodomésticos",
+  "city_label": "Lisboa",
+  "search_terms": [
+    "reparação de eletrodomésticos",
+    "assistência técnica eletrodomésticos",
+    "técnico de eletrodomésticos"
+  ],
+  "locations": [
+    "Lisboa, Portugal",
+    "Amadora, Portugal",
+    "Odivelas, Portugal",
+    "Loures, Portugal",
+    "Oeiras, Portugal",
+    "Sintra, Portugal",
+    "Cascais, Portugal",
+    "Almada, Portugal",
+    "Seixal, Portugal"
+  ],
+  "country_code": "PT",
+  "language": "pt",
+  "timezone": "Europe/Lisbon",
+  "business_hours_start": "09:00",
+  "business_hours_end": "18:00",
+  "max_places_per_search": 20,
+  "whatsapp_number": "34657515151",
+  "whatsapp_prefill_template": "Olá, vi o vosso email sobre pedidos de {niche_label} em {city_label} ({business_name}). Podem explicar-me como funciona? [Ref: {lead_ref}]",
+  "offer_context": "Estamos a lançar em Lisboa o nosso serviço de pedidos de reparação de eletrodomésticos (máquinas de lavar, frigoríficos, máquinas de lavar loiça, fornos...) para particulares e procuramos técnicos da zona para os atender. Passamos-lhe o pedido com os dados do cliente e a avaria; o técnico vai, faz o orçamento e cobra ao cliente, e a reparação é toda dele. Por cada pedido que aceita paga-nos uma tarifa fixa, haja ou não reparação: 36 € + IVA em eletrodomésticos de linha branca e 42 € + IVA em caldeiras e ar condicionado. Sem quotas de adesão, sem depósito e sem permanência. O técnico escolhe que pedidos aceita conforme a zona e a agenda.",
+  "category_filter": [
+    "eletrodom",
+    "electrodom",
+    "conserto"
+  ],
+  "send_weekdays": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "followup_1_days": 3,
+  "followup_2_days": 7,
+  "companies_only": true
+}

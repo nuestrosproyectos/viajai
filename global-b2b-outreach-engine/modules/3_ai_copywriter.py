@@ -345,6 +345,8 @@ def select_candidates(
     sql = "SELECT * FROM leads WHERE campaign_name = ? AND status = ? AND email IS NOT NULL"
     if not retry_errors:
         sql += " AND copy_error IS NULL"
+    if campaign.companies_only:
+        sql += " AND entity_type = 'company'"  # autónomos y dudosos: nunca se redacta para ellos
     sql += " ORDER BY (copy_error IS NOT NULL), id"
     params: list[Any] = [campaign.campaign_name, db.ENRICHED]
     if limit:
