@@ -97,6 +97,25 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .op[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
 .opciones{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .estado-db{font-size:.88rem;color:var(--fg2)}
+.faltan summary{cursor:pointer;font-size:.88rem;font-weight:700;color:var(--warn);list-style:none}
+.faltan summary::-webkit-details-marker{display:none}
+.faltan ul{margin:6px 0 0;padding-left:18px;font-size:.85rem;color:var(--fg2);display:grid;gap:3px}
+.atajos{display:flex;flex-wrap:wrap;gap:6px}
+.atajo{font:700 .88rem var(--t-body);border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer}
+.buscar{max-width:320px}
+.dinero{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+.dinero div{background:var(--bg);border-radius:10px;padding:10px 12px;display:grid;gap:2px}
+.dinero b{font:800 1.25rem var(--t-display);font-stretch:112%;font-variant-numeric:tabular-nums}
+.dinero span{font-size:.82rem;color:var(--fg2)}
+.matriz{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.matriz table{border-collapse:collapse;font-size:.82rem;min-width:100%}
+.matriz th,.matriz td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:center;white-space:nowrap}
+.matriz th:first-child,.matriz td:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1}
+.matriz thead th{color:var(--fg2);font-weight:700}
+.celda{display:inline-block;width:22px;height:22px;border-radius:6px;line-height:22px;font-weight:800}
+.c-hecha{background:var(--ok);color:var(--card)}.c-cola{background:var(--info-soft);color:var(--info);border:1px solid var(--info)}.c-marcha{background:var(--warn);color:var(--card)}.c-nada{background:var(--bg);border:1px dashed var(--line)}
+.leyenda{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--fg2);align-items:center}
+.leyenda span{display:inline-flex;gap:6px;align-items:center}
 @media (max-width:560px){.tarea{grid-template-columns:auto 1fr}.acciones{grid-column:1/-1;justify-content:flex-start}}
 </style>
 
@@ -111,6 +130,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
     <button type="button" role="tab" id="t-panel" aria-selected="true" data-vista="panel">Resumen</button>
     <button type="button" role="tab" id="t-montar" aria-selected="false" data-vista="montar">Montar webs</button>
     <button type="button" role="tab" id="t-cola" aria-selected="false" data-vista="cola">Cola <span class="cuenta" id="cuentaCola">0</span></button>
+    <button type="button" role="tab" id="t-cobertura" aria-selected="false" data-vista="cobertura">Cobertura</button>
     <button type="button" role="tab" id="t-asistente" aria-selected="false" data-vista="asistente">Cambiar asistente</button>
   </nav>
 
@@ -134,6 +154,10 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 
   <!-- ============ MONTAR WEBS ============ -->
   <section class="vista" id="v-montar" hidden>
+    <div class="hoja">
+      <div class="paso-t"><h2>Atajos</h2><span class="ayuda">Un toque y queda todo elegido; luego puedes ajustarlo.</span></div>
+      <div class="atajos" id="atajos"></div>
+    </div>
     <div class="hoja pasos">
       <div class="paso">
         <div class="paso-t"><span class="num">Paso 1</span><h2>País</h2></div>
@@ -145,6 +169,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
         <div class="paso-t"><span class="num">Paso 2</span><h2 id="tituloRegiones">Provincias</h2>
           <span class="fila"><button type="button" class="enlace" id="todasReg">Marcar todas</button><button type="button" class="enlace" id="ningunaReg">Quitar todas</button></span></div>
         <p class="ayuda">Toca para marcar. Con el nombre del grupo marcas o quitas todo el grupo.</p>
+        <input type="text" id="buscarReg" class="buscar" placeholder="Buscar…" aria-label="Buscar provincia">
         <div id="regiones" class="pasos"></div>
       </div>
 
@@ -174,6 +199,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
         <span class="grande" id="rTotal">0 webs</span>
       </div>
       <p id="rTexto" class="ayuda">Elige al menos una provincia y un tipo de web.</p>
+      <div class="dinero" id="rDinero"></div>
       <div id="rAvisos" class="pasos"></div>
       <details id="rDetalle"><summary>Ver la lista</summary><div class="lista-combos" id="rLista"></div></details>
       <div class="fila"><button type="button" class="boton" id="anadir" disabled>Añadir a la cola</button><span class="estado-db" id="estadoAnadir"></span></div>
@@ -189,6 +215,16 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
       </div>
       <p class="ayuda">Claude coge la primera «En cola», la monta, la prueba y la deja como «Hecha» con su vista previa. Sube o baja webs para cambiar el orden y pausa las que quieras dejar para más tarde.</p>
       <div class="cola" id="listaCola"><p class="vacio">Cargando la cola…</p></div>
+    </div>
+  </section>
+
+  <!-- ============ COBERTURA ============ -->
+  <section class="vista" id="v-cobertura" hidden>
+    <div class="hoja">
+      <div class="fila" style="justify-content:space-between"><h2>Cobertura</h2><div class="chips" id="cobPais"></div></div>
+      <p class="ayuda">Qué tipo de web está hecha, en marcha o en cola en cada sitio. Solo salen las filas y columnas con algo; el resto está libre para montar.</p>
+      <div class="leyenda"><span><i class="celda c-hecha">✓</i>Hecha</span><span><i class="celda c-marcha">…</i>En marcha</span><span><i class="celda c-cola">·</i>En cola</span><span><i class="celda c-nada"></i>Libre</span></div>
+      <div id="cobMatriz"></div>
     </div>
   </section>
 
@@ -226,6 +262,11 @@ const SECTORES = [
  [32,"Ópticas y audífonos",7],[33,"Peluquerías y barberías",3,"Ticket bajo"],[34,"Bodas y eventos",6],[35,"Ayuntamientos",2,"Contratación pública lenta"],[36,"Luz, gas y fibra",3,"La Ley 10/2025 prohíbe atender solo con IA"]
 ];
 
+// Precio que podrías cobrar a cada negocio (montaje y cuota al mes), del informe de mercado. Estimaciones para España.
+const PRECIOS = {1:[490,190],2:[690,250],3:[490,190],4:[590,190],5:[990,290],6:[1490,390],7:[1490,390],8:[490,190],9:[690,190],10:[490,190],11:[1490,390],12:[990,290],13:[490,149],14:[490,149],15:[490,149],16:[1490,390],17:[990,290],18:[1490,390],19:[990,290],20:[290,79],21:[690,190],22:[990,290],23:[490,149],24:[990,290],25:[690,190],26:[690,190],27:[990,290],28:[390,99],29:[990,290],30:[990,290],31:[1490,390],32:[990,290],33:[290,79],34:[990,290]};
+// Lo que falta de Juan en cada web para poder publicarla (sacado de los PENDIENTE del código el 30-11-2026)
+const FALTAN = {"accidentes-trafico": ["marca (accidenteclaro.es y .com libres el 27-11-2026; falta mirar la OEPM y EUIPO, clases 45 y 35)", "confirmar zona (costa, Baza, Guadix, Loja) y si se atienden accidentes de fuera de Granada", "teléfono real del despacho", "mismo teléfono en formato internacional", "WhatsApp real (sin + ni espacios)", "horario del despacho", "confirmar el Colegio del abogado responsable", "número de colegiado (la publicidad debe indicar el Colegio; art. 6.3 del Código Deontológico)", "confirmar que la primera consulta es gratuita (en Granada lo es en todos los despachos del sector)", "duración real de la primera consulta", "modalidades reales de la consulta y dirección del despacho", "en cuántos días se hace la primera consulta", "porcentaje del despacho y si lleva IVA (mercado orientativo: 15-20 %, franja 10-30 %)", "confirmar que el despacho no cobra honorarios si no hay indemnización", "quién paga perito médico, procurador y costas si hay juicio", "años reales del abogado o del despacho", "casos que no lleva el despacho (vía penal, fallecimientos, grandes lesionados, defensa del culpable)", "confirmar plazos de conservación con el despacho", "que el abogado confirme las cuatro cuantías diarias en la tabla 3.B de la resolución de la DGSFP de 2026", "que el despacho revise y feche las preguntas frecuentes (sobre todo plazos y honorarios)"], "herencias": ["registrar dominio y comprobar OEPM)", "dirección real del despacho colaborador", "teléfono real", "mismo teléfono en formato internacional", "WhatsApp real (sin + ni espacios)", "horario del despacho", "confirmar con el despacho", "decidir con el despacho si la primera consulta es gratis", "que el abogado colaborador lo revise antes de publicar.", "voz de Andrés: elegir y copiar su identificador en asistente.json"], "reformas": ["marca (obraredonda.es y .com libres el 27-11-2026; falta mirar la OEPM)", "teléfono real", "mismo teléfono en formato internacional", "WhatsApp real (sin + ni espacios)", "horario de la empresa", "confirmar con la empresa (la competencia de Granada no la cobra)", "confirmar duración de la visita", "plazo del presupuesto que asume la empresa", "confirmar en cuántos días se hace la visita", "años reales de la empresa", "años de garantía que da la empresa", "que la empresa valide los rangos de precio y si se muestran con IVA incluido."], "placas-solares": ["marca (tejaluz.es y .com libres el 27-11-2026; falta mirar la OEPM, clases 37, 40, 42 y 19)", "zona real que cubre la empresa y si cobra desplazamiento", "teléfono real", "mismo teléfono en formato internacional", "WhatsApp real (sin + ni espacios)", "horario de la empresa", "n.º de empresa instaladora habilitada en la Junta de Andalucía (cuando esté, se enseña en la web)", "confirmar con la empresa que el estudio y la visita técnica no se cobran", "confirmar duración de la visita técnica", "plazo del presupuesto que asume la empresa", "en cuántos días se hace la visita", "años reales de la empresa (no se dice ninguna cifra hasta tenerla)", "marcas y años de garantía que da la empresa", "confirmar que la empresa instala puntos de recarga", "confirmar si atiende instalaciones de otras empresas", "que la empresa valide los rangos de precio, diga si se muestran con IVA y qué incluyen (legalización, estructura)", "quitar la pregunta de la deducción de la Renta en cuanto acabe 2026 (caduca el 31-12-2026 salvo prórroga)"], "aire-acondicionado": ["marca provisional (gradojusto.es y .com libres el 28-11-2026; falta mirar la OEPM y la EUIPO, clases 37 y 11)", "municipios reales que cubre la empresa", "teléfono real", "mismo teléfono en formato internacional", "WhatsApp real (sin + ni espacios)", "horario real (y si hay guardia en julio y agosto)", "n.º de empresa habilitada en gases fluorados (Junta de Andalucía); cuando esté, se enseña en la web", "precio de la visita por avería o mantenimiento que confirme la empresa", "precio propio de la limpieza y revisión de un split (hasta tenerlo, Andrés da el de mercado, unos 100 €, y dice que el precio exacto se lo confirman al llamarle)", "confirmar con la empresa que la visita para presupuesto de instalación no se cobra", "plazos reales de la empresa (y en temporada alta)", "plazo del presupuesto de instalación", "años reales de la empresa (no se dice ninguna cifra hasta tenerla)", "años de garantía de la mano de obra que da la empresa", "que la empresa valide los rangos de mercado o los cambie por sus precios propios (con IVA)", "quitar o cambiar la pregunta de la deducción de la Renta en cuanto acabe 2026 (caduca el 31-12-2026 salvo prórroga)"], "fontaneria": ["marca provisional (llavepaso.es y .com libres el 27-11-2026; falta mirar la OEPM y la EUIPO)", "lista de municipios que cubre el fontanero y tiempos de llegada de día y de noche", "teléfono real (mejor 958 o móvil de Granada)", "mismo teléfono en formato internacional", "WhatsApp real (sin + ni espacios)", "horario de oficina (fuera de él, solo urgencias)", "precio de salida o desplazamiento (¿con IVA? ¿incluye la primera media hora?)", "precio de la hora en horario normal y si hay mínimo de una hora", "recargo de noche, fin de semana y festivos (horas y porcentaje)", "si el presupuesto es gratis y si se cobra la salida cuando no se acepta", "meses de garantía en mano de obra y en piezas", "¿tiene habilitación de gas? Si es true, Andrés puede ofrecer calentadores de gas", "años de oficio reales de la empresa", "confirmar si tiene cámara de inspección, detector de fugas y camión cuba propios", "cuando el negocio fije sus tarifas (salida, hora, recargo), poner aquí las suyas en lugar de las de mercado"], "reparacion": ["nombre definitivo (y comprobar dominio)", "teléfono real", "mismo teléfono en formato internacional", "WhatsApp real (sin + ni espacios)", "¿3 o 6 meses?", "completar con lo que diga Juan.", "confirmar con el taller", "lista de municipios donde sí hay técnico habilitado (para que el asistente lo confirme al momento).", "revisar con los precios reales del taller. Son orientativos, con pieza,", "voz de Andrés: elegir y copiar su identificador en asistente.json"], "calderas": ["marca provisional (calorapunto.es y .com libres el 28-11-2026; falta mirar la OEPM y la EUIPO, clases 37 y 11)", "lista real de municipios que cubre la empresa", "teléfono real", "mismo teléfono en formato internacional", "WhatsApp real (sin + ni espacios)", "horario real de la empresa (y si atiende sábados o urgencias)", "n.º de empresa instaladora habilitada de gas y de instalaciones térmicas (RITE) en la Junta de Andalucía (cuando esté, se enseña en la web)", "precio de la visita (50 € más IVA) propuesto; lo confirma Juan", "plazo real de la visita", "precio propio de la revisión de caldera de gas con certificado (¿con IVA?)", "¿ofrece contrato de mantenimiento anual? Precio, qué incluye y cómo se da de baja (sin permanencia)", "precio de la hora de trabajo y si hay mínimo", "confirmar con el dueño (en Andalucía el cliente puede pedir presupuesto previo por escrito)", "meses de garantía en reparaciones y en instalaciones (Andrés no da plazos hasta tenerlos)", "años reales de la empresa (no se dice ninguna cifra hasta tenerla)", "confirmar que la empresa instala calderas nuevas y si financia", "cuando la empresa fije sus precios (revisión, hora, mantenimiento), ponerlos aquí en lugar de los de mercado y decir si llevan IVA", "quitar la deducción de la Renta de la pregunta de ayudas en cuanto acabe 2026 (caduca el 31-12-2026 salvo prórroga)"]};
+const GRANDES = ["Madrid","Barcelona","Valencia","Alicante","Sevilla","Málaga","Murcia","Cádiz","Illes Balears","Las Palmas"];
 const PAISES = {
   espana: { nombre:"España", corto:"Primer país · euros", region:"Provincias", idioma:"español de España", moneda:"€",
     nota:"El mercado de partida: sin barrera de idioma y con todo el conocimiento de Granada.", tipo:"a-ok",
@@ -257,7 +298,7 @@ const pillEstado = e => { const [c, t] = ESTADOS[e] || ESTADOS["en cola"]; retur
 const nombreSector = id => (SECTORES.find(s => s[0] === id) || [0, "?"])[1];
 
 /* ---------------------------------------------------------------- pestañas */
-const VISTAS = ["panel", "montar", "cola", "asistente"];
+const VISTAS = ["panel", "montar", "cola", "cobertura", "asistente"];
 function mostrar(v) {
   if (!VISTAS.includes(v)) v = "panel";
   document.querySelectorAll(".pestanas button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.vista === v)));
@@ -270,9 +311,10 @@ mostrar(location.hash.slice(1));
 /* ---------------------------------------------------------------- resumen: webs hechas */
 $("#listaWebs").innerHTML = WEBS.map(w => `
   <article class="web">
-    <div class="cab"><h3>${esc(w.marca)}</h3><span class="nota ${claseNota(w.nota)}" title="Nota de Andrés en las pruebas">${coma(w.nota)}</span></div>
+    <div class="cab"><h3>${esc(w.marca)}</h3><span class="nota ${claseNota(w.nota)}" title="Nota de Andrés en las pruebas">${w.nota.toFixed(2).replace(".", ",")}</span></div>
     <small>${esc(w.que)} · ${esc(w.region)} · España</small>
     <div class="fila" style="justify-content:space-between"><span class="pill p-hecha">Probada</span><a href="${esc(w.url)}" target="_blank" rel="noopener">Ver la web</a></div>
+    ${(FALTAN[w.id] || []).length ? `<details class="faltan"><summary>Le faltan ${FALTAN[w.id].length} datos tuyos para publicar ▾</summary><ul>${FALTAN[w.id].map(f => `<li>${esc(f)}</li>`).join("")}</ul></details>` : `<span class="pill p-hecha">Lista para publicar</span>`}
   </article>`).join("");
 $("#kHechas").textContent = WEBS.length;
 $("#kNota").textContent = coma(Math.round(WEBS.reduce((a, w) => a + w.nota, 0) / WEBS.length * 10) / 10);
@@ -286,7 +328,7 @@ function pintarPaises() {
   $("#paises").innerHTML = Object.entries(PAISES).map(([k, p]) => `<button type="button" class="pais" data-pais="${k}" aria-pressed="${S.pais === k}"><b>${esc(p.nombre)}</b><small>${esc(p.corto)}</small></button>`).join("");
   document.querySelectorAll("[data-pais]").forEach(b => b.addEventListener("click", () => {
     if (S.pais === b.dataset.pais) return;
-    S.pais = b.dataset.pais; S.regiones.clear(); pintarMontar();
+    S.pais = b.dataset.pais; S.regiones.clear(); $("#buscarReg").value = ""; pintarMontar();
   }));
   const p = PAISES[S.pais];
   $("#notaPais").innerHTML = `<p class="aviso ${p.tipo}">${esc(p.nota)} Andrés hablará en ${esc(p.idioma)}.</p>`;
@@ -294,7 +336,9 @@ function pintarPaises() {
 function pintarRegiones() {
   const p = PAISES[S.pais];
   $("#tituloRegiones").textContent = p.region;
-  $("#regiones").innerHTML = Object.entries(p.grupos).map(([g, rs]) => {
+  const q = ($("#buscarReg").value || "").trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const casa = r => !q || r.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").includes(q);
+  $("#regiones").innerHTML = Object.entries(p.grupos).filter(([, rs]) => rs.some(casa)).map(([g, rs0]) => { const rs = rs0.filter(casa);
     const todas = rs.every(r => S.regiones.has(r));
     return `<div class="grupo"><div class="grupo-t"><b>${esc(g)}</b>${rs.length > 1 ? `<button type="button" class="enlace" data-grupo="${esc(g)}">${todas ? "Quitar" : "Marcar"} ${rs.length}</button>` : ""}</div>
       <div class="chips">${rs.map(r => `<button type="button" class="chip" data-region="${esc(r)}" aria-pressed="${S.regiones.has(r)}">${esc(r)}</button>`).join("")}</div></div>`;
@@ -312,6 +356,7 @@ function pintarSectores() {
   }).join("");
   document.querySelectorAll("[data-sector]").forEach(b => b.addEventListener("click", () => { const id = Number(b.dataset.sector); S.sectores.has(id) ? S.sectores.delete(id) : S.sectores.add(id); pintarSectores(); pintarResumen(); }));
 }
+$("#buscarReg").addEventListener("input", () => pintarRegiones());
 $("#todasReg").addEventListener("click", () => { Object.values(PAISES[S.pais].grupos).flat().forEach(r => S.regiones.add(r)); pintarRegiones(); pintarResumen(); });
 $("#ningunaReg").addEventListener("click", () => { S.regiones.clear(); pintarRegiones(); pintarResumen(); });
 $("#mejores").addEventListener("click", () => { S.sectores = new Set(SECTORES.filter(s => s[2] >= 8 && !s[3]).map(s => s[0])); pintarSectores(); pintarResumen(); });
@@ -332,6 +377,14 @@ function pintarResumen() {
   $("#rTotal").textContent = `${nuevas.length} ${nuevas.length === 1 ? "web" : "webs"}`;
   $("#rTexto").textContent = !c.length ? "Elige al menos una provincia y un tipo de web."
     : `${S.sectores.size} ${S.sectores.size === 1 ? "tipo" : "tipos"} × ${S.regiones.size} ${S.regiones.size === 1 ? p.region.toLowerCase().replace(/s$/, "") : p.region.toLowerCase()} en ${p.nombre}${ya ? `. ${ya} ya ${ya === 1 ? "está hecha o en la cola" : "están hechas o en la cola"} y no se repite${ya === 1 ? "" : "n"}` : ""}.`;
+  const conPrecio = nuevas.filter(x => PRECIOS[x.sector]);
+  const montaje = conPrecio.reduce((a, x) => a + PRECIOS[x.sector][0], 0), mes = conPrecio.reduce((a, x) => a + PRECIOS[x.sector][1], 0);
+  const eur = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €";
+  $("#rDinero").innerHTML = nuevas.length ? `
+    <div><b>${eur(montaje)}</b><span>de montaje si vendes cada web a un negocio</span></div>
+    <div><b>${eur(mes)}/mes</b><span>de cuota con todas vendidas</span></div>
+    <div><b>${eur(montaje + mes * 12)}</b><span>el primer año (montaje + 12 cuotas)</span></div>
+    <p class="ayuda" style="grid-column:1/-1">Estimación del informe de mercado con precios de España${S.pais !== "espana" ? `: en ${esc(p.nombre)} hay que ajustarlos al país` : ""}. Cada web se vende a un negocio local de esa provincia, y la venta no es automática: según el informe, una persona sola capta de 2 a 4 negocios al mes.</p>` : "";
   const avisos = [];
   const noConv = [...S.sectores].map(id => SECTORES.find(s => s[0] === id)).filter(s => s[3]);
   if (noConv.length) avisos.push(["a-bad", `No conviene: ${noConv.map(s => `${s[1]} (${s[3].toLowerCase()})`).join("; ")}. Puedes pedirlas igual.`]);
@@ -345,6 +398,16 @@ function pintarResumen() {
   $("#anadir").textContent = nuevas.length ? `Añadir ${nuevas.length} a la cola` : "Añadir a la cola";
 }
 ["#fFotos"].forEach(s => $(s).addEventListener("change", pintarResumen));
+const MEJORES = () => new Set(SECTORES.filter(s => s[2] >= 8 && !s[3]).map(s => s[0]));
+const ATAJOS = [
+  ["Andalucía · los mejores", () => { S.pais = "espana"; S.regiones = new Set(PAISES.espana.grupos["Andalucía"]); S.sectores = MEJORES(); }],
+  ["Las 10 provincias más grandes · los mejores", () => { S.pais = "espana"; S.regiones = new Set(GRANDES); S.sectores = MEJORES(); }],
+  ["Granada · lo que falta (nota 7+)", () => { S.pais = "espana"; S.regiones = new Set(["Granada"]); S.sectores = new Set(SECTORES.filter(s => s[2] >= 7 && !s[3] && !hechoEn(s[0], "Granada", "espana")).map(s => s[0])); }],
+  ["Colombia · 4 grandes ciudades", () => { S.pais = "colombia"; S.regiones = new Set(["Bogotá D.C.", "Antioquia", "Valle del Cauca", "Atlántico"]); S.sectores = MEJORES(); }],
+  ["Lo que ya funciona, a Málaga y Sevilla", () => { S.pais = "espana"; S.regiones = new Set(["Málaga", "Sevilla"]); S.sectores = new Set(WEBS.map(w => w.sector)); }]
+];
+$("#atajos").innerHTML = ATAJOS.map(([t], i) => `<button type="button" class="atajo" data-atajo="${i}">${esc(t)}</button>`).join("");
+document.querySelectorAll("[data-atajo]").forEach(b => b.addEventListener("click", () => { ATAJOS[b.dataset.atajo][1](); $("#buscarReg").value = ""; pintarMontar(); $("#v-montar .resumen").scrollIntoView({ behavior: "smooth", block: "center" }); }));
 function pintarMontar() { pintarPaises(); pintarRegiones(); pintarSectores(); pintarResumen(); }
 pintarMontar();
 
@@ -396,7 +459,7 @@ function filaTarea(e, i, conAcciones) {
     : e.estado === "pausada" ? `<button type="button" class="ico" data-reanudar="${e._id}">Reanudar</button><button type="button" class="ico" data-quitar="${e._id}">Quitar</button>` : "";
   return `<div class="tarea" id="tarea-${e._id}"><span class="orden">${e.estado === "en cola" ? i : ""}</span>
     <div class="que"><b>${esc(titulo)}</b><small>${esc(sub)}${e.nota ? " · " + esc(e.nota) : ""}</small>
-      <span class="fila">${pillEstado(e.estado)}${e.enlace && /^https:\/\//.test(e.enlace) ? `<a href="${esc(e.enlace)}" target="_blank" rel="noopener">Ver la web</a>` : ""}</span></div>
+      <span class="fila">${pillEstado(e.estado)}${e.notaPruebas ? `<span class="nota ${claseNota(Number(String(e.notaPruebas).replace(",", ".")))}">${esc(e.notaPruebas)}</span>` : ""}${e.enlace && /^https:\/\//.test(e.enlace) ? `<a href="${esc(e.enlace)}" target="_blank" rel="noopener">Ver la web</a>` : ""}</span></div>
     <div class="acciones">${acc}</div></div>`;
 }
 function pintarCola() {
@@ -412,6 +475,23 @@ function pintarCola() {
   $("#kHechas").textContent = WEBS.length + cola.filter(e => e.estado === "hecha" && e.tipo !== "cambiar asistente").length;
   enlazarAcciones();
 }
+let cobPais = "espana";
+function pintarCobertura() {
+  $("#cobPais").innerHTML = Object.entries(PAISES).map(([k, p]) => `<button type="button" class="chip" data-cob="${k}" aria-pressed="${cobPais === k}">${esc(p.nombre)}</button>`).join("");
+  document.querySelectorAll("[data-cob]").forEach(b => b.addEventListener("click", () => { cobPais = b.dataset.cob; pintarCobertura(); }));
+  const estado = {}; // "sector|region" -> estado
+  WEBS.forEach(w => { if (cobPais === "espana") estado[w.sector + "|" + w.region] = "hecha"; });
+  const peso = { hecha: 3, "en marcha": 2, "en cola": 1 };
+  cola.filter(e => e.tipo === "web" && e.pais === cobPais && peso[e.estado]).forEach(e => { const k = e.sectorId + "|" + e.region; if ((peso[e.estado] || 0) > (peso[estado[k]] || 0)) estado[k] = e.estado; });
+  const claves = Object.keys(estado);
+  if (!claves.length) { $("#cobMatriz").innerHTML = `<p class="vacio">Todavía no hay nada en ${esc(PAISES[cobPais].nombre)}. Pídelo desde «Montar webs».</p>`; return; }
+  const orden = Object.values(PAISES[cobPais].grupos).flat();
+  const regs = [...new Set(claves.map(k => k.split("|")[1]))].sort((a, b) => orden.indexOf(a) - orden.indexOf(b));
+  const secs = [...new Set(claves.map(k => Number(k.split("|")[0])))].sort((a, b) => a - b);
+  const celda = e => e === "hecha" ? '<i class="celda c-hecha" title="Hecha">✓</i>' : e === "en marcha" ? '<i class="celda c-marcha" title="En marcha">…</i>' : e === "en cola" ? '<i class="celda c-cola" title="En cola">·</i>' : '<i class="celda c-nada" title="Libre"></i>';
+  $("#cobMatriz").innerHTML = `<div class="matriz"><table><thead><tr><th>Tipo de web</th>${regs.map(r => `<th>${esc(r)}</th>`).join("")}</tr></thead><tbody>${secs.map(sid => `<tr><td>${esc(nombreSector(sid))}</td>${regs.map(r => `<td>${celda(estado[sid + "|" + r])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+pintarCobertura();
 async function cambiar(id, datos) { try { await db.collection("encargos").doc(id).update(datos); } catch (e) { avisoCola(e?.code === "permission_denied" ? "Solo el dueño puede cambiar la cola." : "No se pudo guardar el cambio. Prueba otra vez."); } }
 function avisoCola(t) { const p = document.createElement("p"); p.className = "aviso a-bad"; p.textContent = t; $("#listaCola").prepend(p); setTimeout(() => p.remove(), 6000); }
 function enlazarAcciones() {
@@ -435,7 +515,7 @@ pDb.then(d => {
   d.collection("encargos").onSnapshot(snap => {
     clearTimeout(t);
     cola = snap.docs.map(x => ({ ...x.data(), _id: x.id })).map(e => ({ ...e, estado: e.estado === "recibido" ? "en cola" : (e.estado || "en cola"), prioridad: Number(e.prioridad ?? Date.parse(e.creado || 0) / 1e9) }));
-    pintarCola(); pintarResumen();
+    pintarCola(); pintarResumen(); pintarCobertura();
   }, () => { clearTimeout(t); $("#listaCola").innerHTML = '<p class="vacio">No he podido cargar la cola ahora. Recarga la página en un momento.</p>'; });
 });
 
