@@ -1501,7 +1501,7 @@
    "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
   }
  ],
- "top5": "Top 5: inmobiliarias (vendedores), turismo dental para extranjeros, fontanería, reformas y abogados. No hay ninguna tarifa pública de venta de contactos en Colombia (Bark no opera y no se encontró plataforma con precios), así que todos los precios son estimaciones (≈0,3× España) y los márgenes centrales son pequeños (−9 a +22 €); el turismo dental es el único con margen claro porque el comprador cobra en dólares. Recomendación: validar precio con 5-10 profesionales antes de invertir en anuncios.",
+ "top5": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña. Top 5: inmobiliarias (vendedores), turismo dental para extranjeros, fontanería, reformas y abogados. No hay ninguna tarifa pública de venta de contactos en Colombia (Bark no opera y no se encontró plataforma con precios), así que todos los precios son estimaciones (≈0,3× España) y los márgenes centrales son pequeños (−9 a +22 €); el turismo dental es el único con margen claro porque el comprador cobra en dólares. Recomendación: validar precio con 5-10 profesionales antes de invertir en anuncios.",
  "fuentes": [
   "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981",
   "https://www.hklaw.com/es/news/intheheadlines/2025/09/venta-de-datos-personales-sin-autorizacion-podria-generar-multas",
@@ -1509,5 +1509,6 @@
   "https://pabau.com/es/blog/precios-de-doctoralia-pro/",
   "https://uk.trustpilot.com/review/www.bark.com",
   "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/"
- ]
+ ],
+ "aviso": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña."
 }

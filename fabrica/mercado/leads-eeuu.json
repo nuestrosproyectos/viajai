@@ -1519,7 +1519,7 @@
    "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
   }
  ],
- "top5": "Top 5: inmobiliarias (vendedores), abogados (lesiones personales, exclusivo 200-400 $), reformas, ventanas y clínicas dentales (implantes 80-150 $). Son los únicos sectores donde el precio exclusivo supera con holgura el coste por contacto de Google (66-120 €), con margen central de 38-153 €; en fontanería, HVAC y electrodomésticos la llamada exclusiva se paga 14-85 $ y el CPL de anuncios ronda 100-130 $, así que se pierde dinero comprando tráfico. Requisito: consentimiento escrito TCPA y, en abogados, cumplir la regla 7.2 de cada estado.",
+ "top5": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña. Top 5: inmobiliarias (vendedores), abogados (lesiones personales, exclusivo 200-400 $), reformas, ventanas y clínicas dentales (implantes 80-150 $). Son los únicos sectores donde el precio exclusivo supera con holgura el coste por contacto de Google (66-120 €), con margen central de 38-153 €; en fontanería, HVAC y electrodomésticos la llamada exclusiva se paga 14-85 $ y el CPL de anuncios ronda 100-130 $, así que se pierde dinero comprando tráfico. Requisito: consentimiento escrito TCPA y, en abogados, cumplir la regla 7.2 de cada estado.",
  "fuentes": [
   "https://www.housecallpro.com/resources/angi-formerly-angies-list-competitors-sites-like-angi/",
   "https://wwwleadtruffleco.pages.dev/blog/angi-leads-cost-pricing-contractors-2026",
@@ -1542,5 +1542,6 @@
   "https://www.foley.com/insights/publications/2025/01/federal-communications-commissions-one-one-consent-rule/",
   "https://www.goodwinlaw.com/en/insights/blogs/2025/09/the-fcc-issues-final-rule-formally-eliminating-the-one-to-one-consent-requirement",
   "https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_7_2_communications_concerning_a_lawyers_services_specific_rules/"
- ]
+ ],
+ "aviso": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña."
 }

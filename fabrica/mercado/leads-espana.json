@@ -620,34 +620,35 @@
     "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
    },
    "precio_exclusivo": {
-    "eur": "15-30",
-    "local": "15-30 EUR",
-    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
-    "estimacion": true,
-    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+    "eur": "35",
+    "local": "35 EUR",
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Dato real de Juan (30-11-2026): lleva más de 20 años en el sector, vende unos 5.000 contactos al mes a 35 € cada uno."
    },
    "coste_captar": {
-    "eur": "20-120",
-    "estimacion": true,
-    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
-    "nota": "coste_contacto del archivo de mercado"
+    "eur": "20",
+    "estimacion": false,
+    "fuente": null,
+    "nota": "Dato real de Juan (30-11-2026): lleva más de 20 años en el sector, vende unos 5.000 contactos al mes; le cuesta conseguir cada uno unos 20 €."
    },
    "margen_lead_eur": {
-    "min": -105,
-    "max": 10
+    "min": 15,
+    "max": 15
    },
-   "margen_central_eur": -47.5,
-   "conversion_equilibrio_pct": 17.8,
+   "margen_central_eur": 15.0,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
-   "nota_leads": 4.4,
+   "nota_leads": 7.3,
    "desglose": {
-    "margen_40": 1.5,
-    "volumen_20": 5,
-    "facilidad_venta_20": 8,
+    "margen_40": 5.8,
+    "volumen_20": 10,
+    "facilidad_venta_20": 9,
     "facilidad_legal_20": 6
    },
-   "porque": "Margen central negativo de -48 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+   "porque": "Datos reales, no estimados: se vende a 35 € y cuesta unos 20 € → 15 € de margen por contacto. Con 5.000 al mes, unos 75.000 € de margen bruto al mes. Volumen y venta probados por Juan.",
+   "dato_real": true
   },
   {
    "id": 17,
@@ -1478,7 +1479,7 @@
    "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
   }
  ],
- "top5": "Top 5: inmobiliarias (captar vendedores), reformas, clínicas dentales, aire acondicionado/calderas y fontanería. Solo los tres primeros dejan margen central positivo (≈8-23 € por contacto), porque el profesional paga 40-100 € por un propietario o una reforma y el clic cuesta 1,5-4 €; en urgencias del hogar el contacto compartido vale 6-15 € en Habitissimo y el exclusivo estimado 20-60 €, lo que exige convertir ≥9-16 % de las visitas para no perder. Ningún precio exclusivo está publicado en España: todos son estimaciones (2-3× el compartido) y hay que validarlos vendiendo los primeros 20-30 contactos.",
+ "top5": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña. Dato real: reparación de electrodomésticos deja unos 15 € por contacto (35 € de venta − 20 € de coste) con unos 5.000 contactos al mes. El resto del top (inmobiliarias, reformas, dentales, aire/calderas) sigue siendo estimación.",
  "fuentes": [
   "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
   "https://www.burbuja.info/inmobiliaria/temas/opiniones-sobre-webs-gestoras-de-presupuestos-habitissimo-hazmeprecio-tumanitas.304834/",
@@ -1492,5 +1493,6 @@
   "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
   "https://www.aepd.es/documento/reposicion-ps-00477-2019.pdf",
   "https://uk.trustpilot.com/review/www.bark.com"
- ]
+ ],
+ "aviso": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña."
 }

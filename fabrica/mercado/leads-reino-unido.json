@@ -1478,7 +1478,7 @@
    "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
   }
  ],
- "top5": "Top 5: calderas/aire acondicionado, inmobiliarias (vendedores), clínicas dentales (implantes), reformas y ventanas. Es el mercado europeo donde mejor se paga el contacto exclusivo (45-120 £ en obras, 100-180 £ por solicitud de implantes) frente a un CPC de 3-4 £, con margen central de 40-117 € por contacto si Andrés convierte ≥2-4 % de las visitas. Abogados queda abajo pese al precio: LASPO prohíbe cobrar por referir lesiones personales y el resto de áreas exige cuidado con la SRA.",
+ "top5": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña. Top 5: calderas/aire acondicionado, inmobiliarias (vendedores), clínicas dentales (implantes), reformas y ventanas. Es el mercado europeo donde mejor se paga el contacto exclusivo (45-120 £ en obras, 100-180 £ por solicitud de implantes) frente a un CPC de 3-4 £, con margen central de 40-117 € por contacto si Andrés convierte ≥2-4 % de las visitas. Abogados queda abajo pese al precio: LASPO prohíbe cobrar por referir lesiones personales y el resto de áreas exige cuidado con la SRA.",
  "fuentes": [
   "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost",
   "https://whito.co.uk/trades/bark-cost-uk/",
@@ -1499,5 +1499,6 @@
   "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/using-marketing-lists/",
   "https://www.gov.uk/government/publications/claims-management-companies-marketing-and-advertising-guidance/marketing-and-advertising-guidance-for-claims-management-companies",
   "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/"
- ]
+ ],
+ "aviso": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña."
 }

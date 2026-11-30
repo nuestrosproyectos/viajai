@@ -1501,7 +1501,7 @@
    "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
   }
  ],
- "top5": "Top 5: turismo dental fronterizo, inmobiliarias (vendedores), clínicas dentales, abogados y fontanería. Habitissimo y Cronoshare México cobran por contacto pero no publican tarifas, así que los precios son estimaciones (≈0,3× España); con CPL de agencia de 4-17 € en dentistas, abogados e inmobiliarias el margen central es de 9-28 €, y en urgencias del hogar es negativo. El turismo dental (pacientes de EE. UU.) es el que mejor paga el contacto, pero las llamadas a teléfonos de EE. UU. quedan sujetas a la TCPA.",
+ "top5": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña. Top 5: turismo dental fronterizo, inmobiliarias (vendedores), clínicas dentales, abogados y fontanería. Habitissimo y Cronoshare México cobran por contacto pero no publican tarifas, así que los precios son estimaciones (≈0,3× España); con CPL de agencia de 4-17 € en dentistas, abogados e inmobiliarias el margen central es de 9-28 €, y en urgencias del hogar es negativo. El turismo dental (pacientes de EE. UU.) es el que mejor paga el contacto, pero las llamadas a teléfonos de EE. UU. quedan sujetas a la TCPA.",
  "fuentes": [
   "https://www.habitissimo.com.mx/premium",
   "https://www.cronoshare.com.mx/cronos",
@@ -1510,5 +1510,6 @@
   "https://www.hoganlovells.com/es/publications/mexicos-new-federal-data-protection-law-what-it-means-for-companies",
   "https://uk.trustpilot.com/review/www.bark.com",
   "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/"
- ]
+ ],
+ "aviso": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña."
 }

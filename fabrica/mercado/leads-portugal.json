@@ -1460,7 +1460,7 @@
    "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
   }
  ],
- "top5": "Top 5: inmobiliarias (captar vendedores), reformas, fontanería, aire acondicionado/calderas y placas solares. El contacto compartido cuesta ≈5 € (Fixando) y el exclusivo estimado 7-45 €, pero el clic también es barato (0,7-1,8 €), así que inmobiliaria y obras dan margen central positivo (≈8-14 €) y las urgencias quedan cerca de cero. Mercado pequeño: limita más el volumen que el precio; ningún precio exclusivo está publicado.",
+ "top5": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña. Top 5: inmobiliarias (captar vendedores), reformas, fontanería, aire acondicionado/calderas y placas solares. El contacto compartido cuesta ≈5 € (Fixando) y el exclusivo estimado 7-45 €, pero el clic también es barato (0,7-1,8 €), así que inmobiliaria y obras dan margen central positivo (≈8-14 €) y las urgencias quedan cerca de cero. Mercado pequeño: limita más el volumen que el precio; ningún precio exclusivo está publicado.",
  "fuentes": [
   "https://www.zaask.pt/sistema-de-creditos",
   "https://www.zaask.pt/prestadores-de-servico",
@@ -1469,5 +1469,6 @@
   "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
   "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
   "https://uk.trustpilot.com/review/www.bark.com"
- ]
+ ],
+ "aviso": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña."
 }
