@@ -1,0 +1,2071 @@
+{
+ "pais": "Reino Unido",
+ "moneda": "GBP",
+ "cambio": {
+  "eur": 1.198,
+  "fuente": "Referencia BCE del 17-11-2026 (0,83455 GBP por euro) según https://therighttrader.com/convert/gbp-to-eur, coherente con FXStreet del 12-11-2026 (~0,835): https://fxstreet.com/news/euro-remains-almost-stable-against-british-pound-after-strong-uk-gdp-data-202611120737. No se pudo abrir la web del BCE.",
+  "fecha": "2026-11-17"
+ },
+ "fecha": "2026-11-30",
+ "metodo_nota": "Fórmula común de METODO.md: 30 % valor/coste del contacto, 20 % capacidad de pago, 20 % urgencia, 15 % tamaño, 15 % facilidad. Cada parte se puntúa de 1 a 10 (ver 'desglose' de cada sector) y se redondea a 1 decimal. Donde falta un dato, la parte correspondiente se puntúa de forma prudente y se dice en 'porque'.",
+ "sectores": [
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "nota": 8.1,
+   "porque": "Una caldera nueva cuesta 2.500-4.000 £, una avería en invierno es urgente y hay 75.920 empresas Gas Safe: el mejor sector del país.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 9,
+    "tamano_15": 9,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "3,2",
+    "eur": "3,83",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "media 'home services' de una tabla de agencia; media de todos los sectores 2,01 £ en 2025 según LOCALiQ (https://localiq.co.uk/blog/search-marketing/the-truth-about-rising-cpcs-insights-from-hundreds-of-uk-campaigns)"
+   },
+   "ticket": {
+    "local": "2500-4000",
+    "eur": "2995-4792",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/new-boiler-cost/",
+    "estimacion": false,
+    "nota": "cambio de caldera combi instalada"
+   },
+   "valor_cliente": {
+    "local": "2500-4000",
+    "eur": "2995-4792",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/new-boiler-cost/",
+    "estimacion": true,
+    "nota": "más revisión anual, sin dato"
+   },
+   "coste_contacto": {
+    "local": "2-35",
+    "eur": "2,4-42",
+    "fuente": "https://whito.co.uk/trades/research/trade-lead-break-even-uk/",
+    "estimacion": false,
+    "nota": "coste por contacto en MyBuilder (se paga al ser preseleccionado); Bark y Checkatrade también venden contactos compartidos"
+   },
+   "negocios": {
+    "valor": 75920,
+    "fuente": "https://www.gassaferegister.co.uk/media/vvafbj2v/2024-25-gas-safe-register-at-a-glance-report.pdf",
+    "nota": "empresas inscritas en Gas Safe 2024/25 (incluye fontaneros con gas)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Solo instaladores inscritos en Gas Safe pueden trabajar con gas.",
+   "precio_juan": {
+    "montaje_local": 990,
+    "mes_local": 249,
+    "montaje_eur": 1186,
+    "mes_eur": 298,
+    "porque": "Una caldera vendida al mes paga la cuota varias veces."
+   }
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "nota": 7.3,
+   "porque": "La urgencia es máxima, la hora de urgencia se paga a 75-150 £ y los contactos de plataformas cuestan 2-35 £; hay mucha IA genérica barata.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 10,
+    "tamano_15": 8,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "3,2",
+    "eur": "3,83",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "media 'home services' de una tabla de agencia; media de todos los sectores 2,01 £ en 2025 según LOCALiQ (https://localiq.co.uk/blog/search-marketing/the-truth-about-rising-cpcs-insights-from-hundreds-of-uk-campaigns)"
+   },
+   "ticket": {
+    "local": "40-60",
+    "eur": "48-72",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/how-much-do-tradespeople-cost/",
+    "estimacion": false,
+    "nota": "precio por hora; urgencias 75-150 £/hora"
+   },
+   "valor_cliente": {
+    "local": "75-150",
+    "eur": "90-180",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/how-much-do-tradespeople-cost/",
+    "estimacion": true,
+    "nota": "una hora de urgencia; sin dato de repetición"
+   },
+   "coste_contacto": {
+    "local": "2-35",
+    "eur": "2,4-42",
+    "fuente": "https://whito.co.uk/trades/research/trade-lead-break-even-uk/",
+    "estimacion": false,
+    "nota": "coste por contacto en MyBuilder (se paga al ser preseleccionado); Bark y Checkatrade también venden contactos compartidos"
+   },
+   "negocios": {
+    "valor": 75920,
+    "fuente": "https://www.gassaferegister.co.uk/media/vvafbj2v/2024-25-gas-safe-register-at-a-glance-report.pdf",
+    "nota": "empresas inscritas en Gas Safe 2024/25: incluye fontaneros y técnicos de calderas (compartido con el sector 5); no hay censo solo de fontanería"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 690,
+    "mes_local": 199,
+    "montaje_eur": 827,
+    "mes_eur": 238,
+    "porque": "El fontanero ya paga a Checkatrade 30-500 £/mes según los propios socios."
+   }
+  },
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "nota": 7.3,
+   "porque": "Un implante privado cuesta una mediana de 2.500 £ frente a un clic de ~2,80 £; resta que ya hay IA dental de 150-800 £/mes y datos de salud.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 6,
+    "tamano_15": 7,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "2,8",
+    "eur": "3,35",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'healthcare/dental' en una tabla de agencia"
+   },
+   "ticket": {
+    "local": "2500",
+    "eur": "2995",
+    "fuente": "https://www.treatcompare.com/articles/dental-implant-cost-uk",
+    "estimacion": false,
+    "nota": "mediana de un implante con corona (1.125 clínicas)"
+   },
+   "valor_cliente": {
+    "local": "2500",
+    "eur": "2995",
+    "fuente": "https://www.treatcompare.com/articles/dental-implant-cost-uk",
+    "estimacion": true,
+    "nota": "un tratamiento"
+   },
+   "coste_contacto": {
+    "local": "28-56",
+    "eur": "34-67",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2,8 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Hay IA específica para clínicas dentales: 150-800 £/mes más alta de 500-3.000 £ según una guía del sector; además de los genéricos (19,99-299 £/mes).",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Datos de salud (categoría especial del UK GDPR): las decisiones automatizadas con estos datos tienen condiciones más estrictas. Publicidad sujeta al GDC y al código CAP.",
+   "precio_juan": {
+    "montaje_local": 1490,
+    "mes_local": 349,
+    "montaje_eur": 1785,
+    "mes_eur": 418,
+    "porque": "Dentro de la horquilla que ya pagan por IA dental (150-800 £/mes)."
+   }
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "nota": 7.0,
+   "porque": "Una ampliación de cocina cuesta ~30.000 £ (1.800-3.000 £/m²), pero no hay urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 3,
+    "tamano_15": 7,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "3,2",
+    "eur": "3,83",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "media 'home services' de una tabla de agencia; media de todos los sectores 2,01 £ en 2025 según LOCALiQ (https://localiq.co.uk/blog/search-marketing/the-truth-about-rising-cpcs-insights-from-hundreds-of-uk-campaigns)"
+   },
+   "ticket": {
+    "local": "30000-50000",
+    "eur": "35940-59900",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/cost-renovating-house/",
+    "estimacion": false,
+    "nota": "ampliación de cocina típica: 30.000 £ (Checkatrade) a 50.000 £ (MyJobQuote, https://www.myjobquote.co.uk/costs/kitchen-extension)"
+   },
+   "valor_cliente": {
+    "local": "30000",
+    "eur": "35940",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/cost-renovating-house/",
+    "estimacion": true,
+    "nota": "obra única"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin coste por contacto de obras grandes con fuente"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 1290,
+    "mes_local": 299,
+    "montaje_eur": 1545,
+    "mes_eur": 358,
+    "porque": "Por debajo de lo que cuesta una obra perdida."
+   }
+  },
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "nota": 6.8,
+   "porque": "La comisión media es del 1,42 % (~3.900 £ por una casa de 275.000 £), pero hay poca urgencia y sin censo con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 4,
+    "tamano_15": 7,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "3900",
+    "eur": "4672",
+    "fuente": "https://hoa.org.uk/advice/guides-for-homeowners/i-am-selling/how-much-should-i-pay-the-estate-agent",
+    "estimacion": false,
+    "nota": "1,42 % IVA incluido sobre 275.000 £ (2026)"
+   },
+   "valor_cliente": {
+    "local": "3900",
+    "eur": "4672",
+    "fuente": "https://hoa.org.uk/advice/guides-for-homeowners/i-am-selling/how-much-should-i-pay-the-estate-agent",
+    "estimacion": true,
+    "nota": "una venta"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 1290,
+    "mes_local": 299,
+    "montaje_eur": 1545,
+    "mes_eur": 358,
+    "porque": "Una venta captada paga más de un año de cuota."
+   }
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "nota": 6.6,
+   "porque": "Un sistema de 4 kW cuesta 6.500-8.000 £ y hay pocas barreras, pero no hay urgencia ni CPC propio.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "6500-8000",
+    "eur": "7787-9584",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/cost-of-solar-panel-installation/",
+    "estimacion": false,
+    "nota": "4 kW: ~8.000 £ (Checkatrade, página antigua) y 6.500 £ típico (Look Into, https://lookinto.co.uk/home-improvement/uk-home-improvement-cost-index/)"
+   },
+   "valor_cliente": {
+    "local": "6500-8000",
+    "eur": "7787-9584",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/cost-of-solar-panel-installation/",
+    "estimacion": true,
+    "nota": "venta única"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 1290,
+    "mes_local": 299,
+    "montaje_eur": 1545,
+    "mes_eur": 358,
+    "porque": "Ticket alto."
+   }
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "nota": 6.5,
+   "porque": "Urgencia máxima y, a diferencia de España, Google solo restringe la cerrajería en EE. UU. y Canadá; el ticket (90-130 £ por apertura) es medio.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 10,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin CPC propio con fuente"
+   },
+   "ticket": {
+    "local": "90-130",
+    "eur": "108-156",
+    "fuente": "https://www.swiftlocksmithsltd.co.uk/how-much-does-a-locksmith-charge-comprehensive-uk-guide-2024.html",
+    "estimacion": false,
+    "nota": "volver a entrar en casa; salida fuera de horario 50-150 £ (cifras de Checkatrade citadas por un cerrajero)"
+   },
+   "valor_cliente": {
+    "local": "90-130",
+    "eur": "108-156",
+    "fuente": "https://www.swiftlocksmithsltd.co.uk/how-much-does-a-locksmith-charge-comprehensive-uk-guide-2024.html",
+    "estimacion": true,
+    "nota": "servicio único"
+   },
+   "coste_contacto": {
+    "local": "2-35",
+    "eur": "2,4-42",
+    "fuente": "https://whito.co.uk/trades/research/trade-lead-break-even-uk/",
+    "estimacion": false,
+    "nota": "coste por contacto en MyBuilder (se paga al ser preseleccionado); Bark y Checkatrade también venden contactos compartidos"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. La política oficial de Google no restringe la cerrajería en el Reino Unido.",
+   "precio_juan": {
+    "montaje_local": 490,
+    "mes_local": 149,
+    "montaje_eur": 587,
+    "mes_eur": 179,
+    "porque": "Ticket medio."
+   }
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "nota": 6.4,
+   "porque": "Casos de alto valor y 8.928 despachos, pero el clic es el más caro (~8,25 £) y la ley LASPO prohíbe cobrar por derivar casos de lesiones.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 6,
+    "tamano_15": 8,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "8,25",
+    "eur": "9,88",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'legal services'; 5,39-7,13 £ según Whitehat (https://whitehat-seo.co.uk/blog/google-ads-ppc-pricing)"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "82-165",
+    "eur": "99-198",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 8,25 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 8928,
+    "fuente": "https://guidance.sra.org.uk/sra/how-we-work/costs-statement/",
+    "nota": "despachos regulados por la SRA a 31-10-2025 (Inglaterra y Gales)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. LASPO (desde 2013) prohíbe pagar o cobrar por derivar casos de lesiones personales; pagar por contacto se considera derivación salvo que se pague otro servicio (https://www.sra.org.uk/solicitors/guidance/ban-personal-injury-referral-fees). Normas de la SRA.",
+   "precio_juan": {
+    "montaje_local": 1490,
+    "mes_local": 349,
+    "montaje_eur": 1785,
+    "mes_eur": 418,
+    "porque": "Vender la web al despacho sí; vender contactos de lesiones, no."
+   }
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "nota": 6.3,
+   "porque": "Hora de 40-70 £ y urgencias reales; los contactos en MyBuilder cuestan 15-40 £ para electricistas y no hay censo con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 7,
+    "tamano_15": 7,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "3,2",
+    "eur": "3,83",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "media 'home services' de una tabla de agencia; media de todos los sectores 2,01 £ en 2025 según LOCALiQ (https://localiq.co.uk/blog/search-marketing/the-truth-about-rising-cpcs-insights-from-hundreds-of-uk-campaigns)"
+   },
+   "ticket": {
+    "local": "40-70",
+    "eur": "48-84",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/how-much-do-tradespeople-cost/",
+    "estimacion": false,
+    "nota": "hora; jornada 300-500 £ (guía anterior de Checkatrade)"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "15-40",
+    "eur": "17,97-48",
+    "fuente": "https://whito.co.uk/research/electrician-leads-cost-uk/",
+    "estimacion": false,
+    "nota": "coste por contacto de electricista en MyBuilder"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 590,
+    "mes_local": 179,
+    "montaje_eur": 707,
+    "mes_eur": 214,
+    "porque": "Similar a fontanería, algo menos de urgencia."
+   }
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "nota": 6.2,
+   "porque": "Cambiar las ventanas de una casa cuesta 4.000-6.000 £ sin barreras, pero sin urgencia ni censo.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "3,2",
+    "eur": "3,83",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "media 'home services' de una tabla de agencia; media de todos los sectores 2,01 £ en 2025 según LOCALiQ (https://localiq.co.uk/blog/search-marketing/the-truth-about-rising-cpcs-insights-from-hundreds-of-uk-campaigns)"
+   },
+   "ticket": {
+    "local": "4000-6000",
+    "eur": "4792-7188",
+    "fuente": "https://lookinto.co.uk/home-improvement/uk-home-improvement-cost-index/",
+    "estimacion": false,
+    "nota": "casa completa en PVC, típico 5.000 £"
+   },
+   "valor_cliente": {
+    "local": "4000-6000",
+    "eur": "4792-7188",
+    "fuente": "https://lookinto.co.uk/home-improvement/uk-home-improvement-cost-index/",
+    "estimacion": true,
+    "nota": "obra única"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 990,
+    "mes_local": 249,
+    "montaje_eur": 1186,
+    "mes_eur": 298,
+    "porque": "Ticket alto."
+   }
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "nota": 6.1,
+   "porque": "Tratamientos de 75 £ (avispas) a 1.200 £ (chinches) con urgencia media, pero sin censo.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 7,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "3,2",
+    "eur": "3,83",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "media 'home services' de una tabla de agencia; media de todos los sectores 2,01 £ en 2025 según LOCALiQ (https://localiq.co.uk/blog/search-marketing/the-truth-about-rising-cpcs-insights-from-hundreds-of-uk-campaigns)"
+   },
+   "ticket": {
+    "local": "75-1200",
+    "eur": "90-1438",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/pest-control-cost/",
+    "estimacion": false,
+    "nota": "por tratamiento; ~230 £/día un especialista"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "2-35",
+    "eur": "2,4-42",
+    "fuente": "https://whito.co.uk/trades/research/trade-lead-break-even-uk/",
+    "estimacion": false,
+    "nota": "coste por contacto en MyBuilder (se paga al ser preseleccionado); Bark y Checkatrade también venden contactos compartidos"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 490,
+    "mes_local": 149,
+    "montaje_eur": 587,
+    "mes_eur": 179,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "nota": 5.9,
+   "porque": "Urgencias de mascotas y 6.522 centros registrados, pero muchos son de grandes grupos que ya tienen centralita.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 7,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 6522,
+    "fuente": "https://seovets.co.uk/datasets/uk-vet-practice-register/",
+    "nota": "centros veterinarios en el registro del RCVS (RCVS Facts 2024, citado por terceros); otra fuente da 4.860 para 2025, así que hay que confirmarlo"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 590,
+    "mes_local": 149,
+    "montaje_eur": 707,
+    "mes_eur": 179,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "nota": 5.9,
+   "porque": "Una mudanza local de 3 dormitorios cuesta 792-1.300 £ y casi no hay barreras.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 5,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "792-1300",
+    "eur": "949-1557",
+    "fuente": "https://hoa.org.uk/advice/guides-for-homeowners/i-am-buying/how-much-do-removals-cost",
+    "estimacion": false,
+    "nota": "792 £ (Reallymoving vía HOA, IVA incluido) a 1.300 £ con embalaje (Checkatrade, https://www.checkatrade.com/blog/cost-guides/house-removal-costs)"
+   },
+   "valor_cliente": {
+    "local": "792-1300",
+    "eur": "949-1557",
+    "fuente": "https://hoa.org.uk/advice/guides-for-homeowners/i-am-buying/how-much-do-removals-cost",
+    "estimacion": true,
+    "nota": "servicio único"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 590,
+    "mes_local": 149,
+    "montaje_eur": 707,
+    "mes_eur": 179,
+    "porque": "Ticket medio."
+   }
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "nota": 5.9,
+   "porque": "Cuidado a domicilio recurrente con llamadas de familias, regulado por la CQC; sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 6,
+    "tamano_15": 6,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Datos de salud (categoría especial del UK GDPR): las decisiones automatizadas con estos datos tienen condiciones más estrictas. Servicio regulado por la CQC.",
+   "precio_juan": {
+    "montaje_local": 790,
+    "mes_local": 199,
+    "montaje_eur": 946,
+    "mes_eur": 238,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "nota": 5.7,
+   "porque": "Clientes recurrentes, sin urgencia y sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 7,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 790,
+    "mes_local": 199,
+    "montaje_eur": 946,
+    "mes_eur": 238,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "nota": 5.6,
+   "porque": "Urgente, pero una reparación media ronda las 125 £ y el clic de hogar cuesta ~3,20 £; sin censo de empresas.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 8,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "3,2",
+    "eur": "3,83",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "media 'home services' de una tabla de agencia; media de todos los sectores 2,01 £ en 2025 según LOCALiQ (https://localiq.co.uk/blog/search-marketing/the-truth-about-rising-cpcs-insights-from-hundreds-of-uk-campaigns)"
+   },
+   "ticket": {
+    "local": "70-400",
+    "eur": "84-479",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/washing-machine-repair-cost/",
+    "estimacion": false,
+    "nota": "lavadora; reparación media de electrodoméstico ~125 £ (https://www.checkatrade.com/blog/cost-guides/appliance-repair-cost/)"
+   },
+   "valor_cliente": {
+    "local": "125",
+    "eur": "150",
+    "fuente": "https://www.checkatrade.com/blog/cost-guides/appliance-repair-cost/",
+    "estimacion": true,
+    "nota": "servicio único"
+   },
+   "coste_contacto": {
+    "local": "2-35",
+    "eur": "2,4-42",
+    "fuente": "https://whito.co.uk/trades/research/trade-lead-break-even-uk/",
+    "estimacion": false,
+    "nota": "coste por contacto en MyBuilder (se paga al ser preseleccionado); Bark y Checkatrade también venden contactos compartidos"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 490,
+    "mes_local": 149,
+    "montaje_eur": 587,
+    "mes_eur": 179,
+    "porque": "Por debajo de los servicios gestionados (299 £) y por encima de los planes básicos; el ticket no da para más."
+   }
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "nota": 5.6,
+   "porque": "Venta de alto valor con CRM ya implantados; sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Financiación de coches regulada por la FCA.",
+   "precio_juan": {
+    "montaje_local": 1290,
+    "mes_local": 299,
+    "montaje_eur": 1545,
+    "mes_eur": 358,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "nota": 5.5,
+   "porque": "Llamadas constantes para citas y MOT, pero sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 6,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 590,
+    "mes_local": 149,
+    "montaje_eur": 707,
+    "mes_eur": 179,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "nota": 5.4,
+   "porque": "Sin datos con fuente y sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Datos de salud (categoría especial del UK GDPR): las decisiones automatizadas con estos datos tienen condiciones más estrictas.",
+   "precio_juan": {
+    "montaje_local": 790,
+    "mes_local": 199,
+    "montaje_eur": 946,
+    "mes_eur": 238,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "nota": 5.3,
+   "porque": "Buen ticket, pero el bótox es medicamento con receta y su publicidad al público está prohibida (CAP 12.12), lo que limita la captación.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": "2,8",
+    "eur": "3,35",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'healthcare/dental'"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "28-56",
+    "eur": "34-67",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2,8 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Datos de salud (categoría especial del UK GDPR): las decisiones automatizadas con estos datos tienen condiciones más estrictas. El ASA prohíbe anunciar bótox y otros medicamentos con receta al público, también de forma indirecta (alerta de noviembre de 2025).",
+   "precio_juan": {
+    "montaje_local": 990,
+    "mes_local": 249,
+    "montaje_eur": 1186,
+    "mes_eur": 298,
+    "porque": "Prudente por la prohibición publicitaria."
+   }
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "nota": 5.1,
+   "porque": "Clic de educación ~2,40 £ y cuotas recurrentes, pero sin precio ni censo con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2,4",
+    "eur": "2,88",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'education/training'"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "24-48",
+    "eur": "29-58",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2,4 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 790,
+    "mes_local": 199,
+    "montaje_eur": 946,
+    "mes_eur": 238,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "nota": 5.1,
+   "porque": "Bodas de alto valor pero sin urgencia ni datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 2,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 790,
+    "mes_local": 199,
+    "montaje_eur": 946,
+    "mes_eur": 238,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "nota": 5.0,
+   "porque": "La grúa y la luna son urgentes, pero deciden las aseguradoras y no hay datos.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 8,
+    "tamano_15": 4,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Aseguradoras y redes de asistencia canalizan el trabajo.",
+   "precio_juan": {
+    "montaje_local": 490,
+    "mes_local": 149,
+    "montaje_eur": 587,
+    "mes_eur": 179,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "nota": 5.0,
+   "porque": "Sesión de ~50 £ con repetición, pero poca urgencia y sin censo.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 4,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "2,8",
+    "eur": "3,35",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'healthcare/dental'"
+   },
+   "ticket": {
+    "local": "35-130",
+    "eur": "42-156",
+    "fuente": "https://www.treatcompare.com/articles/private-physiotherapy-cost-uk",
+    "estimacion": false,
+    "nota": "sesión típica 50 £; primera valoración ~65 £"
+   },
+   "valor_cliente": {
+    "local": "150-200",
+    "eur": "180-240",
+    "fuente": "https://www.treatcompare.com/articles/private-physiotherapy-cost-uk",
+    "estimacion": true,
+    "nota": "supuesto de 3-4 sesiones (estimación)"
+   },
+   "coste_contacto": {
+    "local": "28-56",
+    "eur": "34-67",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2,8 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Datos de salud (categoría especial del UK GDPR): las decisiones automatizadas con estos datos tienen condiciones más estrictas.",
+   "precio_juan": {
+    "montaje_local": 490,
+    "mes_local": 129,
+    "montaje_eur": 587,
+    "mes_eur": 155,
+    "porque": "Ticket bajo."
+   }
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "nota": 4.9,
+   "porque": "Reservas ya en plataformas; clic de viajes ~1,60 £.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 4,
+    "tamano_15": 5,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "1,6",
+    "eur": "1,92",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'travel/hospitality'"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "16-32",
+    "eur": "19-38",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 1,6 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 790,
+    "mes_local": 199,
+    "montaje_eur": 946,
+    "mes_eur": 238,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "nota": 4.9,
+   "porque": "Clic financiero caro (~5,50 £) y venta regulada por la FCA.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 4,
+    "tamano_15": 5,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "5,5",
+    "eur": "6,59",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'financial services'"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "55-110",
+    "eur": "66-132",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 5,5 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Mediación de seguros regulada por la FCA (Consumer Duty).",
+   "precio_juan": {
+    "montaje_local": 790,
+    "mes_local": 199,
+    "montaje_eur": 946,
+    "mes_eur": 238,
+    "porque": "Prudente."
+   }
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "nota": 4.9,
+   "porque": "Recurrente pero barato y sin urgencia; sin precio con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 490,
+    "mes_local": 129,
+    "montaje_eur": 587,
+    "mes_eur": 155,
+    "porque": "Ticket bajo."
+   }
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "nota": 4.7,
+   "porque": "Clase de 33-40 £ la hora; sin urgencia y sin censo.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2,4",
+    "eur": "2,88",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'education/training'"
+   },
+   "ticket": {
+    "local": "33-40",
+    "eur": "40-48",
+    "fuente": "https://passrates.uk/guide/driving-lessons-cost-uk-2026",
+    "estimacion": false,
+    "nota": "por hora en 2026"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "24-48",
+    "eur": "29-58",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2,4 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 490,
+    "mes_local": 129,
+    "montaje_eur": 587,
+    "mes_eur": 155,
+    "porque": "Ticket bajo."
+   }
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "nota": 4.7,
+   "porque": "Mercado muy pequeño en el Reino Unido; sin datos.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 2,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 790,
+    "mes_local": 199,
+    "montaje_eur": 946,
+    "mes_eur": 238,
+    "porque": "No prioritario."
+   }
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "nota": 4.5,
+   "porque": "Unos 37.700 salones y barberías (17.716 + 19.976), pero ticket bajo y citas resueltas con apps.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 9,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 37692,
+    "fuente": "https://www.nhbf.co.uk/documents/industry-statistics-2025/industry-stats-booklet-2025.pdf",
+    "nota": "17.716 peluquerías + 19.976 barberías en 2025 (Green Street, en las estadísticas de la NHBF)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 290,
+    "mes_local": 69,
+    "montaje_eur": 347,
+    "mes_eur": 83,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "nota": 4.3,
+   "porque": "Ticket y margen bajos.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 5,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 290,
+    "mes_local": 69,
+    "montaje_eur": 347,
+    "mes_eur": 83,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "nota": 4.1,
+   "porque": "Sesión de 55-80 £, datos de salud mental y riesgo ante una crisis: mal encaje para la voz automática.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": "2,8",
+    "eur": "3,35",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'healthcare/dental'"
+   },
+   "ticket": {
+    "local": "55-80",
+    "eur": "66-96",
+    "fuente": "https://www.treatcompare.com/articles/private-therapy-cost-uk",
+    "estimacion": false,
+    "nota": "counselling ~55 £, TCC ~80 £"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "28-56",
+    "eur": "34-67",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2,8 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Datos de salud (categoría especial del UK GDPR): las decisiones automatizadas con estos datos tienen condiciones más estrictas. Protocolo de crisis obligatorio.",
+   "precio_juan": {
+    "montaje_local": 490,
+    "mes_local": 129,
+    "montaje_eur": 587,
+    "mes_eur": 155,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "nota": 4.1,
+   "porque": "Cuota baja y nada de urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 2,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 490,
+    "mes_local": 129,
+    "montaje_eur": 587,
+    "mes_eur": 155,
+    "porque": "No prioritario."
+   }
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "nota": 4.1,
+   "porque": "Pocas compañías, grandes y reguladas por Ofgem y Ofcom.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 4,
+    "tamano_15": 3,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "No investigado.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Sectores regulados por Ofgem y Ofcom.",
+   "precio_juan": {
+    "montaje_local": null,
+    "mes_local": null,
+    "montaje_eur": null,
+    "mes_eur": null,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "nota": 3.8,
+   "porque": "Ticket bajo y reservas ya online.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 7,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "1,6",
+    "eur": "1,92",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": false,
+    "nota": "'travel/hospitality'"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "16-32",
+    "eur": "19-38",
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "estimacion": true,
+    "nota": "estimación: CPC 1,6 £ ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+    "nota": "la ONS (IDBR) publica recuentos por SIC de 4-5 dígitos en Nomis, pero no se pudieron abrir en esta sesión; total del Reino Unido: unos 2,73 millones de empresas con IVA o PAYE (marzo de 2025)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Mercado de IA muy activo y barato: Ringmere (49/99/249 £/mes), Fasthosts/IONOS (39 £/mes, 30 llamadas), Moneypenny (desde 49 £/mes, híbrido desde 249 £), Team-Connect (19,99 £), servicios gestionados como Softomate (desde 299 £/mes). Precios de páginas de proveedores.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos.",
+   "precio_juan": {
+    "montaje_local": 290,
+    "mes_local": 69,
+    "montaje_eur": 347,
+    "mes_eur": 83,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "nota": 3.0,
+   "porque": "Contratación pública lenta y compleja.",
+   "desglose": {
+    "valor_vs_coste_30": 2,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 3,
+    "facilidad_15": 2
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "no se buscó el número de ayuntamientos"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "No investigado.",
+   "barreras": "No hay Ley de IA de la UE: el Reino Unido no tiene una ley que obligue a decir que se habla con una IA (es buena práctica y evita publicidad engañosa). Aplican el UK GDPR y la Data (Use and Access) Act 2025: salvaguardas para decisiones automatizadas desde febrero de 2026 y código del ICO en preparación. Todo en inglés británico: conocimiento, web y voz nuevos. Contratación pública (Procurement Act 2023).",
+   "precio_juan": {
+    "montaje_local": null,
+    "mes_local": null,
+    "montaje_eur": null,
+    "mes_eur": null,
+    "porque": "No se recomienda."
+   }
+  }
+ ],
+ "top5": "Calderas y calefacción (8,1) es el mejor sector de los tres países: una caldera nueva cuesta 2.500-4.000 £, una avería en invierno es urgente y hay 75.920 empresas Gas Safe. Le siguen fontanería (7,3), por la urgencia y horas de urgencia de 75-150 £, y clínicas dentales (7,3), por implantes de ~2.500 £, aunque ya pagan 150-800 £/mes por IA dental. Reformas (7,0) e inmobiliarias (6,8) por el valor de cada cliente (~30.000 £ una ampliación, ~3.900 £ de comisión) pese a la poca urgencia. Ojo: abogados baja a 6,4 por el clic más caro (~8,25 £) y la prohibición LASPO de cobrar por derivar casos de lesiones, y medicina estética a 5,3 porque el ASA prohíbe anunciar bótox; la IA genérica es más barata y abundante que en España (desde 19,99-49 £/mes).",
+ "fuentes": [
+  "https://bratby.law/practice-areas/data-protection/ai-automated-decision-making/",
+  "https://fxstreet.com/news/euro-remains-almost-stable-against-british-pound-after-strong-uk-gdp-data-202611120737",
+  "https://guidance.sra.org.uk/sra/how-we-work/costs-statement/",
+  "https://hoa.org.uk/advice/guides-for-homeowners/i-am-buying/how-much-do-removals-cost",
+  "https://hoa.org.uk/advice/guides-for-homeowners/i-am-selling/how-much-should-i-pay-the-estate-agent",
+  "https://localiq.co.uk/blog/search-marketing/the-truth-about-rising-cpcs-insights-from-hundreds-of-uk-campaigns",
+  "https://lookinto.co.uk/home-improvement/uk-home-improvement-cost-index/",
+  "https://passrates.uk/guide/driving-lessons-cost-uk-2026",
+  "https://ringmere.com/blog/ai-receptionist-cost-uk",
+  "https://seovets.co.uk/datasets/uk-vet-practice-register/",
+  "https://support.google.com/adspolicy/answer/13527633?hl=en",
+  "https://therighttrader.com/convert/gbp-to-eur",
+  "https://whitehat-seo.co.uk/blog/google-ads-ppc-pricing",
+  "https://whito.co.uk/research/electrician-leads-cost-uk/",
+  "https://whito.co.uk/research/uk-ppc-costs/",
+  "https://whito.co.uk/trades/research/trade-lead-break-even-uk/",
+  "https://www.asa.org.uk/advice-online/healthcare-prescription-only-medicine.html",
+  "https://www.checkatrade.com/blog/cost-guides/appliance-repair-cost/",
+  "https://www.checkatrade.com/blog/cost-guides/cost-of-solar-panel-installation/",
+  "https://www.checkatrade.com/blog/cost-guides/cost-renovating-house/",
+  "https://www.checkatrade.com/blog/cost-guides/house-removal-costs",
+  "https://www.checkatrade.com/blog/cost-guides/how-much-do-tradespeople-cost/",
+  "https://www.checkatrade.com/blog/cost-guides/new-boiler-cost/",
+  "https://www.checkatrade.com/blog/cost-guides/pest-control-cost/",
+  "https://www.checkatrade.com/blog/cost-guides/washing-machine-repair-cost/",
+  "https://www.cloudtalk.io/blog/ai-receptionist-uk/",
+  "https://www.fasthosts.co.uk/blog/how-much-does-an-ai-receptionist-cost/",
+  "https://www.gassaferegister.co.uk/media/vvafbj2v/2024-25-gas-safe-register-at-a-glance-report.pdf",
+  "https://www.lilachbullock.com/how-much-does-a-dental-ai-receptionist-cost/",
+  "https://www.myjobquote.co.uk/costs/kitchen-extension",
+  "https://www.nhbf.co.uk/documents/industry-statistics-2025/industry-stats-booklet-2025.pdf",
+  "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025",
+  "https://www.replyintelligencegroup.co.uk/insights/uk-rules-for-customer-facing-ai",
+  "https://www.softomatesolutions.com/blog/ai-receptionist-uk-complete-guide/",
+  "https://www.sra.org.uk/solicitors/guidance/ban-personal-injury-referral-fees",
+  "https://www.swiftlocksmithsltd.co.uk/how-much-does-a-locksmith-charge-comprehensive-uk-guide-2024.html",
+  "https://www.treatcompare.com/articles/dental-implant-cost-uk",
+  "https://www.treatcompare.com/articles/private-physiotherapy-cost-uk",
+  "https://www.treatcompare.com/articles/private-therapy-cost-uk"
+ ]
+}
