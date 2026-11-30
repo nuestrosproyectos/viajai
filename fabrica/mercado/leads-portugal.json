@@ -1,0 +1,1473 @@
+{
+ "pais": "Portugal",
+ "fecha": "2026-11-30",
+ "moneda": "EUR",
+ "cambio": {
+  "eur": 1,
+  "fuente": "moneda local = euro",
+  "fecha": "2026-11-30"
+ },
+ "metodo": "precio_exclusivo = lo que Juan vendería (contacto exclusivo cualificado por Andrés). Si no hay tarifa publicada se estima y se marca. coste_captar = coste_contacto del archivo de mercado o CPC ÷ 5-10 %. margen = precio exclusivo (o compartido) − coste_captar: min = precio mín − coste máx; max = precio máx − coste mín; margen_central = punto medio − punto medio. conversion_equilibrio_pct = CPC medio ÷ precio medio: % de visitas que deben dejar contacto para no perder dinero. nota_leads = 40 % margen (escala: −60 €→1, 0 €→4, 25 €→7, 100 €→10) + 20 % volumen (tamaño del archivo ± urgencia) + 20 % facilidad de venta + 20 % facilidad legal. Nota: casi ninguna web de plataformas se pudo abrir desde esta sesión (red restringida); las cifras salen de los extractos del buscador.",
+ "legal_venta": "RGPD + Ley 58/2019: consentimiento expreso, específico e informado para ceder los datos a un profesional identificado; deber de información del receptor (art. 14); Ley 41/2004 para comunicaciones electrónicas no solicitadas. Ley de IA de la UE (art. 50): avisar de que es una IA. La venta del contacto lleva IVA (23 %).",
+ "plataformas": [
+  {
+   "nombre": "Zaask",
+   "modelo": "créditos por pedido; hasta 5 profesionales; sin comisión ni cuota; los créditos no caducan",
+   "precio": "coste base por categoría, no publicado en euros",
+   "fuente": "https://www.zaask.pt/sistema-de-creditos"
+  },
+  {
+   "nombre": "Fixando",
+   "modelo": "créditos por propuesta",
+   "precio": "relato de usuario (jul. 2026): 3 créditos por propuesta; ~50 € para responder a ~10 pedidos ⇒ ≈5 € por contacto compartido",
+   "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224"
+  },
+  {
+   "nombre": "Bark",
+   "modelo": "créditos por contacto",
+   "precio": "no opera en Portugal según la lista de países encontrada",
+   "fuente": "https://uk.trustpilot.com/review/www.bark.com"
+  }
+ ],
+ "tasa_venta_nota": "No se encontró dato público de qué parte de los contactos captados se llega a vender (tasa_venta = null). Referencias indirectas: Bark y Zaask venden cada contacto a hasta 5 profesionales; Rated People a 3; Angi a 3-8.",
+ "sectores": [
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "18-45",
+    "local": "18-45 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -12,
+    "max": 40
+   },
+   "margen_central_eur": 14.0,
+   "conversion_equilibrio_pct": 3.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 6.0,
+   "desglose": {
+    "margen_40": 5.9,
+    "volumen_20": 5,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 14 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥3 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "precio_lead": {
+    "eur": "5-12",
+    "local": "5-12 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "18-40,5",
+    "local": "18-40,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "14-29",
+    "estimacion": true,
+    "fuente": "https://www.highlevelmkt.com/quanto-custa-google-ads",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -11,
+    "max": 26
+   },
+   "margen_central_eur": 7.8,
+   "conversion_equilibrio_pct": 5.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 5.7,
+   "desglose": {
+    "margen_40": 5.2,
+    "volumen_20": 5,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥5 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "precio_lead": {
+    "eur": "4-8",
+    "local": "4-8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "9-18",
+    "local": "9-18 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -27,
+    "max": 11
+   },
+   "margen_central_eur": -8.0,
+   "conversion_equilibrio_pct": 9.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 5.4,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 7,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "precio_lead": {
+    "eur": "4-8",
+    "local": "4-8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "13,5-27",
+    "local": "13,5-27 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -22,
+    "max": 20
+   },
+   "margen_central_eur": -1.2,
+   "conversion_equilibrio_pct": 6.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 5.2,
+   "desglose": {
+    "margen_40": 3.9,
+    "volumen_20": 5,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -1 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "precio_lead": {
+    "eur": "5-12",
+    "local": "5-12 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "13,5-36",
+    "local": "13,5-36 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -22,
+    "max": 29
+   },
+   "margen_central_eur": 3.2,
+   "conversion_equilibrio_pct": 5.1,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 5.2,
+   "desglose": {
+    "margen_40": 4.5,
+    "volumen_20": 4,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 3 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥5 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "precio_lead": {
+    "eur": "4-8",
+    "local": "4-8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "6,8-15,8",
+    "local": "6,8-15,8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "15-31",
+    "estimacion": true,
+    "fuente": "https://www.highlevelmkt.com/quanto-custa-google-ads",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -24,
+    "max": 1
+   },
+   "margen_central_eur": -11.7,
+   "conversion_equilibrio_pct": 13.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 5.0,
+   "desglose": {
+    "margen_40": 3.1,
+    "volumen_20": 6,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -12 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥14 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "precio_lead": {
+    "eur": "5-12",
+    "local": "5-12 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "13,5-27",
+    "local": "13,5-27 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -22,
+    "max": 20
+   },
+   "margen_central_eur": -1.2,
+   "conversion_equilibrio_pct": 6.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.8,
+   "desglose": {
+    "margen_40": 3.9,
+    "volumen_20": 3,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -1 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "precio_lead": {
+    "eur": "4-8",
+    "local": "4-8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "6,8-13,5",
+    "local": "6,8-13,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -29,
+    "max": 6
+   },
+   "margen_central_eur": -11.3,
+   "conversion_equilibrio_pct": 12.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.7,
+   "desglose": {
+    "margen_40": 3.2,
+    "volumen_20": 4,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -11 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "precio_lead": {
+    "eur": "4-8",
+    "local": "4-8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "6,8-15,8",
+    "local": "6,8-15,8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -29,
+    "max": 9
+   },
+   "margen_central_eur": -10.2,
+   "conversion_equilibrio_pct": 11.1,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.7,
+   "desglose": {
+    "margen_40": 3.2,
+    "volumen_20": 4,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -10 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥11 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "9-18",
+    "local": "9-18 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -27,
+    "max": 11
+   },
+   "margen_central_eur": -8.0,
+   "conversion_equilibrio_pct": 9.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.6,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 4,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "precio_lead": {
+    "eur": "4-8",
+    "local": "4-8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "9-22,5",
+    "local": "9-22,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -21,
+    "max": 18
+   },
+   "margen_central_eur": -1.8,
+   "conversion_equilibrio_pct": 6.3,
+   "tasa_venta": null,
+   "legal": "Posibles datos de salud de un tercero (la persona mayor): recoger lo mínimo.",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 3.9,
+    "volumen_20": 5,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -2 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 5/10."
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "6,8-18",
+    "local": "6,8-18 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 13
+   },
+   "margen_central_eur": -5.1,
+   "conversion_equilibrio_pct": 8.1,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.4,
+   "desglose": {
+    "margen_40": 3.6,
+    "volumen_20": 5,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -5 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 6/10."
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "precio_lead": {
+    "eur": "4-8",
+    "local": "4-8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "9-22,5",
+    "local": "9-22,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -27,
+    "max": 16
+   },
+   "margen_central_eur": -5.8,
+   "conversion_equilibrio_pct": 7.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.4,
+   "desglose": {
+    "margen_40": 3.6,
+    "volumen_20": 3,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+  },
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "13,5-36",
+    "local": "13,5-36 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "12-70",
+    "estimacion": true,
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -56,
+    "max": 24
+   },
+   "margen_central_eur": -16.2,
+   "conversion_equilibrio_pct": 9.5,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD) y Ley 58/2019: consentimiento explícito para tratarlos y cederlos a la clínica concreta; publicidad sanitaria regulada (DL 238/2015). Andrés solo debe recoger motivo y horario.",
+   "nota_leads": 4.3,
+   "desglose": {
+    "margen_40": 2.8,
+    "volumen_20": 6,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -16 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥10 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 4/10."
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "precio_lead": {
+    "eur": "4-8",
+    "local": "4-8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "6,8-13,5",
+    "local": "6,8-13,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -29,
+    "max": 6
+   },
+   "margen_central_eur": -11.3,
+   "conversion_equilibrio_pct": 12.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.3,
+   "desglose": {
+    "margen_40": 3.2,
+    "volumen_20": 3,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -11 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "13,5-54",
+    "local": "13,5-54 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "18-90",
+    "estimacion": true,
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -76,
+    "max": 36
+   },
+   "margen_central_eur": -20.2,
+   "conversion_equilibrio_pct": 9.3,
+   "tasa_venta": null,
+   "legal": "El Estatuto de la Ordem dos Advogados prohíbe la captación de clientela por terceros y pagar por clientes; vender solo como publicidad, nunca por asunto.",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 2.5,
+    "volumen_20": 6,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -20 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 4/10."
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "2,2-6,8",
+    "local": "2,2-6,8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -28,
+    "max": 2
+   },
+   "margen_central_eur": -13.0,
+   "conversion_equilibrio_pct": 22.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 3.0,
+    "volumen_20": 6,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -13 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥22 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "precio_lead": {
+    "eur": "4-8",
+    "local": "4-8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "Fixando: ~3 créditos por propuesta, ~50 € por ~10 respuestas (≈5 €/contacto compartido, relatos de usuarios); Zaask cobra créditos por pedido (hasta 5 profesionales), sin precio en euros publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-11,2",
+    "local": "4,5-11,2 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -32,
+    "max": 4
+   },
+   "margen_central_eur": -13.7,
+   "conversion_equilibrio_pct": 15.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 3.0,
+    "volumen_20": 4,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -14 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-13,5",
+    "local": "4,5-13,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -26,
+    "max": 8
+   },
+   "margen_central_eur": -8.5,
+   "conversion_equilibrio_pct": 11.1,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.1,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 4,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥11 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 6/10."
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-13,5",
+    "local": "4,5-13,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -26,
+    "max": 8
+   },
+   "margen_central_eur": -8.5,
+   "conversion_equilibrio_pct": 11.1,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.1,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 4,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥11 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 6/10."
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-11,2",
+    "local": "4,5-11,2 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "7-36",
+    "estimacion": true,
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -32,
+    "max": 4
+   },
+   "margen_central_eur": -13.7,
+   "conversion_equilibrio_pct": 15.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 4.0,
+   "desglose": {
+    "margen_40": 3.0,
+    "volumen_20": 4,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -14 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 6/10."
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-18",
+    "local": "4,5-18 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -26,
+    "max": 13
+   },
+   "margen_central_eur": -6.2,
+   "conversion_equilibrio_pct": 8.9,
+   "tasa_venta": null,
+   "legal": "La mediación de seguros es actividad regulada (ASF); un generador de leads no puede asesorar ni comparar pólizas.",
+   "nota_leads": 4.0,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 3,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 4/10."
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-13,5",
+    "local": "4,5-13,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -26,
+    "max": 8
+   },
+   "margen_central_eur": -8.5,
+   "conversion_equilibrio_pct": 11.1,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 3.9,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 3,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥11 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 6/10."
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "2,2-6,8",
+    "local": "2,2-6,8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -28,
+    "max": 2
+   },
+   "margen_central_eur": -13.0,
+   "conversion_equilibrio_pct": 22.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 3.6,
+   "desglose": {
+    "margen_40": 3.0,
+    "volumen_20": 4,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -13 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥22 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 6/10."
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "9-27",
+    "local": "9-27 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -21,
+    "max": 22
+   },
+   "margen_central_eur": 0.5,
+   "conversion_equilibrio_pct": 5.6,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD) y Ley 58/2019: consentimiento explícito para tratarlos y cederlos a la clínica concreta; publicidad sanitaria regulada (DL 238/2015). Andrés solo debe recoger motivo y horario.",
+   "nota_leads": 3.6,
+   "desglose": {
+    "margen_40": 4.1,
+    "volumen_20": 3,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central positivo de 0 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 4/10."
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "9-22,5",
+    "local": "9-22,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -51,
+    "max": 12
+   },
+   "margen_central_eur": -19.2,
+   "conversion_equilibrio_pct": 12.7,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD) y Ley 58/2019: consentimiento explícito para tratarlos y cederlos a la clínica concreta; publicidad sanitaria regulada (DL 238/2015). Andrés solo debe recoger motivo y horario.",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 2.6,
+    "volumen_20": 3,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -19 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 4/10."
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "2,2-6,8",
+    "local": "2,2-6,8 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -28,
+    "max": 2
+   },
+   "margen_central_eur": -13.0,
+   "conversion_equilibrio_pct": 22.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 3.0,
+    "volumen_20": 3,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -13 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥22 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 6/10."
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "1,4-3,6",
+    "local": "1,4-3,6 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -29,
+    "max": -1
+   },
+   "margen_central_eur": -15.0,
+   "conversion_equilibrio_pct": 40.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 2.9,
+    "volumen_20": 4,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -15 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥40 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 6/10."
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-13,5",
+    "local": "4,5-13,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -26,
+    "max": 8
+   },
+   "margen_central_eur": -8.5,
+   "conversion_equilibrio_pct": 11.1,
+   "tasa_venta": null,
+   "legal": "El telemarketing de energía y telecomunicaciones exige consentimiento (Ley 41/2004 y RGPD); ERSE y ANACOM vigilan las ventas a distancia.",
+   "nota_leads": 3.3,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 1,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥11 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 4/10."
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "2,2-4,5",
+    "local": "2,2-4,5 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -28,
+    "max": 0
+   },
+   "margen_central_eur": -14.2,
+   "conversion_equilibrio_pct": 29.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 2.9,
+    "volumen_20": 3,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -14 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥30 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 6/10."
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 3.0,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 6,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "3,6-9",
+    "local": "3,6-9 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -56,
+    "max": -1
+   },
+   "margen_central_eur": -28.7,
+   "conversion_equilibrio_pct": 31.7,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD) y Ley 58/2019: consentimiento explícito para tratarlos y cederlos a la clínica concreta; publicidad sanitaria regulada (DL 238/2015). Andrés solo debe recoger motivo y horario.",
+   "nota_leads": 2.9,
+   "desglose": {
+    "margen_40": 2.2,
+    "volumen_20": 3,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -29 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥32 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 4/10."
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-11,2",
+    "local": "4,5-11,2 EUR",
+    "fuente": "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,45 (relación de precio por contacto Fixando ≈5 € frente a Habitissimo ≈12 € y de CPC PT/ES)"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -56,
+    "max": 1
+   },
+   "margen_central_eur": -27.1,
+   "conversion_equilibrio_pct": 25.5,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD) y Ley 58/2019: consentimiento explícito para tratarlos y cederlos a la clínica concreta; publicidad sanitaria regulada (DL 238/2015). Andrés solo debe recoger motivo y horario.",
+   "nota_leads": 2.9,
+   "desglose": {
+    "margen_40": 2.2,
+    "volumen_20": 3,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -27 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥26 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 4/10."
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 2.8,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso para ceder los datos a un profesional identificado e información del art. 14 RGPD.",
+   "nota_leads": 2.8,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.zaask.pt/sistema-de-creditos",
+    "estimacion": false,
+    "nota": "Sin precio publicado por contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "5-30",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "No aplica: una câmara municipal no compra contactos.",
+   "nota_leads": 1.0,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 1,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 1
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  }
+ ],
+ "top5": "Top 5: inmobiliarias (captar vendedores), reformas, fontanería, aire acondicionado/calderas y placas solares. El contacto compartido cuesta ≈5 € (Fixando) y el exclusivo estimado 7-45 €, pero el clic también es barato (0,7-1,8 €), así que inmobiliaria y obras dan margen central positivo (≈8-14 €) y las urgencias quedan cerca de cero. Mercado pequeño: limita más el volumen que el precio; ningún precio exclusivo está publicado.",
+ "fuentes": [
+  "https://www.zaask.pt/sistema-de-creditos",
+  "https://www.zaask.pt/prestadores-de-servico",
+  "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-nao-reembolsados-120837224",
+  "https://portaldaqueixa.com/brands/fixando/complaints/fixando-creditos-gastos-sem-retorno-devido-a-falta-de-resposta-dos-clientes-163362526",
+  "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+  "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+  "https://uk.trustpilot.com/review/www.bark.com"
+ ]
+}

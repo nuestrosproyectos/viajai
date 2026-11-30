@@ -132,7 +132,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
   <header class="intro">
     <p class="ante">Area Internet · privado</p>
     <h1>Fábrica de webs con Andrés</h1>
-    <p>Elige país, provincias y tipos de negocio, y mándalos a la cola. Claude va montando las webs de una en una, por orden. Las prueba con clientes simulados y te deja la vista previa aquí. No se compra ni se publica nada sin tu OK.</p>
+    <p>Tus webs captan clientes y tú vendes cada contacto al profesional de la zona. Elige país, provincias y negocios (ordenados por lo que deja cada contacto) y mándalos a la cola: Claude los monta de uno en uno, los prueba y te deja la vista previa aquí. No se compra ni se publica nada sin tu OK.</p>
   </header>
 
   <nav class="pestanas" role="tablist" aria-label="Secciones">
@@ -186,7 +186,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
       <div class="paso">
         <div class="paso-t"><span class="num">Paso 3</span><h2>Tipo de web</h2>
           <span class="fila"><button type="button" class="enlace" id="mejores">Solo los mejores (nota 8 o más)</button><button type="button" class="enlace" id="ningunSec">Quitar todos</button></span></div>
-        <p class="ayuda" id="ayudaSectores">La cifra es la nota de rentabilidad en el país elegido, de 1 a 10 (pestaña «Ranking» para ver los datos). En rojo, los que no conviene (sin anuncios, ticket bajo o ley en contra). Con borde discontinuo, los que ya están hechos en Granada.</p>
+        <p class="ayuda" id="ayudaSectores">La cifra es la nota como negocio de venta de contactos en el país elegido, de 1 a 10 (pestaña «Ranking» para ver los datos). En rojo, los que no conviene (sin anuncios, ticket bajo o ley en contra). Con borde discontinuo, los que ya están hechos en Granada.</p>
         <div class="chips" id="sectores"></div>
       </div>
 
@@ -209,6 +209,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
         <span class="grande" id="rTotal">0 webs</span>
       </div>
       <p id="rTexto" class="ayuda">Elige al menos una provincia y un tipo de web.</p>
+      <label for="fAnuncios" style="max-width:280px">Anuncios al mes por web (€)<input type="text" id="fAnuncios" inputmode="numeric" value="300"></label>
       <div class="dinero" id="rDinero"></div>
       <div id="rAvisos" class="pasos"></div>
       <details id="rDetalle"><summary>Ver la lista</summary><div class="lista-combos" id="rLista"></div></details>
@@ -317,13 +318,20 @@ const pillEstado = e => { const [c, t] = ESTADOS[e] || ESTADOS["en cola"]; retur
 /* Ranking de los analistas por país (fabrica/mercado/<pais>.json, publicados junto a la página) */
 const ARCHIVO = { espana: "espana", colombia: "colombia", mexico: "mexico", eeuu: "eeuu", portugal: "portugal", reinounido: "reino-unido" };
 const MERCADO = {};
+const LEADS = {}; // precio de los contactos por país (fabrica/mercado/leads-<pais>.json)
+const rango = v => { const t = typeof v === "object" && v ? v.eur : v; if (t == null) return null;
+  const limpio = String(t).replace(/\./g, "").replace(/,/g, ".").replace(/(\d)\s*[-–]\s*(?=\d)/g, "$1|"); // «15-80» es un rango, no un -80
+  const n = limpio.match(/-?\d+(\.\d+)?/g); return n ? n.map(Number) : null; };
+const central = v => { const r = rango(v); return r ? (r.length > 1 ? (r[0] + r[1]) / 2 : r[0]) : null; };
+const leadDe = (pais, id) => LEADS[pais]?.sectores?.find(x => Number(x.id) === Number(id));
 const datoDe = (pais, id) => MERCADO[pais]?.sectores?.find(x => Number(x.id) === Number(id));
 const nombreSector = id => (SECTORES.find(s => s[0] === id) || [0, Object.values(MERCADO).map(m => m.sectores?.find(x => Number(x.id) === id)?.nombre).find(Boolean) || "?"])[1];
-const notaDe = (pais, id) => { const d = datoDe(pais, id); if (d && typeof d.nota === "number") return d.nota; return pais === "espana" || !MERCADO[pais] ? (SECTORES.find(s => s[0] === id) || [])[2] ?? null : null; };
+const notaDe = (pais, id) => { const l = leadDe(pais, id); if (l && typeof l.nota_leads === "number") return l.nota_leads; const d = datoDe(pais, id); if (d && typeof d.nota === "number") return d.nota; return pais === "espana" || !MERCADO[pais] ? (SECTORES.find(s => s[0] === id) || [])[2] ?? null : null; };
 const sectoresDe = pais => { const ids = new Set(SECTORES.map(s => s[0])); (MERCADO[pais]?.sectores || []).forEach(x => ids.add(Number(x.id))); return [...ids]; };
 const precioDe = (pais, id) => { const pj = datoDe(pais, id)?.precio_juan; if (pj && Number(pj.montaje_eur) && Number(pj.mes_eur)) return [Number(pj.montaje_eur), Number(pj.mes_eur)]; return PRECIOS[id] || null; };
-const motivoNo = (pais, id) => { const s = SECTORES.find(x => x[0] === id); const n = notaDe(pais, id); return (pais === "espana" && s?.[3]) || (n != null && n < 4.5 ? "Nota baja en este país" : ""); };
-const MEJORES_DE = pais => { const ids = sectoresDe(pais).filter(id => notaDe(pais, id) != null && !motivoNo(pais, id)).sort((a, b) => notaDe(pais, b) - notaDe(pais, a)); return new Set(ids.filter(id => notaDe(pais, id) >= 8).length >= 5 ? ids.filter(id => notaDe(pais, id) >= 8) : ids.slice(0, 8)); };
+const margenDe = (pais, id) => { const l = leadDe(pais, id); return l && typeof l.margen_central_eur === "number" ? l.margen_central_eur : null; };
+const motivoNo = (pais, id) => { const s = SECTORES.find(x => x[0] === id); const n = notaDe(pais, id), m = margenDe(pais, id); return (pais === "espana" && s?.[3]) || (m != null && m < 0 ? "Con anuncios pierdes dinero en cada contacto" : "") || (n != null && n < 4.5 ? "Nota baja en este país" : ""); };
+const MEJORES_DE = pais => { const ids = sectoresDe(pais).filter(id => notaDe(pais, id) != null && !motivoNo(pais, id) && (margenDe(pais, id) == null || margenDe(pais, id) > 0)).sort((a, b) => notaDe(pais, b) - notaDe(pais, a)); return new Set(ids.filter(id => notaDe(pais, id) >= 8).length >= 5 ? ids.filter(id => notaDe(pais, id) >= 8) : ids.slice(0, 8)); };
 
 /* ---------------------------------------------------------------- pestañas */
 const VISTAS = ["panel", "montar", "ranking", "cola", "cobertura", "asistente"];
@@ -406,14 +414,16 @@ function pintarResumen() {
   $("#rTotal").textContent = `${nuevas.length} ${nuevas.length === 1 ? "web" : "webs"}`;
   $("#rTexto").textContent = !c.length ? "Elige al menos una provincia y un tipo de web."
     : `${S.sectores.size} ${S.sectores.size === 1 ? "tipo" : "tipos"} × ${S.regiones.size} ${S.regiones.size === 1 ? p.region.toLowerCase().replace(/s$/, "") : p.region.toLowerCase()} en ${p.nombre}${ya ? `. ${ya} ya ${ya === 1 ? "está hecha o en la cola" : "están hechas o en la cola"} y no se repite${ya === 1 ? "" : "n"}` : ""}.`;
-  const conPrecio = nuevas.filter(x => precioDe(S.pais, x.sector));
-  const montaje = conPrecio.reduce((a, x) => a + precioDe(S.pais, x.sector)[0], 0), mes = conPrecio.reduce((a, x) => a + precioDe(S.pais, x.sector)[1], 0);
-  const eur = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €";
-  $("#rDinero").innerHTML = nuevas.length ? `
-    <div><b>${eur(montaje)}</b><span>de montaje si vendes cada web a un negocio</span></div>
-    <div><b>${eur(mes)}/mes</b><span>de cuota con todas vendidas</span></div>
-    <div><b>${eur(montaje + mes * 12)}</b><span>el primer año (montaje + 12 cuotas)</span></div>
-    <p class="ayuda" style="grid-column:1/-1">${MERCADO[S.pais] ? `Precios que podrías cobrar en ${esc(p.nombre)} según los analistas (estimación, en euros)` : `Estimación del informe de mercado con precios de España${S.pais !== "espana" ? `: en ${esc(p.nombre)} hay que ajustarlos al país` : ""}`}. Cada web se vende a un negocio local de esa provincia, y la venta no es automática: según el informe, una persona sola capta de 2 a 4 negocios al mes.</p>` : "";
+  const eur = n => (n < 0 ? "−" : "") + String(Math.round(Math.abs(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €";
+  const anuncios = Math.max(0, Number(String($("#fAnuncios").value).replace(/\D/g, "")) || 0);
+  const calc = nuevas.map(x => { const l = leadDe(S.pais, x.sector); const coste = l && central(l.coste_captar), precio = l && (central(l.precio_exclusivo) ?? central(l.precio_lead));
+    if (!coste || !precio) return null; const contactos = anuncios / coste; return { contactos, beneficio: contactos * precio - anuncios, x }; }).filter(Boolean);
+  const totC = calc.reduce((a, c) => a + c.contactos, 0), totB = calc.reduce((a, c) => a + c.beneficio, 0), perd = calc.filter(c => c.beneficio < 0).length;
+  $("#rDinero").innerHTML = calc.length ? `
+    <div><b>${eur(anuncios * calc.length)}/mes</b><span>de anuncios en ${calc.length} ${calc.length === 1 ? "web" : "webs"}</span></div>
+    <div><b>${Math.round(totC)}</b><span>contactos al mes para vender</span></div>
+    <div><b style="color:var(${totB >= 0 ? "--ok" : "--bad"})">${eur(totB)}/mes</b><span>${totB >= 0 ? "de ganancia" : "de pérdida"} vendiéndolos todos</span></div>
+    <p class="ayuda" style="grid-column:1/-1">Estimación con los precios de los analistas: lo que paga un profesional por un contacto exclusivo menos lo que cuesta conseguirlo en Google. ${perd ? `<b>${perd} de ${calc.length} pierden dinero con anuncios</b>: solo salen a cuenta con visitas gratis (Google Maps y posicionamiento). ` : ""}Antes de gastar en anuncios, vende los primeros 20-30 contactos para comprobar el precio.</p>` : (nuevas.length ? `<p class="ayuda" style="grid-column:1/-1">Todavía no hay precios de contactos para estos negocios en ${esc(p.nombre)}.</p>` : "");
   const avisos = [];
   const noConv = [...S.sectores].filter(id => motivoNo(S.pais, id));
   if (noConv.length) avisos.push(["a-bad", `No conviene: ${noConv.map(id => `${nombreSector(id)} (${motivoNo(S.pais, id).toLowerCase()})`).join("; ")}. Puedes pedirlas igual.`]);
@@ -427,6 +437,7 @@ function pintarResumen() {
   $("#anadir").textContent = nuevas.length ? `Añadir ${nuevas.length} a la cola` : "Añadir a la cola";
 }
 ["#fFotos"].forEach(s => $(s).addEventListener("change", pintarResumen));
+$("#fAnuncios").addEventListener("input", pintarResumen);
 const MEJORES = () => MEJORES_DE(S.pais);
 const ATAJOS = [
   ["Andalucía · los mejores", () => { S.pais = "espana"; S.regiones = new Set(PAISES.espana.grupos["Andalucía"]); S.sectores = MEJORES(); }],
@@ -504,20 +515,56 @@ function pintarCola() {
   $("#kHechas").textContent = WEBS.length + cola.filter(e => e.estado === "hecha" && e.tipo !== "cambiar asistente").length;
   enlazarAcciones();
 }
-let rkPais = "espana";
+let rkPais = "espana", rkVista = "leads";
 const fmt = v => v == null ? "—" : typeof v === "object" ? (v.eur ?? v.local ?? v.valor ?? "—") + (v.estimacion ? ' <span class="est">est.</span>' : "") : esc(v);
 const enlaceFuente = u => /^https:\/\//.test(String(u || "")) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(String(u).replace(/^https:\/\/(www\.)?/, "").slice(0, 60))}</a>` : "";
+function vistaBotones() { return `<div class="chips" role="group" aria-label="Qué ver"><button type="button" class="chip" data-rkv="leads" aria-pressed="${rkVista === "leads"}">Vender contactos</button><button type="button" class="chip" data-rkv="sector" aria-pressed="${rkVista === "sector"}">Datos del sector</button></div>`; }
+function enlazarVista() { document.querySelectorAll("[data-rkv]").forEach(b => b.addEventListener("click", () => { rkVista = b.dataset.rkv; pintarRanking(); })); }
+function pintarRankingLeads(L) {
+  const filas = (L.sectores || []).slice().sort((a, b) => (b.nota_leads ?? -1) - (a.nota_leads ?? -1));
+  const txt = v => { if (v == null || typeof v !== "object") return "—"; if (v.eur == null) return "—"; return String(v.eur) + (/€/.test(String(v.eur)) ? "" : " €") + (v.estimacion ? " *" : ""); };
+  const mg = x => { const c = x.margen_central_eur; if (typeof c !== "number") return "—"; return `<b style="color:var(${c >= 0 ? "--ok" : "--bad"})">${c >= 0 ? "+" : "−"}${Math.abs(Math.round(c))} €</b>${x.margen_lead_eur ? `<br><small>${x.margen_lead_eur.min} a ${x.margen_lead_eur.max} €</small>` : ""}`; };
+  $("#rkCuerpo").innerHTML = `
+    ${vistaBotones()}
+    ${L.top5 ? `<p class="aviso a-ok"><b>Lo mejor para vender contactos en ${esc(L.pais || PAISES[rkPais].nombre)}:</b> ${esc(L.top5)}</p>` : ""}
+    ${L.legal_venta ? `<details class="aviso a-warn"><summary><b>Qué exige la ley para vender contactos aquí</b></summary><p>${esc(L.legal_venta)}</p></details>` : ""}
+    <div class="fila"><button type="button" class="atajo" id="rkMontar">Montar los 5 mejores de ${esc(PAISES[rkPais].nombre)}</button><span class="estado-db">* estimación · datos del ${esc(L.fecha || "")}</span></div>
+    <div class="rk"><table><thead><tr><th>#</th><th>Negocio</th><th>Nota</th><th>Te pagan por contacto</th><th>Te cuesta en Google</th><th>Ganas por contacto</th><th>Conversión mínima</th><th>Detalle</th></tr></thead><tbody>
+    ${filas.map((x, i) => `<tr><td class="num">${i + 1}</td><td><b>${esc(x.nombre)}</b><br><small>${esc(x.porque || "")}</small></td>
+      <td><span class="nota ${claseRenta(x.nota_leads ?? 0)}">${x.nota_leads == null ? "?" : String(x.nota_leads).replace(".", ",")}</span></td>
+      <td class="num">${esc(txt(x.precio_exclusivo))}<br><small>compartido: ${esc(txt(x.precio_lead))}</small></td>
+      <td class="num">${esc(txt(x.coste_captar))}</td>
+      <td class="num">${mg(x)}</td>
+      <td class="num">${typeof x.conversion_equilibrio_pct === "number" ? String(x.conversion_equilibrio_pct).replace(".", ",") + " %" : "—"}</td>
+      <td><details><summary>Ver</summary>
+        ${x.legal ? `<p><b>Ley:</b> ${esc(x.legal)}</p>` : ""}
+        ${x.precio_lead?.nota ? `<p><b>Precio:</b> ${esc(x.precio_lead.nota)}</p>` : ""}
+        ${x.precio_exclusivo?.nota ? `<p><b>Exclusivo:</b> ${esc(x.precio_exclusivo.nota)}</p>` : ""}
+        <div class="fuentes">${[x.precio_lead?.fuente, x.precio_exclusivo?.fuente, x.coste_captar?.fuente].filter(Boolean).map(enlaceFuente).join("")}</div>
+      </details></td></tr>`).join("")}
+    </tbody></table></div>
+    <p class="ayuda">«Conversión mínima»: cuántas de cada 100 visitas que pagas en Google tienen que dejar sus datos para no perder dinero. Andrés conversa y cierra, así que convierte más que un formulario, pero hay que medirlo.</p>`;
+  enlazarVista();
+  $("#rkMontar").addEventListener("click", () => {
+    S.pais = rkPais; S.regiones.clear(); S.sectores = new Set(filas.filter(x => (x.nota_leads ?? 0) >= 5 && (x.margen_central_eur ?? 1) > 0).slice(0, 5).map(x => Number(x.id)));
+    $("#buscarReg").value = ""; pintarMontar(); mostrar("montar"); try { history.replaceState(null, "", "#montar"); } catch {}
+    $("#estadoAnadir").textContent = "Ahora elige las provincias o ciudades.";
+  });
+}
 function pintarRanking() {
   $("#rkPais").innerHTML = Object.entries(PAISES).map(([k, p]) => `<button type="button" class="chip" data-rk="${k}" aria-pressed="${rkPais === k}">${esc(p.nombre)}${MERCADO[k] ? "" : " (pendiente)"}</button>`).join("");
   document.querySelectorAll("[data-rk]").forEach(b => b.addEventListener("click", () => { rkPais = b.dataset.rk; pintarRanking(); }));
+  const L = LEADS[rkPais];
+  if (rkVista === "leads" && L) return pintarRankingLeads(L);
   const m = MERCADO[rkPais];
   if (!m) { $("#rkCuerpo").innerHTML = `<p class="vacio">Los analistas todavía están investigando ${esc(PAISES[rkPais].nombre)}. Mientras, «Montar webs» usa las notas de España del informe anterior.</p>`; return; }
   const filas = (m.sectores || []).slice().sort((a, b) => (b.nota ?? -1) - (a.nota ?? -1));
   const eurTxt = v => v == null ? "—" : typeof v === "object" ? (v.eur != null ? String(v.eur) + (/€/.test(String(v.eur)) ? "" : " €") : v.local ?? "—") : String(v);
   $("#rkCuerpo").innerHTML = `
+    ${vistaBotones()}
     ${m.top5 ? `<p class="aviso a-ok"><b>Lo mejor en ${esc(m.pais || PAISES[rkPais].nombre)}:</b> ${esc(m.top5)}</p>` : ""}
     <div class="fila"><button type="button" class="atajo" id="rkMontar">Montar los 5 mejores de ${esc(PAISES[rkPais].nombre)}</button><span class="estado-db">Datos del ${esc(m.fecha || "")}${m.cambio?.fuente ? " · cambio: " + esc(m.cambio.fuente) : ""}</span></div>
-    <div class="rk"><table><thead><tr><th>#</th><th>Negocio</th><th>Nota</th><th>Clic en Google</th><th>Ticket</th><th>Valor de un cliente</th><th>Urgencia</th><th>Podrías cobrar</th><th>Detalle</th></tr></thead><tbody>
+    <div class="rk"><table><thead><tr><th>#</th><th>Negocio</th><th>Nota</th><th>Clic en Google</th><th>Ticket</th><th>Valor de un cliente</th><th>Urgencia</th><th>Si vendieras la web</th><th>Detalle</th></tr></thead><tbody>
     ${filas.map((x, i) => `<tr><td class="num">${i + 1}</td><td><b>${esc(x.nombre)}</b><br><small>${esc(x.porque || "")}</small></td>
       <td><span class="nota ${claseRenta(x.nota ?? 0)}">${x.nota == null ? "?" : String(x.nota).replace(".", ",")}</span></td>
       <td class="num">${esc(eurTxt(x.cpc))}${x.cpc?.estimacion ? ' <span class="est">est.</span>' : ""}</td>
@@ -539,9 +586,12 @@ function pintarRanking() {
     $("#buscarReg").value = ""; pintarMontar(); mostrar("montar"); try { history.replaceState(null, "", "#montar"); } catch {}
     $("#estadoAnadir").textContent = "Ahora elige las provincias o ciudades.";
   });
+  enlazarVista();
 }
 pintarRanking();
-Promise.all(Object.entries(ARCHIVO).map(([k, f]) => fetch("mercado/" + f + ".json").then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.sectores)) MERCADO[k] = j; }).catch(() => {})))
+Promise.all(Object.entries(ARCHIVO).flatMap(([k, f]) => [
+  fetch("mercado/" + f + ".json").then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.sectores)) MERCADO[k] = j; }).catch(() => {}),
+  fetch("mercado/leads-" + f + ".json").then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.sectores)) LEADS[k] = j; }).catch(() => {})]))
   .then(() => { pintarRanking(); pintarMontar(); });
 let cobPais = "espana";
 function pintarCobertura() {

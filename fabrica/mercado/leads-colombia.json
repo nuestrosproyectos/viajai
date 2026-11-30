@@ -1,0 +1,1513 @@
+{
+ "pais": "Colombia",
+ "fecha": "2026-11-30",
+ "moneda": "COP",
+ "cambio": {
+  "eur": 0.0002755,
+  "fuente": "https://www.xe.com/currencycharts/?from=COP&to=EUR ; https://www.portafolio.co/economia/finanzas/euro-registra-notable-subida-en-una-semana-de-estabilidad-asi-se-mueve-la-divisa-este-19-de-noviembre-506662",
+  "fecha": "2026-11-18",
+  "nota": "1 EUR ≈ 3.630 COP (XE: 1 COP = 0,00027555 EUR, 18-11-2026; Portafolio registra 3.684 COP el 19-11-2026). TRM del dólar el 18-11-2026: 3.309,55 COP."
+ },
+ "metodo": "precio_exclusivo = lo que Juan vendería (contacto exclusivo cualificado por Andrés). Si no hay tarifa publicada se estima y se marca. coste_captar = coste_contacto del archivo de mercado o CPC ÷ 5-10 %. margen = precio exclusivo (o compartido) − coste_captar: min = precio mín − coste máx; max = precio máx − coste mín; margen_central = punto medio − punto medio. conversion_equilibrio_pct = CPC medio ÷ precio medio: % de visitas que deben dejar contacto para no perder dinero. nota_leads = 40 % margen (escala: −60 €→1, 0 €→4, 25 €→7, 100 €→10) + 20 % volumen (tamaño del archivo ± urgencia) + 20 % facilidad de venta + 20 % facilidad legal. Nota: casi ninguna web de plataformas se pudo abrir desde esta sesión (red restringida); las cifras salen de los extractos del buscador.",
+ "legal_venta": "Ley 1581 de 2012 y Decreto 1377 de 2013: para suministrar la base de datos a terceros hay que informar al titular y pedir autorización previa, expresa e informada; la SIC puede multar hasta 2.000 SMLMV, suspender el tratamiento o cerrar la operación por vender datos sin autorización (caso Scotiabank Colpatria, 2025). Registro Nacional de Bases de Datos si se superan los umbrales. Ley 2300 de 2023 limita horarios y frecuencia de contactos comerciales.",
+ "plataformas": [
+  {
+   "nombre": "Bark",
+   "modelo": "créditos por contacto",
+   "precio": "no opera en Colombia según la lista de países encontrada",
+   "fuente": "https://uk.trustpilot.com/review/www.bark.com"
+  },
+  {
+   "nombre": "GoFixii",
+   "modelo": "app de servicios del hogar (tipo movilidad), Bogotá",
+   "precio": "modelo de cobro no publicado",
+   "fuente": "https://www.valoraanalitik.com/?p=595571"
+  },
+  {
+   "nombre": "Doctoralia Colombia",
+   "modelo": "suscripción",
+   "precio": "sin tarifa en COP encontrada (en euros 69-129 €/mes según Capterra/Pabau)",
+   "fuente": "https://pabau.com/es/blog/precios-de-doctoralia-pro/"
+  }
+ ],
+ "tasa_venta_nota": "No se encontró dato público de qué parte de los contactos captados se llega a vender (tasa_venta = null). Referencias indirectas: Bark y Zaask venden cada contacto a hasta 5 profesionales; Rated People a 3; Angi a 3-8.",
+ "sectores": [
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "12-30",
+    "local": "43.557-108.893 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "4,1-19,3",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -7,
+    "max": 26
+   },
+   "margen_central_eur": 9.3,
+   "conversion_equilibrio_pct": 3.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 5.4,
+   "desglose": {
+    "margen_40": 5.4,
+    "volumen_20": 5,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 9 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥3 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 37,
+   "nombre": "Turismo de salud y dental para extranjeros (Medellín, Bogotá)",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado"
+   },
+   "precio_exclusivo": {
+    "eur": "20-60",
+    "local": "72.595-217.786 COP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: ~1/3-1/2 del lead de implantes en EE. UU. (80-150 $), porque compite con clínicas de EE. UU. por el mismo paciente"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -8,
+    "max": 52
+   },
+   "margen_central_eur": 22.3,
+   "conversion_equilibrio_pct": 2.7,
+   "tasa_venta": null,
+   "legal": "Pacientes extranjeros: además de la Ley 1581, aplica la ley del país del paciente (GDPR o leyes de EE. UU.) si se le capta allí.",
+   "nota_leads": 5.3,
+   "desglose": {
+    "margen_40": 6.7,
+    "volumen_20": 4,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central positivo de 22 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥3 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 4/10."
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "6-12",
+    "local": "21.779-43.557 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -22,
+    "max": 4
+   },
+   "margen_central_eur": -8.6,
+   "conversion_equilibrio_pct": 11.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.9,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 7,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -9 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "12-27",
+    "local": "43.557-98.004 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -16,
+    "max": 19
+   },
+   "margen_central_eur": 1.8,
+   "conversion_equilibrio_pct": 5.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.9,
+   "desglose": {
+    "margen_40": 4.3,
+    "volumen_20": 5,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 2 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "9-36",
+    "local": "32.668-130.672 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "11-44,1",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -35,
+    "max": 25
+   },
+   "margen_central_eur": -5.0,
+   "conversion_equilibrio_pct": 7.3,
+   "tasa_venta": null,
+   "legal": "El Código Disciplinario del Abogado (Ley 1123 de 2007) sanciona la captación de clientes por intermediarios y pagar por ella: vender solo como publicidad.",
+   "nota_leads": 4.8,
+   "desglose": {
+    "margen_40": 3.6,
+    "volumen_20": 9,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -5 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 3/10."
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-10,5",
+    "local": "16.334-38.113 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 3
+   },
+   "margen_central_eur": -10.1,
+   "conversion_equilibrio_pct": 14.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.7,
+   "desglose": {
+    "margen_40": 3.2,
+    "volumen_20": 6,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -10 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥14 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "9-18",
+    "local": "32.668-65.336 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -19,
+    "max": 10
+   },
+   "margen_central_eur": -4.1,
+   "conversion_equilibrio_pct": 8.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.7,
+   "desglose": {
+    "margen_40": 3.7,
+    "volumen_20": 5,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -4 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "9-24",
+    "local": "32.668-87.114 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "8,8-32",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 15
+   },
+   "margen_central_eur": -3.9,
+   "conversion_equilibrio_pct": 7.5,
+   "tasa_venta": null,
+   "legal": "Datos de salud = datos sensibles (art. 5-6 Ley 1581): autorización explícita y facultativa; la publicidad de servicios de salud está regulada (Invima/Supersalud).",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 3.7,
+    "volumen_20": 7,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -4 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 3/10."
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "6-12",
+    "local": "21.779-43.557 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -22,
+    "max": 4
+   },
+   "margen_central_eur": -8.6,
+   "conversion_equilibrio_pct": 11.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 6,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -9 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 5/10."
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "9-24",
+    "local": "32.668-87.114 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -19,
+    "max": 16
+   },
+   "margen_central_eur": -1.2,
+   "conversion_equilibrio_pct": 6.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.4,
+   "desglose": {
+    "margen_40": 3.9,
+    "volumen_20": 3,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -1 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-10,5",
+    "local": "16.334-38.113 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 3
+   },
+   "margen_central_eur": -10.2,
+   "conversion_equilibrio_pct": 14.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.3,
+   "desglose": {
+    "margen_40": 3.2,
+    "volumen_20": 4,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -10 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥14 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-9",
+    "local": "16.334-32.668 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 1
+   },
+   "margen_central_eur": -10.9,
+   "conversion_equilibrio_pct": 15.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.3,
+   "desglose": {
+    "margen_40": 3.2,
+    "volumen_20": 4,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -11 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "9-18",
+    "local": "32.668-65.336 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -19,
+    "max": 10
+   },
+   "margen_central_eur": -4.2,
+   "conversion_equilibrio_pct": 8.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.3,
+   "desglose": {
+    "margen_40": 3.7,
+    "volumen_20": 3,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -4 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "1,5-4,5",
+    "local": "5.445-16.334 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -14,
+    "max": 1
+   },
+   "margen_central_eur": -6.3,
+   "conversion_equilibrio_pct": 18.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 7,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 5/10."
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-12",
+    "local": "16.334-43.557 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -11,
+    "max": 9
+   },
+   "margen_central_eur": -1.1,
+   "conversion_equilibrio_pct": 6.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 3.9,
+    "volumen_20": 5,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -1 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 5/10."
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "4,5-9",
+    "local": "16.334-32.668 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 1
+   },
+   "margen_central_eur": -10.9,
+   "conversion_equilibrio_pct": 15.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.1,
+   "desglose": {
+    "margen_40": 3.2,
+    "volumen_20": 4,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -11 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 5/10."
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "6-15",
+    "local": "21.779-54.446 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -9,
+    "max": 12
+   },
+   "margen_central_eur": 1.2,
+   "conversion_equilibrio_pct": 5.2,
+   "tasa_venta": null,
+   "legal": "Posibles datos sensibles de un tercero (el mayor): recoger lo mínimo.",
+   "nota_leads": 4.1,
+   "desglose": {
+    "margen_40": 4.2,
+    "volumen_20": 4,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central positivo de 1 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥5 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 4/10."
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "3-9",
+    "local": "10.889-32.668 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -12,
+    "max": 6
+   },
+   "margen_central_eur": -3.4,
+   "conversion_equilibrio_pct": 9.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 4.1,
+   "desglose": {
+    "margen_40": 3.7,
+    "volumen_20": 5,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -3 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 5/10."
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "3-9",
+    "local": "10.889-32.668 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -12,
+    "max": 6
+   },
+   "margen_central_eur": -3.3,
+   "conversion_equilibrio_pct": 9.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.9,
+   "desglose": {
+    "margen_40": 3.8,
+    "volumen_20": 4,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -3 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 5/10."
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "1,5-4,5",
+    "local": "5.445-16.334 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -14,
+    "max": 1
+   },
+   "margen_central_eur": -6.3,
+   "conversion_equilibrio_pct": 18.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.8,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 6,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 5/10."
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "3-7,5",
+    "local": "10.889-27.223 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -25,
+    "max": 0
+   },
+   "margen_central_eur": -12.4,
+   "conversion_equilibrio_pct": 20.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.8,
+   "desglose": {
+    "margen_40": 3.1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -12 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥20 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 5/10."
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "3-7,5",
+    "local": "10.889-27.223 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -25,
+    "max": 0
+   },
+   "margen_central_eur": -12.4,
+   "conversion_equilibrio_pct": 20.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.8,
+   "desglose": {
+    "margen_40": 3.1,
+    "volumen_20": 4,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -12 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥20 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 5/10."
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "3-9",
+    "local": "10.889-32.668 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -12,
+    "max": 6
+   },
+   "margen_central_eur": -3.3,
+   "conversion_equilibrio_pct": 9.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.7,
+   "desglose": {
+    "margen_40": 3.8,
+    "volumen_20": 3,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -3 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 5/10."
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "0,9-2,4",
+    "local": "3.267-8.711 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -14,
+    "max": -1
+   },
+   "margen_central_eur": -7.7,
+   "conversion_equilibrio_pct": 33.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.6,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 5,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥33 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 5/10."
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.valoraanalitik.com/?p=595571",
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "6-15",
+    "local": "21.779-54.446 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "7,7-27,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -22,
+    "max": 7
+   },
+   "margen_central_eur": -7.2,
+   "conversion_equilibrio_pct": 10.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.6,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 1,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -7 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥10 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 5/10."
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "6-18",
+    "local": "21.779-65.336 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -9,
+    "max": 15
+   },
+   "margen_central_eur": 2.7,
+   "conversion_equilibrio_pct": 4.6,
+   "tasa_venta": null,
+   "legal": "Datos de salud = datos sensibles (art. 5-6 Ley 1581): autorización explícita y facultativa; la publicidad de servicios de salud está regulada (Invima/Supersalud).",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 4.4,
+    "volumen_20": 3,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central positivo de 3 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥5 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 3/10."
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "2,4-6",
+    "local": "8.711-21.779 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "5,5-22",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -20,
+    "max": 0
+   },
+   "margen_central_eur": -9.6,
+   "conversion_equilibrio_pct": 19.6,
+   "tasa_venta": null,
+   "legal": "Datos de salud = datos sensibles (art. 5-6 Ley 1581): autorización explícita y facultativa; la publicidad de servicios de salud está regulada (Invima/Supersalud).",
+   "nota_leads": 3.3,
+   "desglose": {
+    "margen_40": 3.3,
+    "volumen_20": 5,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -10 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥20 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 3/10."
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "3-7,5",
+    "local": "10.889-27.223 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "5,5-22",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -19,
+    "max": 2
+   },
+   "margen_central_eur": -8.5,
+   "conversion_equilibrio_pct": 15.7,
+   "tasa_venta": null,
+   "legal": "Datos de salud = datos sensibles (art. 5-6 Ley 1581): autorización explícita y facultativa; la publicidad de servicios de salud está regulada (Invima/Supersalud).",
+   "nota_leads": 3.3,
+   "desglose": {
+    "margen_40": 3.4,
+    "volumen_20": 5,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 3/10."
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "3-9",
+    "local": "10.889-32.668 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -12,
+    "max": 6
+   },
+   "margen_central_eur": -3.3,
+   "conversion_equilibrio_pct": 9.2,
+   "tasa_venta": null,
+   "legal": "Ley 2300 de 2023 («dejen de fregar»): limita horarios y frecuencia de contactos comerciales.",
+   "nota_leads": 3.3,
+   "desglose": {
+    "margen_40": 3.8,
+    "volumen_20": 2,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -3 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 3/10."
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "2,2-11",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 8,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "1,5-4,5",
+    "local": "5.445-16.334 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -14,
+    "max": 1
+   },
+   "margen_central_eur": -6.4,
+   "conversion_equilibrio_pct": 18.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 3,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 5/10."
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "1,5-3",
+    "local": "5.445-10.889 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -14,
+    "max": 0
+   },
+   "margen_central_eur": -7.1,
+   "conversion_equilibrio_pct": 24.4,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 3,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -7 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥24 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 5/10."
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 8,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "6-15",
+    "local": "21.779-54.446 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "28-138",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -132,
+    "max": -13
+   },
+   "margen_central_eur": -72.2,
+   "conversion_equilibrio_pct": 45.9,
+   "tasa_venta": null,
+   "legal": "Datos de salud = datos sensibles (art. 5-6 Ley 1581): autorización explícita y facultativa; la publicidad de servicios de salud está regulada (Invima/Supersalud).",
+   "nota_leads": 2.8,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -72 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥46 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 3/10."
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: autorización previa, expresa e informada para suministrar los datos a ese profesional (Ley 1581, art. 9 y Decreto 1377/2013).",
+   "nota_leads": 2.8,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 6,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": "3-12",
+    "local": "10.889-43.557 COP",
+    "fuente": null,
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 0,3 (relación de CPC del país frente a España); sin tarifa local comprobada"
+   },
+   "coste_captar": {
+    "eur": "16,5-154,3",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -151,
+    "max": -5
+   },
+   "margen_central_eur": -77.9,
+   "conversion_equilibrio_pct": 62.4,
+   "tasa_venta": null,
+   "legal": "La intermediación de seguros es vigilada por la Superintendencia Financiera: sin licencia, solo pasar el contacto con autorización y sin asesorar.",
+   "nota_leads": 2.8,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 4,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -78 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥62 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 3/10."
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No se encontró plataforma de pago por contacto con tarifas publicadas en Colombia"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "3,3-15,4",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "No aplica.",
+   "nota_leads": 1.2,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 2,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 1
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  }
+ ],
+ "top5": "Top 5: inmobiliarias (vendedores), turismo dental para extranjeros, fontanería, reformas y abogados. No hay ninguna tarifa pública de venta de contactos en Colombia (Bark no opera y no se encontró plataforma con precios), así que todos los precios son estimaciones (≈0,3× España) y los márgenes centrales son pequeños (−9 a +22 €); el turismo dental es el único con margen claro porque el comprador cobra en dólares. Recomendación: validar precio con 5-10 profesionales antes de invertir en anuncios.",
+ "fuentes": [
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981",
+  "https://www.hklaw.com/es/news/intheheadlines/2025/09/venta-de-datos-personales-sin-autorizacion-podria-generar-multas",
+  "https://www.valoraanalitik.com/?p=595571",
+  "https://pabau.com/es/blog/precios-de-doctoralia-pro/",
+  "https://uk.trustpilot.com/review/www.bark.com",
+  "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/"
+ ]
+}

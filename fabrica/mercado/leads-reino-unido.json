@@ -1,0 +1,1503 @@
+{
+ "pais": "Reino Unido",
+ "fecha": "2026-11-30",
+ "moneda": "GBP",
+ "cambio": {
+  "eur": 1.198,
+  "fuente": "Referencia BCE del 17-11-2026 (0,83455 GBP por euro) según https://therighttrader.com/convert/gbp-to-eur, coherente con FXStreet del 12-11-2026 (~0,835): https://fxstreet.com/news/euro-remains-almost-stable-against-british-pound-after-strong-uk-gdp-data-202611120737. No se pudo abrir la web del BCE.",
+  "fecha": "2026-11-17"
+ },
+ "metodo": "precio_exclusivo = lo que Juan vendería (contacto exclusivo cualificado por Andrés). Si no hay tarifa publicada se estima y se marca. coste_captar = coste_contacto del archivo de mercado o CPC ÷ 5-10 %. margen = precio exclusivo (o compartido) − coste_captar: min = precio mín − coste máx; max = precio máx − coste mín; margen_central = punto medio − punto medio. conversion_equilibrio_pct = CPC medio ÷ precio medio: % de visitas que deben dejar contacto para no perder dinero. nota_leads = 40 % margen (escala: −60 €→1, 0 €→4, 25 €→7, 100 €→10) + 20 % volumen (tamaño del archivo ± urgencia) + 20 % facilidad de venta + 20 % facilidad legal. Nota: casi ninguna web de plataformas se pudo abrir desde esta sesión (red restringida); las cifras salen de los extractos del buscador.",
+ "legal_venta": "UK GDPR + Data (Use and Access) Act 2025 + PECR: la ICO exige que el consentimiento para pasar datos a terceros nombre al receptor concreto (consentimientos genéricos tipo 'terceros seleccionados' no valen) y considera muy improbable que el consentimiento indirecto valga para llamadas, SMS o emails; registro en la ICO (data protection fee). LASPO 2012 s.56-60 prohíbe pagar/cobrar por referir reclamaciones de lesiones personales. Gestión de reclamaciones = actividad regulada por la FCA.",
+ "plataformas": [
+  {
+   "nombre": "Bark",
+   "modelo": "créditos por contacto, hasta 5 profesionales por lead; créditos caducan a los 3 meses desde 1-11-2025",
+   "precio": "1,80 £ por crédito + IVA (packs ~1,20-1,50 £); 4-30 créditos por lead ⇒ ~5-40 £",
+   "fuente": "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost"
+  },
+  {
+   "nombre": "MyBuilder",
+   "modelo": "tarifa al ser preseleccionado (shortlist)",
+   "precio": "2-35 £ por lead según el trabajo; 'desde 7 £'",
+   "fuente": "https://whito.co.uk/research/trades-lead-generation-cost-uk/"
+  },
+  {
+   "nombre": "Rated People",
+   "modelo": "suscripción 'unlimited leads' + pago por lead; máx. 3 profesionales por lead",
+   "precio": "~15 £ + IVA por lead (Whito); 3-15 £ (Trade2Base)",
+   "fuente": "https://whito.co.uk/research/trades-lead-generation-cost-uk/"
+  },
+  {
+   "nombre": "Checkatrade",
+   "modelo": "membresía anual (directorio)",
+   "precio": "600-2.000+ £/año (Whito); 800-1.200 £/año (Trade2Base)",
+   "fuente": "https://www.trade2base.com/blog/checkatrade-vs-mybuilder-vs-rated-people-uk"
+  },
+  {
+   "nombre": "Leads exclusivos verificados (agencias)",
+   "modelo": "pay per lead exclusivo",
+   "precio": "45-120 £ por lead según zona y tamaño del trabajo",
+   "fuente": "https://www.aol.com/articles/best-home-improvement-lead-generation-155324157.html"
+  },
+  {
+   "nombre": "Sirelo (mudanzas)",
+   "modelo": "pay per lead, máx. 5 empresas",
+   "precio": "11-14 £ por lead internacional (ago. 2026)",
+   "fuente": "https://sirelo.co.uk/for-movers/sirelo-pay-per-lead-subscription/"
+  }
+ ],
+ "tasa_venta_nota": "No se encontró dato público de qué parte de los contactos captados se llega a vender (tasa_venta = null). Referencias indirectas: Bark y Zaask venden cada contacto a hasta 5 profesionales; Rated People a 3; Angi a 3-8.",
+ "sectores": [
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "precio_lead": {
+    "eur": "6-47,9",
+    "local": "5-40 GBP",
+    "fuente": "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost",
+    "estimacion": false,
+    "nota": "Bark 5-40 £; MyBuilder 2-35 £"
+   },
+   "precio_exclusivo": {
+    "eur": "54-144",
+    "local": "45-120 GBP",
+    "fuente": "https://www.aol.com/articles/best-home-improvement-lead-generation-155324157.html",
+    "estimacion": false,
+    "nota": "leads exclusivos verificados 45-120 £ (obras/hogar; calderas e instalaciones)"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "estimación: CPC del archivo ÷ conversión del 5-10 % (el coste_contacto del archivo es el precio de MyBuilder, no un coste de anuncios)"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 105
+   },
+   "margen_central_eur": 41.4,
+   "conversion_equilibrio_pct": 3.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 8.0,
+   "desglose": {
+    "margen_40": 8.0,
+    "volumen_20": 10,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 41 € por contacto; con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "64-160",
+    "local": "53-134 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": 6,
+    "max": 141
+   },
+   "margen_central_eur": 73.6,
+   "conversion_equilibrio_pct": 2.1,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 7.7,
+   "desglose": {
+    "margen_40": 9.2,
+    "volumen_20": 6,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 74 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥2 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.dominatedental.com/affordable-dental-implant-marketing-options-in-uk/",
+    "estimacion": false,
+    "nota": "sin plataforma de contactos compartidos de dentista"
+   },
+   "precio_exclusivo": {
+    "eur": "120-216",
+    "local": "100-180 GBP",
+    "fuente": "https://www.dominatedental.com/affordable-dental-implant-marketing-options-in-uk/",
+    "estimacion": false,
+    "nota": "solicitud de implantes 100-180 £ por lead (agencia que vende leads); Google Ads ~85 £"
+   },
+   "coste_captar": {
+    "eur": "34-67",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": 53,
+    "max": 182
+   },
+   "margen_central_eur": 117.2,
+   "conversion_equilibrio_pct": 2.0,
+   "tasa_venta": null,
+   "legal": "Los datos de salud son categoría especial en el UK GDPR (art. 9): consentimiento explícito para pasarlos a la clínica nombrada; la publicidad sanitaria sigue las normas de CQC, GDC y ASA. Andrés solo debe recoger motivo y franja horaria.",
+   "nota_leads": 7.6,
+   "desglose": {
+    "margen_40": 10,
+    "volumen_20": 7,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central positivo de 117 € por contacto; con anuncios hace falta convertir ≥2 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 4/10."
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "precio_lead": {
+    "eur": "12-59,9",
+    "local": "10-50 GBP",
+    "fuente": "https://whito.co.uk/research/trades-lead-generation-cost-uk/",
+    "estimacion": false,
+    "nota": "MyBuilder y Rated People 10-50 £+ por lead compartido"
+   },
+   "precio_exclusivo": {
+    "eur": "54-144",
+    "local": "45-120 GBP",
+    "fuente": "https://www.aol.com/articles/best-home-improvement-lead-generation-155324157.html",
+    "estimacion": false,
+    "nota": "leads exclusivos verificados 45-120 £"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "estimación: CPC del archivo ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 105
+   },
+   "margen_central_eur": 41.4,
+   "conversion_equilibrio_pct": 3.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 7.2,
+   "desglose": {
+    "margen_40": 8.0,
+    "volumen_20": 6,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 41 € por contacto; con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "precio_lead": {
+    "eur": "12-59,9",
+    "local": "10-50 GBP",
+    "fuente": "https://whito.co.uk/research/trades-lead-generation-cost-uk/",
+    "estimacion": false,
+    "nota": "MyBuilder/Rated People 10-50 £"
+   },
+   "precio_exclusivo": {
+    "eur": "54-144",
+    "local": "45-120 GBP",
+    "fuente": "https://www.aol.com/articles/best-home-improvement-lead-generation-155324157.html",
+    "estimacion": false,
+    "nota": "leads exclusivos verificados 45-120 £"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "estimación: CPC del archivo ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 105
+   },
+   "margen_central_eur": 41.4,
+   "conversion_equilibrio_pct": 3.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 6.8,
+   "desglose": {
+    "margen_40": 8.0,
+    "volumen_20": 4,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 41 € por contacto; con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "32-80",
+    "local": "27-67 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -26,
+    "max": 61
+   },
+   "margen_central_eur": 17.6,
+   "conversion_equilibrio_pct": 4.3,
+   "tasa_venta": null,
+   "legal": "Puede haber datos de salud de un tercero (la persona mayor): recoger solo lo imprescindible.",
+   "nota_leads": 5.9,
+   "desglose": {
+    "margen_40": 6.3,
+    "volumen_20": 6,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 18 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "precio_lead": {
+    "eur": "6-47,9",
+    "local": "5-40 GBP",
+    "fuente": "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost",
+    "estimacion": false,
+    "nota": "Bark 5-40 £; Rated People ~15 £ + IVA (máx. 3 por lead)"
+   },
+   "precio_exclusivo": {
+    "eur": "24-54",
+    "local": "20-45 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: 2-3× compartido"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "estimación: CPC del archivo ÷ conversión del 5-10 % (el coste_contacto del archivo es el precio de MyBuilder, no un coste de anuncios)"
+   },
+   "margen_lead_eur": {
+    "min": -53,
+    "max": 16
+   },
+   "margen_central_eur": -18.5,
+   "conversion_equilibrio_pct": 9.8,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 5.6,
+   "desglose": {
+    "margen_40": 2.6,
+    "volumen_20": 9,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -18 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥10 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "precio_lead": {
+    "eur": "18-47,9",
+    "local": "15-40 GBP",
+    "fuente": "https://whito.co.uk/research/electrician-leads-cost-uk/",
+    "estimacion": false,
+    "nota": "MyBuilder electricista 15-40 £ (dato del archivo de mercado)"
+   },
+   "precio_exclusivo": {
+    "eur": "30-60",
+    "local": "25-50 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: 2-3× compartido"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "estimación: CPC del archivo ÷ conversión del 5-10 % (el coste_contacto del archivo es el precio de MyBuilder, no un coste de anuncios)"
+   },
+   "margen_lead_eur": {
+    "min": -47,
+    "max": 22
+   },
+   "margen_central_eur": -12.5,
+   "conversion_equilibrio_pct": 8.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 5.4,
+   "desglose": {
+    "margen_40": 3.1,
+    "volumen_20": 7,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -12 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "32-96",
+    "local": "27-80 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -26,
+    "max": 77
+   },
+   "margen_central_eur": 25.6,
+   "conversion_equilibrio_pct": 3.8,
+   "tasa_venta": null,
+   "legal": "Los datos de salud son categoría especial en el UK GDPR (art. 9): consentimiento explícito para pasarlos a la clínica nombrada; la publicidad sanitaria sigue las normas de CQC, GDC y ASA. Andrés solo debe recoger motivo y franja horaria.",
+   "nota_leads": 5.4,
+   "desglose": {
+    "margen_40": 7.0,
+    "volumen_20": 5,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central positivo de 26 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 4/10."
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "24-64",
+    "local": "20-53 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -34,
+    "max": 45
+   },
+   "margen_central_eur": 5.6,
+   "conversion_equilibrio_pct": 5.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 5.3,
+   "desglose": {
+    "margen_40": 4.8,
+    "volumen_20": 6,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "precio_lead": {
+    "eur": "12-59,9",
+    "local": "10-50 GBP",
+    "fuente": "https://whito.co.uk/research/trades-lead-generation-cost-uk/",
+    "estimacion": false,
+    "nota": "MyBuilder/Rated People 10-50 £ (genérico obras)"
+   },
+   "precio_exclusivo": {
+    "eur": "36-96",
+    "local": "30-80 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -41,
+    "max": 58
+   },
+   "margen_central_eur": 8.4,
+   "conversion_equilibrio_pct": 5.8,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.9,
+   "desglose": {
+    "margen_40": 5.3,
+    "volumen_20": 1,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "precio_lead": {
+    "eur": "6-47,9",
+    "local": "5-40 GBP",
+    "fuente": "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost",
+    "estimacion": false,
+    "nota": "Bark 5-40 £; MyBuilder 2-35 £"
+   },
+   "precio_exclusivo": {
+    "eur": "24-54",
+    "local": "20-45 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: 2-3× compartido"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 % (el coste_contacto del archivo es el precio de MyBuilder, no un coste de anuncios)"
+   },
+   "margen_lead_eur": {
+    "min": -53,
+    "max": 16
+   },
+   "margen_central_eur": -18.5,
+   "conversion_equilibrio_pct": 9.8,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.8,
+   "desglose": {
+    "margen_40": 2.6,
+    "volumen_20": 6,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -18 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥10 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "precio_lead": {
+    "eur": "13,2-16,8",
+    "local": "11-14 GBP",
+    "fuente": "https://sirelo.co.uk/for-movers/sirelo-pay-per-lead-subscription/",
+    "estimacion": false,
+    "nota": "Sirelo 11-14 £ por lead internacional, máx. 5 empresas"
+   },
+   "precio_exclusivo": {
+    "eur": "24-48",
+    "local": "20-40 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: 2-3× compartido"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -53,
+    "max": 10
+   },
+   "margen_central_eur": -21.5,
+   "conversion_equilibrio_pct": 10.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.8,
+   "desglose": {
+    "margen_40": 2.4,
+    "volumen_20": 5,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -22 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥11 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "precio_lead": {
+    "eur": "18-35,9",
+    "local": "15-30 GBP",
+    "fuente": "https://poweredleads.pages.dev/blog/solar-lead-cost-uk-comparison/",
+    "estimacion": false,
+    "nota": "solar compartido 15-30 £ (3-5 instaladores); precios publicados 7-75 £ (Whito)"
+   },
+   "precio_exclusivo": {
+    "eur": "26-36",
+    "local": "22-30 GBP",
+    "fuente": "https://poweredleads.pages.dev/blog/solar-lead-cost-uk-comparison/",
+    "estimacion": false,
+    "nota": "exclusivo 'bueno' 22-30 £ en 2026"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": -2
+   },
+   "margen_central_eur": -26.3,
+   "conversion_equilibrio_pct": 12.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.7,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 5,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -26 € por contacto; con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "precio_lead": {
+    "eur": "6-47,9",
+    "local": "5-40 GBP",
+    "fuente": "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost",
+    "estimacion": false,
+    "nota": "Bark: 1,80 £/crédito, 4-30 créditos por lead (Whito); compartido con hasta 5"
+   },
+   "precio_exclusivo": {
+    "eur": "18-47,9",
+    "local": "15-40 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: 2-3× compartido"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "estimación: CPC del archivo ÷ conversión del 5-10 % (el coste_contacto del archivo es el precio de MyBuilder, no un coste de anuncios)"
+   },
+   "margen_lead_eur": {
+    "min": -59,
+    "max": 10
+   },
+   "margen_central_eur": -24.5,
+   "conversion_equilibrio_pct": 11.6,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.7,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 5,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -24 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "32-80",
+    "local": "27-67 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "34-67",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -35,
+    "max": 46
+   },
+   "margen_central_eur": 5.5,
+   "conversion_equilibrio_pct": 6.0,
+   "tasa_venta": null,
+   "legal": "Los datos de salud son categoría especial en el UK GDPR (art. 9): consentimiento explícito para pasarlos a la clínica nombrada; la publicidad sanitaria sigue las normas de CQC, GDC y ASA. Andrés solo debe recoger motivo y franja horaria.",
+   "nota_leads": 4.7,
+   "desglose": {
+    "margen_40": 4.8,
+    "volumen_20": 4,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central positivo de 6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 4/10."
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "16-48",
+    "local": "13,4-40,1 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -42,
+    "max": 29
+   },
+   "margen_central_eur": -6.4,
+   "conversion_equilibrio_pct": 7.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.6,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 5,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "16-48",
+    "local": "13,4-40,1 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "29-58",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -42,
+    "max": 19
+   },
+   "margen_central_eur": -11.5,
+   "conversion_equilibrio_pct": 9.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 3.1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -12 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "precio_lead": {
+    "eur": "6-47,9",
+    "local": "5-40 GBP",
+    "fuente": "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost",
+    "estimacion": false,
+    "nota": "Bark 5-40 £"
+   },
+   "precio_exclusivo": {
+    "eur": "18-41,9",
+    "local": "15-35 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: 2-3× compartido"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "estimación: CPC del archivo ÷ conversión del 5-10 % (el coste_contacto del archivo es el precio de MyBuilder, no un coste de anuncios)"
+   },
+   "margen_lead_eur": {
+    "min": -59,
+    "max": 4
+   },
+   "margen_central_eur": -27.5,
+   "conversion_equilibrio_pct": 12.8,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.3,
+   "desglose": {
+    "margen_40": 2.2,
+    "volumen_20": 4,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -28 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost",
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "16-40",
+    "local": "13,4-33,4 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -61,
+    "max": 2
+   },
+   "margen_central_eur": -29.4,
+   "conversion_equilibrio_pct": 13.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.3,
+   "desglose": {
+    "margen_40": 2.1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -29 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥14 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "8-24",
+    "local": "6,7-20 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": 5
+   },
+   "margen_central_eur": -22.4,
+   "conversion_equilibrio_pct": 15.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 2.4,
+    "volumen_20": 6,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -22 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥15 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 6/10."
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "16-48",
+    "local": "13,4-40,1 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -42,
+    "max": 29
+   },
+   "margen_central_eur": -6.4,
+   "conversion_equilibrio_pct": 7.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 3,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "precio_lead": {
+    "eur": "24",
+    "local": "20 GBP",
+    "fuente": "https://todaysconveyancer.co.uk/every-lead-counts-increase-conversion-rates/",
+    "estimacion": false,
+    "nota": "conveyancing pay-per-lead 'desde 20 £' (según el buscador); lesiones personales PROHIBIDO (LASPO)"
+   },
+   "precio_exclusivo": {
+    "eur": "72-144",
+    "local": "60-120 GBP",
+    "fuente": "https://www.magnifylab.com/blog/law-firm-lead-generation-guide",
+    "estimacion": false,
+    "nota": "leads legales 60-120 £; familia/divorcio 150-450 £ en campañas PPC (Whitehat)"
+   },
+   "coste_captar": {
+    "eur": "99-198",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -126,
+    "max": 45
+   },
+   "margen_central_eur": -40.7,
+   "conversion_equilibrio_pct": 9.2,
+   "tasa_venta": null,
+   "legal": "LASPO 2012 s.56 prohíbe pagar o cobrar por referir lesiones personales (y reclamaciones relacionadas): un pago por lead o por número de referidos se considera comisión prohibida (SRA). Otras áreas (familia, conveyancing, testamentos) sí admiten pay-per-lead, con las normas de la SRA sobre referral fees (transparencia al cliente).",
+   "nota_leads": 4.1,
+   "desglose": {
+    "margen_40": 1.7,
+    "volumen_20": 8,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -41 € por contacto; con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 3/10."
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost",
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "16-40",
+    "local": "13,4-33,4 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "38-77",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -61,
+    "max": 2
+   },
+   "margen_central_eur": -29.4,
+   "conversion_equilibrio_pct": 13.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.1,
+   "desglose": {
+    "margen_40": 2.1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -29 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥14 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "8-24",
+    "local": "6,7-20 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": 5
+   },
+   "margen_central_eur": -22.4,
+   "conversion_equilibrio_pct": 15.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 4.0,
+   "desglose": {
+    "margen_40": 2.4,
+    "volumen_20": 6,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -22 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥15 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "16-48",
+    "local": "13,4-40,1 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -42,
+    "max": 29
+   },
+   "margen_central_eur": -6.4,
+   "conversion_equilibrio_pct": 7.5,
+   "tasa_venta": null,
+   "legal": "Energy/telecoms: PECR y Ofcom/Ofgem; la ICO multa con frecuencia llamadas y SMS de lead generators sin consentimiento nominal.",
+   "nota_leads": 3.8,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 2,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 4/10."
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "8-24",
+    "local": "6,7-20 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "29-58",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": -5
+   },
+   "margen_central_eur": -27.5,
+   "conversion_equilibrio_pct": 18.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 3.5,
+   "desglose": {
+    "margen_40": 2.2,
+    "volumen_20": 4,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -28 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "4,8-12,8",
+    "local": "4-10,7 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -53,
+    "max": -6
+   },
+   "margen_central_eur": -29.6,
+   "conversion_equilibrio_pct": 27.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 3.5,
+   "desglose": {
+    "margen_40": 2.1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -30 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥27 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 6/10."
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "16-64",
+    "local": "13,4-53,4 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "66-132",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -116,
+    "max": -2
+   },
+   "margen_central_eur": -59.0,
+   "conversion_equilibrio_pct": 16.5,
+   "tasa_venta": null,
+   "legal": "Introducir clientes a aseguradoras puede ser actividad regulada por la FCA (introducer appointed representative); sin autorización, solo pasar datos con consentimiento y sin asesorar.",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 1.0,
+    "volumen_20": 4,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -59 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 4/10."
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 8,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "16-40",
+    "local": "13,4-33,4 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "34-67",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -51,
+    "max": 6
+   },
+   "margen_central_eur": -22.5,
+   "conversion_equilibrio_pct": 12.0,
+   "tasa_venta": null,
+   "legal": "Los datos de salud son categoría especial en el UK GDPR (art. 9): consentimiento explícito para pasarlos a la clínica nombrada; la publicidad sanitaria sigue las normas de CQC, GDC y ASA. Andrés solo debe recoger motivo y franja horaria.",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 2.4,
+    "volumen_20": 4,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -22 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 4/10."
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "12,8-32",
+    "local": "10,7-26,7 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "34-67",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -54,
+    "max": -2
+   },
+   "margen_central_eur": -28.1,
+   "conversion_equilibrio_pct": 15.0,
+   "tasa_venta": null,
+   "legal": "Los datos de salud son categoría especial en el UK GDPR (art. 9): consentimiento explícito para pasarlos a la clínica nombrada; la publicidad sanitaria sigue las normas de CQC, GDC y ASA. Andrés solo debe recoger motivo y franja horaria.",
+   "nota_leads": 3.3,
+   "desglose": {
+    "margen_40": 2.2,
+    "volumen_20": 4,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -28 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥15 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 4/10."
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": "8-16",
+    "local": "6,7-13,4 GBP",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 1,6 (relación de precios UK/ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": -3
+   },
+   "margen_central_eur": -26.4,
+   "conversion_equilibrio_pct": 20.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 3.3,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 4,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -26 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥20 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 6/10."
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "19-38",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 3.0,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 6,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "19-38",
+    "estimacion": true,
+    "fuente": "https://whito.co.uk/research/uk-ppc-costs/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: UK GDPR + PECR; el consentimiento debe nombrar al profesional receptor (ICO).",
+   "nota_leads": 2.6,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 4,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado por sector (Bark cubre muchas categorías a 1,80 £/crédito)"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "19,2-57,6",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "No aplica: un ayuntamiento no compra contactos.",
+   "nota_leads": 1.2,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 2,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 1
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  }
+ ],
+ "top5": "Top 5: calderas/aire acondicionado, inmobiliarias (vendedores), clínicas dentales (implantes), reformas y ventanas. Es el mercado europeo donde mejor se paga el contacto exclusivo (45-120 £ en obras, 100-180 £ por solicitud de implantes) frente a un CPC de 3-4 £, con margen central de 40-117 € por contacto si Andrés convierte ≥2-4 % de las visitas. Abogados queda abajo pese al precio: LASPO prohíbe cobrar por referir lesiones personales y el resto de áreas exige cuidado con la SRA.",
+ "fuentes": [
+  "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost",
+  "https://whito.co.uk/trades/bark-cost-uk/",
+  "https://whito.co.uk/research/trades-lead-generation-cost-uk/",
+  "https://whito.co.uk/research/electrician-leads-cost-uk/",
+  "https://www.trade2base.com/blog/checkatrade-vs-mybuilder-vs-rated-people-uk",
+  "https://www.aol.com/articles/best-home-improvement-lead-generation-155324157.html",
+  "https://poweredleads.pages.dev/blog/solar-lead-cost-uk-comparison/",
+  "https://whito.co.uk/research/renewables-leads-cost-uk/",
+  "https://sirelo.co.uk/for-movers/sirelo-pay-per-lead-subscription/",
+  "https://todaysconveyancer.co.uk/every-lead-counts-increase-conversion-rates/",
+  "https://www.dominatedental.com/affordable-dental-implant-marketing-options-in-uk/",
+  "https://www.magnifylab.com/blog/law-firm-lead-generation-guide",
+  "https://whitehat-seo.co.uk/blog/law-firm-marketing-costs",
+  "https://www.legislation.gov.uk/ukpga/2012/10/section/56",
+  "https://www.sra.org.uk/solicitors/guidance/prohibition-of-referral-fees-in-laspo-56-60/",
+  "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/collect-information-and-generate-leads",
+  "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/using-marketing-lists/",
+  "https://www.gov.uk/government/publications/claims-management-companies-marketing-and-advertising-guidance/marketing-and-advertising-guidance-for-claims-management-companies",
+  "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/"
+ ]
+}

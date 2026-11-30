@@ -1,0 +1,1546 @@
+{
+ "pais": "Estados Unidos",
+ "fecha": "2026-11-30",
+ "moneda": "USD",
+ "cambio": {
+  "eur": 0.90858,
+  "fuente": "https://therighttrader.com/convert/usd-to-eur",
+  "fecha": "2026-11-17",
+  "nota": "1 USD = 0,90858 EUR (≈ 1,10 USD por euro, mid-market 17-11-2026); Trading Economics sitúa el euro por debajo de 1,10 USD el 16-11-2026."
+ },
+ "metodo": "precio_exclusivo = lo que Juan vendería (contacto exclusivo cualificado por Andrés). Si no hay tarifa publicada se estima y se marca. coste_captar = coste_contacto del archivo de mercado o CPC ÷ 5-10 %. margen = precio exclusivo (o compartido) − coste_captar: min = precio mín − coste máx; max = precio máx − coste mín; margen_central = punto medio − punto medio. conversion_equilibrio_pct = CPC medio ÷ precio medio: % de visitas que deben dejar contacto para no perder dinero. nota_leads = 40 % margen (escala: −60 €→1, 0 €→4, 25 €→7, 100 €→10) + 20 % volumen (tamaño del archivo ± urgencia) + 20 % facilidad de venta + 20 % facilidad legal. Nota: casi ninguna web de plataformas se pudo abrir desde esta sesión (red restringida); las cifras salen de los extractos del buscador.",
+ "legal_venta": "No hay ley federal general de privacidad: TCPA (llamadas y SMS con marcador automático o voz artificial requieren consentimiento previo por escrito; la regla 'one-to-one' de la FCC fue anulada por el 11.º Circuito en enero de 2025 y eliminada formalmente en 2025, pero sigue siendo buena práctica nombrar al vendedor), Telemarketing Sales Rule y Do Not Call, leyes estatales de privacidad (CCPA/CPRA en California: vender datos exige aviso y derecho de exclusión 'Do Not Sell'; 'mini-TCPA' de Florida, Oklahoma, Maryland) y licencias de 'lead generator' en algunos sectores (seguros, hipotecas). Guardar prueba del consentimiento (TrustedForm/Jornaya).",
+ "plataformas": [
+  {
+   "nombre": "Angi / HomeAdvisor",
+   "modelo": "pago por lead compartido (3-8 contratistas) + cuota anual ~300 $",
+   "precio": "15-85 $ típico; tejados >100 $",
+   "fuente": "https://www.housecallpro.com/resources/angi-formerly-angies-list-competitors-sites-like-angi/"
+  },
+  {
+   "nombre": "Thumbtack",
+   "modelo": "pago por respuesta/lead, compartido con 4-5",
+   "precio": "25-75 $ la mayoría; limpieza 8-25 $; HVAC/fontanería 35-90 $",
+   "fuente": "https://pipeline-marketing.pages.dev/blog/how-much-does-thumbtack-charge-per-lead/"
+  },
+  {
+   "nombre": "Bark",
+   "modelo": "créditos por contacto",
+   "precio": "sin tarifa en USD comprobada (en Canadá 2,70 CA$/crédito)",
+   "fuente": "https://help.bark.com/hc/en-gb/articles/13346288068892-What-is-a-credit-and-how-much-does-it-cost"
+  },
+  {
+   "nombre": "Pay per call (Lead Smart, CallScaler, eLocal, Service Direct)",
+   "modelo": "llamada exclusiva cualificada (≥90 s)",
+   "precio": "HVAC mediana 38,50 $; fontanería 33,25 $; electrodomésticos 14 $ (sept. 2026); CallScaler 12-85 $",
+   "fuente": "https://leadsmartinc.com/news/press-google-lsa-lead-costs-rise-payout-data-september-2026"
+  },
+  {
+   "nombre": "Zillow Premier Agent",
+   "modelo": "pago por conexión",
+   "precio": "139-300+ $ por lead/conexión",
+   "fuente": "https://www.ylopo.com/blog/how-much-do-real-estate-leads-cost"
+  },
+  {
+   "nombre": "A Place for Mom (home care)",
+   "modelo": "pago por lead verificado, sin cuota",
+   "precio": "no publicado",
+   "fuente": "https://homecare.aplaceformom.com"
+  }
+ ],
+ "tasa_venta_nota": "No se encontró dato público de qué parte de los contactos captados se llega a vender (tasa_venta = null). Referencias indirectas: Bark y Zaask venden cada contacto a hasta 5 profesionales; Rated People a 3; Angi a 3-8.",
+ "sectores": [
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "precio_lead": {
+    "eur": "68-136",
+    "local": "75-150 USD",
+    "fuente": "https://www.ylopo.com/blog/best-lead-generation-tools-for-targeting-home-sellers",
+    "estimacion": false,
+    "nota": "plataformas tradicionales 75-150 $ por lead"
+   },
+   "precio_exclusivo": {
+    "eur": "126-273",
+    "local": "139-300 USD",
+    "fuente": "https://www.ylopo.com/blog/how-much-do-real-estate-leads-cost",
+    "estimacion": false,
+    "nota": "Zillow Premier Agent 139-300+ $ por conexión"
+   },
+   "coste_captar": {
+    "eur": "93",
+    "estimacion": false,
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": 33,
+    "max": 179
+   },
+   "margen_central_eur": 106.3,
+   "conversion_equilibrio_pct": 1.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 8.0,
+   "desglose": {
+    "margen_40": 10,
+    "volumen_20": 6,
+    "facilidad_venta_20": 9,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 106 € por contacto; con anuncios hace falta convertir ≥2 % de las visitas en contacto para no perder, y la facilidad de venta es 9/10 y la legal 5/10."
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "precio_lead": {
+    "eur": "55-136",
+    "local": "60-150 USD",
+    "fuente": "https://rankings.io/personal-injury-lead-costs/",
+    "estimacion": false,
+    "nota": "lesiones personales compartido 60-150 $"
+   },
+   "precio_exclusivo": {
+    "eur": "182-363",
+    "local": "200-400 USD",
+    "fuente": "https://rankings.io/personal-injury-lead-costs/",
+    "estimacion": false,
+    "nota": "lesiones personales exclusivo 200-400 $ (premium 600-800 $)"
+   },
+   "coste_captar": {
+    "eur": "120",
+    "estimacion": false,
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": 62,
+    "max": 243
+   },
+   "margen_central_eur": 152.6,
+   "conversion_equilibrio_pct": 3.3,
+   "tasa_venta": null,
+   "legal": "ABA Model Rule 7.2(b) y las reglas de cada colegio estatal: el abogado no puede pagar por 'recomendaciones', pero sí por un servicio de lead generation que no recomiende a un abogado concreto ni se presente como referral service; algunos estados exigen registrar el lead service. Los leads de lesiones (PI) son los más caros y los más vigilados.",
+   "nota_leads": 7.8,
+   "desglose": {
+    "margen_40": 10,
+    "volumen_20": 8,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central positivo de 153 € por contacto; con anuncios hace falta convertir ≥3 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 3/10."
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "precio_lead": {
+    "eur": "45-91",
+    "local": "50-100 USD",
+    "fuente": "https://wwwleadtruffleco.pages.dev/blog/angi-leads-cost-pricing-contractors-2026",
+    "estimacion": false,
+    "nota": "Angi reformas 50-100+ $"
+   },
+   "precio_exclusivo": {
+    "eur": "82-182",
+    "local": "90-200 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación por analogía con tejados exclusivos"
+   },
+   "coste_captar": {
+    "eur": "83",
+    "estimacion": false,
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -1,
+    "max": 99
+   },
+   "margen_central_eur": 49.1,
+   "conversion_equilibrio_pct": 5.4,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 7.4,
+   "desglose": {
+    "margen_40": 8.4,
+    "volumen_20": 6,
+    "facilidad_venta_20": 9,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 49 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥5 % de las visitas en contacto para no perder, y la facilidad de venta es 9/10 y la legal 5/10."
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.housecallpro.com/resources/angi-formerly-angies-list-competitors-sites-like-angi/",
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "90-180",
+    "local": "99-198 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "83",
+    "estimacion": true,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": 7,
+    "max": 97
+   },
+   "margen_central_eur": 52.4,
+   "conversion_equilibrio_pct": 5.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 7.0,
+   "desglose": {
+    "margen_40": 8.6,
+    "volumen_20": 4,
+    "facilidad_venta_20": 9,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 52 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥5 % de las visitas en contacto para no perder, y la facilidad de venta es 9/10 y la legal 5/10."
+  },
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": false,
+    "nota": "sin marketplace compartido"
+   },
+   "precio_exclusivo": {
+    "eur": "73-136",
+    "local": "80-150 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": false,
+    "nota": "leads de implantes dentales 80-150 $ (según el buscador)"
+   },
+   "coste_captar": {
+    "eur": "66",
+    "estimacion": false,
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": 6,
+    "max": 70
+   },
+   "margen_central_eur": 38.2,
+   "conversion_equilibrio_pct": 6.8,
+   "tasa_venta": null,
+   "legal": "HIPAA no suele aplicar al generador de leads, pero sí la FTC Health Breach Notification Rule y leyes estatales (p. ej. Washington My Health My Data Act) sobre datos de salud del consumidor; evitar pedir diagnósticos.",
+   "nota_leads": 6.9,
+   "desglose": {
+    "margen_40": 7.8,
+    "volumen_20": 8,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central positivo de 38 € por contacto; con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 3/10."
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "precio_lead": {
+    "eur": "18,2-45,4",
+    "local": "20-50 USD",
+    "fuente": "https://homehealthcarenews.com/2018/09/third-party-referral-sites-help-boost-early-stage-home-care-agencies/",
+    "estimacion": false,
+    "nota": "HomeAdvisor 20-30 $ y Caring.com 50 $ por lead (2018)"
+   },
+   "precio_exclusivo": {
+    "eur": "45-136",
+    "local": "50-150 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación; A Place for Mom cobra por lead verificado sin publicar precio"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -42,
+    "max": 99
+   },
+   "margen_central_eur": 28.7,
+   "conversion_equilibrio_pct": 4.4,
+   "tasa_venta": null,
+   "legal": "Agencias de cuidado a domicilio: algunas licencias estatales y posible información de salud de un tercero.",
+   "nota_leads": 6.3,
+   "desglose": {
+    "margen_40": 7.2,
+    "volumen_20": 6,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central positivo de 29 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 4/10."
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "60-180",
+    "local": "66-198 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "28",
+    "estimacion": true,
+    "fuente": "https://localiq.com/blog/healthcare-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": 32,
+    "max": 152
+   },
+   "margen_central_eur": 91.9,
+   "conversion_equilibrio_pct": 3.4,
+   "tasa_venta": null,
+   "legal": "HIPAA no suele aplicar al generador de leads, pero sí la FTC Health Breach Notification Rule y leyes estatales (p. ej. Washington My Health My Data Act) sobre datos de salud del consumidor; evitar pedir diagnósticos.",
+   "nota_leads": 6.3,
+   "desglose": {
+    "margen_40": 9.8,
+    "volumen_20": 4,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central positivo de 92 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥3 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 3/10."
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://phonexa.com/blog/insurances-leads-cost/",
+    "estimacion": false,
+    "nota": "precio compartido muy variable"
+   },
+   "precio_exclusivo": {
+    "eur": "50-136",
+    "local": "55-150 USD",
+    "fuente": "https://phonexa.com/blog/insurances-leads-cost/",
+    "estimacion": false,
+    "nota": "auto exclusivo 55-75 $; transferencia en vivo 60-150 $"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -37,
+    "max": 99
+   },
+   "margen_central_eur": 31.0,
+   "conversion_equilibrio_pct": 4.3,
+   "tasa_venta": null,
+   "legal": "Vender leads de seguros exige en muchos estados licencia de productor si se habla de coberturas o precios; y TCPA para las llamadas de la aseguradora.",
+   "nota_leads": 6.1,
+   "desglose": {
+    "margen_40": 7.4,
+    "volumen_20": 5,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central positivo de 31 € por contacto; con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 3/10."
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.housecallpro.com/resources/angi-formerly-angies-list-competitors-sites-like-angi/",
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "60-150",
+    "local": "66-165 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "83",
+    "estimacion": true,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -23,
+    "max": 67
+   },
+   "margen_central_eur": 22.4,
+   "conversion_equilibrio_pct": 6.8,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 5.9,
+   "desglose": {
+    "margen_40": 6.7,
+    "volumen_20": 3,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 22 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 5/10."
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "45-120",
+    "local": "50-132 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -42,
+    "max": 83
+   },
+   "margen_central_eur": 20.3,
+   "conversion_equilibrio_pct": 4.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 5.8,
+   "desglose": {
+    "margen_40": 6.5,
+    "volumen_20": 5,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 20 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥5 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "precio_lead": {
+    "eur": "36-73",
+    "local": "40-80 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": false,
+    "nota": "solar compartido 40-80 $"
+   },
+   "precio_exclusivo": {
+    "eur": "86-136",
+    "local": "95-150 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": false,
+    "nota": "solar exclusivo 95-150 $"
+   },
+   "coste_captar": {
+    "eur": "71-143",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -56,
+    "max": 65
+   },
+   "margen_central_eur": 4.4,
+   "conversion_equilibrio_pct": 6.4,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 5.5,
+   "desglose": {
+    "margen_40": 4.7,
+    "volumen_20": 4,
+    "facilidad_venta_20": 9,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 4 € por contacto; con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 9/10 y la legal 5/10."
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "60-150",
+    "local": "66-165 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "93",
+    "estimacion": false,
+    "fuente": "https://localiq.com/blog/healthcare-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -33,
+    "max": 57
+   },
+   "margen_central_eur": 11.9,
+   "conversion_equilibrio_pct": 3.8,
+   "tasa_venta": null,
+   "legal": "HIPAA no suele aplicar al generador de leads, pero sí la FTC Health Breach Notification Rule y leyes estatales (p. ej. Washington My Health My Data Act) sobre datos de salud del consumidor; evitar pedir diagnósticos.",
+   "nota_leads": 5.3,
+   "desglose": {
+    "margen_40": 5.7,
+    "volumen_20": 5,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central positivo de 12 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 3/10."
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "15-45",
+    "local": "16,5-49,5 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "27",
+    "estimacion": false,
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -12,
+    "max": 18
+   },
+   "margen_central_eur": 2.8,
+   "conversion_equilibrio_pct": 13.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 5.2,
+   "desglose": {
+    "margen_40": 4.4,
+    "volumen_20": 7,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central positivo de 3 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 5/10."
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "precio_lead": {
+    "eur": "32-73",
+    "local": "35-80 USD",
+    "fuente": "https://wwwleadtruffleco.pages.dev/blog/angi-leads-cost-pricing-contractors-2026",
+    "estimacion": false,
+    "nota": "Angi electricidad 35-80 $"
+   },
+   "precio_exclusivo": {
+    "eur": "36-82",
+    "local": "40-90 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación"
+   },
+   "coste_captar": {
+    "eur": "85",
+    "estimacion": false,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -49,
+    "max": -3
+   },
+   "margen_central_eur": -26.1,
+   "conversion_equilibrio_pct": 18.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 5.1,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 7,
+    "facilidad_venta_20": 9,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -26 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥19 % de las visitas en contacto para no perder, y la facilidad de venta es 9/10 y la legal 5/10."
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "24-60",
+    "local": "26-66 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "30",
+    "estimacion": false,
+    "fuente": "https://localiq.com/blog/healthcare-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -6,
+    "max": 30
+   },
+   "margen_central_eur": 12.2,
+   "conversion_equilibrio_pct": 9.6,
+   "tasa_venta": null,
+   "legal": "HIPAA no suele aplicar al generador de leads, pero sí la FTC Health Breach Notification Rule y leyes estatales (p. ej. Washington My Health My Data Act) sobre datos de salud del consumidor; evitar pedir diagnósticos.",
+   "nota_leads": 5.1,
+   "desglose": {
+    "margen_40": 5.7,
+    "volumen_20": 6,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central positivo de 12 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥10 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 3/10."
+  },
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "precio_lead": {
+    "eur": "41-91",
+    "local": "45-100 USD",
+    "fuente": "https://wwwleadtruffleco.pages.dev/blog/angi-leads-cost-pricing-contractors-2026",
+    "estimacion": false,
+    "nota": "Angi HVAC 45-100 $"
+   },
+   "precio_exclusivo": {
+    "eur": "35-77",
+    "local": "38-85 USD",
+    "fuente": "https://leadsmartinc.com/news/press-google-lsa-lead-costs-rise-payout-data-september-2026",
+    "estimacion": false,
+    "nota": "llamada exclusiva HVAC: mediana 38,50 $; 12-85 $ (CallScaler)"
+   },
+   "coste_captar": {
+    "eur": "116",
+    "estimacion": false,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -81,
+    "max": -39
+   },
+   "margen_central_eur": -60.1,
+   "conversion_equilibrio_pct": 12.8,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 5.0,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 9,
+    "facilidad_venta_20": 9,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -60 € por contacto; con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 9/10 y la legal 5/10."
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "precio_lead": {
+    "eur": "36-77",
+    "local": "40-85 USD",
+    "fuente": "https://wwwleadtruffleco.pages.dev/blog/angi-leads-cost-pricing-contractors-2026",
+    "estimacion": false,
+    "nota": "Angi 40-85 $; Thumbtack 35-90 $"
+   },
+   "precio_exclusivo": {
+    "eur": "30-77",
+    "local": "33-85 USD",
+    "fuente": "https://leadsmartinc.com/news/press-google-lsa-lead-costs-rise-payout-data-september-2026",
+    "estimacion": false,
+    "nota": "llamada exclusiva: mediana 33,25 $ (Lead Smart); hasta 85 $ (CallScaler)"
+   },
+   "coste_captar": {
+    "eur": "117",
+    "estimacion": false,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -87,
+    "max": -40
+   },
+   "margen_central_eur": -63.4,
+   "conversion_equilibrio_pct": 13.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 5.0,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 9,
+    "facilidad_venta_20": 9,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -63 € por contacto; con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 9/10 y la legal 5/10."
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.housecallpro.com/resources/angi-formerly-angies-list-competitors-sites-like-angi/",
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "30-75",
+    "local": "33-83 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "40-79",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -49,
+    "max": 35
+   },
+   "margen_central_eur": -6.8,
+   "conversion_equilibrio_pct": 7.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 4.8,
+   "desglose": {
+    "margen_40": 3.5,
+    "volumen_20": 6,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -7 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "precio_lead": {
+    "eur": "13,6-77,2",
+    "local": "15-85 USD",
+    "fuente": "https://www.housecallpro.com/resources/angi-formerly-angies-list-competitors-sites-like-angi/",
+    "estimacion": false,
+    "nota": "Angi típico 15-85 $ (sin dato propio de cerrajería)"
+   },
+   "precio_exclusivo": {
+    "eur": "27-64",
+    "local": "30-70 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación por analogía con fontanería"
+   },
+   "coste_captar": {
+    "eur": "83",
+    "estimacion": true,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -55,
+    "max": -19
+   },
+   "margen_central_eur": -37.2,
+   "conversion_equilibrio_pct": 15.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 1.9,
+    "volumen_20": 6,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -37 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 5/10."
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "30-90",
+    "local": "33-99 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -57,
+    "max": 53
+   },
+   "margen_central_eur": -2.2,
+   "conversion_equilibrio_pct": 6.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 3.8,
+    "volumen_20": 4,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -2 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "30-90",
+    "local": "33-99 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "44-87",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -57,
+    "max": 46
+   },
+   "margen_central_eur": -5.6,
+   "conversion_equilibrio_pct": 7.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 4.4,
+   "desglose": {
+    "margen_40": 3.6,
+    "volumen_20": 4,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "precio_lead": {
+    "eur": "13,6-77,2",
+    "local": "15-85 USD",
+    "fuente": "https://www.housecallpro.com/resources/angi-formerly-angies-list-competitors-sites-like-angi/",
+    "estimacion": false,
+    "nota": "Angi típico 15-85 $"
+   },
+   "precio_exclusivo": {
+    "eur": "27-64",
+    "local": "30-70 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación"
+   },
+   "coste_captar": {
+    "eur": "83",
+    "estimacion": true,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -55,
+    "max": -19
+   },
+   "margen_central_eur": -37.2,
+   "conversion_equilibrio_pct": 15.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 4.3,
+   "desglose": {
+    "margen_40": 1.9,
+    "volumen_20": 5,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -37 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 5/10."
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "30-90",
+    "local": "33-99 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -57,
+    "max": 53
+   },
+   "margen_central_eur": -2.2,
+   "conversion_equilibrio_pct": 6.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 4.3,
+   "desglose": {
+    "margen_40": 3.8,
+    "volumen_20": 3,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -2 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "precio_lead": {
+    "eur": "13,6-77,2",
+    "local": "15-85 USD",
+    "fuente": "https://www.housecallpro.com/resources/angi-formerly-angies-list-competitors-sites-like-angi/",
+    "estimacion": false,
+    "nota": "Angi típico 15-85 $"
+   },
+   "precio_exclusivo": {
+    "eur": "12,7-36,3",
+    "local": "14-40 USD",
+    "fuente": "https://leadsmartinc.com/news/press-google-lsa-lead-costs-rise-payout-data-september-2026",
+    "estimacion": false,
+    "nota": "llamada exclusiva: mediana 14 $ (Lead Smart, sept. 2026); 15-40 $ (CallScaler)"
+   },
+   "coste_captar": {
+    "eur": "83",
+    "estimacion": true,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -70,
+    "max": -46
+   },
+   "margen_central_eur": -58.1,
+   "conversion_equilibrio_pct": 29.1,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 1.1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 9,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -58 € por contacto; con anuncios hace falta convertir ≥29 % de las visitas en contacto para no perder, y la facilidad de venta es 9/10 y la legal 5/10."
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "precio_lead": {
+    "eur": "5,5-27,3",
+    "local": "6-30 USD",
+    "fuente": "https://netpeak.us/blog/how-to-calculate-the-cost-of-a-moving-lead-this-year-2026/",
+    "estimacion": false,
+    "nota": "mudanzas compartido 5,95-30 $"
+   },
+   "precio_exclusivo": {
+    "eur": "13,6-36,3",
+    "local": "15-40 USD",
+    "fuente": "https://netpeak.us/blog/how-to-calculate-the-cost-of-a-moving-lead-this-year-2026/",
+    "estimacion": false,
+    "nota": "exclusivo local 15-40 $"
+   },
+   "coste_captar": {
+    "eur": "71-143",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -129,
+    "max": -35
+   },
+   "margen_central_eur": -82.0,
+   "conversion_equilibrio_pct": 28.5,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 9,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -82 € por contacto; con anuncios hace falta convertir ≥28 % de las visitas en contacto para no perder, y la facilidad de venta es 9/10 y la legal 5/10."
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "15-45",
+    "local": "16,5-49,5 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "37-74",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -59,
+    "max": 8
+   },
+   "margen_central_eur": -25.3,
+   "conversion_equilibrio_pct": 12.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 4.1,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 7,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -25 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 5/10."
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "precio_lead": {
+    "eur": "7,3-22,7",
+    "local": "8-25 USD",
+    "fuente": "https://pipeline-marketing.pages.dev/blog/how-much-does-thumbtack-charge-per-lead/",
+    "estimacion": false,
+    "nota": "Thumbtack limpieza 8-25 $"
+   },
+   "precio_exclusivo": {
+    "eur": "18,2-40,9",
+    "local": "20-45 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación"
+   },
+   "coste_captar": {
+    "eur": "83",
+    "estimacion": true,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -64,
+    "max": -42
+   },
+   "margen_central_eur": -53.1,
+   "conversion_equilibrio_pct": 24.1,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 3.9,
+   "desglose": {
+    "margen_40": 1.3,
+    "volumen_20": 5,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -53 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥24 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 5/10."
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "30-90",
+    "local": "33-99 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -57,
+    "max": 53
+   },
+   "margen_central_eur": -2.2,
+   "conversion_equilibrio_pct": 6.7,
+   "tasa_venta": null,
+   "legal": "Energía/telecos desreguladas: TCPA y leyes estatales de telemarketing (Florida FTSA, Oklahoma, etc.) con demandas colectivas frecuentes.",
+   "nota_leads": 3.9,
+   "desglose": {
+    "margen_40": 3.8,
+    "volumen_20": 2,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -2 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 3/10."
+  },
+  {
+   "id": 37,
+   "nombre": "Tejados y canalones (roofing)",
+   "precio_lead": {
+    "eur": "36-100",
+    "local": "40-110 USD",
+    "fuente": "https://www.wboc.com/online_features/press_releases/angi-and-homeadvisor-leads-for-roofers-their-real-cost-per-booked-job-2026/article_8a1352fb-2e25-598e-934c-6f7b3f710a79.html",
+    "estimacion": false,
+    "nota": "tejados compartido 40-110 $"
+   },
+   "precio_exclusivo": {
+    "eur": "82-182",
+    "local": "90-200 USD",
+    "fuente": "https://www.wboc.com/online_features/press_releases/angi-and-homeadvisor-leads-for-roofers-their-real-cost-per-booked-job-2026/article_8a1352fb-2e25-598e-934c-6f7b3f710a79.html",
+    "estimacion": false,
+    "nota": "tejados exclusivo 90-200+ $"
+   },
+   "coste_captar": {
+    "eur": "207",
+    "estimacion": false,
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -125,
+    "max": -25
+   },
+   "margen_central_eur": -75.3,
+   "conversion_equilibrio_pct": 7.4,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 3.8,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 6,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -75 € por contacto; con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 3/10."
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 9,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "36",
+    "estimacion": false,
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 8,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "9-24",
+    "local": "9,9-26,4 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -78,
+    "max": -13
+   },
+   "margen_central_eur": -45.7,
+   "conversion_equilibrio_pct": 24.4,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 1.5,
+    "volumen_20": 5,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -46 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥24 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 5/10."
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "15-45",
+    "local": "16,5-49,5 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "44-87",
+    "estimacion": true,
+    "fuente": "derivado del cpc de este sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -72,
+    "max": 1
+   },
+   "margen_central_eur": -35.6,
+   "conversion_equilibrio_pct": 14.6,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 1.9,
+    "volumen_20": 3,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -36 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥15 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 5/10."
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "30-75",
+    "local": "33-83 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "128",
+    "estimacion": false,
+    "fuente": "https://localiq.com/blog/healthcare-search-advertising-benchmarks/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -98,
+    "max": -53
+   },
+   "margen_central_eur": -75.5,
+   "conversion_equilibrio_pct": 7.3,
+   "tasa_venta": null,
+   "legal": "HIPAA no suele aplicar al generador de leads, pero sí la FTC Health Breach Notification Rule y leyes estatales (p. ej. Washington My Health My Data Act) sobre datos de salud del consumidor; evitar pedir diagnósticos.",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 6,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 3
+   },
+   "porque": "Margen central negativo de -76 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 3/10."
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "15-30",
+    "local": "16,5-33 USD",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: precio exclusivo de España × 3 (relación de precios EE. UU./ES en hogar)"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -72,
+    "max": -7
+   },
+   "margen_central_eur": -39.7,
+   "conversion_equilibrio_pct": 17.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 3.1,
+   "desglose": {
+    "margen_40": 1.8,
+    "volumen_20": 4,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de -40 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 5/10."
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
+   "nota_leads": 2.8,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 6,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 5
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "37-87",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "No aplica.",
+   "nota_leads": 1.2,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 2,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 1
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  }
+ ],
+ "top5": "Top 5: inmobiliarias (vendedores), abogados (lesiones personales, exclusivo 200-400 $), reformas, ventanas y clínicas dentales (implantes 80-150 $). Son los únicos sectores donde el precio exclusivo supera con holgura el coste por contacto de Google (66-120 €), con margen central de 38-153 €; en fontanería, HVAC y electrodomésticos la llamada exclusiva se paga 14-85 $ y el CPL de anuncios ronda 100-130 $, así que se pierde dinero comprando tráfico. Requisito: consentimiento escrito TCPA y, en abogados, cumplir la regla 7.2 de cada estado.",
+ "fuentes": [
+  "https://www.housecallpro.com/resources/angi-formerly-angies-list-competitors-sites-like-angi/",
+  "https://wwwleadtruffleco.pages.dev/blog/angi-leads-cost-pricing-contractors-2026",
+  "https://www.leadgen-economy.com/blog/home-improvement-lead-marketplaces-angi-thumbtack-homeadvisor/",
+  "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+  "https://pipeline-marketing.pages.dev/blog/how-much-does-thumbtack-charge-per-lead/",
+  "https://pipelineon.com/blog/how-much-does-thumbtack-charge-per-lead/",
+  "https://leadsmartinc.com/news/press-google-lsa-lead-costs-rise-payout-data-september-2026",
+  "https://callscaler.com/marketplace/hvac-repair",
+  "https://callscaler.com/marketplace/appliance-repair",
+  "https://www.wboc.com/online_features/press_releases/angi-and-homeadvisor-leads-for-roofers-their-real-cost-per-booked-job-2026/article_8a1352fb-2e25-598e-934c-6f7b3f710a79.html",
+  "https://activeprospect.com/blog/how-much-do-solar-leads-cost/",
+  "https://rankings.io/personal-injury-lead-costs/",
+  "https://phonexa.com/blog/insurances-leads-cost/",
+  "https://netpeak.us/blog/how-to-calculate-the-cost-of-a-moving-lead-this-year-2026/",
+  "https://homehealthcarenews.com/2018/09/third-party-referral-sites-help-boost-early-stage-home-care-agencies/",
+  "https://homecare.aplaceformom.com",
+  "https://www.ylopo.com/blog/how-much-do-real-estate-leads-cost",
+  "https://www.ylopo.com/blog/best-lead-generation-tools-for-targeting-home-sellers",
+  "https://www.foley.com/insights/publications/2025/01/federal-communications-commissions-one-one-consent-rule/",
+  "https://www.goodwinlaw.com/en/insights/blogs/2025/09/the-fcc-issues-final-rule-formally-eliminating-the-one-to-one-consent-requirement",
+  "https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_7_2_communications_concerning_a_lawyers_services_specific_rules/"
+ ]
+}

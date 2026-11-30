@@ -1,0 +1,1496 @@
+{
+ "pais": "España",
+ "fecha": "2026-11-30",
+ "moneda": "EUR",
+ "cambio": {
+  "eur": 1,
+  "fuente": "moneda local = euro",
+  "fecha": "2026-11-30"
+ },
+ "metodo": "precio_exclusivo = lo que Juan vendería (contacto exclusivo cualificado por Andrés). Si no hay tarifa publicada se estima y se marca. coste_captar = coste_contacto del archivo de mercado o CPC ÷ 5-10 %. margen = precio exclusivo (o compartido) − coste_captar: min = precio mín − coste máx; max = precio máx − coste mín; margen_central = punto medio − punto medio. conversion_equilibrio_pct = CPC medio ÷ precio medio: % de visitas que deben dejar contacto para no perder dinero. nota_leads = 40 % margen (escala: −60 €→1, 0 €→4, 25 €→7, 100 €→10) + 20 % volumen (tamaño del archivo ± urgencia) + 20 % facilidad de venta + 20 % facilidad legal. Nota: casi ninguna web de plataformas se pudo abrir desde esta sesión (red restringida); las cifras salen de los extractos del buscador.",
+ "legal_venta": "RGPD (art. 6.1.a, 7 y 14) y LOPDGDD: Juan es responsable de los datos que capta y solo puede cederlos a un profesional concreto si la persona da un consentimiento expreso, separado y no premarcado para ESA cesión (nombrando la empresa o, como mínimo, informando antes de cederlos); el profesional que compra debe informar al cliente del origen (art. 14) y verificar el consentimiento: la AEPD ha sancionado a compradores de bases de datos por no comprobarlo. Si Andrés llama o envía SMS después, la Ley General de Telecomunicaciones (2022) exige consentimiento previo para llamadas comerciales. Ley de IA de la UE (art. 50): avisar de que se habla con una IA. Vender el contacto es un servicio con IVA (21 %).",
+ "plataformas": [
+  {
+   "nombre": "Habitissimo",
+   "modelo": "pago por contacto descontado de saldo + planes premium",
+   "precio": "≈12 € de media por solicitud según un blog comparador (variable por categoría y provincia); foros antiguos: 6-30 € y la misma solicitud a 4-5 empresas",
+   "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/"
+  },
+  {
+   "nombre": "Cronoshare",
+   "modelo": "pago por contacto en 'cronos' (saldo prepago), sin cuota",
+   "precio": "variable por servicio y zona; no publicado",
+   "fuente": "https://www.cronoshare.com/atencion-cliente/que-son-los-cronos"
+  },
+  {
+   "nombre": "Zaask (zaask.es)",
+   "modelo": "créditos por pedido, hasta 5 profesionales por pedido",
+   "precio": "no publicado (coste base por categoría)",
+   "fuente": "https://www.zaask.pt/sistema-de-creditos"
+  },
+  {
+   "nombre": "Doctoralia",
+   "modelo": "suscripción (no por contacto)",
+   "precio": "Doctoralia Pro 89-129 €/mes + IVA, permanencia 12 meses (según Pabau, competidor)",
+   "fuente": "https://pabau.com/es/blog/precios-de-doctoralia-pro/"
+  },
+  {
+   "nombre": "RealAdvisor",
+   "modelo": "venta de leads de propietarios a inmobiliarias",
+   "precio": "20-80 € por lead cualificado",
+   "fuente": "https://realadvisor.es/es/pro/blog/comprar-leads-inmobiliarios"
+  },
+  {
+   "nombre": "Bark",
+   "modelo": "créditos por contacto",
+   "precio": "no consta que opere en España (8 países: UK, EE. UU., Canadá, Australia, NZ, Irlanda, Singapur, Sudáfrica)",
+   "fuente": "https://uk.trustpilot.com/review/www.bark.com"
+  }
+ ],
+ "tasa_venta_nota": "No se encontró dato público de qué parte de los contactos captados se llega a vender (tasa_venta = null). Referencias indirectas: Bark y Zaask venden cada contacto a hasta 5 profesionales; Rated People a 3; Angi a 3-8.",
+ "sectores": [
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "precio_lead": {
+    "eur": "20-80",
+    "local": "20-80 EUR",
+    "fuente": "https://realadvisor.es/es/pro/blog/comprar-leads-inmobiliarios",
+    "estimacion": false,
+    "nota": "RealAdvisor: 20-80 € por lead cualificado de propietario"
+   },
+   "precio_exclusivo": {
+    "eur": "40-100",
+    "local": "40-100 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "15-80",
+    "estimacion": true,
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -40,
+    "max": 85
+   },
+   "margen_central_eur": 22.5,
+   "conversion_equilibrio_pct": 3.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 6.9,
+   "desglose": {
+    "margen_40": 6.8,
+    "volumen_20": 7,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 22 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "precio_lead": {
+    "eur": "15-30",
+    "local": "15-30 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "40-90",
+    "local": "40-90 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "15-80",
+    "estimacion": true,
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -40,
+    "max": 75
+   },
+   "margen_central_eur": 17.5,
+   "conversion_equilibrio_pct": 4.2,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 6.7,
+   "desglose": {
+    "margen_40": 6.2,
+    "volumen_20": 7,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central positivo de 18 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://pabau.com/es/blog/precios-de-doctoralia-pro/",
+    "estimacion": false,
+    "nota": "No se vende por contacto: Doctoralia cobra suscripción (89-129 €/mes + IVA)"
+   },
+   "precio_exclusivo": {
+    "eur": "30-80",
+    "local": "30-80 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "15-80",
+    "estimacion": true,
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": 65
+   },
+   "margen_central_eur": 7.5,
+   "conversion_equilibrio_pct": 5.0,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD): consentimiento explícito para tratarlos y para cederlos a la clínica concreta; la publicidad sanitaria está regulada por las comunidades autónomas. Andrés no debe recoger diagnósticos, solo motivo y franja.",
+   "nota_leads": 5.9,
+   "desglose": {
+    "margen_40": 5.1,
+    "volumen_20": 8,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central positivo de 8 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥5 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 4/10."
+  },
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "precio_lead": {
+    "eur": "10-25",
+    "local": "10-25 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "30-60",
+    "local": "30-60 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -90,
+    "max": 40
+   },
+   "margen_central_eur": -25.0,
+   "conversion_equilibrio_pct": 8.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 5.5,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 9,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -25 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "precio_lead": {
+    "eur": "8-15",
+    "local": "8-15 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "20-40",
+    "local": "20-40 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -100,
+    "max": 20
+   },
+   "margen_central_eur": -40.0,
+   "conversion_equilibrio_pct": 13.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 5.3,
+   "desglose": {
+    "margen_40": 1.8,
+    "volumen_20": 9,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -40 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "precio_lead": {
+    "eur": "8-15",
+    "local": "8-15 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "15-35",
+    "local": "15-35 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -105,
+    "max": 15
+   },
+   "margen_central_eur": -45.0,
+   "conversion_equilibrio_pct": 16.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 5.2,
+   "desglose": {
+    "margen_40": 1.6,
+    "volumen_20": 9,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -45 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "precio_lead": {
+    "eur": "15-30",
+    "local": "15-30 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "30-80",
+    "local": "30-80 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -90,
+    "max": 60
+   },
+   "margen_central_eur": -15.0,
+   "conversion_equilibrio_pct": 7.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 5.0,
+   "desglose": {
+    "margen_40": 2.9,
+    "volumen_20": 5,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -15 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "precio_lead": {
+    "eur": "8-20",
+    "local": "8-20 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "20-50",
+    "local": "20-50 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -40,
+    "max": 40
+   },
+   "margen_central_eur": 0.0,
+   "conversion_equilibrio_pct": 5.7,
+   "tasa_venta": null,
+   "legal": "Puede haber datos de salud del mayor (tercero): pedir solo lo imprescindible y consentimiento de quien llama sobre sus propios datos.",
+   "nota_leads": 4.8,
+   "desglose": {
+    "margen_40": 4.0,
+    "volumen_20": 5,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 5
+   },
+   "porque": "Margen central negativo de 0 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 5/10."
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "precio_lead": {
+    "eur": "12-25",
+    "local": "12-25 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "30-60",
+    "local": "30-60 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -90,
+    "max": 40
+   },
+   "margen_central_eur": -25.0,
+   "conversion_equilibrio_pct": 8.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 4,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -25 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "5-15",
+    "local": "5-15 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -55,
+    "max": 5
+   },
+   "margen_central_eur": -25.0,
+   "conversion_equilibrio_pct": 20.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 8,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -25 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥20 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 6/10."
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "20-40",
+    "local": "20-40 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": "https://support.google.com/adspolicy/answer/13527633?hl=es",
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -100,
+    "max": 20
+   },
+   "margen_central_eur": -40.0,
+   "conversion_equilibrio_pct": 13.3,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 1.8,
+    "volumen_20": 6,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -40 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "20-60",
+    "local": "20-60 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -40,
+    "max": 50
+   },
+   "margen_central_eur": 5.0,
+   "conversion_equilibrio_pct": 5.0,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD): consentimiento explícito para tratarlos y para cederlos a la clínica concreta; la publicidad sanitaria está regulada por las comunidades autónomas. Andrés no debe recoger diagnósticos, solo motivo y franja.",
+   "nota_leads": 4.5,
+   "desglose": {
+    "margen_40": 4.8,
+    "volumen_20": 5,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central positivo de 5 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥5 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 4/10."
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://asesor.legal/marketing-para-abogados-como-atraer-mas-clientes-con-campanas-digitales-efectivas/",
+    "estimacion": false,
+    "nota": "Sin tarifa pública de compra de leads; referencia: coste por lead de campañas propias 30-250 € según especialidad"
+   },
+   "precio_exclusivo": {
+    "eur": "30-120",
+    "local": "30-120 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "40-240",
+    "estimacion": true,
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -210,
+    "max": 80
+   },
+   "margen_central_eur": -65.0,
+   "conversion_equilibrio_pct": 10.7,
+   "tasa_venta": null,
+   "legal": "Además del RGPD, el Estatuto General de la Abogacía y el Código Deontológico limitan la captación y el pago por clientes; vender el contacto como publicidad (no como comisión por asunto) y con consentimiento nominal.",
+   "nota_leads": 4.4,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 9,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -65 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥11 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 4/10."
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "precio_lead": {
+    "eur": "6-15",
+    "local": "6-15 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "15-35",
+    "local": "15-35 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -105,
+    "max": 15
+   },
+   "margen_central_eur": -45.0,
+   "conversion_equilibrio_pct": 16.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.4,
+   "desglose": {
+    "margen_40": 1.6,
+    "volumen_20": 5,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -45 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "precio_lead": {
+    "eur": "6-12",
+    "local": "6-12 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "15-30",
+    "local": "15-30 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -105,
+    "max": 10
+   },
+   "margen_central_eur": -47.5,
+   "conversion_equilibrio_pct": 17.8,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.4,
+   "desglose": {
+    "margen_40": 1.5,
+    "volumen_20": 5,
+    "facilidad_venta_20": 8,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -48 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 8/10 y la legal 6/10."
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "15-40",
+    "local": "15-40 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "30-120",
+    "estimacion": true,
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -105,
+    "max": 10
+   },
+   "margen_central_eur": -47.5,
+   "conversion_equilibrio_pct": 16.4,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.4,
+   "desglose": {
+    "margen_40": 1.5,
+    "volumen_20": 8,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -48 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "10-30",
+    "local": "10-30 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": 20
+   },
+   "margen_central_eur": -15.0,
+   "conversion_equilibrio_pct": 10.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.4,
+   "desglose": {
+    "margen_40": 2.9,
+    "volumen_20": 5,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -15 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥10 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "precio_lead": {
+    "eur": "10-20",
+    "local": "10-20 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "20-50",
+    "local": "20-50 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -100,
+    "max": 30
+   },
+   "margen_central_eur": -35.0,
+   "conversion_equilibrio_pct": 11.4,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 1.9,
+    "volumen_20": 4,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -35 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥11 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "10-30",
+    "local": "10-30 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": 20
+   },
+   "margen_central_eur": -15.0,
+   "conversion_equilibrio_pct": 10.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.2,
+   "desglose": {
+    "margen_40": 2.9,
+    "volumen_20": 4,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -15 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥10 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "precio_lead": {
+    "eur": "6-15",
+    "local": "6-15 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "15-30",
+    "local": "15-30 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -105,
+    "max": 10
+   },
+   "margen_central_eur": -47.5,
+   "conversion_equilibrio_pct": 17.8,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.0,
+   "desglose": {
+    "margen_40": 1.5,
+    "volumen_20": 4,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -48 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 6/10."
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://pabau.com/es/blog/precios-de-doctoralia-pro/",
+    "estimacion": false,
+    "nota": "No se vende por contacto: Doctoralia cobra suscripción (89-129 €/mes + IVA)"
+   },
+   "precio_exclusivo": {
+    "eur": "20-50",
+    "local": "20-50 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "15-80",
+    "estimacion": true,
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -60,
+    "max": 35
+   },
+   "margen_central_eur": -12.5,
+   "conversion_equilibrio_pct": 7.9,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD): consentimiento explícito para tratarlos y para cederlos a la clínica concreta; la publicidad sanitaria está regulada por las comunidades autónomas. Andrés no debe recoger diagnósticos, solo motivo y franja.",
+   "nota_leads": 4.0,
+   "desglose": {
+    "margen_40": 3.1,
+    "volumen_20": 4,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -12 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 4/10."
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "10-30",
+    "local": "10-30 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": 20
+   },
+   "margen_central_eur": -15.0,
+   "conversion_equilibrio_pct": 10.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 4.0,
+   "desglose": {
+    "margen_40": 2.9,
+    "volumen_20": 3,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -15 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥10 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "10-25",
+    "local": "10-25 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -110,
+    "max": 5
+   },
+   "margen_central_eur": -52.5,
+   "conversion_equilibrio_pct": 22.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 3.9,
+   "desglose": {
+    "margen_40": 1.3,
+    "volumen_20": 6,
+    "facilidad_venta_20": 5,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -52 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥23 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "precio_lead": {
+    "eur": "5-12",
+    "local": "5-12 EUR",
+    "fuente": "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+    "estimacion": true,
+    "nota": "Habitissimo publica ≈12 € de media por solicitud (6-30 € en foros) compartida con 4-5 empresas; reparto por tamaño de trabajo estimado"
+   },
+   "precio_exclusivo": {
+    "eur": "10-25",
+    "local": "10-25 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "20-120",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -110,
+    "max": 5
+   },
+   "margen_central_eur": -52.5,
+   "conversion_equilibrio_pct": 22.9,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 3.9,
+   "desglose": {
+    "margen_40": 1.3,
+    "volumen_20": 5,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -52 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥23 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "10-30",
+    "local": "10-30 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -50,
+    "max": 20
+   },
+   "margen_central_eur": -15.0,
+   "conversion_equilibrio_pct": 10.0,
+   "tasa_venta": null,
+   "legal": "Ojo con la contratación a distancia de energía y telecos: la Ley General de Telecomunicaciones (2022) prohíbe llamadas comerciales sin consentimiento previo, y el comprador también responde (AEPD).",
+   "nota_leads": 3.8,
+   "desglose": {
+    "margen_40": 2.9,
+    "volumen_20": 3,
+    "facilidad_venta_20": 6,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -15 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥10 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 4/10."
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "5-15",
+    "local": "5-15 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -55,
+    "max": 5
+   },
+   "margen_central_eur": -25.0,
+   "conversion_equilibrio_pct": 20.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 3.7,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 5,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -25 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥20 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "5-15",
+    "local": "5-15 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -55,
+    "max": 5
+   },
+   "margen_central_eur": -25.0,
+   "conversion_equilibrio_pct": 20.0,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 3.5,
+   "desglose": {
+    "margen_40": 2.3,
+    "volumen_20": 4,
+    "facilidad_venta_20": 3,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -25 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥20 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://www.cuatrecasas.com/es/portugal/servicios-financieros-seguros/art/generacion-leads-aseguradoras-distribuidores-seguros",
+    "estimacion": false,
+    "nota": "Sin tarifa pública de leads de seguros en España"
+   },
+   "precio_exclusivo": {
+    "eur": "10-40",
+    "local": "10-40 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "30-120",
+    "estimacion": true,
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -110,
+    "max": 10
+   },
+   "margen_central_eur": -50.0,
+   "conversion_equilibrio_pct": 18.0,
+   "tasa_venta": null,
+   "legal": "La generación de leads no es mediación de seguros si no asesora ni compara (Cuatrecasas), pero lleva IVA y no puede recomendar pólizas; si Andrés asesora, entra en la Ley de distribución de seguros.",
+   "nota_leads": 3.5,
+   "desglose": {
+    "margen_40": 1.4,
+    "volumen_20": 4,
+    "facilidad_venta_20": 7,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -50 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 7/10 y la legal 4/10."
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "3-8",
+    "local": "3-8 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -57,
+    "max": -2
+   },
+   "margen_central_eur": -29.5,
+   "conversion_equilibrio_pct": 36.4,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 3.5,
+   "desglose": {
+    "margen_40": 2.1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -30 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥36 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 6/10."
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://pabau.com/es/blog/precios-de-doctoralia-pro/",
+    "estimacion": false,
+    "nota": "No se vende por contacto: Doctoralia cobra suscripción (89-129 €/mes + IVA)"
+   },
+   "precio_exclusivo": {
+    "eur": "8-20",
+    "local": "8-20 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "15-80",
+    "estimacion": true,
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -72,
+    "max": 5
+   },
+   "margen_central_eur": -33.5,
+   "conversion_equilibrio_pct": 19.6,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD): consentimiento explícito para tratarlos y para cederlos a la clínica concreta; la publicidad sanitaria está regulada por las comunidades autónomas. Andrés no debe recoger diagnósticos, solo motivo y franja.",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 2.0,
+    "volumen_20": 5,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -34 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥20 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 4/10."
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 3.4,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 8,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": "https://pabau.com/es/blog/precios-de-doctoralia-pro/",
+    "estimacion": false,
+    "nota": "No se vende por contacto: Doctoralia cobra suscripción (89-129 €/mes + IVA)"
+   },
+   "precio_exclusivo": {
+    "eur": "10-25",
+    "local": "10-25 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "15-80",
+    "estimacion": true,
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": {
+    "min": -70,
+    "max": 10
+   },
+   "margen_central_eur": -30.0,
+   "conversion_equilibrio_pct": 15.7,
+   "tasa_venta": null,
+   "legal": "Datos de salud = categoría especial (art. 9 RGPD): consentimiento explícito para tratarlos y para cederlos a la clínica concreta; la publicidad sanitaria está regulada por las comunidades autónomas. Andrés no debe recoger diagnósticos, solo motivo y franja.",
+   "nota_leads": 3.2,
+   "desglose": {
+    "margen_40": 2.1,
+    "volumen_20": 4,
+    "facilidad_venta_20": 4,
+    "facilidad_legal_20": 4
+   },
+   "porque": "Margen central negativo de -30 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥16 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 4/10."
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": "5-10",
+    "local": "5-10 EUR",
+    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+    "estimacion": true,
+    "nota": "estimación: prima de exclusividad 2-3× sobre el contacto compartido (leadgen-economy) aplicada al precio de plataformas del país o por analogía con un sector parecido"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": {
+    "min": -55,
+    "max": 0
+   },
+   "margen_central_eur": -27.5,
+   "conversion_equilibrio_pct": 26.7,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 3.1,
+   "desglose": {
+    "margen_40": 2.2,
+    "volumen_20": 3,
+    "facilidad_venta_20": 2,
+    "facilidad_legal_20": 6
+   },
+   "porque": "Margen central negativo de -28 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥27 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 6/10."
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "5-40",
+    "estimacion": true,
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 3.0,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 6,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "5-40",
+    "estimacion": true,
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "nota": "coste_contacto del archivo de mercado"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "Régimen general: consentimiento expreso y separado para ceder los datos a un profesional identificado (nombre de la empresa) e información del art. 14 RGPD al receptor.",
+   "nota_leads": 2.8,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 6
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "precio_lead": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Sin precio publicado de contacto para este sector"
+   },
+   "precio_exclusivo": {
+    "eur": null,
+    "local": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "No hay mercado de compra de contactos en este sector"
+   },
+   "coste_captar": {
+    "eur": "10-60",
+    "estimacion": true,
+    "fuente": null,
+    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+   },
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
+   "tasa_venta": null,
+   "legal": "No aplica: un ayuntamiento no compra contactos de ciudadanos; descartar como negocio de venta de leads.",
+   "nota_leads": 1.8,
+   "desglose": {
+    "margen_40": 1,
+    "volumen_20": 5,
+    "facilidad_venta_20": 1,
+    "facilidad_legal_20": 1
+   },
+   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+  }
+ ],
+ "top5": "Top 5: inmobiliarias (captar vendedores), reformas, clínicas dentales, aire acondicionado/calderas y fontanería. Solo los tres primeros dejan margen central positivo (≈8-23 € por contacto), porque el profesional paga 40-100 € por un propietario o una reforma y el clic cuesta 1,5-4 €; en urgencias del hogar el contacto compartido vale 6-15 € en Habitissimo y el exclusivo estimado 20-60 €, lo que exige convertir ≥9-16 % de las visitas para no perder. Ningún precio exclusivo está publicado en España: todos son estimaciones (2-3× el compartido) y hay que validarlos vendiendo los primeros 20-30 contactos.",
+ "fuentes": [
+  "https://novachatia.com/blog/habitissimo-cuanto-cuesta-lead-alternativa-2026/",
+  "https://www.burbuja.info/inmobiliaria/temas/opiniones-sobre-webs-gestoras-de-presupuestos-habitissimo-hazmeprecio-tumanitas.304834/",
+  "https://www.cronoshare.com/atencion-cliente/que-son-los-cronos",
+  "https://www.zaask.pt/sistema-de-creditos",
+  "https://pabau.com/es/blog/precios-de-doctoralia-pro/",
+  "https://realadvisor.es/es/pro/blog/comprar-leads-inmobiliarios",
+  "https://asesor.legal/marketing-para-abogados-como-atraer-mas-clientes-con-campanas-digitales-efectivas/",
+  "https://www.cuatrecasas.com/es/portugal/servicios-financieros-seguros/art/generacion-leads-aseguradoras-distribuidores-seguros",
+  "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
+  "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+  "https://www.aepd.es/documento/reposicion-ps-00477-2019.pdf",
+  "https://uk.trustpilot.com/review/www.bark.com"
+ ]
+}
