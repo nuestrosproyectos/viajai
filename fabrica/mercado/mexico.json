@@ -1,0 +1,2126 @@
+{
+ "pais": "México",
+ "moneda": "MXN",
+ "cambio": {
+  "eur": 0.0492,
+  "fuente": "https://coincheckup.com/convert/mxn/eur",
+  "fecha": "2026-11-18",
+  "nota": "1 EUR ≈ 20,31 MXN (Coincheckup, 18-11-2026); otras fuentes dan 20,2–20,65 MXN a mediados de noviembre."
+ },
+ "fecha": "2026-11-30",
+ "metodo_nota": "Fórmula común de METODO.md: 30 % valor/coste del contacto, 20 % capacidad de pago, 20 % urgencia, 15 % tamaño, 15 % facilidad. Cada parte se puntúa de 1 a 10 (ver 'desglose' de cada sector) y se redondea a 1 decimal. Donde falta un dato, la parte correspondiente se puntúa de forma prudente y se dice en 'porque'. Coste por contacto sin dato publicado = CPC ÷ conversión supuesta del 5-10 % (estimación), igual que el otro analista.",
+ "sectores": [
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "nota": 7.3,
+   "porque": "Un lead cuesta 90–220 MXN y un implante deja 12.000–35.000 MXN; 76.032 consultorios; frenan los datos de salud sensibles y los bots de WhatsApp baratos.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 6,
+    "tamano_15": 8,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "15–45 MXN",
+    "eur": "0,74–2,21 €",
+    "fuente": "https://baitana.com/calculadora-google-ads.html",
+    "estimacion": false,
+    "nota": "Clínicas dentales; Weblindrome da 45–90 MXN para salud y clínicas privadas."
+   },
+   "ticket": {
+    "local": "12.000–35.000 MXN",
+    "eur": "590–1.722 €",
+    "fuente": "https://cuantomecuesta.com/mx/implante-dental/",
+    "estimacion": false,
+    "nota": "Implante + pilar + corona por pieza (abril 2026); en Tlalnepantla un dentista lo anuncia desde 25.000 MXN y la valoración desde 1.200 MXN (Doctoralia)."
+   },
+   "valor_cliente": {
+    "local": "12.000–35.000 MXN",
+    "eur": "590–1.722 €",
+    "fuente": "estimación: un implante por paciente captado",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": "90–220 MXN",
+    "eur": "4,43–10,82 €",
+    "fuente": "https://agenciamarketboost.com/agencia-marketing-digital-mexico",
+    "estimacion": false,
+    "nota": "Coste por lead de referencia para clínicas dentales."
+   },
+   "negocios": {
+    "valor": 76032,
+    "fuente": "https://mapsleadextractor.com/es/datos/cuantas-empresas-hay-en-mexico",
+    "nota": "Consultorios dentales del sector privado (SCIAN 621211), Censos Económicos 2024, cifra de un sitio comercial que cita al INEGI."
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Datos de salud = datos sensibles (consentimiento expreso; con la ley de 2010 debía ser por escrito, comprobar el texto de 2025); la publicidad de servicios de salud requiere aviso o permiso de COFEPRIS (no verificado en esta búsqueda).",
+   "precio_juan": {
+    "montaje_eur": 590,
+    "mes_eur": 197,
+    "montaje_local": "12.000 MXN",
+    "mes_local": "4.000 MXN",
+    "porque": "Encima de los bots de 299–999 MXN porque incluye web, voz y cierre de cita; por debajo de una recepcionista (12.000–18.000 MXN/mes con prestaciones según EZContact; salario mínimo 9.582 MXN/mes)."
+   }
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "nota": 7.0,
+   "porque": "Urgencia muy alta y clic del hogar de 12–35 MXN; mercado enorme en CDMX, Guadalajara y Monterrey, aunque no hay precio verificado de fontanería.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 9,
+    "tamano_15": 7,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "12–35 MXN",
+    "eur": "0,59–1,72 €",
+    "fuente": "https://baitana.com/calculadora-google-ads.html",
+    "estimacion": false,
+    "nota": "Categoría «plomería, cerrajería y urgencias del hogar»; Acuarius (Planificador de Google, 19-10-2026) da 9,69–35,79 MXN para servicios del hogar."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "120–700 MXN",
+    "eur": "5,90–34,44 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "nota": 6.9,
+   "porque": "La máxima urgencia (llaman desde la puerta) y clic de 12–35 MXN frente a un ticket medio de 600 MXN; capacidad de pago baja.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 10,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "12–35 MXN",
+    "eur": "0,59–1,72 €",
+    "fuente": "https://baitana.com/calculadora-google-ads.html",
+    "estimacion": false,
+    "nota": "Categoría «plomería, cerrajería y urgencias del hogar»; Acuarius (Planificador de Google, 19-10-2026) da 9,69–35,79 MXN para servicios del hogar."
+   },
+   "ticket": {
+    "local": "300–1.000 MXN",
+    "eur": "14,76–49,20 €",
+    "fuente": "https://www.cronoshare.com.mx/cuanto-cuesta/cerrajero",
+    "estimacion": false,
+    "nota": "Media nacional de unos 600 MXN; cambio de cerradura básica 600–800 MXN; el servicio urgente sube."
+   },
+   "valor_cliente": {
+    "local": "600–1.600 MXN",
+    "eur": "29,52–78,72 €",
+    "fuente": "estimación: 1–2 servicios por cliente (apertura + cambio de cerradura)",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": "120–700 MXN",
+    "eur": "5,90–34,44 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 37,
+   "nombre": "Turismo dental fronterizo (Tijuana, Los Algodones)",
+   "nota": 6.8,
+   "porque": "Clínicas fronterizas que captan pacientes de EE. UU.: tickets en dólares y llamadas bilingües desde otro país donde la voz decide la cita; sin censo ni CPC propios.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 5,
+    "tamano_15": 5,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "8.000–20.000 MXN",
+    "eur": "394–984 €",
+    "fuente": "https://cuantomecuesta.com/mx/implante-dental/",
+    "estimacion": false,
+    "nota": "Implante por pieza en Tijuana/Los Algodones (30–40 % menos que CDMX); realdentalcosts.com da 600–1.800 USD en México frente a 3.000–6.000 USD en EE. UU."
+   },
+   "valor_cliente": {
+    "local": "16.000–60.000 MXN",
+    "eur": "787–2.952 €",
+    "fuente": "estimación: el paciente estadounidense suele hacer 2–3 piezas o tratamientos por viaje",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Intermediarios de turismo dental (Bookimed, PlacidWay, WhatClinic, 123.clinic) ya captan este paciente. En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Datos de salud sensibles y transferencia de datos desde EE. UU.; si se anuncia en EE. UU., aplican allí la TCPA y, en California, la CIPA.",
+   "precio_juan": {
+    "montaje_eur": 590,
+    "mes_eur": 197,
+    "montaje_local": "12.000 MXN",
+    "mes_local": "4.000 MXN",
+    "porque": "Encima de los bots de 299–999 MXN porque incluye web, voz y cierre de cita; por debajo de una recepcionista (12.000–18.000 MXN/mes con prestaciones según EZContact; salario mínimo 9.582 MXN/mes)."
+   }
+  },
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "nota": 6.6,
+   "porque": "Minisplits en el norte y el sureste muy calurosos (Monterrey, Hermosillo, Mérida) con urgencia alta en verano; sin precios verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 8,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "9,69–35,79 MXN",
+    "eur": "0,48–1,76 €",
+    "fuente": "https://acuarius.app/benchmarks/cpc-google-ads-mexico/",
+    "estimacion": true,
+    "nota": "Rango de puja de «servicios para el hogar» (Planificador de Google, 19-10-2026); no hay dato propio del sector."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "96,90–716,00 MXN",
+    "eur": "4,77–35,23 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "nota": 6.4,
+   "porque": "Averías urgentes y clic barato (8–30 MXN); sin ticket ni censo verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 8,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "8–30 MXN",
+    "eur": "0,39–1,48 €",
+    "fuente": "https://vccagency.com.mx/blog/cuanto-cuesta-google-ads-mexico",
+    "estimacion": false,
+    "nota": "Servicios locales (plomeros, electricistas)."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "80–600 MXN",
+    "eur": "3,94–29,52 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "nota": 6.4,
+   "porque": "Urgencias de mascotas que necesitan hablar ya; no se encontró el número del DENUE ni el CPC; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 8,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "nota": 6.4,
+   "porque": "Una venta deja una comisión grande y el lead cuesta 120–320 MXN (hasta 1.500 en Meta); poca urgencia y sin ticket verificado.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "8–25 MXN",
+    "eur": "0,39–1,23 €",
+    "fuente": "https://baitana.com/calculadora-google-ads.html",
+    "estimacion": false,
+    "nota": "Bienes raíces; Weblindrome da 60–120 MXN."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "120–320 MXN",
+    "eur": "5,90–15,74 €",
+    "fuente": "https://agenciamarketboost.com/agencia-marketing-digital-mexico",
+    "estimacion": false,
+    "nota": "Focus Media da 500–1.500 MXN para inmobiliario (Meta incluido)."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 590,
+    "mes_eur": 197,
+    "montaje_local": "12.000 MXN",
+    "mes_local": "4.000 MXN",
+    "porque": "Encima de los bots de 299–999 MXN porque incluye web, voz y cierre de cita; por debajo de una recepcionista (12.000–18.000 MXN/mes con prestaciones según EZContact; salario mínimo 9.582 MXN/mes)."
+   }
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "nota": 6.1,
+   "porque": "98.052 talleres y clic muy barato (10,89 MXN de puja alta), pero el ticket y la capacidad de pago son bajos.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 6,
+    "tamano_15": 8,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "10,89 MXN",
+    "eur": "0,54 €",
+    "fuente": "https://acuarius.app/benchmarks/cpc-google-ads-mexico/",
+    "estimacion": false,
+    "nota": "Puja alta de «automotriz» (Planificador de Google); Adbenchly da 58,80 MXN para automotriz en general (incluye venta de coches)."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "109–218 MXN",
+    "eur": "5,36–10,73 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 98052,
+    "fuente": "https://mapsleadextractor.com/es/datos/cuantas-empresas-hay-en-mexico",
+    "nota": "Reparación de automóviles y camiones según Censos Económicos 2024 (cifra de un sitio comercial que cita al INEGI)."
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "nota": 6.0,
+   "porque": "Urgencia media-alta (plagas en casa o negocio) y clic barato; sin ticket ni censo verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 7,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "9,69–35,79 MXN",
+    "eur": "0,48–1,76 €",
+    "fuente": "https://acuarius.app/benchmarks/cpc-google-ads-mexico/",
+    "estimacion": true,
+    "nota": "Rango de puja de «servicios para el hogar» (Planificador de Google, 19-10-2026); no hay dato propio del sector."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "96,90–716,00 MXN",
+    "eur": "4,77–35,23 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "nota": 6.0,
+   "porque": "Casos de valor alto y lead de 140–350 MXN, pero el CPC es muy incierto y la ética profesional limita la publicidad.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 6,
+    "tamano_15": 7,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": "30–90 MXN",
+    "eur": "1,48–4,43 €",
+    "fuente": "https://baitana.com/calculadora-google-ads.html",
+    "estimacion": false,
+    "nota": "Las fuentes discrepan hasta 4 veces: Adbenchly 95,68 MXN, Weblindrome 120–180 MXN, Acuarius 6,01–21,32 MXN (puja)."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "140–350 MXN",
+    "eur": "6,89–17,22 €",
+    "fuente": "https://agenciamarketboost.com/agencia-marketing-digital-mexico",
+    "estimacion": false
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Publicidad y captación sujetas a la ética de los colegios de abogados (colegiación no obligatoria en México; no revisado en detalle).",
+   "precio_juan": {
+    "montaje_eur": 590,
+    "mes_eur": 197,
+    "montaje_local": "12.000 MXN",
+    "mes_local": "4.000 MXN",
+    "porque": "Encima de los bots de 299–999 MXN porque incluye web, voz y cierre de cita; por debajo de una recepcionista (12.000–18.000 MXN/mes con prestaciones según EZContact; salario mínimo 9.582 MXN/mes)."
+   }
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "nota": 5.9,
+   "porque": "La grúa y la ponchadura son urgencias, pero no hay datos mexicanos verificados; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 9,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "nota": 5.8,
+   "porque": "Ticket alto pero sin datos propios verificados y poca urgencia; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "9,69–35,79 MXN",
+    "eur": "0,48–1,76 €",
+    "fuente": "https://acuarius.app/benchmarks/cpc-google-ads-mexico/",
+    "estimacion": true,
+    "nota": "Rango de puja de «servicios para el hogar» (Planificador de Google, 19-10-2026); no hay dato propio del sector."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "96,90–716,00 MXN",
+    "eur": "4,77–35,23 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "nota": 5.8,
+   "porque": "Ticket alto, pero en esta búsqueda no se verificaron CPC, precios ni número de instaladores; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 590,
+    "mes_eur": 197,
+    "montaje_local": "12.000 MXN",
+    "mes_local": "4.000 MXN",
+    "porque": "Encima de los bots de 299–999 MXN porque incluye web, voz y cierre de cita; por debajo de una recepcionista (12.000–18.000 MXN/mes con prestaciones según EZContact; salario mínimo 9.582 MXN/mes)."
+   }
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "nota": 5.8,
+   "porque": "Ticket alto pero urgencia baja, datos de salud y publicidad sanitaria controlada por COFEPRIS; CPC poco fiable.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "7,08–23,97 MXN",
+    "eur": "0,35–1,18 €",
+    "fuente": "https://acuarius.app/benchmarks/cpc-google-ads-mexico/",
+    "estimacion": true,
+    "nota": "Puja de «salud y estética»; solo 4 de 8 categorías de salud tenían dato, la fila menos fiable de Acuarius."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "70,80–479,00 MXN",
+    "eur": "3,48–23,57 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Datos de salud sensibles; publicidad de procedimientos estéticos sujeta a COFEPRIS (no verificado).",
+   "precio_juan": {
+    "montaje_eur": 590,
+    "mes_eur": 197,
+    "montaje_local": "12.000 MXN",
+    "mes_local": "4.000 MXN",
+    "porque": "Encima de los bots de 299–999 MXN porque incluye web, voz y cierre de cita; por debajo de una recepcionista (12.000–18.000 MXN/mes con prestaciones según EZContact; salario mínimo 9.582 MXN/mes)."
+   }
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "nota": 5.8,
+   "porque": "Reservas directas frente a las OTA en un país muy turístico; clic de 20–50 MXN; sin ticket ni censo verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 5,
+    "tamano_15": 7,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "20–50 MXN",
+    "eur": "0,98–2,46 €",
+    "fuente": "https://weblindrome.com/blog/tendencias/benchmark-cpc-mexico-2026/",
+    "estimacion": false,
+    "nota": "Turismo."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "200–1.000 MXN",
+    "eur": "9,84–49,20 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "nota": 5.7,
+   "porque": "Las familias llaman con prisa, pero no hay datos mexicanos verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 7,
+    "tamano_15": 5,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Datos de salud sensibles.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "nota": 5.6,
+   "porque": "Sin datos verificados; urgencia media; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 5,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "nota": 5.5,
+   "porque": "Sin precio ni censo verificados; urgencia media y clic del hogar barato; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 7,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "9,69–35,79 MXN",
+    "eur": "0,48–1,76 €",
+    "fuente": "https://acuarius.app/benchmarks/cpc-google-ads-mexico/",
+    "estimacion": true,
+    "nota": "Rango de puja de «servicios para el hogar» (Planificador de Google, 19-10-2026); no hay dato propio del sector."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "96,90–716,00 MXN",
+    "eur": "4,77–35,23 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "nota": 5.5,
+   "porque": "Ticket muy alto pero clic caro (58,80 MXN), poca urgencia y CRM propio de las marcas.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "58,80 MXN",
+    "eur": "2,89 €",
+    "fuente": "https://adbenchly.com/country/mexico/",
+    "estimacion": false,
+    "nota": "Automotriz en general."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "588–1.176 MXN",
+    "eur": "28,93–57,86 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 590,
+    "mes_eur": 197,
+    "montaje_local": "12.000 MXN",
+    "mes_local": "4.000 MXN",
+    "porque": "Encima de los bots de 299–999 MXN porque incluye web, voz y cierre de cita; por debajo de una recepcionista (12.000–18.000 MXN/mes con prestaciones según EZContact; salario mínimo 9.582 MXN/mes)."
+   }
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "nota": 5.4,
+   "porque": "Lead barato (60–150 MXN) y matrículas que se deciden hablando, pero poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "14,17–45,62 MXN",
+    "eur": "0,70–2,24 €",
+    "fuente": "https://acuarius.app/benchmarks/cpc-google-ads-mexico/",
+    "estimacion": false,
+    "nota": "Rango de puja de «educación»; Adbenchly: 24,41 MXN."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "60–150 MXN",
+    "eur": "2,95–7,38 €",
+    "fuente": "https://agenciamarketboost.com/agencia-marketing-digital-mexico",
+    "estimacion": false
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "nota": 5.3,
+   "porque": "Mercado enorme y reservas por teléfono, pero ticket y capacidad de pago bajos y ya hay oferta de voz específica.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 6,
+    "tamano_15": 9,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "120–350 MXN",
+    "eur": "5,90–17,22 €",
+    "fuente": "https://www.focusmedia-agency.com/post/qu%C3%A9-es-un-buen-costo-por-lead-cpl-en-m%C3%A9xico-benchmarks-por-industria-2026",
+    "estimacion": false
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector. Voila Voice AI vende recepcionista de voz para restaurantes (precio bajo presupuesto).",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "nota": 5.2,
+   "porque": "Ticket alto pero decisión lenta; sin datos.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "nota": 5.1,
+   "porque": "Sesión de precio bajo y urgencia media; sin datos propios verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 5,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "45–90 MXN",
+    "eur": "2,21–4,43 €",
+    "fuente": "https://weblindrome.com/blog/tendencias/benchmark-cpc-mexico-2026/",
+    "estimacion": true,
+    "nota": "Rango de «salud y clínicas privadas»; Acuarius da 7,08–23,97 MXN (puja) para salud y estética."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "450–1.800 MXN",
+    "eur": "22,14–88,56 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Datos de salud sensibles.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "nota": 5.1,
+   "porque": "Sin datos verificados; ticket bajo y mucha informalidad.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "nota": 5.1,
+   "porque": "Sin datos verificados; cita sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Datos de salud.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "nota": 5.0,
+   "porque": "Comisiones recurrentes pero clic muy caro (86,53 MXN) y actividad regulada por la CNSF.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "86,53 MXN",
+    "eur": "4,26 €",
+    "fuente": "https://adbenchly.com/country/mexico/",
+    "estimacion": false
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "865–1.731 MXN",
+    "eur": "42,56–85,17 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Agentes de seguros autorizados por la CNSF (no revisado en detalle).",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "nota": 5.0,
+   "porque": "Ticket bajo y comercio muy informal; sin datos.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 6,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "nota": 5.0,
+   "porque": "Trabajo por presupuesto sin urgencia; sin datos.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 2,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "nota": 4.9,
+   "porque": "Despachos contables: clientes recurrentes pero poca urgencia y sin datos verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "nota": 4.8,
+   "porque": "Sin datos verificados; cadenas grandes con medios propios; poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "nota": 4.6,
+   "porque": "Sin datos propios; poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "14,17–45,62 MXN",
+    "eur": "0,70–2,24 €",
+    "fuente": "https://acuarius.app/benchmarks/cpc-google-ads-mexico/",
+    "estimacion": true,
+    "nota": "Rango de puja de «educación»; Adbenchly: 24,41 MXN."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "142–912 MXN",
+    "eur": "6,99–44,87 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "nota": 4.6,
+   "porque": "Mercado pequeño y estacional; sin datos.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 3,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "nota": 4.5,
+   "porque": "El mercado más numeroso (unos 297.000 salones) pero ticket muy bajo y reservas ya resueltas por WhatsApp.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 10,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 296918,
+    "fuente": "https://mapsleadextractor.com/es/datos/cuantas-empresas-hay-en-mexico",
+    "nota": "Salones y clínicas de belleza y peluquerías (SCIAN 812110), CE 2024 según un sitio comercial; una tabla del INEGI muestra 416.405 unidades para la categoría, sin conciliar."
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad.",
+   "precio_juan": {
+    "montaje_eur": 197,
+    "mes_eur": 59,
+    "montaje_local": "4.000 MXN",
+    "mes_local": "1.200 MXN",
+    "porque": "Negocio pequeño: hay que competir con bots de 299–999 MXN/mes; solo viable muy estandarizado."
+   }
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "nota": 4.4,
+   "porque": "Lead de salud caro (300–900 MXN) para una sesión de precio bajo y riesgo alto si la IA atiende a alguien en crisis.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 5,
+    "tamano_15": 6,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": "45–90 MXN",
+    "eur": "2,21–4,43 €",
+    "fuente": "https://weblindrome.com/blog/tendencias/benchmark-cpc-mexico-2026/",
+    "estimacion": true,
+    "nota": "Rango de «salud y clínicas privadas»; Acuarius da 7,08–23,97 MXN (puja) para salud y estética."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "300–900 MXN",
+    "eur": "14,76–44,28 €",
+    "fuente": "https://www.focusmedia-agency.com/post/qu%C3%A9-es-un-buen-costo-por-lead-cpl-en-m%C3%A9xico-benchmarks-por-industria-2026",
+    "estimacion": true,
+    "nota": "CPL general de salud, no específico de psicología."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Datos de salud mental sensibles; riesgo reputacional.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "nota": 3.7,
+   "porque": "Mercado concentrado en grandes operadoras con call center propio.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 3,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Llamadas comerciales: registro REPEP de PROFECO (no revisado en esta búsqueda).",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "nota": 3.4,
+   "porque": "Municipios: venta lenta por compras públicas y sin datos.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 4,
+    "tamano_15": 4,
+    "facilidad_15": 2
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En México ya hay recepcionistas de IA baratas: Voztro (299 MXN/mes por bot con número +52, más 3 MXN por conversación), Recepcionistapp (desde 349 MXN/mes, WhatsApp), Mi Recepcionista (299–699 MXN/mes) y Vokey (999 MXN/mes con agente de voz y número mexicano); EZContact estima 1.800–6.000 MXN/mes para pymes. No se encontró ninguno especializado en este sector.",
+   "barreras": "Nueva LFPDPPP (DOF 20-03-2025, en vigor el 21-03-2025): aviso de privacidad y consentimiento; la autoridad es la Secretaría Anticorrupción y Buen Gobierno tras la extinción del INAI. Si Andrés graba llamadas, debe avisarlo en el aviso de privacidad. Ley de Adquisiciones y normativa estatal de compras públicas.",
+   "precio_juan": {
+    "montaje_eur": 394,
+    "mes_eur": 123,
+    "montaje_local": "8.000 MXN",
+    "mes_local": "2.500 MXN",
+    "porque": "Dentro del rango de EZContact (1.800–6.000 MXN/mes) y muy por debajo de una recepcionista (12.000–18.000 MXN/mes)."
+   }
+  }
+ ],
+ "top5": "En México lideran las clínicas dentales (7,3): un lead cuesta 90–220 MXN y un implante deja 12.000–35.000 MXN en 76.032 consultorios privados. Les siguen la fontanería (7,0) y la cerrajería (6,9), urgencias puras con clic de 12–35 MXN, y el turismo dental fronterizo de Tijuana y Los Algodones (6,8), donde el paciente de EE. UU. paga en dólares y llama desde otro país. Cierra el top el aire acondicionado (6,6), por la urgencia en verano en el norte y el sureste, aunque sin precios verificados. El freno común es el precio: hay bots de WhatsApp desde 299 MXN/mes, así que Juan tiene que vender resultados (citas y ventas cerradas), no un chatbot.",
+ "fuentes": [
+  "https://acuarius.app/benchmarks/cpc-google-ads-mexico/",
+  "https://adbenchly.com/country/mexico/",
+  "https://agenciamarketboost.com/agencia-marketing-digital-mexico",
+  "https://baitana.com/calculadora-google-ads.html",
+  "https://coincheckup.com/convert/mxn/eur",
+  "https://cuantomecuesta.com/mx/implante-dental/",
+  "https://ezcontact.ai/es/blog/2026-06-06-recepcionista-virtual-ia-pequenas-empresas-guia-2026/",
+  "https://inegi.org.mx/contenidos/saladeprensa/boletines/2024/denue/denue2024_11.pdf",
+  "https://kosmo.com.mx/blog/agente-de-voz-ia-precio-mexico",
+  "https://kpmg.com/mx/es/tendencias/2025/04/flash-nueva-ley-federal-de-proteccion-de-datos-personales-en-posesion-de-los-particulares.html",
+  "https://mapsleadextractor.com/es/datos/cuantas-empresas-hay-en-mexico",
+  "https://marketing4ecommerce.mx/whatsapp-popularidad-en-mexico/",
+  "https://realdentalcosts.com/es/turismo-dental/",
+  "https://recepcionistapp.com/",
+  "https://vccagency.com.mx/blog/cuanto-cuesta-google-ads-mexico",
+  "https://voilavoiceai.com/restaurantes",
+  "https://vokey.ai/",
+  "https://weblindrome.com/blog/tendencias/benchmark-cpc-mexico-2026/",
+  "https://www.cronoshare.com.mx/cuanto-cuesta/cerrajero",
+  "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf",
+  "https://www.doctoralia.com.mx/tratamientos-servicios/implante-dental/tlalnepantla-de-baz2",
+  "https://www.ey.com/es_mx/technical/tax/boletines-fiscales/incremento-salarios-minimos-2026",
+  "https://www.focusmedia-agency.com/post/qu%C3%A9-es-un-buen-costo-por-lead-cpl-en-m%C3%A9xico-benchmarks-por-industria-2026",
+  "https://www.inegi.org.mx/contenidos/programas/ce/2024/doc/ce2024_presenta.pdf",
+  "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/ce/CE2024_def_RR.pdf",
+  "https://www.mediasource.mx/blog/cuanto-cuesta-la-publicidad-digital-en-mexico-2026-cpc-y-cpl-por-industria",
+  "https://www.mirecepcionista.mx/",
+  "https://www.voztro.com/recepcionista-virtual-con-ia"
+ ],
+ "contexto": {
+  "unidades_economicas": {
+   "valor": 5468180,
+   "fuente": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/ce/CE2024_def_RR.pdf",
+   "nota": "Censos Económicos 2024, resultados definitivos (datos de 2023)."
+  },
+  "salario_minimo_2026": {
+   "valor": "315,04 MXN/día (9.582,47 MXN/mes); frontera norte 440,87 MXN/día",
+   "fuente": "https://www.ey.com/es_mx/technical/tax/boletines-fiscales/incremento-salarios-minimos-2026"
+  },
+  "whatsapp": {
+   "valor": "93 % de uso (Statista, según marketing4ecommerce)",
+   "fuente": "https://marketing4ecommerce.mx/whatsapp-popularidad-en-mexico/"
+  },
+  "conversion_referencia": "MediaSource, citando a WordStream, da para México una conversión media del 3,65 % y un CPA medio de 760 MXN; aun así, el coste derivado usa el 5-10 % común a todos los analistas para poder comparar."
+ }
+}

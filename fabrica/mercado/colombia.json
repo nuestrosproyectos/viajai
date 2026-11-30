@@ -1,0 +1,2145 @@
+{
+ "pais": "Colombia",
+ "moneda": "COP",
+ "cambio": {
+  "eur": 0.0002755,
+  "fuente": "https://www.xe.com/currencycharts/?from=COP&to=EUR ; https://www.portafolio.co/economia/finanzas/euro-registra-notable-subida-en-una-semana-de-estabilidad-asi-se-mueve-la-divisa-este-19-de-noviembre-506662",
+  "fecha": "2026-11-18",
+  "nota": "1 EUR ≈ 3.630 COP (XE: 1 COP = 0,00027555 EUR, 18-11-2026; Portafolio registra 3.684 COP el 19-11-2026). TRM del dólar el 18-11-2026: 3.309,55 COP."
+ },
+ "fecha": "2026-11-30",
+ "metodo_nota": "Fórmula común de METODO.md: 30 % valor/coste del contacto, 20 % capacidad de pago, 20 % urgencia, 15 % tamaño, 15 % facilidad. Cada parte se puntúa de 1 a 10 (ver 'desglose' de cada sector) y se redondea a 1 decimal. Donde falta un dato, la parte correspondiente se puntúa de forma prudente y se dice en 'porque'. Coste por contacto sin dato publicado = CPC ÷ conversión supuesta del 5-10 % (estimación), igual que el otro analista.",
+ "sectores": [
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "nota": 7.3,
+   "porque": "El mejor cociente valor/coste del país: un implante deja 3–8 M COP y el clic cuesta 3.200–5.800 COP; frenan los datos de salud (sensibles) y la competencia de chatbots de WhatsApp para clínicas.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 6,
+    "tamano_15": 7,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "3.200–5.800 COP",
+    "eur": "0,88–1,60 €",
+    "fuente": "https://www.alejandroverjel.com/blog/google-ads/cuanto-cuesta-publicidad-google/",
+    "estimacion": false,
+    "nota": "«Salud y odontología»; polemicusdigital da 6.000–12.000 COP para «clínica dental Bogotá» y 4.000–9.000 COP para «odontólogo cerca»."
+   },
+   "ticket": {
+    "local": "3.000.000–8.000.000 COP",
+    "eur": "826–2.204 €",
+    "fuente": "https://cuantomecuesta.com/co/dentista/",
+    "estimacion": false,
+    "nota": "Implante + corona en clínica privada (abril 2026); ortodoncia con brackets 3,5–7 M COP; diseño de sonrisa 8–25 M COP."
+   },
+   "valor_cliente": {
+    "local": "3.000.000–8.000.000 COP",
+    "eur": "826–2.204 €",
+    "fuente": "estimación: un tratamiento de implante/ortodoncia por paciente captado",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": "32.000–116.000 COP",
+    "eur": "8,82–31,96 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Chatbots de WhatsApp para clínicas: Aurora Inbox, Kommo, Wati, Clientify (precios no publicados en los resultados). En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Los datos de salud son datos sensibles (autorización explícita, art. 5–6 de la Ley 1581); prestadores inscritos en el REPS; no se verificaron las normas de publicidad de servicios odontológicos.",
+   "precio_juan": {
+    "montaje_eur": 689,
+    "mes_eur": 220,
+    "montaje_local": "2.500.000 COP",
+    "mes_local": "800.000 COP",
+    "porque": "Sector que puede pagar más: por debajo de Mentora (5,9 M + 890.000 COP/mes) y de Zeroazul (2,5 M COP/mes) y comparable al plan alto de Trujo; muy por debajo de una recepcionista (SMMLV 1.750.905 COP + auxilio 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "nota": 6.9,
+   "porque": "Urgencia muy alta (fugas, atascos) y CPC del hogar bajo en euros; ticket modesto pero el cliente repite y la llamada decide quién va.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 9,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2.800–5.000 COP",
+    "eur": "0,77–1,38 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": false,
+    "nota": "Rango de la categoría «servicios del hogar (cerrajería, plomería)»; adbenchly da 2.752 COP de media para Home Services y albeiroochoa.com habla de 8.000+ COP en servicios urgentes."
+   },
+   "ticket": {
+    "local": "50.000–120.000 COP",
+    "eur": "13,77–33,06 €",
+    "fuente": "https://prummo.app/es-CO/guias/cuanto-cobra-un-plomero",
+    "estimacion": false,
+    "nota": "Visita: desde 50.000 COP en Bogotá; 70.000–120.000 COP en otras ciudades con la primera hora."
+   },
+   "valor_cliente": {
+    "local": "100.000–360.000 COP",
+    "eur": "27,55–99,18 €",
+    "fuente": "estimación: 2–3 servicios por cliente y año × ticket de visita",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": "28.000–100.000 COP",
+    "eur": "7,71–27,55 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "nota": 6.7,
+   "porque": "La urgencia más alta (cliente en la puerta llamando ya) y CPC del hogar barato; no se encontró precio de cerrajería en COP ni censo de cerrajerías, así que capacidad de pago y mercado van prudentes.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 10,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2.800–5.000 COP",
+    "eur": "0,77–1,38 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": false,
+    "nota": "Rango de la categoría «servicios del hogar (cerrajería, plomería)»; adbenchly da 2.752 COP de media para Home Services y albeiroochoa.com habla de 8.000+ COP en servicios urgentes."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "28.000–100.000 COP",
+    "eur": "7,71–27,55 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "nota": 6.7,
+   "porque": "Un vendedor captado deja una comisión de millones (3 %) con clics de 1.500–3.500 COP; poca urgencia y sin censo de inmobiliarias.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "1.500–3.500 COP",
+    "eur": "0,41–0,96 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": false
+   },
+   "ticket": {
+    "local": "9.000.000 COP",
+    "eur": "2.479 €",
+    "fuente": "https://www.ciencuadras.com/blog/guia-para-comprar-vivienda/cuanto-cobra-una-inmobiliaria-por-vender-tu-casa/amp",
+    "estimacion": true,
+    "nota": "Comisión habitual del 3 % (urbano) aplicada a una vivienda de ejemplo de 300 M COP; no hay tarifa legal fija."
+   },
+   "valor_cliente": {
+    "local": "9.000.000 COP",
+    "eur": "2.479 €",
+    "fuente": "estimación: una comisión del 3 % por vendedor captado (vivienda de 300 M COP)",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": "15.000–70.000 COP",
+    "eur": "4,13–19,28 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 689,
+    "mes_eur": 220,
+    "montaje_local": "2.500.000 COP",
+    "mes_local": "800.000 COP",
+    "porque": "Sector que puede pagar más: por debajo de Mentora (5,9 M + 890.000 COP/mes) y de Zeroazul (2,5 M COP/mes) y comparable al plan alto de Trujo; muy por debajo de una recepcionista (SMMLV 1.750.905 COP + auxilio 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 37,
+   "nombre": "Turismo de salud y dental para extranjeros (Medellín, Bogotá)",
+   "nota": 6.4,
+   "porque": "Clínicas de Medellín/Bogotá que captan pacientes de EE. UU. y España: tickets en dólares, atención bilingüe 24 h y diferencia horaria donde la voz aporta mucho; sin censo ni CPC propios.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 5,
+    "tamano_15": 4,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "891–1.200 USD (≈ 2,9–4,0 M COP a la TRM de 3.309,55)",
+    "eur": "810–1.090 €",
+    "fuente": "https://www.placidway.com/article/4725/Save-Up-to-70-on-High-Quality-Dental-Implants-in-Colombia",
+    "estimacion": false,
+    "nota": "En USD: implante dental en Colombia para paciente extranjero (verificado por PlacidWay el 01-06-2026); se muestra en USD, no en COP."
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Intermediarios de turismo médico (PlacidWay, Bookimed, WhatClinic) ya captan este paciente. En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Datos de salud sensibles (Ley 1581) y transferencia internacional de datos.",
+   "precio_juan": {
+    "montaje_eur": 689,
+    "mes_eur": 220,
+    "montaje_local": "2.500.000 COP",
+    "mes_local": "800.000 COP",
+    "porque": "Sector que puede pagar más: por debajo de Mentora (5,9 M + 890.000 COP/mes) y de Zeroazul (2,5 M COP/mes) y comparable al plan alto de Trujo; muy por debajo de una recepcionista (SMMLV 1.750.905 COP + auxilio 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "nota": 6.3,
+   "porque": "Ticket alto y pacientes que comparan mucho, pero el clic es el más caro de salud (10.000–25.000 COP), la urgencia es baja y hay datos sensibles y publicidad sanitaria.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "10.000–25.000 COP",
+    "eur": "2,75–6,89 €",
+    "fuente": "https://polemicusdigital.com/cpc-google-ads-industrias-colombia/",
+    "estimacion": false,
+    "nota": "«Cirugía estética», competencia alta."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "100.000–500.000 COP",
+    "eur": "27,55–137,75 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Chatbots de WhatsApp para clínicas (Aurora Inbox, Kommo, Clientify). En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Datos de salud sensibles (Ley 1581); publicidad de procedimientos médicos sujeta a control sanitario (no verificado en esta búsqueda).",
+   "precio_juan": {
+    "montaje_eur": 689,
+    "mes_eur": 220,
+    "montaje_local": "2.500.000 COP",
+    "mes_local": "800.000 COP",
+    "porque": "Sector que puede pagar más: por debajo de Mentora (5,9 M + 890.000 COP/mes) y de Zeroazul (2,5 M COP/mes) y comparable al plan alto de Trujo; muy por debajo de una recepcionista (SMMLV 1.750.905 COP + auxilio 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "nota": 6.2,
+   "porque": "Averías eléctricas urgentes y ticket por jornal razonable; sin CPC propio ni censo de electricistas.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 8,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2.800–5.000 COP",
+    "eur": "0,77–1,38 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": true,
+    "nota": "No hay dato propio del sector: se aplica el rango de «servicios del hogar» de ranknroll.co (2.800–5.000 COP)."
+   },
+   "ticket": {
+    "local": "110.000–165.000 COP",
+    "eur": "30,30–45,46 €",
+    "fuente": "https://oneestimate.ai/en/blog/lista-precios-mano-obra-construccion-colombia-2026",
+    "estimacion": false,
+    "nota": "Jornal de electricista certificado (mano de obra de construcción), no precio de una visita al cliente final."
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "28.000–100.000 COP",
+    "eur": "7,71–27,55 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "nota": 6.2,
+   "porque": "Interesante en clima cálido (Barranquilla, Cali): venta e instalación de minisplit con ticket de 1,3–2,3 M COP; la calefacción/calderas es marginal en Colombia; faltan precios de servicio.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 7,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2.800–5.000 COP",
+    "eur": "0,77–1,38 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": true,
+    "nota": "No hay dato propio del sector: se aplica el rango de «servicios del hogar» de ranknroll.co (2.800–5.000 COP)."
+   },
+   "ticket": {
+    "local": "1.279.900–2.349.900 COP",
+    "eur": "353–647 €",
+    "fuente": "https://www.homecenter.com.co/homecenter-co/category/cat1720062/minisplit-inverter/?cid=_lnd_1426869",
+    "estimacion": false,
+    "nota": "Precio del aparato minisplit 12.000–18.000 BTU en Homecenter (2026), sin instalación; no se halló tarifa de mantenimiento en COP."
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "28.000–100.000 COP",
+    "eur": "7,71–27,55 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Instalaciones eléctricas sujetas al RETIE (no revisado en esta búsqueda).",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "nota": 6.2,
+   "porque": "Urgencias nocturnas que necesitan hablar ya y cliente que repite; sin CPC ni número de clínicas verificados (Medellín: más de 1.000 establecimientos de mascotas de todo tipo).",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 8,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "40.000–150.000 COP",
+    "eur": "11,02–41,32 €",
+    "fuente": "https://cuantomecuesta.com/co/veterinario/",
+    "estimacion": false,
+    "nota": "Consulta general en Bogotá; urgencia nocturna con recargo de 70.000–300.000 COP según colombiamove.com."
+   },
+   "valor_cliente": {
+    "local": "300.000–900.000 COP",
+    "eur": "82,65–247,95 €",
+    "fuente": "estimación: 3–6 visitas/año (consultas, vacunas, urgencias)",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector. Movet (red de clínicas) crece con agenda virtual propia.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "nota": 6.2,
+   "porque": "Muchísima oferta (425.016 abogados) y casos de valor alto, pero la Ley 1123 de 2007 restringe la publicidad del abogado y el clic es de los más caros.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 6,
+    "tamano_15": 9,
+    "facilidad_15": 2
+   },
+   "cpc": {
+    "local": "4.000–8.000 COP",
+    "eur": "1,10–2,20 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": false,
+    "nota": "polemicusdigital: «abogado divorcio Bogotá» 8.000–15.000 COP y «abogado laboral» 5.000–12.000 COP; adbenchly: 5.652 COP."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "40.000–160.000 COP",
+    "eur": "11,02–44,08 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 425016,
+    "fuente": "https://www.asuntoslegales.com.co/actualidad/colombia-el-de-mas-abogados-por-100-000-habitantes-4374253",
+    "nota": "Abogados con tarjeta profesional vigente en 2025 (personas, no despachos)."
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Ley 1123 de 2007 (Código Disciplinario del Abogado): la publicidad debe limitarse a nombre, títulos, especialidades y domicilio; es falta la publicidad laudatoria.",
+   "precio_juan": {
+    "montaje_eur": 689,
+    "mes_eur": 220,
+    "montaje_local": "2.500.000 COP",
+    "mes_local": "800.000 COP",
+    "porque": "Sector que puede pagar más: por debajo de Mentora (5,9 M + 890.000 COP/mes) y de Zeroazul (2,5 M COP/mes) y comparable al plan alto de Trujo; muy por debajo de una recepcionista (SMMLV 1.750.905 COP + auxilio 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "nota": 5.9,
+   "porque": "Ticket muy alto (8–15 M COP) frente a cualquier coste de captación y viento de cola regulatorio (Ley 1715 de 2014, programa Colombia Solar 2026); poca urgencia y sin CPC verificado.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "8.000.000–15.000.000 COP",
+    "eur": "2.204–4.132 €",
+    "fuente": "https://colombiatramita.co/servicios-publicos/paneles-solares-colombia/",
+    "estimacion": false,
+    "nota": "Sistema de 3 kWp instalado; 6 kWp: 14–25 M COP."
+   },
+   "valor_cliente": {
+    "local": "8.000.000–15.000.000 COP",
+    "eur": "2.204–4.132 €",
+    "fuente": "estimación: una venta por cliente (el instalador cobra la obra completa)",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector. Además compite con el programa público «Colombia Solar» (Res. 40159 de 2026) para estratos 1–3, que puede restar clientes residenciales de bajo ingreso.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Requiere aprobación del operador de red; beneficios fiscales de la Ley 1715 de 2014.",
+   "precio_juan": {
+    "montaje_eur": 689,
+    "mes_eur": 220,
+    "montaje_local": "2.500.000 COP",
+    "mes_local": "800.000 COP",
+    "porque": "Sector que puede pagar más: por debajo de Mentora (5,9 M + 890.000 COP/mes) y de Zeroazul (2,5 M COP/mes) y comparable al plan alto de Trujo; muy por debajo de una recepcionista (SMMLV 1.750.905 COP + auxilio 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "nota": 5.9,
+   "porque": "Ticket verificado (150.000–250.000 COP) y urgencia media-alta (chinches, roedores); sin censo de empresas.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 7,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2.800–5.000 COP",
+    "eur": "0,77–1,38 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": true,
+    "nota": "No hay dato propio del sector: se aplica el rango de «servicios del hogar» de ranknroll.co (2.800–5.000 COP)."
+   },
+   "ticket": {
+    "local": "150.000–250.000 COP",
+    "eur": "41,32–68,88 €",
+    "fuente": "https://fumycontrol.co/cuanto-cuesta-fumigar-cucarachas/",
+    "estimacion": false,
+    "nota": "Fumigación de cucarachas en casa familiar en Bogotá; desratización 180.000–350.000 COP; chinches 250.000–3,5 M COP."
+   },
+   "valor_cliente": {
+    "local": "300.000–750.000 COP",
+    "eur": "82,65–206,62 €",
+    "fuente": "estimación: 2–3 tratamientos/año o contrato con negocio",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": "28.000–100.000 COP",
+    "eur": "7,71–27,55 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "nota": 5.8,
+   "porque": "Ticket alto pero sin CPC ni precios verificados para Colombia y poca urgencia; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "nota": 5.8,
+   "porque": "La grúa y el pinchazo son urgencias puras, pero no hay datos colombianos de CPC, precio ni número de empresas; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 9,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "nota": 5.7,
+   "porque": "Reservas directas con valor medio y competencia de Booking/Airbnb; solo hay dato de Bogotá (más de 14.400 prestadores con RNT, no solo hoteles).",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 5,
+    "tamano_15": 6,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Registro Nacional de Turismo obligatorio; proyecto de decreto 2026 sobre plataformas digitales.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "nota": 5.7,
+   "porque": "Ticket muy alto y márgenes para pagar, pero sin datos de CPC ni censo y compite con portales (TuCarro, Carroya) y con el CRM de las marcas.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 689,
+    "mes_eur": 220,
+    "montaje_local": "2.500.000 COP",
+    "mes_local": "800.000 COP",
+    "porque": "Sector que puede pagar más: por debajo de Mentora (5,9 M + 890.000 COP/mes) y de Zeroazul (2,5 M COP/mes) y comparable al plan alto de Trujo; muy por debajo de una recepcionista (SMMLV 1.750.905 COP + auxilio 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "nota": 5.6,
+   "porque": "Mercado grande (unos 28.000 talleres) y poco digitalizado (solo 9 % usa software), pero sin CPC ni ticket verificados y capacidad de pago baja.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 6,
+    "tamano_15": 7,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 28000,
+    "fuente": "https://noticias.autocosmos.com.co/2026/09/29/ingo-talleres-llega-a-colombia-para-digitalizar-la-gestion-de-los-talleres-mecanicos",
+    "nota": "Cifra de Confecámaras de 2020 citada por Autocosmos (2026); ~70 % del mercado es informal."
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector. Ingo Talleres (software de gestión) llegó a Colombia en 2026; no es asistente de voz.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "nota": 5.6,
+   "porque": "Las familias llaman con prisa y comparan, pero no hay datos colombianos de precio ni de número de hogares geriátricos; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 7,
+    "tamano_15": 4,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Datos de salud sensibles (Ley 1581).",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "nota": 5.5,
+   "porque": "Sin datos colombianos de CPC, precio ni censo; urgencia media; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 5,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "nota": 5.4,
+   "porque": "Sin datos de precio ni de número de talleres de electrodomésticos en Colombia; urgencia media (nevera o lavadora averiada) y CPC del hogar moderado, nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 7,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2.800–5.000 COP",
+    "eur": "0,77–1,38 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": true,
+    "nota": "No hay dato propio del sector: se aplica el rango de «servicios del hogar» de ranknroll.co (2.800–5.000 COP)."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "28.000–100.000 COP",
+    "eur": "7,71–27,55 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "nota": 5.4,
+   "porque": "Clic barato de educación (1.200–2.800 COP) y matrículas que se deciden hablando, pero poca urgencia y sin ticket verificado.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "1.200–2.800 COP",
+    "eur": "0,33–0,77 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": false,
+    "nota": "Rango de «educación» de ranknroll.co."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "12.000–56.000 COP",
+    "eur": "3,31–15,43 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "nota": 5.1,
+   "porque": "Muchos negocios y reservas por teléfono, pero ticket bajo, sector en crisis (cierres en 2025–2026) y poca capacidad de pago.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 6,
+    "tamano_15": 8,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "800–2.000 COP",
+    "eur": "0,22–0,55 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": false,
+    "nota": "laboratorioweb.com.co sitúa el mínimo en 300 COP."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "8.000–40.000 COP",
+    "eur": "2,20–11,02 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 32000,
+    "fuente": "https://cambiocolombia.com/economia/articulo/2024/2/restaurantes-robos-seguridad-entrevista-acodres",
+    "nota": "Formales según Acodres (2024), de unos 110.000 establecimientos; otra declaración del gremio habla de 17.000 formales."
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "nota": 5.1,
+   "porque": "Sin datos colombianos; ticket alto pero decisión lenta; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "nota": 5.0,
+   "porque": "Sin precio ni censo verificados; ticket por sesión bajo y urgencia media.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 5,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "2.000–4.000 COP",
+    "eur": "0,55–1,10 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": true,
+    "nota": "Rango general de «salud» de ranknroll.co; no hay dato propio del sector."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "20.000–80.000 COP",
+    "eur": "5,51–22,04 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Datos de salud sensibles (Ley 1581).",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "nota": 4.9,
+   "porque": "Contadores y asesorías tributarias: clientes recurrentes pero poca urgencia y sin datos colombianos de CPC, precio ni censo.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "nota": 4.9,
+   "porque": "Comisiones recurrentes, pero el clic es muy caro (6.000–28.000 COP), la urgencia es baja y la actividad está regulada.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "6.000–28.000 COP",
+    "eur": "1,65–7,71 €",
+    "fuente": "https://polemicusdigital.com/cuanto-cuesta-la-publicidad-en-google-en-colombia-2026-presupuestos-reales-por-industria/",
+    "estimacion": false
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "60.000–560.000 COP",
+    "eur": "16,53–154,28 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Intermediarios de seguros vigilados por la Superintendencia Financiera (no revisado en detalle).",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "nota": 4.9,
+   "porque": "Sin datos colombianos; ticket bajo y muy informal; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 4,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "nota": 4.9,
+   "porque": "Sin datos colombianos; trabajo por presupuesto sin urgencia; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 2,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "nota": 4.9,
+   "porque": "Sin datos colombianos; cita de revisión sin urgencia; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Datos de salud (graduación) sensibles.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "nota": 4.8,
+   "porque": "Sin datos; ticket bajo y mucho comercio informal; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 6,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "nota": 4.6,
+   "porque": "Centros de enseñanza automovilística: sin datos propios; ticket de licencia razonable pero poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "1.200–2.800 COP",
+    "eur": "0,33–0,77 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": true,
+    "nota": "Rango de «educación» de ranknroll.co."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "12.000–56.000 COP",
+    "eur": "3,31–15,43 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "nota": 4.6,
+   "porque": "Mercado dominado por cadenas (Smart Fit, Bodytech) con medios propios; poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 1500,
+    "fuente": "https://www.eluniversal.com.co/economica/2024/04/19/el-fitness-un-sector-en-crecimiento-y-lucrativo-en-la-economia-nacional/",
+    "nota": "Cifra de prensa (2024) sin fuente oficial; Smart Fit tiene 236 sedes y Bodytech 83."
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "nota": 4.5,
+   "porque": "El paciente repite muchas sesiones, pero la consulta privada paga poco y la salud mental exige máximo cuidado con datos sensibles y con que una IA atienda a personas en crisis.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 5,
+    "tamano_15": 5,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": "2.000–4.000 COP",
+    "eur": "0,55–1,10 €",
+    "fuente": "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+    "estimacion": true,
+    "nota": "Rango general de «salud» de ranknroll.co; no hay dato propio del sector."
+   },
+   "ticket": {
+    "local": "120.000–220.000 COP",
+    "eur": "33,06–60,61 €",
+    "fuente": "https://cuantomecuesta.com/co/psicologo/",
+    "estimacion": false,
+    "nota": "Sesión privada con 3–7 años de experiencia en Bogotá/Medellín; rango total 50.000–700.000 COP."
+   },
+   "valor_cliente": {
+    "local": "960.000–2.640.000 COP",
+    "eur": "264–727 €",
+    "fuente": "estimación: 8–12 sesiones por paciente",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": "20.000–80.000 COP",
+    "eur": "5,51–22,04 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Datos de salud mental sensibles (Ley 1581); código deontológico del psicólogo (Ley 1090 de 2006, no revisada aquí); riesgo reputacional si la IA atiende una crisis.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "nota": 4.5,
+   "porque": "Mercado pequeño en Colombia (sobre todo conjuntos y fincas de clima cálido) y sin datos; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 2,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "nota": 4.4,
+   "porque": "El mercado más numeroso (44.432 registradas, 261.678 micronegocios) pero ticket y capacidad de pago muy bajos e informalidad del 88 %; ya reservan por WhatsApp.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 9,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 44432,
+    "fuente": "https://www.larepublica.co/empresas/el-negocio-de-las-peluquerias-y-salas-de-belleza-mueve-300-000-millones-al-ano-2776731",
+    "nota": "Empresas registradas según Confecámaras (dato de 2019); el DANE (EMICRON 2019) contó 261.678 micronegocios de peluquería, el 88 % sin registro mercantil."
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios.",
+   "precio_juan": {
+    "montaje_eur": 220,
+    "mes_eur": 83,
+    "montaje_local": "800.000 COP",
+    "mes_local": "300.000 COP",
+    "porque": "Negocio pequeño: por debajo del plan de entrada de Trujo (390.000 COP/mes); solo viable con implantación muy estandarizada."
+   }
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "nota": 3.7,
+   "porque": "Mercado concentrado en grandes operadoras con call center propio y llamadas comerciales muy reguladas.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 3,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Ley 2300 de 2023 limita horarios y canales de contacto comercial y obliga a consultar el Registro de Números Excluidos de la CRC.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "nota": 3.3,
+   "porque": "Alcaldías: venta lenta por contratación pública y sin datos de presupuesto; nota baja.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 4,
+    "tamano_15": 3,
+    "facilidad_15": 2
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En Colombia ya se venden agentes de voz y WhatsApp genéricos: Trujo Technologies (390.000–1.490.000 COP/mes con implantación), Mentora Colombia (implantación desde 5,9 M COP + 890.000 COP/mes y 300–700 COP por minuto), Zeroazul (desde 2,5 M COP/mes + 4 M COP iniciales) y Vozy (desde 225 USD/mes). No se encontró ninguno especializado en este sector.",
+   "barreras": "Ley 1581 de 2012: autorización previa e informada para tratar datos (vigila la SIC); Circular Externa SIC 002 de 2024 sobre datos personales en IA (minimización, evaluación de impacto). Si Andrés hace contactos comerciales salientes, la Ley 2300 de 2023 limita canales y horarios. Contratación pública (Ley 80 de 1993 y SECOP), plazos largos.",
+   "precio_juan": {
+    "montaje_eur": 413,
+    "mes_eur": 138,
+    "montaje_local": "1.500.000 COP",
+    "mes_local": "500.000 COP",
+    "porque": "Comparable al plan medio de Trujo (390.000–790.000 COP/mes) e inferior a una recepcionista (SMMLV 1.750.905 COP + auxilio de transporte 249.095 COP + prestaciones)."
+   }
+  }
+ ],
+ "top5": "En Colombia mandan las clínicas dentales (7,3): un implante deja 3–8 M COP y el clic cuesta 3.200–5.800 COP. Les siguen la fontanería (6,9) y la cerrajería (6,7), urgencias puras con clic barato en euros, las inmobiliarias que captan vendedores (6,7; comisión del 3 % con clics de 1.500–3.500 COP) y el turismo de salud para extranjeros (6,4), con tickets en dólares y atención bilingüe. Para empezar en Bogotá y Medellín, dentales e inmobiliarias combinan ticket y capacidad de pago; fontanería y cerrajería son las más fáciles de demostrar por voz, aunque el negocio paga poco y hay que venderlo barato. En todos los casos WhatsApp es el canal principal (lo usa a diario el 92 % de las personas de 16–45 años), así que Andrés debe atender ahí además de por teléfono.",
+ "fuentes": [
+  "https://adbenchly.com/country/colombia/",
+  "https://albeiroochoa.com/informes-rendimiento-ads/",
+  "https://bogota.gov.co/en/node/291313",
+  "https://cambiocolombia.com/economia/articulo/2024/2/restaurantes-robos-seguridad-entrevista-acodres",
+  "https://colombiamove.com/blog/es/pet-emergency-vet-care-colombia-expat-guide/",
+  "https://colombiatramita.co/servicios-publicos/paneles-solares-colombia/",
+  "https://confecamaras.org.co/wp-content/uploads/2025/08/2025-1-dinamica-de-creacion-de-empresas.pdf",
+  "https://cuantomecuesta.com/co/dentista/",
+  "https://cuantomecuesta.com/co/psicologo/",
+  "https://cuantomecuesta.com/co/veterinario/",
+  "https://dplnews.com/colombia-solo-9-de-talleres-mecanicos-utilizan-algun-tipo-de-software-dentro-de-operaciones/",
+  "https://fumycontrol.co/cuanto-cuesta-fumigar-cucarachas/",
+  "https://mentoracolombia.com/voicebots-colombia-agentes-ia-telefonicos-precios-2026/",
+  "https://minenergia.gov.co/es/sala-de-prensa/noticias-index/colombia-supera-los-24000-techos-solares-y-acelera-la-democratizacion-de-la-energia-limpia/",
+  "https://noticias.autocosmos.com.co/2026/09/29/ingo-talleres-llega-a-colombia-para-digitalizar-la-gestion-de-los-talleres-mecanicos",
+  "https://oneestimate.ai/en/blog/lista-precios-mano-obra-construccion-colombia-2026",
+  "https://polemicusdigital.com/cpc-google-ads-industrias-colombia/",
+  "https://polemicusdigital.com/cuanto-cuesta-la-publicidad-en-google-en-colombia-2026-presupuestos-reales-por-industria/",
+  "https://prummo.app/es-CO/guias/cuanto-cobra-un-plomero",
+  "https://radionacional.co/actualidad/economia/crecimiento-empresarial-colombia-2025",
+  "https://ranknroll.co/blog/cuanto-cuesta-google-ads-colombia/",
+  "https://sedeelectronica.sic.gov.co/sites/default/files/normativa/Circular%20Externa%20No.%20002%20del%2021%20de%20agosto%20de%202024.pdf",
+  "https://trujotechnologies.com/es/voz",
+  "https://vozyia.com/",
+  "https://www.alejandroverjel.com/blog/google-ads/cuanto-cuesta-publicidad-google/",
+  "https://www.asuntoslegales.com.co/actualidad/colombia-el-de-mas-abogados-por-100-000-habitantes-4374253",
+  "https://www.aurorainbox.com/agente-de-ia-para-clinicas-y-centros-de-salud/",
+  "https://www.ciencuadras.com/blog/guia-para-comprar-vivienda/cuanto-cobra-una-inmobiliaria-por-vender-tu-casa/amp",
+  "https://www.dane.gov.co/files/investigaciones/boletines/ech/micro/2019-ene-dic-informe-micronegocio-peluqueria-tratamientos-belleza.pdf",
+  "https://www.eluniversal.com.co/economica/2024/04/19/el-fitness-un-sector-en-crecimiento-y-lucrativo-en-la-economia-nacional/",
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=213990",
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=22962",
+  "https://www.hklaw.com/es/insights/publications/2025/12/colombia-decreta-aumento-del-salario-minimo-y-auxilio-de-transporte",
+  "https://www.homecenter.com.co/homecenter-co/category/cat1720062/minisplit-inverter/?cid=_lnd_1426869",
+  "https://www.laboratorioweb.com.co/cuanto-cuesta-google-ads-en-colombia/",
+  "https://www.larepublica.co/empresas/el-negocio-de-las-peluquerias-y-salas-de-belleza-mueve-300-000-millones-al-ano-2776731",
+  "https://www.placidway.com/article/4725/Save-Up-to-70-on-High-Quality-Dental-Implants-in-Colombia",
+  "https://www.portafolio.co/economia/finanzas/euro-registra-notable-subida-en-una-semana-de-estabilidad-asi-se-mueve-la-divisa-este-19-de-noviembre-506662",
+  "https://www.portafolio.co/negocios/comercio/smart-fit-cumple-10-anos-en-colombia-y-supera-el-medio-millon-de-afiliados-en-63-ciudades-504366",
+  "https://www.portafolio.co/negocios/empresas/ia-impulsa-uso-de-whatsapp-para-las-ventas-630001",
+  "https://www.portafolio.co/tecnologia/como-viene-la-atencion-al-cliente-en-colombia-que-sectores-usan-mas-chatbots-639678",
+  "https://www.wati.io/geo-colombia-es/como-implementar-recordatorios-de-citas-por-whatsapp-en-una-cl",
+  "https://www.xe.com/currencycharts/?from=COP&to=EUR",
+  "https://zeroazul.com/servicios/agentes-voz-ia"
+ ],
+ "contexto": {
+  "empresas_activas": {
+   "valor": 1800000,
+   "fuente": "https://radionacional.co/actualidad/economia/crecimiento-empresarial-colombia-2025",
+   "nota": "Más de 1,8 millones de empresas activas a cierre de 2025 según RUES (cifra de prensa)."
+  },
+  "salario_minimo_2026": {
+   "valor": "1.750.905 COP/mes + 249.095 COP de auxilio de transporte",
+   "fuente": "https://www.hklaw.com/es/insights/publications/2025/12/colombia-decreta-aumento-del-salario-minimo-y-auxilio-de-transporte"
+  },
+  "whatsapp": {
+   "valor": "92 % de las personas de 16–45 años lo usa a diario; 80 % lo usa para hablar con empresas",
+   "fuente": "https://www.portafolio.co/negocios/empresas/ia-impulsa-uso-de-whatsapp-para-las-ventas-630001"
+  },
+  "chatbots": {
+   "valor": "83 % de los consumidores colombianos había usado chatbots o agentes de IA en 2025 (Infobip)",
+   "fuente": "https://www.portafolio.co/tecnologia/como-viene-la-atencion-al-cliente-en-colombia-que-sectores-usan-mas-chatbots-639678"
+  },
+  "conversion_supuesta": "Para el coste por contacto derivado se supone una conversión clic→solicitud del 5-10 % (estimación común a todos los analistas; no hay benchmark colombiano verificado).",
+  "ciudades": "Bogotá concentra la mayor parte de la demanda de servicios profesionales y salud; Medellín, turismo médico; Barranquilla y Cali, aire acondicionado por el clima cálido. No se encontró desglose oficial de empresas por ciudad y sector."
+ }
+}

@@ -1,0 +1,1991 @@
+{
+ "pais": "Portugal",
+ "moneda": "EUR",
+ "cambio": {
+  "eur": 1,
+  "fuente": "moneda local = euro",
+  "fecha": "2026-11-30"
+ },
+ "fecha": "2026-11-30",
+ "metodo_nota": "Fórmula común de METODO.md: 30 % valor/coste del contacto, 20 % capacidad de pago, 20 % urgencia, 15 % tamaño, 15 % facilidad. Cada parte se puntúa de 1 a 10 (ver 'desglose' de cada sector) y se redondea a 1 decimal. Donde falta un dato, la parte correspondiente se puntúa de forma prudente y se dice en 'porque'.",
+ "sectores": [
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "nota": 7.2,
+   "porque": "La urgencia más clara, con clic de 0,70-1,80 € y desplazamientos de urgencia de 80-150 €; el mercado es más pequeño que el español.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 10,
+    "tamano_15": 6,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": "0,70-1,80",
+    "eur": "0,70-1,80",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": false,
+    "nota": "servicios locales urgentes (fontanero, electricista, grúa); ejemplo 'canalizador urgência Braga' 0,90 €"
+   },
+   "ticket": {
+    "local": "25-80 €/h",
+    "eur": null,
+    "fuente": "https://blog.fixo.pt/quanto-custa-canalizador-portugal-tabela-precos",
+    "estimacion": false,
+    "nota": "hora 25-80 € según guías comerciales; urgencia fuera de horario 80-150 € solo el desplazamiento (https://prummo.app/pt/guias/quanto-custa-um-canalizador)"
+   },
+   "valor_cliente": {
+    "local": "80-150",
+    "eur": "80-150",
+    "fuente": "https://prummo.app/pt/guias/quanto-custa-um-canalizador",
+    "estimacion": true,
+    "nota": "una urgencia; sin dato de repetición"
+   },
+   "coste_contacto": {
+    "local": "7-36",
+    "eur": "7-36",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.7-1.8 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 590,
+    "mes_eur": 199,
+    "porque": "Por debajo de España por el ticket; la llamada nocturna atendida paga la cuota."
+   }
+  },
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "nota": 7.1,
+   "porque": "Una venta deja un 4-5 % de comisión (miles de euros) y hay unas 11.574 empresas con licencia; poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin CPC propio con fuente; Bruno Matos sitúa el inmobiliario en la franja media"
+   },
+   "ticket": {
+    "local": "4-5 %",
+    "eur": null,
+    "fuente": "https://www.doutorfinancas.pt/carreira-e-rendimentos/a-comissao-e-cara/",
+    "estimacion": false,
+    "nota": "comisión + IVA (APEMIP, vía Doutor Finanças); media ~5 % según la DECO (https://www.deco.proteste.pt/dinheiro/comprar-vender-casa/noticias/que-deve-saber-antes-contratar-mediadora-imobiliaria)"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "depende del precio de la vivienda"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 11574,
+    "fuente": "https://www.idealista.pt/news/node/61173",
+    "nota": "empresas de mediación con licencia según el presidente del IMPIC citado por idealista; fecha exacta no clara (a finales de 2023 había 9.762 licencias válidas)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Actividad con licencia del IMPIC.",
+   "precio_juan": {
+    "montaje_eur": 1190,
+    "mes_eur": 319,
+    "porque": "Por debajo de España."
+   }
+  },
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "nota": 7.0,
+   "porque": "Instalaciones de 500-4.000 € y reparaciones de ~150 € con clic barato; menos urgencia de calefacción que en España o el Reino Unido.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 7,
+    "tamano_15": 5,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": "0,70-1,80",
+    "eur": "0,70-1,80",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": false,
+    "nota": "servicios locales urgentes (fontanero, electricista, grúa); ejemplo 'canalizador urgência Braga' 0,90 €"
+   },
+   "ticket": {
+    "local": "500-4000",
+    "eur": "500-4000",
+    "fuente": "https://www.zaask.pt/quanto-custa/reparacao-do-ar-condicionado",
+    "estimacion": false,
+    "nota": "instalación por unidad; reparación media 150 € (39-500 €)"
+   },
+   "valor_cliente": {
+    "local": "500-4000",
+    "eur": "500-4000",
+    "fuente": "https://www.zaask.pt/quanto-custa/reparacao-do-ar-condicionado",
+    "estimacion": true,
+    "nota": "venta única + mantenimiento sin dato"
+   },
+   "coste_contacto": {
+    "local": "7-36",
+    "eur": "7-36",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.7-1.8 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Cerca del 80 % de España."
+   }
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "nota": 6.8,
+   "porque": "Reforma integral media de 25.000 € (200-800 €/m²) con clic de obras de ~1,45 €: la mejor relación, pero sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": "1,45",
+    "eur": "1,45",
+    "fuente": "https://www.highlevelmkt.com/quanto-custa-google-ads",
+    "estimacion": false,
+    "nota": "obras, muestra de 8 cuentas"
+   },
+   "ticket": {
+    "local": "5000-100000",
+    "eur": "5000-100000",
+    "fuente": "https://www.zaask.pt/quanto-custa/remodelacoes",
+    "estimacion": false,
+    "nota": "integral media 25.000 €; 200-800 €/m², media 300 €/m²"
+   },
+   "valor_cliente": {
+    "local": "25000",
+    "eur": "25000",
+    "fuente": "https://www.zaask.pt/quanto-custa/remodelacoes",
+    "estimacion": true,
+    "nota": "obra única"
+   },
+   "coste_contacto": {
+    "local": "14-29",
+    "eur": "14-29",
+    "fuente": "https://www.highlevelmkt.com/quanto-custa-google-ads",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.45-1.45 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 1190,
+    "mes_eur": 319,
+    "porque": "Por debajo de España; una obra ganada paga años de cuota."
+   }
+  },
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "nota": 6.7,
+   "porque": "Implante medio de ~1.083 € y clic de 1,20-3,50 € en un sector que facturó 1.875 M€ en 2025, pero ya hay recepcionistas de IA para dentistas (Marta, 199 €).",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 6,
+    "tamano_15": 6,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "1,20-3,50",
+    "eur": "1,20-3,50",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": false,
+    "nota": "dentistas y clínicas; 1-3 € 'salud y estética' (Bruno Matos)"
+   },
+   "ticket": {
+    "local": "1083",
+    "eur": "1083",
+    "fuente": "https://www.123.clinic/pt/pesquisa-clinica/dental-implant/portugal",
+    "estimacion": false,
+    "nota": "media de julio de 2026 en un agregador de clínicas (720-1.500 € en Oporto)"
+   },
+   "valor_cliente": {
+    "local": "1083",
+    "eur": "1083",
+    "fuente": "https://www.123.clinic/pt/pesquisa-clinica/dental-implant/portugal",
+    "estimacion": true,
+    "nota": "un tratamiento"
+   },
+   "coste_contacto": {
+    "local": "12-70",
+    "eur": "12-70",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.2-3.5 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": "https://dinheirovivo.dn.pt/empresas/faturao-das-clnicas-dentrias-cresce-63-em-2025-para-19-mil-milhes-de-euros",
+    "nota": "sin nº de clínicas con fuente; facturación del sector 1.875 M€ en 2025 (Informa D&B)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Hay producto específico para clínicas: Marta (dentales, Starter 199 € + IVA/mes), Loominary (clínicas, alta + cuota, precio a consultar), además de los genéricos (6,99-599 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Publicidad sanitaria regulada por el DL 238/2015 y vigilada por la ERS; datos de salud (RGPD art. 9).",
+   "precio_juan": {
+    "montaje_eur": 1190,
+    "mes_eur": 299,
+    "porque": "Tiene que competir con Marta (199 € + IVA/mes) y Loominary."
+   }
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "nota": 6.6,
+   "porque": "Urgencia máxima y, a diferencia de España, la política de Google no restringe estos anuncios en Portugal; el ticket (60-120 €) es bajo.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 10,
+    "tamano_15": 3,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": "0,70-1,80",
+    "eur": "0,70-1,80",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": false,
+    "nota": "servicios locales urgentes (fontanero, electricista, grúa); ejemplo 'canalizador urgência Braga' 0,90 €"
+   },
+   "ticket": {
+    "local": "60-120",
+    "eur": "60-120",
+    "fuente": "https://vitfix.io/pt/perto-de-mim/serralheiro/",
+    "estimacion": false,
+    "nota": "apertura de puerta; +30-50 % de noche (página de un proveedor)"
+   },
+   "valor_cliente": {
+    "local": "60-120",
+    "eur": "60-120",
+    "fuente": "https://vitfix.io/pt/perto-de-mim/serralheiro/",
+    "estimacion": true,
+    "nota": "servicio único"
+   },
+   "coste_contacto": {
+    "local": "7-36",
+    "eur": "7-36",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.7-1.8 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. La página oficial de Google solo restringe la cerrajería en EE. UU., Canadá y España.",
+   "precio_juan": {
+    "montaje_eur": 390,
+    "mes_eur": 149,
+    "porque": "Ticket bajo."
+   }
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "nota": 6.4,
+   "porque": "Sistemas de 3 kWp a 4.000-6.000 € y pocas barreras, pero sin urgencia ni CPC propio.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "4000-6000",
+    "eur": "4000-6000",
+    "fuente": "https://simula.pt/simuladores/simulador_paineis_solares",
+    "estimacion": false,
+    "nota": "3 kWp sin batería, llave en mano; 4.500-6.000 € según 4gnews (https://4gnews.pt/vais-instalar-paineis-solares-fizemos-as-contas-antes-de-gastares-dinheiro/)"
+   },
+   "valor_cliente": {
+    "local": "4000-6000",
+    "eur": "4000-6000",
+    "fuente": "https://simula.pt/simuladores/simulador_paineis_solares",
+    "estimacion": true,
+    "nota": "venta única"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 1190,
+    "mes_eur": 319,
+    "porque": "Por debajo de España."
+   }
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "nota": 6.3,
+   "porque": "Clic medido de 1,53 € (muestra pequeña) y urgencias reales, pero sin precio ni número de empresas con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 7,
+    "tamano_15": 6,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": "1,53",
+    "eur": "1,53",
+    "fuente": "https://www.highlevelmkt.com/quanto-custa-google-ads",
+    "estimacion": false,
+    "nota": "media de electricistas en una muestra de 8 cuentas"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "15-31",
+    "eur": "15-31",
+    "fuente": "https://www.highlevelmkt.com/quanto-custa-google-ads",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.53-1.53 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 149,
+    "porque": "Por debajo de España."
+   }
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "nota": 6.1,
+   "porque": "Urgencia alta y clic barato (0,70-1,80 €), pero la reparación media es de solo 85 € y el mercado es pequeño.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 9,
+    "tamano_15": 3,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": "0,70-1,80",
+    "eur": "0,70-1,80",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": false,
+    "nota": "servicios locales urgentes (fontanero, electricista, grúa); ejemplo 'canalizador urgência Braga' 0,90 €"
+   },
+   "ticket": {
+    "local": "39-260",
+    "eur": "39-260",
+    "fuente": "https://www.zaask.pt/quanto-custa/reparacao-de-maquina-de-lavar-roupa",
+    "estimacion": false,
+    "nota": "lavadora, media 85 €"
+   },
+   "valor_cliente": {
+    "local": "85",
+    "eur": "85",
+    "fuente": "https://www.zaask.pt/quanto-custa/reparacao-de-maquina-de-lavar-roupa",
+    "estimacion": true,
+    "nota": "servicio único"
+   },
+   "coste_contacto": {
+    "local": "7-36",
+    "eur": "7-36",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.7-1.8 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 390,
+    "mes_eur": 149,
+    "porque": "Cerca del 80 % del precio de España: tickets más bajos y competencia desde 6,99-99 €/mes."
+   }
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "nota": 5.9,
+   "porque": "Casos de alto valor, pero el clic jurídico es el más caro (1,80-8 €) y no hay ticket ni censo con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 6,
+    "tamano_15": 6,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "1,80-4,50",
+    "eur": "1,80-4,50",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": false,
+    "nota": "servicios profesionales B2C; 3-8 € 'legal y consultoría' (Bruno Matos); 2-6 € (3Hash)"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "18-90",
+    "eur": "18-90",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.8-4.5 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Publicidad de abogados limitada por el Estatuto de la Ordem dos Advogados (no verificado en detalle).",
+   "precio_juan": {
+    "montaje_eur": 1190,
+    "mes_eur": 299,
+    "porque": "Por debajo de España."
+   }
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "nota": 5.7,
+   "porque": "Servicio recurrente con llamadas de familias, pero sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 6,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Datos de salud de personas vulnerables.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "nota": 5.7,
+   "porque": "Obras de valor medio-alto sin barreras, pero sin precios ni censo con fuente en Portugal.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "nota": 5.6,
+   "porque": "Muchos talleres y llamadas para citas, pero sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 6,
+    "tamano_15": 6,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 149,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "nota": 5.4,
+   "porque": "Urgencia media, pero sin precios ni número de empresas con fuente: nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 7,
+    "tamano_15": 3,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": "0,70-1,80",
+    "eur": "0,70-1,80",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": false,
+    "nota": "servicios locales urgentes (fontanero, electricista, grúa); ejemplo 'canalizador urgência Braga' 0,90 €"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "7-36",
+    "eur": "7-36",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.7-1.8 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 390,
+    "mes_eur": 149,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "nota": 5.4,
+   "porque": "Hay urgencias, pero sin precios ni censo con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 7,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 390,
+    "mes_eur": 119,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "nota": 5.4,
+   "porque": "Clientes recurrentes pero sin urgencia; sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "nota": 5.4,
+   "porque": "Mudanzas a 37,5 €/hora de media y sin barreras, pero mercado pequeño.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 5,
+    "tamano_15": 4,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "37,5 €/h",
+    "eur": null,
+    "fuente": "https://www.zaask.pt/quanto-custa/casa",
+    "estimacion": false,
+    "nota": "media nacional de empresas de mudanzas"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 149,
+    "porque": "Por debajo de España."
+   }
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "nota": 5.3,
+   "porque": "Venta de valor alto pero con CRM y portales ya implantados; sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "Bruno Matos sitúa automoción en la franja alta, sin cifra extraída"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 1190,
+    "mes_eur": 299,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "nota": 5.1,
+   "porque": "La grúa es urgente y el clic barato, pero deciden las aseguradoras y no hay datos de ticket.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 8,
+    "tamano_15": 3,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "0,70-1,80",
+    "eur": "0,70-1,80",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": false,
+    "nota": "servicios locales urgentes (fontanero, electricista, grúa); ejemplo 'canalizador urgência Braga' 0,90 €"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "7-36",
+    "eur": "7-36",
+    "fuente": "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.7-1.8 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Aseguradoras y asistencia en carretera canalizan el trabajo.",
+   "precio_juan": {
+    "montaje_eur": 390,
+    "mes_eur": 149,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "nota": 5.0,
+   "porque": "Clic de salud y estética de 1-3 €, pero sin precios ni censo con fuente y con publicidad sanitaria regulada.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "1-3",
+    "eur": "1-3",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": false,
+    "nota": "salud y estética"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "10-60",
+    "eur": "10-60",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": true,
+    "nota": "estimación: CPC 1-3 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Hay producto específico para clínicas: Marta (dentales, Starter 199 € + IVA/mes), Loominary (clínicas, alta + cuota, precio a consultar), además de los genéricos (6,99-599 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Publicidad sanitaria regulada por el DL 238/2015 y vigilada por la ERS; datos de salud (RGPD art. 9).",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "nota": 5.0,
+   "porque": "Mercado estacional pequeño, sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 4,
+    "tamano_15": 3,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "nota": 5.0,
+   "porque": "Bodas (también de extranjeros) de valor alto, pero sin urgencia ni datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 2,
+    "tamano_15": 4,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "nota": 4.8,
+   "porque": "Mucho turismo, pero las reservas ya pasan por plataformas; clic de 0,50-1,50 €.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "0,50-1,50",
+    "eur": "0,50-1,50",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": false,
+    "nota": "restauración y hostelería"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "5-30",
+    "eur": "5-30",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.5-1.5 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "nota": 4.7,
+   "porque": "Cuotas mensuales recurrentes, pero sin datos con fuente y sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "nota": 4.7,
+   "porque": "Venta regulada (ASF) y sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 4,
+    "tamano_15": 4,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Distribución de seguros regulada por la ASF.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "nota": 4.7,
+   "porque": "Limpieza recurrente pero barata (8-25 €/h, ~12 €).",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "8-25 €/h",
+    "eur": null,
+    "fuente": "https://www.zaask.pt/quanto-custa/limpeza-de-apartamento",
+    "estimacion": false,
+    "nota": "media ~12 €/h; empresas 16,5 €/h (https://www.zaask.pt/quanto-custa/casa)"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 149,
+    "porque": "Ticket bajo."
+   }
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "nota": 4.6,
+   "porque": "Sin datos con fuente y sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Hay producto específico para clínicas: Marta (dentales, Starter 199 € + IVA/mes), Loominary (clínicas, alta + cuota, precio a consultar), además de los genéricos (6,99-599 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Los audífonos son producto sanitario.",
+   "precio_juan": {
+    "montaje_eur": 790,
+    "mes_eur": 229,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "nota": 4.4,
+   "porque": "Sesiones baratas y poca urgencia; sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 4,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "1-3",
+    "eur": "1-3",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": false,
+    "nota": "salud y estética"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "10-60",
+    "eur": "10-60",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": true,
+    "nota": "estimación: CPC 1-3 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Hay producto específico para clínicas: Marta (dentales, Starter 199 € + IVA/mes), Loominary (clínicas, alta + cuota, precio a consultar), además de los genéricos (6,99-599 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Publicidad sanitaria regulada por el DL 238/2015 y vigilada por la ERS; datos de salud (RGPD art. 9).",
+   "precio_juan": {
+    "montaje_eur": 390,
+    "mes_eur": 119,
+    "porque": "Prudente: faltan datos."
+   }
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "nota": 4.4,
+   "porque": "El carné B cuesta 375-920 €, la mitad que en España, y no hay urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "375-920",
+    "eur": "375-920",
+    "fuente": "https://postal.pt/nacional/tirar-carta-de-conducao-pode-custar-entre-375-e-920-euros/",
+    "estimacion": false,
+    "nota": "estudio de la DECO citado por Postal, sin suspensos"
+   },
+   "valor_cliente": {
+    "local": "375-920",
+    "eur": "375-920",
+    "fuente": "https://postal.pt/nacional/tirar-carta-de-conducao-pode-custar-entre-375-e-920-euros/",
+    "estimacion": true,
+    "nota": "alumno único"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 149,
+    "porque": "Ticket bajo."
+   }
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "nota": 4.1,
+   "porque": "Ticket y margen bajos.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 2,
+    "urgencia_20": 5,
+    "tamano_15": 4,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 290,
+    "mes_eur": 79,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "nota": 4.0,
+   "porque": "Muchos salones, pero ticket bajo y citas ya resueltas con apps.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 2,
+    "urgencia_20": 3,
+    "tamano_15": 7,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 290,
+    "mes_eur": 69,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "nota": 3.9,
+   "porque": "Pocas comercializadoras, grandes y reguladas (ERSE, ANACOM).",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 4,
+    "tamano_15": 2,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "No investigado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Sectores regulados por la ERSE y la ANACOM. La Ley 10/2025 española no se aplica en Portugal.",
+   "precio_juan": {
+    "montaje_eur": null,
+    "mes_eur": null,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "nota": 3.7,
+   "porque": "Cuota baja y ninguna urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 2,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 390,
+    "mes_eur": 119,
+    "porque": "No prioritario."
+   }
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "nota": 3.6,
+   "porque": "Ticket bajo y reservas ya online.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "0,50-1,50",
+    "eur": "0,50-1,50",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": false,
+    "nota": "restauración y hostelería"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "5-30",
+    "eur": "5-30",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.5-1.5 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos con precio público: BeepSweep (desde 6,99 €/mes), Astraqom (40,50 €/mes, 150 min), Stalker.ia (79-99 €/mes), aireceptionist.pt (199-299 €/mes + alta), VoiceFleet (299-599 €/mes). Precios de páginas comerciales.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos.",
+   "precio_juan": {
+    "montaje_eur": 290,
+    "mes_eur": 69,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "nota": 3.5,
+   "porque": "Datos de salud mental y riesgo ante una crisis: mal encaje para la voz automática.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": "1-3",
+    "eur": "1-3",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": false,
+    "nota": "salud y estética"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "10-60",
+    "eur": "10-60",
+    "fuente": "https://obruno.pt/ferramentas/benchmarks-ads",
+    "estimacion": true,
+    "nota": "estimación: CPC 1-3 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "el INE portugués publica empresas por subclase CAE, pero su base de datos no se pudo abrir en esta sesión (1.593.415 empresas en total en 2024)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Hay producto específico para clínicas: Marta (dentales, Starter 199 € + IVA/mes), Loominary (clínicas, alta + cuota, precio a consultar), además de los genéricos (6,99-599 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Publicidad sanitaria regulada por el DL 238/2015 y vigilada por la ERS; datos de salud (RGPD art. 9). Protocolo de crisis obligatorio.",
+   "precio_juan": {
+    "montaje_eur": 390,
+    "mes_eur": 119,
+    "porque": "No se recomienda."
+   }
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "nota": 2.6,
+   "porque": "Solo 308 municipios y contratación pública lenta.",
+   "desglose": {
+    "valor_vs_coste_30": 2,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 2,
+    "facilidad_15": 2
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "negocios": {
+    "valor": 308,
+    "fuente": "División administrativa de Portugal (CAOP, DGT)",
+    "nota": "número de municipios conocido; no se abrió la fuente en esta sesión"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "No investigado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (desde el 2-8-2026; multas de hasta 15 M€ o el 3 %). RGPD y CNPD para grabar llamadas (no investigado en detalle). Todo en portugués de Portugal: conocimiento y voz nuevos. Código dos Contratos Públicos (contratación pública).",
+   "precio_juan": {
+    "montaje_eur": null,
+    "mes_eur": null,
+    "porque": "No se recomienda."
+   }
+  }
+ ],
+ "top5": "Fontanería (7,2) gana porque es la urgencia más clara y el clic urgente cuesta solo 0,70-1,80 €. Inmobiliarias (7,1) por la comisión del 4-5 % de cada venta captada y unas 11.574 empresas con licencia. Aire acondicionado y calderas (7,0) y reformas (6,8) por tickets de 500-4.000 € y ~25.000 € con clic barato, y clínicas dentales (6,7) por el implante (~1.083 €), aunque ya existe IA dental (Marta, 199 €/mes). En general las notas son algo más bajas que en España por tickets menores, mercado más pequeño y menos datos con fuente; la cerrajería sube a 6,6 porque Google no restringe sus anuncios en Portugal.",
+ "fuentes": [
+  "https://3hash.pt/blog-3hash/google-ads-preco-portugal-2026",
+  "https://4gnews.pt/vais-instalar-paineis-solares-fizemos-as-contas-antes-de-gastares-dinheiro/",
+  "https://aireceptionist.pt/precos",
+  "https://astraqom.com/pt/portugal/recepcionista-virtual",
+  "https://beepsweep.com/pt/blog/recepcionista-virtual-com-ia/",
+  "https://blog.fixo.pt/quanto-custa-canalizador-portugal-tabela-precos",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2015-70686132",
+  "https://dinheirovivo.dn.pt/empresas/faturao-das-clnicas-dentrias-cresce-63-em-2025-para-19-mil-milhes-de-euros",
+  "https://loominary.pt/assistente-virtual-clinicas",
+  "https://marta-atende.pt/",
+  "https://obruno.pt/ferramentas/benchmarks-ads",
+  "https://payoffmarketing.pt/blog/quanto-investir-google-ads-guia-pme",
+  "https://postal.pt/nacional/tirar-carta-de-conducao-pode-custar-entre-375-e-920-euros/",
+  "https://prummo.app/pt/guias/quanto-custa-um-canalizador",
+  "https://simula.pt/simuladores/simulador_paineis_solares",
+  "https://stalkeragent.pt/",
+  "https://support.google.com/adspolicy/answer/13527633?hl=en",
+  "https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/",
+  "https://vitfix.io/pt/perto-de-mim/serralheiro/",
+  "https://voicefleet.ai/blog/recepcionista-ia-empresas-portugal",
+  "https://www.123.clinic/pt/pesquisa-clinica/dental-implant/portugal",
+  "https://www.deco.proteste.pt/dinheiro/comprar-vender-casa/noticias/que-deve-saber-antes-contratar-mediadora-imobiliaria",
+  "https://www.doutorfinancas.pt/carreira-e-rendimentos/a-comissao-e-cara/",
+  "https://www.highlevelmkt.com/quanto-custa-google-ads",
+  "https://www.idealista.pt/news/node/61173",
+  "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_base_dados",
+  "https://www.zaask.pt/quanto-custa/casa",
+  "https://www.zaask.pt/quanto-custa/limpeza-de-apartamento",
+  "https://www.zaask.pt/quanto-custa/remodelacoes",
+  "https://www.zaask.pt/quanto-custa/reparacao-de-maquina-de-lavar-roupa",
+  "https://www.zaask.pt/quanto-custa/reparacao-do-ar-condicionado"
+ ]
+}

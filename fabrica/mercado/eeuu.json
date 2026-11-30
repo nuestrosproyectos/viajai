@@ -1,0 +1,2117 @@
+{
+ "pais": "Estados Unidos (mercado hispano)",
+ "moneda": "USD",
+ "cambio": {
+  "eur": 0.90858,
+  "fuente": "https://therighttrader.com/convert/usd-to-eur",
+  "fecha": "2026-11-17",
+  "nota": "1 USD = 0,90858 EUR (≈ 1,10 USD por euro, mid-market 17-11-2026); Trading Economics sitúa el euro por debajo de 1,10 USD el 16-11-2026."
+ },
+ "fecha": "2026-11-30",
+ "metodo_nota": "Fórmula común de METODO.md: 30 % valor/coste del contacto, 20 % capacidad de pago, 20 % urgencia, 15 % tamaño, 15 % facilidad. Cada parte se puntúa de 1 a 10 (ver 'desglose' de cada sector) y se redondea a 1 decimal. Donde falta un dato, la parte correspondiente se puntúa de forma prudente y se dice en 'porque'. Coste por contacto sin dato publicado = CPC ÷ conversión supuesta del 5-10 % (estimación), igual que el otro analista.",
+ "sectores": [
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "nota": 7.7,
+   "porque": "Lead de 73 USD frente a tratamientos de miles de dólares, consultas con dinero y unos 180.000 consultorios; HIPAA y competencia moderada.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 9,
+    "urgencia_20": 6,
+    "tamano_15": 8,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://www.wordstream.com/blog/2025-google-ads-benchmarks",
+    "estimacion": false,
+    "nota": "Dentists & Dental Services (2025); LocaliQ da 7,03 USD para odontología general."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "72,97 USD",
+    "eur": "66,30 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false,
+    "nota": "Edición 2026; LocaliQ da 84,77 USD para odontología general."
+   },
+   "negocios": {
+    "valor": 180742,
+    "fuente": "https://www.ibisworld.com/united-states/number-of-businesses/dental-offices/1557/",
+    "nota": "Estimación privada de IBISWorld para 2026 (no es dato del Census)."
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). Información sanitaria protegida por HIPAA (contrato BAA con el proveedor de IA; norma conocida, no revisada en esta búsqueda).",
+   "precio_juan": {
+    "montaje_eur": 1363,
+    "mes_eur": 363,
+    "montaje_local": "1.500 USD",
+    "mes_local": "400 USD",
+    "porque": "Por encima de Rosie/My AI Front Desk (49–149 USD) y de Smith.ai IA (150 USD) porque incluye web, español nativo y cierre de cita; muy por debajo de una recepcionista bilingüe (3.500–6.100 USD/mes con cargas, según usecarly)."
+   }
+  },
+  {
+   "id": 37,
+   "nombre": "Tejados y canalones (roofing)",
+   "nota": 7.3,
+   "porque": "Tejados: el lead más caro del hogar (228 USD), pero con obras de miles de dólares y urgencia tras tormentas en Texas y Florida; sin ticket verificado.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 9,
+    "urgencia_20": 7,
+    "tamano_15": 6,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "10,70 USD",
+    "eur": "9,72 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": false
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "228,15 USD",
+    "eur": "207 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": false,
+    "nota": "El CPL más caro de los servicios del hogar."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio. Avoca vende IA de voz a empresas del hogar con ServiceTitan, Housecall Pro o FieldRoutes (precio solo bajo presupuesto).",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 1363,
+    "mes_eur": 363,
+    "montaje_local": "1.500 USD",
+    "mes_local": "400 USD",
+    "porque": "Por encima de Rosie/My AI Front Desk (49–149 USD) y de Smith.ai IA (150 USD) porque incluye web, español nativo y cierre de cita; muy por debajo de una recepcionista bilingüe (3.500–6.100 USD/mes con cargas, según usecarly)."
+   }
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "nota": 7.1,
+   "porque": "Casos de miles de dólares (lesiones, inmigración, familia) y despachos con dinero, pero el lead más caro (131,63 USD) y reglas estrictas de captación.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 9,
+    "urgencia_20": 6,
+    "tamano_15": 8,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": "9,87 USD",
+    "eur": "8,97 €",
+    "fuente": "https://localiq.com/blog/search-advertising-benchmarks/",
+    "estimacion": false,
+    "nota": "Attorneys & Legal Services, edición 2026 (2025: 8,58 USD)."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "131,63 USD",
+    "eur": "120 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio. Smith.ai, con años en el sector legal, ofrece IA desde 150 USD/mes y recepcionistas humanas de 300–2.100 USD/mes.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). Reglas de publicidad y captación de cada State Bar (no revisadas); riesgo de práctica no autorizada del derecho si la IA da consejo legal.",
+   "precio_juan": {
+    "montaje_eur": 1363,
+    "mes_eur": 363,
+    "montaje_local": "1.500 USD",
+    "mes_local": "400 USD",
+    "porque": "Por encima de Rosie/My AI Front Desk (49–149 USD) y de Smith.ai IA (150 USD) porque incluye web, español nativo y cierre de cita; muy por debajo de una recepcionista bilingüe (3.500–6.100 USD/mes con cargas, según usecarly)."
+   }
+  },
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "nota": 6.8,
+   "porque": "Urgencia alta en verano en Texas, Arizona y Florida, contratos de mantenimiento recurrentes y mercado grande; mucha competencia de IA específica.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 8,
+    "tamano_15": 8,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "Mediana de todos los servicios del hogar (LocaliQ, 3.211 campañas, abr-2024 a mar-2025); no hay dato propio del oficio."
+   },
+   "ticket": {
+    "local": "250–350 USD",
+    "eur": "227–318 €",
+    "fuente": "https://www.angi.com/articles/ac-service-cost.htm",
+    "estimacion": false,
+    "nota": "Mantenimiento medio 250 USD (2026); reparación media 350 USD (100–2.000+), según Angi."
+   },
+   "valor_cliente": {
+    "local": "600–2.000 USD",
+    "eur": "545–1.817 €",
+    "fuente": "estimación: mantenimiento anual + reparaciones; la sustitución del equipo dispara el valor",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": "127,74 USD",
+    "eur": "116 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": false,
+    "nota": "Instalación/reparación de aire acondicionado; calefacción: 129,02 USD."
+   },
+   "negocios": {
+    "valor": 109601,
+    "fuente": "https://ctacquisitions.com/guides/home-services-market-size-statistics-2026/",
+    "nota": "Compartido con fontanería (NAICS 238220, CBP 2022 según fuente secundaria)."
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio. Avoca vende IA de voz a empresas del hogar con ServiceTitan, Housecall Pro o FieldRoutes (precio solo bajo presupuesto).",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "nota": 6.7,
+   "porque": "Urgencia máxima y mercado enorme (unos 110.000 contratistas en NAICS 238220), pero el lead cuesta 129 USD frente a 341 USD de ticket y es el nicho donde más compite la IA (Avoca, Rosie).",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 9,
+    "tamano_15": 8,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "Mediana de todos los servicios del hogar (LocaliQ, 3.211 campañas, abr-2024 a mar-2025); no hay dato propio del oficio."
+   },
+   "ticket": {
+    "local": "341 USD",
+    "eur": "310 €",
+    "fuente": "https://angi.com/articles/plumber-cost.htm",
+    "estimacion": false,
+    "nota": "Media nacional de una reparación en 2026 (94.386 proyectos); la mayoría paga 182–501 USD."
+   },
+   "valor_cliente": {
+    "local": "682–1.023 USD",
+    "eur": "620–929 €",
+    "fuente": "estimación: 2–3 trabajos por cliente a lo largo de los años",
+    "estimacion": true
+   },
+   "coste_contacto": {
+    "local": "129,02 USD",
+    "eur": "117 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": false,
+    "nota": "CPL mediano de fontanería (LocaliQ 2025)."
+   },
+   "negocios": {
+    "valor": 109601,
+    "fuente": "https://ctacquisitions.com/guides/home-services-market-size-statistics-2026/",
+    "nota": "Fontanería + calefacción + aire acondicionado (NAICS 238220), County Business Patterns 2022 según fuente secundaria; Palanor da 111.207 para CBP 2023. No se separa la parte hispana."
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio. Avoca vende IA de voz a empresas del hogar con ServiceTitan, Housecall Pro o FieldRoutes (precio solo bajo presupuesto).",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "nota": 6.6,
+   "porque": "Urgencias de mascotas con clic de 4,06 USD; sin ticket ni censo verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 8,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "4,06 USD",
+    "eur": "3,69 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false,
+    "nota": "Animals & Pets."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "40,60–81,20 USD",
+    "eur": "36,89–73,78 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "nota": 6.6,
+   "porque": "Un vendedor captado deja una comisión de miles de dólares por un lead de 102,51 USD; poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 4,
+    "tamano_15": 7,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "3,22 USD",
+    "eur": "2,93 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false,
+    "nota": "Real Estate; la subida interanual más fuerte (+27,27 %)."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "102,51 USD",
+    "eur": "93,14 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). Si Andrés llama o envía SMS a propietarios, TCPA y listas Do-Not-Call.",
+   "precio_juan": {
+    "montaje_eur": 1363,
+    "mes_eur": 363,
+    "montaje_local": "1.500 USD",
+    "mes_local": "400 USD",
+    "porque": "Por encima de Rosie/My AI Front Desk (49–149 USD) y de Smith.ai IA (150 USD) porque incluye web, español nativo y cierre de cita; muy por debajo de una recepcionista bilingüe (3.500–6.100 USD/mes con cargas, según usecarly)."
+   }
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "nota": 6.5,
+   "porque": "El lead más barato del estudio (29,96 USD) y clientes que repiten; ticket y censo no verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 6,
+    "tamano_15": 7,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "4,35 USD",
+    "eur": "3,95 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false,
+    "nota": "Automotive — Repair, Service & Parts."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "29,96 USD",
+    "eur": "27,22 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false,
+    "nota": "Uno de los CPL más bajos de todo el estudio."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "nota": 6.4,
+   "porque": "Clic caro (12,18 USD) pero lead de 93,69 USD y averías urgentes; sin ticket verificado.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 8,
+    "tamano_15": 6,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "12,18 USD",
+    "eur": "11,07 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": false,
+    "nota": "El CPC más alto de los servicios del hogar."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "93,69 USD",
+    "eur": "85,12 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": false
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio. Avoca vende IA de voz a empresas del hogar con ServiceTitan, Housecall Pro o FieldRoutes (precio solo bajo presupuesto).",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "nota": 6.3,
+   "porque": "Las familias llaman con prisa y comparan, pero no hay CPC ni censo verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 7,
+    "tamano_15": 6,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). HIPAA si se trata información sanitaria.",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "nota": 6.2,
+   "porque": "Ticket alto con lead de 90,92 USD, pero poca urgencia y sin precio medio verificado.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 4,
+    "tamano_15": 7,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://www.wordstream.com/blog/2025-google-ads-benchmarks",
+    "estimacion": false,
+    "nota": "Home & Home Improvement (2025)."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "90,92 USD",
+    "eur": "82,61 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false,
+    "nota": "Home & Home Improvement, edición 2026."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "nota": 6.2,
+   "porque": "Grúa y pinchazo son urgencias puras con clic barato, sin datos propios verificados.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 9,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "4,35 USD",
+    "eur": "3,95 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": true,
+    "nota": "Se aplica el de reparación de automóviles."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "43,50–87,00 USD",
+    "eur": "39,52–79,05 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "nota": 6.2,
+   "porque": "Ticket muy alto y paciente que paga en efectivo, pero lead de 102,51 USD, poca urgencia y HIPAA.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 9,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "102,51 USD",
+    "eur": "93,14 €",
+    "fuente": "https://localiq.com/blog/healthcare-search-advertising-benchmarks/",
+    "estimacion": false,
+    "nota": "Cirugía plástica y estética; dermatología 18,54 USD."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). HIPAA; publicidad médica regulada por cada estado (no revisado).",
+   "precio_juan": {
+    "montaje_eur": 1363,
+    "mes_eur": 363,
+    "montaje_local": "1.500 USD",
+    "mes_local": "400 USD",
+    "porque": "Por encima de Rosie/My AI Front Desk (49–149 USD) y de Smith.ai IA (150 USD) porque incluye web, español nativo y cierre de cita; muy por debajo de una recepcionista bilingüe (3.500–6.100 USD/mes con cargas, según usecarly)."
+   }
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "nota": 6.0,
+   "porque": "Lead barato (32,79 USD) y paciente que repite sesiones; urgencia media.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 5,
+    "tamano_15": 6,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "32,79 USD",
+    "eur": "29,79 €",
+    "fuente": "https://localiq.com/blog/healthcare-search-advertising-benchmarks/",
+    "estimacion": false
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). HIPAA.",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "nota": 5.9,
+   "porque": "Urgencia absoluta, pero el ticket (168 USD) apenas dobla el coste de un lead del hogar (≈91 USD).",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 10,
+    "tamano_15": 5,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "Mediana de todos los servicios del hogar (LocaliQ, 3.211 campañas, abr-2024 a mar-2025); no hay dato propio del oficio."
+   },
+   "ticket": {
+    "local": "168 USD",
+    "eur": "153 €",
+    "fuente": "https://angi.com/articles/your-locksmith-needs-information.htm",
+    "estimacion": false,
+    "nota": "Media nacional 2026 (16.505 proyectos)."
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "90,92 USD",
+    "eur": "82,61 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "CPL mediano de servicios del hogar; no hay dato propio del oficio."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "nota": 5.8,
+   "porque": "Urgencia media y clic del hogar de 7,85 USD, sin precio ni censo propios verificados; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 7,
+    "tamano_15": 5,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "Mediana de todos los servicios del hogar (LocaliQ, 3.211 campañas, abr-2024 a mar-2025); no hay dato propio del oficio."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "90,92 USD",
+    "eur": "82,61 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "CPL mediano de servicios del hogar; no hay dato propio del oficio."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio. Avoca vende IA de voz a empresas del hogar con ServiceTitan, Housecall Pro o FieldRoutes (precio solo bajo presupuesto).",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "nota": 5.8,
+   "porque": "Urgencia media-alta y contratos recurrentes; solo hay un precio «desde» 186 USD y el CPC es del hogar en general.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 7,
+    "tamano_15": 5,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "Mediana de todos los servicios del hogar (LocaliQ, 3.211 campañas, abr-2024 a mar-2025); no hay dato propio del oficio."
+   },
+   "ticket": {
+    "local": "186 USD",
+    "eur": "169 €",
+    "fuente": "https://www.angi.com/landing/homepage-web-app",
+    "estimacion": true,
+    "nota": "Precio «desde» que muestra Angi en su portada, no una media."
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "90,92 USD",
+    "eur": "82,61 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "CPL mediano de servicios del hogar; no hay dato propio del oficio."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "nota": 5.6,
+   "porque": "Sin CPC verificado para Travel en WordStream 2026; reservas dominadas por las OTA; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 5,
+    "tamano_15": 6,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "nota": 5.6,
+   "porque": "Lead barato (30,88 USD en oftalmología) y producto con margen, pero sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "30,88 USD",
+    "eur": "28,06 €",
+    "fuente": "https://localiq.com/blog/healthcare-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "Se aplica el CPL de oftalmología."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). HIPAA.",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "nota": 5.5,
+   "porque": "Lead barato (39,25 USD) y muchísimos salones hispanos, pero ticket y capacidad de pago bajos.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 9,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "4,62 USD",
+    "eur": "4,20 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false,
+    "nota": "Beauty & Personal Care (tabla de terceros)."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "39,25 USD",
+    "eur": "35,66 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": false
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "nota": 5.4,
+   "porque": "Ticket alto pero sin CPC ni precios verificados en esta búsqueda; venta muy agresiva y regulada por telemarketing; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 1363,
+    "mes_eur": 363,
+    "montaje_local": "1.500 USD",
+    "mes_local": "400 USD",
+    "porque": "Por encima de Rosie/My AI Front Desk (49–149 USD) y de Smith.ai IA (150 USD) porque incluye web, español nativo y cierre de cita; muy por debajo de una recepcionista bilingüe (3.500–6.100 USD/mes con cargas, según usecarly)."
+   }
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "nota": 5.4,
+   "porque": "Sin datos verificados; urgencia media.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 5,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "nota": 5.4,
+   "porque": "Ticket muy alto pero poca urgencia, CRM de marca y sin CPC verificado.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 1363,
+    "mes_eur": 363,
+    "montaje_local": "1.500 USD",
+    "mes_local": "400 USD",
+    "porque": "Por encima de Rosie/My AI Front Desk (49–149 USD) y de Smith.ai IA (150 USD) porque incluye web, español nativo y cierre de cita; muy por debajo de una recepcionista bilingüe (3.500–6.100 USD/mes con cargas, según usecarly)."
+   }
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "nota": 5.2,
+   "porque": "Estacional (Florida, Arizona, Texas) y sin datos propios.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 4,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "Mediana de todos los servicios del hogar (LocaliQ, 3.211 campañas, abr-2024 a mar-2025); no hay dato propio del oficio."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "90,92 USD",
+    "eur": "82,61 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "CPL mediano de servicios del hogar; no hay dato propio del oficio."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "nota": 5.1,
+   "porque": "Preparadores de impuestos y contables: estacional y sin datos verificados; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "nota": 5.1,
+   "porque": "Clic de 4,81 USD con conversión alta (13,14 %), pero poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "4,81 USD",
+    "eur": "4,37 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": true,
+    "nota": "Education & Instruction según tabla de terceros; conversión del 13,14 %."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "48,10–96,20 USD",
+    "eur": "43,70–87,41 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "nota": 5.1,
+   "porque": "Clic del hogar y servicio recurrente, pero ticket bajo y sin datos propios.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "Mediana de todos los servicios del hogar (LocaliQ, 3.211 campañas, abr-2024 a mar-2025); no hay dato propio del oficio."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "90,92 USD",
+    "eur": "82,61 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "CPL mediano de servicios del hogar; no hay dato propio del oficio."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "nota": 5.0,
+   "porque": "Sin datos verificados; poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "nota": 5.0,
+   "porque": "Sin CPC verificado en esta búsqueda; actividad regulada por estado y llamadas salientes bajo la TCPA.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). Licencia de agente por estado; TCPA en llamadas salientes.",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "nota": 5.0,
+   "porque": "Ticket alto, pero sin urgencia y sin datos propios.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 2,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "7,85 USD",
+    "eur": "7,13 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "Mediana de todos los servicios del hogar (LocaliQ, 3.211 campañas, abr-2024 a mar-2025); no hay dato propio del oficio."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "90,92 USD",
+    "eur": "82,61 €",
+    "fuente": "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+    "estimacion": true,
+    "nota": "CPL mediano de servicios del hogar; no hay dato propio del oficio."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "nota": 4.9,
+   "porque": "Mercado enorme pero ticket bajo y ya hay IA de pedidos telefónicos (y demandas CIPA contra ConverseNow, que atiende pizzerías).",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 6,
+    "tamano_15": 9,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio. ConverseNow y otros ya automatizan pedidos por voz en restaurantes.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "nota": 4.9,
+   "porque": "Ticket bajo; sin datos.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 6,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "nota": 4.8,
+   "porque": "Sin datos propios; poca urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "4,81 USD",
+    "eur": "4,37 €",
+    "fuente": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+    "estimacion": true,
+    "nota": "Education & Instruction según tabla de terceros que cita WordStream 2026."
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "48,10–96,20 USD",
+    "eur": "43,70–87,41 €",
+    "fuente": "derivado del cpc de este sector",
+    "estimacion": true,
+    "nota": "estimación: CPC ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 454,
+    "mes_eur": 136,
+    "montaje_local": "500 USD",
+    "mes_local": "150 USD",
+    "porque": "Precio de entrada similar a Smith.ai IA (150 USD/mes); hay que competir con planes de 29–99 USD."
+   }
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "nota": 4.8,
+   "porque": "Sin datos; decisión lenta.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí).",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "nota": 4.5,
+   "porque": "El lead más caro de salud (141,17 USD), con HIPAA y riesgo alto si la IA atiende una crisis.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 5,
+    "tamano_15": 6,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": "4,22 USD",
+    "eur": "3,83 €",
+    "fuente": "https://www.webtonic.io/blog/mental-health-and-counseling-google-ads-statistics",
+    "estimacion": false
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "141,17 USD",
+    "eur": "128 €",
+    "fuente": "https://localiq.com/blog/healthcare-search-advertising-benchmarks/",
+    "estimacion": false,
+    "nota": "Conversión de solo 1,85 %, la más baja de las 16 especialidades."
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "media",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). HIPAA; riesgo reputacional y clínico.",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "nota": 3.9,
+   "porque": "Mercado de grandes operadoras y llamadas de venta bajo la TCPA.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 3,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). TCPA y Do-Not-Call.",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "nota": 3.5,
+   "porque": "Ayuntamientos: compras públicas lentas y fuera del foco de negocios hispanos.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 4,
+    "tamano_15": 3,
+    "facilidad_15": 2
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial encontrada"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "En EE. UU. el mercado de recepcionistas de IA está saturado y es barato: Dialzara (desde 29 USD/mes, 60 min), Rosie (desde 49 USD/mes, 250 min), My AI Front Desk (99 USD/mes, 200 min) y Smith.ai IA (150 USD/mes, 75 llamadas); bilingües, como Allo, desde 18 USD por usuario y mes. La ventaja de Juan es el español nativo y la web con cierre de cita, no el precio.",
+   "barreras": "California: la CIPA §632 exige el consentimiento de todas las partes para grabar, y en ConverseNow (11-08-2025) un juez federal no desestimó una demanda contra un proveedor de IA de voz. La FCC (FCC-24-17, 08-02-2024) considera «artificiales» bajo la TCPA las voces de IA: las llamadas salientes necesitan consentimiento previo. Florida e Illinois también exigen el consentimiento de todas las partes (conocimiento general, no verificado aquí). Contratación pública.",
+   "precio_juan": {
+    "montaje_eur": 818,
+    "mes_eur": 227,
+    "montaje_local": "900 USD",
+    "mes_local": "250 USD",
+    "porque": "Entre My AI Front Desk (99 USD) y Smith.ai IA (150 USD) más el servicio en español; frente a 3.500–6.100 USD/mes de una recepcionista bilingüe."
+   }
+  }
+ ],
+ "top5": "En el mercado hispano de EE. UU. gana la clínica dental (7,7): lead de 72,97 USD frente a tratamientos de miles de dólares y unos 180.000 consultorios. Le siguen los tejados (7,3; lead de 228 USD por obras grandes y urgencia tras tormentas en Texas y Florida), los abogados (7,1; casos de lesiones, inmigración y familia, con lead de 131,63 USD y reglas de captación estrictas), el aire acondicionado (6,8; urgencia de verano en Texas, Arizona y Florida) y la fontanería (6,7). La competencia de IA es enorme y barata (29–150 USD/mes), así que Juan solo tiene sitio si vende atención en español nativo con cierre de cita y cumple la CIPA de California (aviso y consentimiento de grabación) y la TCPA.",
+ "fuentes": [
+  "https://angi.com/articles/plumber-cost.htm",
+  "https://angi.com/articles/your-locksmith-needs-information.htm",
+  "https://ctacquisitions.com/guides/home-services-market-size-statistics-2026/",
+  "https://dev.to/opsthrive/ai-receptionist-pricing-in-2026-10-providers-compared-at-100-300-and-1000-calls-761",
+  "https://localiq.com/blog/healthcare-search-advertising-benchmarks/",
+  "https://localiq.com/blog/home-services-search-advertising-benchmarks/",
+  "https://localiq.com/blog/search-advertising-benchmarks/",
+  "https://palanor.com/industries/238220",
+  "https://realdentalcosts.com/es/turismo-dental/",
+  "https://therighttrader.com/convert/usd-to-eur",
+  "https://voksha.com/guide/best-ai-receptionists-2026/",
+  "https://withallo.com/blog/best-bilingual-ai-receptionists",
+  "https://www.angi.com/articles/ac-service-cost.htm",
+  "https://www.angi.com/articles/how-much-hvac-repair-cost.htm",
+  "https://www.angi.com/landing/homepage-web-app",
+  "https://www.census.gov/newsroom/press-releases/2025/business-owner-characteristics.html",
+  "https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal",
+  "https://www.fisherphillips.com/en/news-insights/ai-call-monitoring-lawsuits-are-heating-up.html",
+  "https://www.ibisworld.com/united-states/number-of-businesses/dental-offices/1557/",
+  "https://www.usecarly.com/blog/bilingual-answering-service/",
+  "https://www.webtonic.io/blog/mental-health-and-counseling-google-ads-statistics",
+  "https://www.wordstream.com/blog/2025-google-ads-benchmarks",
+  "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+  "https://www.wsgr.com/en/insights/us-federal-court-allows-cipa-class-action-against-ai-customer-service-provider-to-proceed.html"
+ ],
+ "mercado_hispano": {
+  "empresas_hispanas_con_empleados": {
+   "valor": 496000,
+   "fuente": "https://www.census.gov/newsroom/press-releases/2025/business-owner-characteristics.html",
+   "nota": "8,4 % de las empresas con empleados; 730.300 M USD de ingresos (ABS 2024, año de referencia 2023)."
+  },
+  "empresas_hispanas_sin_empleados": {
+   "valor": 5300000,
+   "fuente": "https://www.census.gov/newsroom/press-releases/2025/business-owner-characteristics.html",
+   "nota": "17,5 % de los autónomos (NES-D 2023)."
+  },
+  "limitacion": "Los CPC y CPL son medianas nacionales de campañas en inglés (WordStream/LocaliQ); no se encontró benchmark de campañas en español, normalmente con menos competencia. Tampoco se pudo separar por estado (CA, TX, FL, NY, IL, AZ) ni por origen hispano del dueño en cada sector."
+ }
+}

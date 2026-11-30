@@ -1,0 +1,2015 @@
+{
+ "pais": "España",
+ "moneda": "EUR",
+ "cambio": {
+  "eur": 1,
+  "fuente": "moneda local = euro",
+  "fecha": "2026-11-30"
+ },
+ "fecha": "2026-11-30",
+ "metodo_nota": "Fórmula común de METODO.md: 30 % valor/coste del contacto, 20 % capacidad de pago, 20 % urgencia, 15 % tamaño, 15 % facilidad. Cada parte se puntúa de 1 a 10 (ver 'desglose' de cada sector) y se redondea a 1 decimal. Donde falta un dato, la parte correspondiente se puntúa de forma prudente y se dice en 'porque'.",
+ "sectores": [
+  {
+   "id": 5,
+   "nombre": "Aire acondicionado y calderas",
+   "nota": 7.7,
+   "porque": "Combina urgencia (averías en verano e invierno) con instalaciones de 800-2.000 € (split) y ~1.500 € (caldera), que pagan con holgura el clic.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 8,
+    "tamano_15": 8,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2-6",
+    "eur": "2-6",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": false,
+    "nota": "rango de hogar; sin dato propio"
+   },
+   "ticket": {
+    "local": "800-2000",
+    "eur": "800-2000",
+    "fuente": "https://www.habitissimo.es/presupuestos/instalar-aire-acondicionado-split",
+    "estimacion": false,
+    "nota": "split 800 € (guía de split) a ~2.000 € (página de Madrid); caldera de gas ~1.500 € (https://www.habitissimo.es/presupuestos/instalar-caldera)"
+   },
+   "valor_cliente": {
+    "local": "800-2000",
+    "eur": "800-2000",
+    "fuente": "https://www.habitissimo.es/presupuestos/instalar-aire-acondicionado-split",
+    "estimacion": true,
+    "nota": "más revisiones anuales; sin dato de repetición con fuente"
+   },
+   "coste_contacto": {
+    "local": "20-120",
+    "eur": "20-120",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2-6 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 32406,
+    "fuente": "https://www.einforma.com/informes-sectoriales/cnae-4322-empresas-fontaneria-instalacion-de-sistemas-de-calefaccion-y-aire-acondicionado",
+    "nota": "mismo CNAE 4322 que fontanería; sociedades con balance según einforma (base comercial, no INE); no incluye autónomos, así que el total real es mayor"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Empresas habilitadas (gases fluorados, RITE): solo afecta a lo que se anuncia.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior; una sola instalación ganada al mes cubre la cuota."
+   }
+  },
+  {
+   "id": 11,
+   "nombre": "Clínicas dentales",
+   "nota": 7.5,
+   "porque": "Un implante cuesta ~1.850 € frente a un clic de 1,5-4 €, y hay 16.389 sociedades; resta que ya hay IA específica para dentistas y datos de salud.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 6,
+    "tamano_15": 8,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "1,5-4",
+    "eur": "1,5-4",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": false,
+    "nota": "'salud y clínicas'; sin dato propio de odontología"
+   },
+   "ticket": {
+    "local": "1850",
+    "eur": "1850",
+    "fuente": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2024/saluddental271124",
+    "estimacion": false,
+    "nota": "implante (OCU, nov. 2024); ortodoncia 2.000 €"
+   },
+   "valor_cliente": {
+    "local": "1850-2000",
+    "eur": "1850-2000",
+    "fuente": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2024/saluddental271124",
+    "estimacion": true,
+    "nota": "un tratamiento; el paciente suele repetir revisiones, sin dato"
+   },
+   "coste_contacto": {
+    "local": "15-80",
+    "eur": "15-80",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.5-4 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 16389,
+    "fuente": "https://www.einforma.com/informes-sectoriales/cnae-8623-empresas-actividades-odontologicas",
+    "nota": "CNAE 8623; sociedades con balance según einforma (base comercial, no INE); no incluye autónomos, así que el total real es mayor. El Consejo de Dentistas habla de más de 23.000 clínicas (2022): https://www.redaccionmedica.com/profesionales/20220719/el-plan-de-salud-bucodental-del-gobierno-solo-cuenta-con-dentistas/188000_0.html"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Hay producto específico de salud: Clinicbot (Pro 55 €/mes), Ringuno IA para clínicas dentales (desde 29 €/mes), más los genéricos (Fonio 99-299 €/mes, Telvia 89-349 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Datos de salud (RGPD art. 9): consentimiento y encargo de tratamiento. Normas de publicidad sanitaria.",
+   "precio_juan": {
+    "montaje_eur": 1490,
+    "mes_eur": 390,
+    "porque": "Informe anterior; compite con IA dental desde 29-55 €/mes, así que hay que vender la web y la captación, no solo la voz."
+   }
+  },
+  {
+   "id": 6,
+   "nombre": "Reformas",
+   "nota": 7.4,
+   "porque": "El ticket es enorme (650-900 €/m², 25.000-40.000 € un piso de 60 m²) frente a un clic de 1,5-4 €; pierde puntos porque la urgencia es baja.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 4,
+    "tamano_15": 8,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "1,5-4 (máx. 6)",
+    "eur": "1,5-4",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": false,
+    "nota": "reformas y construcción; otras guías dan 2-6 € (Peridigital) y 3-10 € (Made For Builders)"
+   },
+   "ticket": {
+    "local": "25000-40000",
+    "eur": "25000-40000",
+    "fuente": "https://www.habitissimo.es/presupuestos/reforma-integral-piso",
+    "estimacion": false,
+    "nota": "reforma integral de 60 m²; 750 €/m² de media (https://www.habitissimo.es/presupuestos/reforma-integral)"
+   },
+   "valor_cliente": {
+    "local": "25000-40000",
+    "eur": "25000-40000",
+    "fuente": "https://www.habitissimo.es/presupuestos/reforma-integral-piso",
+    "estimacion": true,
+    "nota": "obra única"
+   },
+   "coste_contacto": {
+    "local": "15-80",
+    "eur": "15-80",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.5-4 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 1490,
+    "mes_eur": 390,
+    "porque": "Informe anterior; sigue siendo poco frente al margen de una obra."
+   }
+  },
+  {
+   "id": 18,
+   "nombre": "Inmobiliarias (captar vendedores)",
+   "nota": 7.4,
+   "porque": "Captar un vendedor deja una comisión del 2-6 % (miles de euros) con un clic de 1,5-4 €; la urgencia es baja.",
+   "desglose": {
+    "valor_vs_coste_30": 9,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 4,
+    "tamano_15": 8,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "1,5-4 (máx. 7)",
+    "eur": "1,5-4",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": false,
+    "nota": "inmobiliaria"
+   },
+   "ticket": {
+    "local": "2-6 %",
+    "eur": null,
+    "fuente": "https://www.ocu.org/vivienda/comprar-casa/informe/agencias-inmobiliarias",
+    "estimacion": false,
+    "nota": "comisión sobre el precio de venta (OCU); 3-7 % + IVA según HelpMyCash (https://www.helpmycash.com/cat/inmobiliarias/comision-inmobiliaria/)"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "depende del precio de la vivienda; no se calcula sin dato local"
+   },
+   "coste_contacto": {
+    "local": "15-80",
+    "eur": "15-80",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.5-4 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 35870,
+    "fuente": "https://www.einforma.com/informes-sectoriales/cnae-6831-empresas-agentes-de-la-propiedad-inmobiliaria",
+    "nota": "CNAE 6831, balance 2024; sociedades con balance según einforma (base comercial, no INE); no incluye autónomos, así que el total real es mayor"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 1490,
+    "mes_eur": 390,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 2,
+   "nombre": "Fontanería y desatascos",
+   "nota": 7.3,
+   "porque": "La urgencia es máxima (fugas y atascos) y el mercado es grande; el ticket medio (70-150 € por desatasco) solo cubre bien el clic si se cierran trabajos mayores.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 10,
+    "tamano_15": 8,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2-6",
+    "eur": "2-6",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": false,
+    "nota": "'fontanería y reformas del hogar'"
+   },
+   "ticket": {
+    "local": "70-150",
+    "eur": "70-150",
+    "fuente": "https://www.habitissimo.es/presupuestos/desatascar-tuberias",
+    "estimacion": false,
+    "nota": "desatasco; urgencia 60-150 €/hora según Cronoshare"
+   },
+   "valor_cliente": {
+    "local": "70-150",
+    "eur": "70-150",
+    "fuente": "https://www.habitissimo.es/presupuestos/desatascar-tuberias",
+    "estimacion": true,
+    "nota": "sin dato de repetición"
+   },
+   "coste_contacto": {
+    "local": "20-120",
+    "eur": "20-120",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2-6 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 32406,
+    "fuente": "https://www.einforma.com/informes-sectoriales/cnae-4322-empresas-fontaneria-instalacion-de-sistemas-de-calefaccion-y-aire-acondicionado",
+    "nota": "CNAE 4322 (fontanería, calefacción y aire acondicionado, compartido con el sector 5); sociedades con balance según einforma (base comercial, no INE); no incluye autónomos, así que el total real es mayor"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 690,
+    "mes_eur": 250,
+    "porque": "Informe anterior; la llamada nocturna o de fin de semana atendida vale más que la cuota."
+   }
+  },
+  {
+   "id": 16,
+   "nombre": "Abogados",
+   "nota": 7.0,
+   "porque": "Casos de alto valor y unos 150.000 abogados ejercientes, pero el clic es el más caro (4-12 €) y la publicidad sigue el Código Deontológico.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 6,
+    "tamano_15": 9,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "4-12",
+    "eur": "4-12",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": false,
+    "nota": "otras guías: 3-6 € legal/seguros (AdsCalc)"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin precio medio de un caso con fuente"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "40-240",
+    "eur": "40-240",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": true,
+    "nota": "estimación: CPC 4-12 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 149695,
+    "fuente": "https://www.legaltoday.com/revista-aja/1015/articulos/22/index.html",
+    "nota": "abogados ejercientes (personas, no despachos), dato CGAE publicado en febrero de 2025"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Publicidad sujeta al Código Deontológico (indicar el Colegio). La venta de contactos a despachos no está prohibida, pero hay que revisar la deontología.",
+   "precio_juan": {
+    "montaje_eur": 1490,
+    "mes_eur": 390,
+    "porque": "Informe anterior; un solo caso cubre años de cuota."
+   }
+  },
+  {
+   "id": 7,
+   "nombre": "Placas solares",
+   "nota": 6.6,
+   "porque": "Ticket alto (4.000-6.500 € sin batería) y buena capacidad de pago, pero no hay urgencia y la deducción de la Renta caduca el 31-12-2026 salvo prórroga.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 8,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin CPC del sector con fuente; las guías de hogar dan 2-6 €"
+   },
+   "ticket": {
+    "local": "4000-6500",
+    "eur": "4000-6500",
+    "fuente": "https://www.elespanol.com/omicrono/20260818/expertos-coinciden-anos-rentabiliza-instalacion-placas-solares-durara/1003744355915_0.html",
+    "estimacion": false,
+    "nota": "unifamiliar sin batería; Habitissimo da 5.000 € para 4 kW (https://www.habitissimo.es/presupuestos/instalar-energia-solar-fotovoltaica-electricidad)"
+   },
+   "valor_cliente": {
+    "local": "4000-6500",
+    "eur": "4000-6500",
+    "fuente": "https://www.elespanol.com/omicrono/20260818/expertos-coinciden-anos-rentabiliza-instalacion-placas-solares-durara/1003744355915_0.html",
+    "estimacion": true,
+    "nota": "venta única"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin CPC con fuente"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 1490,
+    "mes_eur": 390,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 4,
+   "nombre": "Electricistas",
+   "nota": 6.5,
+   "porque": "Muchas empresas (47.115 sociedades) y urgencias reales (apagones), pero no hay ticket con fuente y el clic de hogar es caro.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 7,
+    "tamano_15": 9,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2-6",
+    "eur": "2-6",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": false,
+    "nota": "rango de hogar; sin dato propio"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no se encontró precio de electricista por hora con fuente en Cronoshare/Habitissimo"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "20-120",
+    "eur": "20-120",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2-6 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 47115,
+    "fuente": "https://www.einforma.com/informes-sectoriales/cnae-4321-empresas-instalaciones-electricas",
+    "nota": "CNAE 4321, balance 2024; sociedades con balance según einforma (base comercial, no INE); no incluye autónomos, así que el total real es mayor"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 590,
+    "mes_eur": 190,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 29,
+   "nombre": "Ventanas, aluminio y toldos",
+   "nota": 6.4,
+   "porque": "Cambiar las ventanas de un piso cuesta 750-4.700 € y no hay barreras, pero no hay urgencia ni censo con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 8,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "750-4700",
+    "eur": "750-4700",
+    "fuente": "https://www.cronoshare.com/cuanto-cuesta/cambiar-ventanas-casa",
+    "estimacion": false,
+    "nota": "piso completo (~5 ventanas); 150-400 €/m² según Habitissimo (https://www.habitissimo.es/presupuestos/cambiar-ventanas)"
+   },
+   "valor_cliente": {
+    "local": "750-4700",
+    "eur": "750-4700",
+    "fuente": "https://www.cronoshare.com/cuanto-cuesta/cambiar-ventanas-casa",
+    "estimacion": true,
+    "nota": "obra única"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 25,
+   "nombre": "Mudanzas",
+   "nota": 6.1,
+   "porque": "Una mudanza de piso deja 600-1.000 € y casi no hay barreras ni IA específica; la urgencia es moderada.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 5,
+    "tamano_15": 5,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "600-1000",
+    "eur": "600-1000",
+    "fuente": "https://www.cronoshare.com/cuanto-cuesta/mudanza",
+    "estimacion": false,
+    "nota": "piso de 2-3 habitaciones, traslado local"
+   },
+   "valor_cliente": {
+    "local": "600-1000",
+    "eur": "600-1000",
+    "fuente": "https://www.cronoshare.com/cuanto-cuesta/mudanza",
+    "estimacion": true,
+    "nota": "servicio único"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 690,
+    "mes_eur": 190,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 1,
+   "nombre": "Reparación de electrodomésticos",
+   "nota": 6.0,
+   "porque": "Urgencia altísima y pocas barreras, pero el ticket (40-110 €) es bajo frente a un clic de hogar de 2-6 € y el número de empresas es pequeño.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 9,
+    "tamano_15": 4,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "2-6",
+    "eur": "2-6",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": false,
+    "nota": "rango de 'fontanería y reformas del hogar'; no hay dato propio del sector"
+   },
+   "ticket": {
+    "local": "40-110",
+    "eur": "40-110",
+    "fuente": "https://www.cronoshare.com/cuanto-cuesta/reparar-electrodomestico",
+    "estimacion": false,
+    "nota": "reparación de un electrodoméstico"
+   },
+   "valor_cliente": {
+    "local": "40-110",
+    "eur": "40-110",
+    "fuente": "https://www.cronoshare.com/cuanto-cuesta/reparar-electrodomestico",
+    "estimacion": true,
+    "nota": "un aviso suele ser un único servicio; no hay dato de repetición"
+   },
+   "coste_contacto": {
+    "local": "20-120",
+    "eur": "20-120",
+    "fuente": "https://peridigital.es/presupuesto-campana-google-ads/",
+    "estimacion": true,
+    "nota": "estimación: CPC 2-6 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 2869,
+    "fuente": "https://www.einforma.com/informes-sectoriales/cnae-9522-empresas-reparacion-y-mantenimiento-de-electrodomesticos-y-de-equipos-para-el-hogar-y-el-jardin",
+    "nota": "CNAE 9522, balance 2024; sociedades con balance según einforma (base comercial, no INE); no incluye autónomos, así que el total real es mayor"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Sin prohibición publicitaria conocida.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 190,
+    "porque": "Se mantiene el precio del informe anterior: cuota similar a Fonio Solo (99 €) más web y captación; el ticket bajo no admite más."
+   }
+  },
+  {
+   "id": 8,
+   "nombre": "Control de plagas",
+   "nota": 6.0,
+   "porque": "Urgencia media-alta (cucarachas, ratas) y casi sin competencia de IA, pero el ticket (110-250 €) y el número de empresas son pequeños.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 7,
+    "tamano_15": 4,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin CPC del sector con fuente"
+   },
+   "ticket": {
+    "local": "110-250",
+    "eur": "110-250",
+    "fuente": "https://www.cronoshare.com/servicios/empresa-fumigacion",
+    "estimacion": false,
+    "nota": "fumigación; media 150 €"
+   },
+   "valor_cliente": {
+    "local": "110-250",
+    "eur": "110-250",
+    "fuente": "https://www.cronoshare.com/servicios/empresa-fumigacion",
+    "estimacion": true,
+    "nota": "posibles contratos de mantenimiento, sin dato"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 4097,
+    "fuente": "https://www.einforma.com/servlet/app/prod/FICHA_INFORME_SECTORIAL/ID/8129",
+    "nota": "CNAE 8129 'otras actividades de limpieza', donde se clasifican las de plagas (no se puede separar); sociedades con balance según einforma (base comercial, no INE); no incluye autónomos, así que el total real es mayor"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 190,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 9,
+   "nombre": "Talleres mecánicos",
+   "nota": 6.0,
+   "porque": "Mercado grande (44.229 sociedades) y llamadas constantes para citas y presupuestos, pero sin ticket ni CPC con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 6,
+    "tamano_15": 8,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 44229,
+    "fuente": "https://www.einforma.com/servlet/app/prod/FICHA_INFORME_SECTORIAL/id/4520",
+    "nota": "CNAE 4520; sociedades con balance según einforma (base comercial, no INE); no incluye autónomos, así que el total real es mayor"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 690,
+    "mes_eur": 190,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 17,
+   "nombre": "Gestorías y asesorías",
+   "nota": 6.0,
+   "porque": "Clientes recurrentes y 62.234 empresas de contabilidad, asesoría y gestoría (INE), pero sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 9,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "3-6",
+    "eur": "3-6",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": false,
+    "nota": "finanzas/legal; sin dato propio de gestorías"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "30-120",
+    "eur": "30-120",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": true,
+    "nota": "estimación: CPC 3-6 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": 62234,
+    "fuente": "https://www.legalitas.com/actualidad/futuro-gestorias",
+    "nota": "INE (DIRCE) a 1-1-2025 según Legálitas: contabilidad, asesoría fiscal y gestoría juntas"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 3,
+   "nombre": "Cerrajería",
+   "nota": 5.9,
+   "porque": "Urgencia máxima y buen ticket de urgencia (180-220 €), pero Google prohíbe sus anuncios en España desde el 4-11-2024, así que hay que captar sin Google Ads.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 10,
+    "tamano_15": 5,
+    "facilidad_15": 2
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": "https://support.google.com/adspolicy/answer/13527633?hl=es",
+    "estimacion": false,
+    "nota": "no aplica: Google no permite anuncios de cerrajería en España"
+   },
+   "ticket": {
+    "local": "80-220",
+    "eur": "80-220",
+    "fuente": "https://www.cronoshare.com/cuanto-cuesta/cerrajero",
+    "estimacion": false,
+    "nota": "apertura 80-100 € en horario normal; 180-220 € en urgencia"
+   },
+   "valor_cliente": {
+    "local": "80-220",
+    "eur": "80-220",
+    "fuente": "https://www.cronoshare.com/cuanto-cuesta/cerrajero",
+    "estimacion": true,
+    "nota": "servicio único"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin CPC posible; el contacto llegaría por SEO, Maps o directorios (coste no medido)"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Google Ads restringe la cerrajería en España (política de servicios locales, efecto 4-11-2024). Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 190,
+    "porque": "Informe anterior; sin Google Ads la web tiene que vivir del SEO local, así que no se puede cobrar más."
+   }
+  },
+  {
+   "id": 12,
+   "nombre": "Medicina estética",
+   "nota": 5.8,
+   "porque": "Buen ticket y repetición (bótox 150-380 €), pero poca urgencia, sin censo de centros y con publicidad sanitaria vigilada.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 4,
+    "tamano_15": 5,
+    "facilidad_15": 5
+   },
+   "cpc": {
+    "local": "1,5-4",
+    "eur": "1,5-4",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": false,
+    "nota": "'salud y clínicas'"
+   },
+   "ticket": {
+    "local": "150-380",
+    "eur": "150-380",
+    "fuente": "https://cuantomecuesta.com/es/medicina-estetica-facial/",
+    "estimacion": false,
+    "nota": "bótox 1 zona 150-180 €; 3 zonas 280-380 € (abril 2026)"
+   },
+   "valor_cliente": {
+    "local": "150-380",
+    "eur": "150-380",
+    "fuente": "https://cuantomecuesta.com/es/medicina-estetica-facial/",
+    "estimacion": true,
+    "nota": "se repite cada pocos meses, sin dato de frecuencia"
+   },
+   "coste_contacto": {
+    "local": "15-80",
+    "eur": "15-80",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.5-4 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Hay producto específico de salud: Clinicbot (Pro 55 €/mes), Ringuno IA para clínicas dentales (desde 29 €/mes), más los genéricos (Fonio 99-299 €/mes, Telvia 89-349 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Datos de salud. Solo médicos en centros autorizados; publicidad sanitaria regulada.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 14,
+   "nombre": "Veterinarios",
+   "nota": 5.7,
+   "porque": "Hay urgencias (mascota enferma) y consultas de 35-100 €, pero sin censo de clínicas ni CPC con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 7,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "25-100",
+    "eur": "25-100",
+    "fuente": "https://selectra.es/seguros/seguros-mascotas/precio-visita-veterinario",
+    "estimacion": false,
+    "nota": "consulta básica 25-45 € (media 35 €); con diagnóstico 50-100 €"
+   },
+   "valor_cliente": {
+    "local": "25-100",
+    "eur": "25-100",
+    "fuente": "https://selectra.es/seguros/seguros-mascotas/precio-visita-veterinario",
+    "estimacion": true,
+    "nota": "repite vacunas y revisiones, sin dato"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 149,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 27,
+   "nombre": "Cuidado de mayores",
+   "nota": 5.7,
+   "porque": "Servicio recurrente con llamadas de familias preocupadas, pero sin precio ni censo con fuente en esta investigación.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 6,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "precio por hora no encontrado con fuente"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Datos de salud y de personas vulnerables.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 30,
+   "nombre": "Piscinas",
+   "nota": 5.6,
+   "porque": "Mercado estacional sin datos de precio ni de empresas con fuente; nota prudente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 4,
+    "tamano_15": 4,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 21,
+   "nombre": "Autoescuelas",
+   "nota": 5.5,
+   "porque": "El carné B cuesta 1.000-1.600 € y el clic de formación 1-3 €, pero no hay urgencia ni censo con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "1-3",
+    "eur": "1-3",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": false,
+    "nota": "formación y cursos (mismo rango en AdsCalc)"
+   },
+   "ticket": {
+    "local": "1000-1600",
+    "eur": "1000-1600",
+    "fuente": "https://www.carwow.es/noticias/6776/comparativa-precios-carnet-2016-vs-2026",
+    "estimacion": false,
+    "nota": "carné B completo en 2026"
+   },
+   "valor_cliente": {
+    "local": "1000-1600",
+    "eur": "1000-1600",
+    "fuente": "https://www.carwow.es/noticias/6776/comparativa-precios-carnet-2016-vs-2026",
+    "estimacion": true,
+    "nota": "alumno único"
+   },
+   "coste_contacto": {
+    "local": "10-60",
+    "eur": "10-60",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": true,
+    "nota": "estimación: CPC 1-3 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 690,
+    "mes_eur": 190,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 31,
+   "nombre": "Concesionarios y compraventa",
+   "nota": 5.5,
+   "porque": "Venta de alto valor, pero los concesionarios ya usan plataformas y CRM; sin datos con fuente.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 7,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 1490,
+    "mes_eur": 390,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 34,
+   "nombre": "Bodas y eventos",
+   "nota": 5.5,
+   "porque": "Una boda cuesta de media 25.183 €, pero el negocio que la contrata (finca, catering) no tiene urgencia y no hay censo.",
+   "desglose": {
+    "valor_vs_coste_30": 7,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 2,
+    "tamano_15": 4,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "25183",
+    "eur": "25183",
+    "fuente": "https://bodas.net/articulos/sobrevivir-organizacion-boda-informe-sector-nupcial--c9224",
+    "estimacion": false,
+    "nota": "coste medio total de la boda (Informe del Sector Nupcial 2026); el proveedor solo cobra su parte"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 22,
+   "nombre": "Academias y oposiciones",
+   "nota": 5.4,
+   "porque": "Cuotas mensuales durante meses y clic de 1-3 €, pero sin precio ni censo con fuente y sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": "1-3",
+    "eur": "1-3",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": false,
+    "nota": "formación y cursos"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "10-60",
+    "eur": "10-60",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": true,
+    "nota": "estimación: CPC 1-3 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 32,
+   "nombre": "Ópticas y audífonos",
+   "nota": 5.4,
+   "porque": "Unos 9.800 puntos de venta y audífonos de ticket alto, pero sin precios con fuente y sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 6,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "precio de audífonos de la OCU no encontrado en esta sesión"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 9800,
+    "fuente": "https://lexpress-franchise.com/es/articulos/situacion-sector-opticas-espana/",
+    "nota": "puntos de venta al cierre de 2025 (Observatorio DBK de Informa)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Hay producto específico de salud: Clinicbot (Pro 55 €/mes), Ringuno IA para clínicas dentales (desde 29 €/mes), más los genéricos (Fonio 99-299 €/mes, Telvia 89-349 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Los audífonos son producto sanitario.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 10,
+   "nombre": "Lunas, neumáticos y grúa",
+   "nota": 5.2,
+   "porque": "Hay urgencia (grúa, luna rota), pero suelen decidir las aseguradoras y no hay datos de precio ni de empresas.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 8,
+    "tamano_15": 5,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "alta",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Los trabajos los canalizan las aseguradoras y sus redes (barrera comercial, no legal).",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 190,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 19,
+   "nombre": "Hoteles",
+   "nota": 5.0,
+   "porque": "Reservas que ya cubren Booking y los motores propios; sin datos de ticket ni censo en esta investigación.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "0,5-2",
+    "eur": "0,5-2",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": false,
+    "nota": "hostelería y turismo"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "5-40",
+    "eur": "5-40",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.5-2 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Competencia de plataformas de reservas.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 26,
+   "nombre": "Limpieza",
+   "nota": 5.0,
+   "porque": "Recurrente pero barato (10-15 €/hora) y sin urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": "8-15 €/h",
+    "eur": null,
+    "fuente": "https://www.cronoshare.com/servicios/limpiadoras-hogar",
+    "estimacion": false,
+    "nota": "media 10 €/h (Cronoshare); 15 €/h según Habitissimo (https://www.habitissimo.es/presupuestos/limpieza-horas)"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 690,
+    "mes_eur": 190,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 13,
+   "nombre": "Fisioterapia",
+   "nota": 4.9,
+   "porque": "Sesión barata (35-80 €, ~45 €) aunque con repetición; poca urgencia y competencia de IA de salud.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 4,
+    "tamano_15": 6,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": "1,5-4",
+    "eur": "1,5-4",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": false,
+    "nota": "'salud y clínicas'"
+   },
+   "ticket": {
+    "local": "35-80",
+    "eur": "35-80",
+    "fuente": "https://cuantomecuesta.com/es/fisioterapia-privada/",
+    "estimacion": false,
+    "nota": "sesión particular, ~45 € en ciudad mediana"
+   },
+   "valor_cliente": {
+    "local": "135-320",
+    "eur": "135-320",
+    "fuente": "https://cuantomecuesta.com/es/fisioterapia-privada/",
+    "estimacion": true,
+    "nota": "supuesto de 3-4 sesiones por paciente (estimación)"
+   },
+   "coste_contacto": {
+    "local": "15-80",
+    "eur": "15-80",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.5-4 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Hay producto específico de salud: Clinicbot (Pro 55 €/mes), Ringuno IA para clínicas dentales (desde 29 €/mes), más los genéricos (Fonio 99-299 €/mes, Telvia 89-349 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Datos de salud.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 149,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 24,
+   "nombre": "Corredurías de seguros",
+   "nota": 4.9,
+   "porque": "Clic caro (3-6 €) y venta regulada; la Ley 10/2025 obliga a dar atención humana a los grandes y a los servicios financieros.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 4,
+    "tamano_15": 5,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "3-6",
+    "eur": "3-6",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": false,
+    "nota": "seguros/finanzas"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "30-120",
+    "eur": "30-120",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": true,
+    "nota": "estimación: CPC 3-6 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Distribución de seguros regulada (DGSFP). La Ley 10/2025 de atención a la clientela (adaptación hasta el 28-12-2026) exige poder hablar con una persona en grandes empresas y servicios básicos, incluidos los financieros según las guías.",
+   "precio_juan": {
+    "montaje_eur": 990,
+    "mes_eur": 290,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 28,
+   "nombre": "Móviles y ordenadores",
+   "nota": 4.5,
+   "porque": "Ticket bajo y margen escaso; no compensa una cuota.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 5,
+    "tamano_15": 5,
+    "facilidad_15": 8
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "media",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 390,
+    "mes_eur": 99,
+    "porque": "Informe anterior; no se recomienda."
+   }
+  },
+  {
+   "id": 33,
+   "nombre": "Peluquerías y barberías",
+   "nota": 4.5,
+   "porque": "Muchísimos negocios (33.882 sociedades), pero ticket bajo y citas ya resueltas con apps.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 9,
+    "facilidad_15": 7
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 33882,
+    "fuente": "https://www.einforma.com/informes-sectoriales/cnae-9621-empresas-peluquerias-y-barberias",
+    "nota": "CNAE 9621, balance 2024; sociedades con balance según einforma (base comercial, no INE); no incluye autónomos, así que el total real es mayor"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 290,
+    "mes_eur": 79,
+    "porque": "Informe anterior; no se recomienda."
+   }
+  },
+  {
+   "id": 36,
+   "nombre": "Luz, gas y fibra",
+   "nota": 4.0,
+   "porque": "La Ley 10/2025 obliga a los suministros a atender por una persona cuando el cliente lo pida, y los vendedores son grandes compañías.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 6,
+    "urgencia_20": 4,
+    "tamano_15": 4,
+    "facilidad_15": 1
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "No se investigó.",
+   "barreras": "Ley 10/2025 de atención a la clientela: servicios básicos (luz, gas, telecomunicaciones) deben atender por persona a demanda y el 95 % de llamadas en menos de 3 minutos (adaptación hasta el 28-12-2026). Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": null,
+    "mes_eur": null,
+    "porque": "No se recomienda por la Ley 10/2025."
+   }
+  },
+  {
+   "id": 15,
+   "nombre": "Psicología",
+   "nota": 3.9,
+   "porque": "Sesión de 50-70 €, datos de salud muy sensibles y riesgo si alguien llama en crisis: la voz automática aquí es delicada.",
+   "desglose": {
+    "valor_vs_coste_30": 5,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 5,
+    "facilidad_15": 3
+   },
+   "cpc": {
+    "local": "1,5-4",
+    "eur": "1,5-4",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": false,
+    "nota": "'salud y clínicas'"
+   },
+   "ticket": {
+    "local": "50-70",
+    "eur": "50-70",
+    "fuente": "https://cuantomecuesta.com/es/psicologo/",
+    "estimacion": false,
+    "nota": "media por sesión; 80-120 € en el centro de Madrid y Barcelona"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "15-80",
+    "eur": "15-80",
+    "fuente": "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+    "estimacion": true,
+    "nota": "estimación: CPC 1.5-4 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Hay producto específico de salud: Clinicbot (Pro 55 €/mes), Ringuno IA para clínicas dentales (desde 29 €/mes), más los genéricos (Fonio 99-299 €/mes, Telvia 89-349 €/mes).",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Datos de salud mental (RGPD art. 9) y protocolo obligatorio de derivación ante una crisis.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 149,
+    "porque": "Informe anterior; no se recomienda."
+   }
+  },
+  {
+   "id": 23,
+   "nombre": "Gimnasios",
+   "nota": 3.9,
+   "porque": "Solo unos 4.600 gimnasios, cuota baja y nada de urgencia.",
+   "desglose": {
+    "valor_vs_coste_30": 4,
+    "capacidad_pago_20": 4,
+    "urgencia_20": 2,
+    "tamano_15": 4,
+    "facilidad_15": 6
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "cuota media no encontrada con fuente"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "negocios": {
+    "valor": 4600,
+    "fuente": "https://www.dbk.es/en/detalle-nota/gimnasios-2026",
+    "nota": "gimnasios a septiembre de 2025 (DBK)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 490,
+    "mes_eur": 149,
+    "porque": "Informe anterior."
+   }
+  },
+  {
+   "id": 20,
+   "nombre": "Restaurantes",
+   "nota": 3.8,
+   "porque": "Ticket bajo, reservas ya resueltas online y sin urgencia: mal encaje.",
+   "desglose": {
+    "valor_vs_coste_30": 3,
+    "capacidad_pago_20": 3,
+    "urgencia_20": 3,
+    "tamano_15": 7,
+    "facilidad_15": 4
+   },
+   "cpc": {
+    "local": "0,5-2",
+    "eur": "0,5-2",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": false,
+    "nota": "hostelería y turismo"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "sin dato con fuente en esta investigación"
+   },
+   "coste_contacto": {
+    "local": "5-40",
+    "eur": "5-40",
+    "fuente": "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+    "estimacion": true,
+    "nota": "estimación: CPC 0.5-2 € ÷ conversión supuesta del 5-10 %"
+   },
+   "negocios": {
+    "valor": null,
+    "fuente": null,
+    "nota": "sin estadística oficial accesible en esta sesión (el anexo Excel del DIRCE 2025 del INE no se pudo abrir)"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "Genéricos para pymes: Fonio (Solo 99 €/mes, Team 299 €/mes, sin IVA), Telvia (89/199/349 €/mes), Recepcionista.com (29-99 €/mes), Gravitas AI (desde 490 €/mes). Ninguno específico del sector encontrado. Arsys: no comprobado.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos.",
+   "precio_juan": {
+    "montaje_eur": 290,
+    "mes_eur": 79,
+    "porque": "Informe anterior; no se recomienda."
+   }
+  },
+  {
+   "id": 35,
+   "nombre": "Ayuntamientos",
+   "nota": 3.4,
+   "porque": "Contratación pública lenta y con requisitos (licitación, seguridad); no es un cliente para empezar.",
+   "desglose": {
+    "valor_vs_coste_30": 2,
+    "capacidad_pago_20": 5,
+    "urgencia_20": 3,
+    "tamano_15": 6,
+    "facilidad_15": 2
+   },
+   "cpc": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "ticket": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "valor_cliente": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "coste_contacto": {
+    "local": null,
+    "eur": null,
+    "fuente": null,
+    "estimacion": false,
+    "nota": "no aplica"
+   },
+   "negocios": {
+    "valor": 8132,
+    "fuente": "INE, relación de municipios (https://www.ine.es/daco/daco42/codmun/)",
+    "nota": "cifra de municipios conocida, no se pudo abrir la web del INE en esta sesión para confirmarla"
+   },
+   "urgencia": "baja",
+   "competencia_ia": "No se investigó.",
+   "barreras": "Ley de IA de la UE, art. 50: avisar de que se habla con una IA (aplicable desde el 2-8-2026; el Digital Omnibus no lo retrasó; multas de hasta 15 M€ o el 3 %). RGPD para grabar y guardar datos. Contratación pública (Ley de Contratos del Sector Público) y Esquema Nacional de Seguridad.",
+   "precio_juan": {
+    "montaje_eur": null,
+    "mes_eur": null,
+    "porque": "No se recomienda; dependería de un contrato público."
+   }
+  }
+ ],
+ "top5": "Aire acondicionado y calderas (7,7) encabeza porque junta urgencia real en verano e invierno con instalaciones de 800-2.000 €. Clínicas dentales (7,5) por el valor de un implante (~1.850 €) frente a un clic de 1,5-4 €, aunque ya hay IA dental desde 29-55 €/mes. Reformas (7,4) e inmobiliarias (7,4) por el valor enorme de cada cliente pese a la poca urgencia, y fontanería (7,3) por ser la urgencia más clara en un mercado grande. Cerrajería baja a 5,9 por la prohibición de Google Ads en España y luz, gas y fibra a 4,0 por la Ley 10/2025.",
+ "fuentes": [
+  "https://adscalc.es/blog/cpc-medio-google-ads-por-sector",
+  "https://bodas.net/articulos/sobrevivir-organizacion-boda-informe-sector-nupcial--c9224",
+  "https://clinicbot.es/precio-recepcionista-virtual-ia/",
+  "https://cuantomecuesta.com/es/fisioterapia-privada/",
+  "https://cuantomecuesta.com/es/medicina-estetica-facial/",
+  "https://cuantomecuesta.com/es/psicologo/",
+  "https://gravitasai.es/productos/recepcion-247.html",
+  "https://ine.es/dyngs/Prensa/DIRCE2025.htm",
+  "https://lexpress-franchise.com/es/articulos/situacion-sector-opticas-espana/",
+  "https://madeforbuilders.com/es-ES/blog/google-ads-para-empresas-del-hogar-guia/",
+  "https://myhabla.com/blog/precio-recepcionista-virtual-ia-espana-comparativa-2026",
+  "https://peridigital.es/presupuesto-campana-google-ads/",
+  "https://selectra.es/seguros/seguros-mascotas/precio-visita-veterinario",
+  "https://support.google.com/adspolicy/answer/13527633?hl=es",
+  "https://telvia.pro/blog/mejores-recepcionistas-virtuales-ia-espana/",
+  "https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/",
+  "https://webcoding.es/recepcionista-virtual-ia-empresas/",
+  "https://www.boe.es/buscar/pdf/2025/BOE-A-2025-26698-consolidado.pdf",
+  "https://www.carwow.es/noticias/6776/comparativa-precios-carnet-2016-vs-2026",
+  "https://www.conversia.es/ley-atencion-cliente-2026-obligaciones-empresas/",
+  "https://www.cronoshare.com/cuanto-cuesta/cambiar-ventanas-casa",
+  "https://www.cronoshare.com/cuanto-cuesta/cerrajero",
+  "https://www.cronoshare.com/cuanto-cuesta/mudanza",
+  "https://www.cronoshare.com/cuanto-cuesta/reparar-electrodomestico",
+  "https://www.cronoshare.com/cuanto-cuesta/servicio-fontaneria",
+  "https://www.cronoshare.com/servicios/empresa-fumigacion",
+  "https://www.cronoshare.com/servicios/limpiadoras-hogar",
+  "https://www.dbk.es/en/detalle-nota/gimnasios-2026",
+  "https://www.einforma.com/informes-sectoriales/cnae-4321-empresas-instalaciones-electricas",
+  "https://www.einforma.com/informes-sectoriales/cnae-4322-empresas-fontaneria-instalacion-de-sistemas-de-calefaccion-y-aire-acondicionado",
+  "https://www.einforma.com/informes-sectoriales/cnae-6831-empresas-agentes-de-la-propiedad-inmobiliaria",
+  "https://www.einforma.com/informes-sectoriales/cnae-8623-empresas-actividades-odontologicas",
+  "https://www.einforma.com/informes-sectoriales/cnae-9522-empresas-reparacion-y-mantenimiento-de-electrodomesticos-y-de-equipos-para-el-hogar-y-el-jardin",
+  "https://www.einforma.com/informes-sectoriales/cnae-9621-empresas-peluquerias-y-barberias",
+  "https://www.einforma.com/servlet/app/prod/FICHA_INFORME_SECTORIAL/ID/8129",
+  "https://www.einforma.com/servlet/app/prod/FICHA_INFORME_SECTORIAL/id/4520",
+  "https://www.eleconomista.es/tecnologia/noticias/12973499/09/24/adios-a-los-anuncios-de-cerrajeros-en-google-una-drastica-decision-para-proteger-a-los-consumidores-espanoles.html",
+  "https://www.elespanol.com/omicrono/20260818/expertos-coinciden-anos-rentabiliza-instalacion-placas-solares-durara/1003744355915_0.html",
+  "https://www.fonio.ai/es/precios",
+  "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/",
+  "https://www.habitissimo.es/presupuestos/cambiar-ventanas",
+  "https://www.habitissimo.es/presupuestos/desatascar-tuberias",
+  "https://www.habitissimo.es/presupuestos/instalar-aire-acondicionado-split",
+  "https://www.habitissimo.es/presupuestos/instalar-caldera",
+  "https://www.habitissimo.es/presupuestos/instalar-energia-solar-fotovoltaica-electricidad",
+  "https://www.habitissimo.es/presupuestos/limpieza-horas",
+  "https://www.habitissimo.es/presupuestos/reforma-integral",
+  "https://www.habitissimo.es/presupuestos/reforma-integral-piso",
+  "https://www.helpmycash.com/cat/inmobiliarias/comision-inmobiliaria/",
+  "https://www.legalitas.com/actualidad/futuro-gestorias",
+  "https://www.legaltoday.com/revista-aja/1015/articulos/22/index.html",
+  "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2024/saluddental271124",
+  "https://www.ocu.org/vivienda/comprar-casa/informe/agencias-inmobiliarias",
+  "https://www.organikmarketing.es/cuanto-cuesta-google-ads-espana/",
+  "https://www.redaccionmedica.com/profesionales/20220719/el-plan-de-salud-bucodental-del-gobierno-solo-cuenta-con-dentistas/188000_0.html"
+ ]
+}
