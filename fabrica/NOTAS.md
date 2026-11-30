@@ -68,3 +68,16 @@ Una herramienta para crear, para cualquier negocio, una web como Reparo y Herenc
 - Precio de la visita de calderas y aire: 60,50 € descontables como en Reparo (PENDIENTE de Juan).
 - Juan (28-11-2026): «Por ahora no atiendo urgencias». Puesto en calderas/cerebro.mjs y aire-acondicionado/cerebro.mjs (campo urgencias): visitas en horario laborable; mayores, bebés o enfermos pasan delante; con peligro, 900 750 750 o 112. Andrés no promete llamadas inmediatas.
 - Rondas: aire c1 6,13 → c2 6,50 (sin datos falsos); calderas c1 6,88 → c2 6,50 (precio repetido y gas con promesas de urgencia, ya corregido). Resultado final: aire c1 6,13 → c4 7,63; calderas c1 6,88 → c3 7,50 / c4 6,88 / c5 7,00 (media últimas tres 7,13). Sin datos falsos en las últimas rondas de las dos.
+
+## Permiso para pasar los datos al profesional (30-11-2026, OK de Juan)
+- Titular de las webs: **Area Internet Business Group, S.L.U.** (`fabrica/plantilla/titular.mjs`). Faltan CIF, domicilio, Registro Mercantil, teléfono y correo: salen como [PENDIENTE] en las páginas legales.
+- 7 webs en modo intermediación (`legal.cesion` en su `web.mjs`): accidentes, aire, calderas, fontanería, herencias, placas y reformas. Reparo no (es negocio propio, con sus páginas legales a mano).
+- Cómo funciona:
+  - Formularios: casilla SIN marcar «Acepto que [marca] pase mis datos a [profesional] para que me llame»; sin marcarla no se envía.
+  - Andrés (escrito, voz y teléfono): al repetir los datos pregunta también si le parece bien pasarlos al profesional. Sin su «sí» no sale nada.
+  - Cada solicitud guarda la prueba: `consentimiento` {acepta, como, a, texto, fecha}; en el servidor, campo `permiso`. El WhatsApp a Juan dice «✅ Permiso para pasar sus datos: sí».
+  - Privacidad: consentimiento (art. 6.1.a), «A quién damos tus datos» (un solo profesional, no se reparte), se guarda 3 años. Aviso legal: «[marca] no hace los trabajos».
+- Prueba: `node fabrica/pruebas/prueba-permiso.mjs` (7 de 7 webs bien); teléfono 21 de 21 bien.
+- Pendiente:
+  - Los textos de venta siguen hablando en «nosotros» (como Habitissimo con «nuestros profesionales»). Lo que no sea cierto cuando haya profesional (años de experiencia, garantías, habilitaciones) se rellena con los datos reales del profesional.
+  - Abogados (herencias, accidentes): el Código Deontológico limita pagar por captar clientes; consultarlo con el Colegio antes de cobrar por esos contactos.

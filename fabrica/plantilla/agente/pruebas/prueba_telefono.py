@@ -33,9 +33,17 @@ async def main():
         ok("Faltan" in str(e), "no envía sin datos: " + str(e))
     t.datos.update({"nombre": "Rosa", "municipio": "Granada", "direccion": "Camino de Ronda 45", "franja": "por la tarde", "averia": "no enciende"})
     print("   NOTA:", t._nota_estado()[:300])
-    r = await t._rpc("enviar", {"tipo": "visita", "urgente": True, "notas": "caldera Junkers"})
+    ok("parece bien que pasemos sus datos" in ins, "al confirmar los datos pide permiso para pasarlos al profesional")
+    try:
+        await t._rpc("enviar", {"tipo": "visita", "urgente": True, "notas": "caldera Junkers"}); ok(False, "no debe enviar sin permiso")
+    except Exception as e:
+        ok("acepte" in str(e) and not t.enviado, "no envía sin el permiso del cliente: " + str(e))
+    r = await t._rpc("enviar", {"tipo": "visita", "urgente": True, "notas": "caldera Junkers", "consiente": True})
     ok(r.startswith("ok T-") and t.enviado, "envía y devuelve nº de aviso: " + r)
     reg = json.loads(open(sys.argv[1]).read().splitlines()[-1])
+    ok(reg.get("consentimiento", {}).get("acepta") is True and "consiente" not in reg, "guarda la prueba del permiso: " + json.dumps(reg.get("consentimiento"), ensure_ascii=False))
+    import avisar
+    ok("✅ Permiso para pasar sus datos: sí" in avisar.texto_aviso(reg, "Calor a Punto"), "el WhatsApp dice que aceptó")
     ok(reg["origen"] == "teléfono" and reg["web"] == "calderas" and reg["nombre"] == "Rosa" and reg["urgente"] is True and reg["llamante"] == "655204318", "aviso guardado: " + json.dumps(reg, ensure_ascii=False)[:200])
     ok("YA SE HA ENVIADO" in t._nota_estado(), "tras enviar, no se despide solo")
     ok((await t._rpc("senalar", {"destino": "precios"})).startswith("ok"), "señalar sin pantalla no falla")

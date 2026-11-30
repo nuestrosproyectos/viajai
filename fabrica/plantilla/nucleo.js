@@ -407,8 +407,10 @@ async function enviar(texto, { porVoz = false } = {}) {
     if (a && !avisoHecho) {
       const d = { ...datosFormulario(), ...Object.fromEntries(Object.entries(a).filter(([, v]) => v)) };
       const faltan = obligatorios(a.tipo || W.tipoPrincipal).filter(([c]) => !d[c]).map(([, t]) => t);
-      if (!faltan.length && telefonoValido(d.telefono)) { CAMPOS_FORM.forEach(c => a[c] && !datosFormulario()[c] && ponerCampo(c, String(a[c]))); registrarAviso({ ...a, ...d, origen: "técnico virtual" }); }
-      // si no se registra, el asistente lo sabe en el siguiente turno y vuelve a enviarlo cuando tenga los datos
+      const sinPermiso = W.cesion && !esSi(a.consiente);
+      if (!faltan.length && telefonoValido(d.telefono) && !sinPermiso) { CAMPOS_FORM.forEach(c => a[c] && !datosFormulario()[c] && ponerCampo(c, String(a[c]))); marcarPermiso(); registrarAviso({ ...a, ...d, origen: "técnico virtual", consentimiento: permisoDado("conversación escrita con " + N.tecnico) }); }
+      // si no se registra, el asistente lo sabe en el siguiente turno y vuelve a enviarlo cuando tenga los datos (y el permiso)
+      else if (sinPermiso && !faltan.length && telefonoValido(d.telefono)) nota = `(NO registrado: falta que el cliente acepte que pasemos sus datos a ${W.cesion}; pregúntaselo y, si dice que sí, envíalo con "consiente": true)`;
       else nota = `(NO registrado: faltan ${faltan.length ? faltan.join(", ") : "un teléfono válido"}; envíalo otra vez cuando los tengas y el cliente los confirme)`;
     }
     turnos.push({ role: "assistant", content: respuesta.replace(/<aviso>[\s\S]*?(<\/aviso>|$)/, `<aviso>${nota}</aviso>`) });
@@ -718,13 +720,27 @@ function rellenarCampo(campo, valor) {
   pintarFicha({ ...d, fase: "datos" }, false);
   return "ok: escrito en pantalla";
 }
-async function enviarSolicitud({ tipo = W.tipoPrincipal, urgente = false, notas = "", origen = "técnico virtual" } = {}) {
+// Intermediación (W.cesion): la solicitud solo sale con el permiso expreso del cliente para pasarla al profesional.
+const esSi = v => v === true || /^(s[ií]|true)$/i.test(String(v ?? "").trim());
+const permisoDado = como => W.cesion ? { acepta: true, como, a: W.cesion, texto: `Acepto que ${N.marca} pase mis datos a ${W.cesion} para que me llame.`, fecha: new Date().toISOString() } : undefined;
+const marcarPermiso = () => ["#f-permiso", "#r-permiso"].forEach(id => { const c = $(id); if (c) c.checked = true; });
+function faltaPermiso(id) {
+  const c = $(id); if (!W.cesion || !c || c.checked) return false;
+  const l = c.closest(".permiso"); l.classList.add("falta"); c.focus();
+  c.addEventListener("change", () => l.classList.remove("falta"), { once: true });
+  return true;
+}
+async function enviarSolicitud({ tipo = W.tipoPrincipal, urgente = false, notas = "", origen = "técnico virtual", consiente = false, consentimiento } = {}) {
   if (avisoHecho && origen !== "formulario") return "ok: la solicitud ya estaba enviada";
+  if (W.cesion && !consentimiento) {
+    if (!esSi(consiente)) return `error: falta que el cliente acepte que pasemos sus datos a ${W.cesion}; pregúntaselo y, si dice que sí, envíala con consiente=true`;
+    consentimiento = permisoDado("llamada de voz con " + N.tecnico); marcarPermiso();
+  }
   const d = datosFormulario();
   const faltan = obligatorios(tipo).filter(([c]) => origen === "formulario" ? c === "telefono" && !d[c] : !d[c]).map(([, t]) => t);
   if (faltan.length) return "error: falta " + faltan.join(", ");
   if (!telefonoValido(d.telefono)) return "error: el teléfono no parece un teléfono español de 9 cifras";
-  const guardado = await registrarAviso({ ...d, tipo, urgente, notas, origen });
+  const guardado = await registrarAviso({ ...d, tipo, urgente, notas, origen, ...(consentimiento ? { consentimiento } : {}) });
   return guardado ? "ok: solicitud registrada" : "ok: preparada, pero sin conexión con el servidor; que la mande también por WhatsApp";
 }
 // el cliente confirma desde la pantalla
@@ -732,7 +748,8 @@ $("#formSolicitud").addEventListener("submit", async e => {
   e.preventDefault();
   const tel = $("#f-telefono");
   if (!telefonoValido(tel.value)) { tel.setCustomValidity("Escribe un teléfono español de 9 cifras"); tel.reportValidity(); tel.setCustomValidity(""); return; }
-  const r = await enviarSolicitud({ tipo: W.tipoPrincipal, origen: "cliente" });
+  if (faltaPermiso("#f-permiso")) return;
+  const r = await enviarSolicitud({ tipo: W.tipoPrincipal, origen: "cliente", consentimiento: permisoDado("casilla de la solicitud en la web") });
   if (llamada && r.startsWith("ok")) llamada.localParticipant.sendText("He confirmado mis datos y he enviado la solicitud desde la pantalla.", { topic: "lk.chat" }).catch(() => {});
 });
 // formulario de "que me llamen" al final de la página
@@ -741,8 +758,9 @@ $("#formRapido").addEventListener("submit", async e => {
   if ($("#web").value) return;
   const inp = $("#r-telefono");
   if (!telefonoValido(inp.value)) { inp.setCustomValidity("Escribe un teléfono español de 9 cifras"); inp.reportValidity(); inp.setCustomValidity(""); return; }
+  if (faltaPermiso("#r-permiso")) return;
   ponerCampo("telefono", inp.value.trim()); ponerCampo(W.campoResumen, $("#r-averia").value.trim());
-  await enviarSolicitud({ tipo: "llamada", origen: "formulario" });
+  await enviarSolicitud({ tipo: "llamada", origen: "formulario", consentimiento: permisoDado("casilla del formulario «Que me llamen»") });
   $("#formLlamadaCaja").classList.add("enviado");
 });
 

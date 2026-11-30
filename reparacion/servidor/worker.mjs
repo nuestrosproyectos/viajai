@@ -93,6 +93,10 @@ async function aviso(req, env) {
   // se guardan todos los de texto, salvo la ficha completa y la página, con un tope por si alguien abusa.
   for (const [k, v] of Object.entries(a).slice(0, 40))
     if (v != null && typeof v !== "object" && /^[a-z_]{1,20}$/.test(k) && !["ficha", "pagina"].includes(k)) limpio[k] = String(v).slice(0, 500);
+  // Intermediación: la prueba del permiso para pasar los datos al profesional (cómo, a quién, texto y fecha)
+  const c = a.consentimiento;
+  if (c && typeof c === "object" && c.acepta === true)
+    limpio.permiso = ["sí", c.como, c.a && "a " + c.a, c.fecha, c.texto && `«${c.texto}»`].filter(Boolean).map(x => String(x).slice(0, 200)).join(" · ");
   if (!limpio.telefono) return new Response("Falta el teléfono", { status: 400 });
 
   // 1) Guardar en la base de datos de Cloudflare (D1), si está configurada
@@ -123,7 +127,7 @@ async function aviso(req, env) {
 const ETIQUETAS = { averia: "Avería", caldera: "Caldera", codigo: "Código", energia: "Energía", aparato: "Aparato", marca: "Marca",
   modelo: "Modelo", que: "Necesita", equipo: "Equipo", problema: "Qué le pasa", exterior: "Máquina de fuera" };
 const NO_CASO = ["nombre", "telefono", "direccion", "municipio", "franja", "tipo", "urgente", "notas", "numero", "origen", "web",
-  "marca_web", "llamante", "creado", "inicio"];
+  "marca_web", "llamante", "creado", "inicio", "permiso"];
 
 function textoAviso(r) {
   const tel = String(r.telefono || "").replace(/\D/g, ""), telBonito = tel.length === 9 ? `${tel.slice(0, 3)} ${tel.slice(3, 6)} ${tel.slice(6)}` : tel;
@@ -132,7 +136,8 @@ function textoAviso(r) {
     ...Object.entries(r).filter(([k, v]) => !NO_CASO.includes(k) && String(v).trim()).slice(0, 5)
       .map(([k, v]) => `${ETIQUETAS[k] || k[0].toUpperCase() + k.slice(1)}: ${v}`),
     [[r.direccion, r.municipio].filter(Boolean).join(", "), r.franja].filter(Boolean).join(" · "),
-    r.notas ? "Notas: " + r.notas.slice(0, 300) : "", r.numero ? "Nº " + r.numero : ""];
+    r.notas ? "Notas: " + r.notas.slice(0, 300) : "", r.numero ? "Nº " + r.numero : "",
+    r.permiso ? "✅ Permiso para pasar sus datos: " + r.permiso.split(" · ").slice(0, 2).join(" · ") : ""];
   return lineas.filter(l => l && l.trim()).join("\n");
 }
 

@@ -76,7 +76,7 @@ export function instrucciones(n = NEGOCIO, opciones = {}) {
 - ${propia(t.hora, "Hora de trabajo", "40 a 60 € la hora, mínimo una hora")}
 - ${n.garantia.charAt(0).toUpperCase() + n.garantia.slice(1)}; el plazo lo confirma el técnico (no prometas ninguno).
 - Servicio técnico independiente: todas las marcas, sin ser servicio oficial de ninguna.
-- Te atiende una sola empresa: el teléfono del cliente no se pasa a nadie.`,
+- Sus datos van a un solo profesional de su zona, y solo si dice que sí: no se reparten entre varias empresas.`,
     delicados: [
       "OLOR A GAS: emergencia, no es una cita. Solo las instrucciones de «Lo que sabes» (no tocar interruptores, no encender nada, ventanas, cerrar la llave, salir y llamar desde fuera al 900 750 750 o al 112). En esa respuesta no pidas datos ni ofrezcas visita; si después, ya fuera de peligro, quiere que vaya el técnico, entonces sí.",
       "Nunca des instrucciones para abrir la carcasa ni para tocar el gas, el quemador, la salida de humos, el vaso de expansión o la válvula de seguridad. Tampoco para rearmar una y otra vez ni para tapar rejillas o la salida de humos.",

@@ -77,7 +77,7 @@ export default function web(N) {
         titulo: "¿Prefieres que <em>te llamemos</em>?",
         texto: `Déjanos tu teléfono y te llamamos en horario de oficina (<span id="horarioTxt">${N.horario}</span>). O llámanos tú:`,
         form: "Que me llamen", queNecesitas: "¿Qué le pasa a la caldera? (opcional)", ejemplo: "Pierde presión, no da agua caliente, código F28…",
-        legal: "Usaremos tu teléfono solo para atender tu aviso. No lo pasamos a otras empresas.", ok: "Te llamamos en horario de oficina. Si huele a gas, sal de casa y llama al 900 750 750 o al 112."
+        legal: "Usaremos tu teléfono solo para atender tu aviso.", ok: "Te llamamos en horario de oficina. Si huele a gas, sal de casa y llama al 900 750 750 o al 112."
       },
       panel: { texto: `Los avisos que registra ${N.tecnico} y las peticiones de llamada aparecen aquí al momento. Los urgentes, marcados.`, columnas: ["Avería", "Municipio y cuándo"] },
       pie: {
@@ -188,7 +188,8 @@ export default function web(N) {
     revelar: [".trabajo figure"],
     legal: {
       emergencia: "Si huele a gas, no toques interruptores, sal de casa y llama desde fuera a urgencias de la distribuidora (gas natural en Granada: 900 750 750) o al 112. Si salta el detector de monóxido o hay mareos o dolor de cabeza con la caldera encendida, sal, ventila y llama al 112.",
-      actividad: `es un servicio técnico independiente de calderas y calefacción que trabaja en ${N.zona}. No es servicio oficial de ningún fabricante. Los diagnósticos, los presupuestos y las reparaciones los hace siempre un técnico de la empresa.`,
+      actividad: `es un servicio que pone en contacto a quien tiene una avería o necesita revisar o cambiar su caldera en ${N.zona} con un servicio técnico independiente de calderas de su zona. No es servicio oficial de ningún fabricante. Los diagnósticos, los presupuestos y las reparaciones los hace siempre ese servicio técnico.`,
+      cesion: "un servicio técnico de calderas de tu zona",   // modelo de intermediación (Juan, 30-11-2026): a quién pasamos la solicitud, con su permiso
       orienta: "Te orienta de forma general sobre tu caldera (qué puedes mirar sin riesgo, lo más probable según el síntoma, precios orientativos, revisiones y ayudas) y organiza la visita del técnico.",
       decide: "el diagnóstico, la pieza, el precio y si conviene reparar o cambiar los decide siempre el técnico con la caldera delante",
       precios: [`La visita y el diagnóstico cuestan ${V.precio} (50 € más IVA) y se descuentan de la factura si se repara.`, "Los demás precios de la web son orientativos, de mercado; el precio vinculante es el del presupuesto por escrito que aceptas antes de cambiar ninguna pieza.", "Las reparaciones tienen la garantía que figure por escrito en la factura, además de la que marque la ley."],

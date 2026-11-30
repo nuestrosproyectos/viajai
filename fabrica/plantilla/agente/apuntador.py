@@ -59,7 +59,7 @@ Campos de estado (siempre):
 - tipo: {", ".join(f'"{t}"' for t in TIPOS)} ("llamada" si solo quiere que le llamen)
 - urgente: true si {web.get('urgente') or 'hay riesgo para las personas o la casa'}
 - confirmado: true si el cliente ha aceptado la cita o la llamada Y ha dado por buenos sus datos (por ejemplo, contesta «sí» o «correcto» cuando {asis} le lee el teléfono, o dice que lo ve bien en pantalla)
-- se_despide: true SOLO si en su ÚLTIMA frase el cliente se despide o dice que no necesita nada más
+{f"- consiente: true SOLO si el CLIENTE ha aceptado expresamente que pasemos sus datos a {web['cesion']} (dice «sí», «vale» o «de acuerdo» cuando {asis} se lo pregunta); si no se lo han preguntado o duda, false" + chr(10) if web.get("cesion") else ""}- se_despide: true SOLO si en su ÚLTIMA frase el cliente se despide o dice que no necesita nada más
 
 La voz se transcribe con errores: une las cifras del teléfono aunque vengan sueltas; si el cliente corrige un dato, vale el último que haya dicho EL CLIENTE.
 MUY IMPORTANTE: los datos salen solo de las frases del CLIENTE. Lo que dice {asis} no es un dato. Si el cliente dice que algo «está bien apuntado», no lo cambies."""
@@ -129,7 +129,7 @@ def limpiar(datos: dict, turnos: list[dict], cfg=_Global) -> dict:
         else:
             del limpio["telefono"]
     limpio["tipo"] = datos.get("tipo") if datos.get("tipo") in cfg.TIPOS else cfg.TIPOS[0]
-    for c in ("urgente", "confirmado", "se_despide"):
+    for c in ("urgente", "confirmado", "consiente", "se_despide"):
         limpio[c] = datos.get(c) is True
     return limpio
 

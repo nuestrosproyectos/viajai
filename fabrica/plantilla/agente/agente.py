@@ -72,6 +72,11 @@ class Negocio:
         return set(self.campos_orden)
 
     @property
+    def cesion(self) -> str:
+        """Intermediación: a quién pasamos la solicitud (solo con el permiso del cliente). Vacío = negocio propio."""
+        return self.web.get("cesion", "")
+
+    @property
     def obligatorios(self) -> tuple[str, ...]:
         return tuple(self.web.get("obligatorios", ["nombre", "telefono"]))
 
@@ -313,10 +318,12 @@ class Tecnico(Agent):
                     log.warning("no se pudo apuntar %s: %s", campo, e)
                 if campo == "telefono":
                     self.dando_datos = True
-            if r.get("confirmado") and not self.enviado and all(c in self.datos for c in self.neg.obligatorios):
+            # Intermediación: sin el «sí» del cliente a pasar sus datos al profesional, no se envía.
+            permiso = r.get("consiente") or not self.neg.cesion
+            if r.get("confirmado") and permiso and not self.enviado and all(c in self.datos for c in self.neg.obligatorios):
                 notas = "; ".join(f"{c}: {self.datos[c]}" for c in self.neg.del_caso if c in self.datos)
                 try:
-                    res = await self._rpc("enviar", {"tipo": r.get("tipo", self.neg.web["tipos"][0]), "urgente": bool(r.get("urgente")), "notas": notas})
+                    res = await self._rpc("enviar", {"tipo": r.get("tipo", self.neg.web["tipos"][0]), "urgente": bool(r.get("urgente")), "notas": notas, "consiente": bool(r.get("consiente"))})
                     log.info("ENVIAR solicitud -> %s", str(res)[:120])
                     if str(res).startswith("ok"):
                         self.enviado, self.aviso = True, str(res)[2:].strip(" :.-")
@@ -391,17 +398,20 @@ class Tecnico(Agent):
         return r
 
     @function_tool()
-    async def enviar_solicitud(self, context: RunContext, tipo: str, urgente: bool, notas: str) -> str:
+    async def enviar_solicitud(self, context: RunContext, tipo: str, urgente: bool, notas: str, consiente: bool) -> str:
         """Envía el formulario cuando el cliente ya ha dado sus datos por buenos. No le preguntes antes si quieres enviarla.
 
         Args:
             tipo: el tipo de solicitud que dicen tus instrucciones (por ejemplo "visita", "consulta" o "llamada")
             urgente: true si hay riesgo para la casa o las personas o una necesidad básica sin cubrir
             notas: lo que le sirva al profesional y lo que el cliente preguntó y no estaba en tus instrucciones
+            consiente: true solo si el cliente ha dicho que sí a que pasemos sus datos al profesional que le atenderá
         """
         if self.enviado:
             return "La solicitud ya se envió antes; no hace falta repetirla."
-        r = await self._rpc("enviar", {"tipo": tipo, "urgente": urgente, "notas": notas})
+        if self.neg.cesion and not consiente:
+            return f"No enviada: antes pregúntale si le parece bien que pasemos sus datos a {self.neg.cesion} para que le llame."
+        r = await self._rpc("enviar", {"tipo": tipo, "urgente": urgente, "notas": notas, "consiente": consiente})
         if r.startswith("ok"):
             self.enviado = True
         return r

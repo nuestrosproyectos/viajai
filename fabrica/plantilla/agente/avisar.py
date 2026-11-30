@@ -22,7 +22,7 @@ log = logging.getLogger("fabrica")
 ETIQUETAS = {"averia": "Avería", "caldera": "Caldera", "codigo": "Código", "energia": "Energía", "aparato": "Aparato",
              "marca": "Marca", "que": "Necesita", "equipo": "Equipo", "problema": "Qué le pasa", "exterior": "Máquina de fuera"}
 CONTACTO = ("nombre", "telefono", "direccion", "municipio", "franja", "tipo", "urgente", "notas", "numero", "origen",
-            "web", "marca_web", "llamante", "creado", "pagina", "ficha", "inicio")
+            "web", "marca_web", "llamante", "creado", "pagina", "ficha", "inicio", "consentimiento", "permiso", "consiente")
 
 
 def _tel(t: str) -> str:
@@ -45,6 +45,9 @@ def texto_aviso(r: dict, marca: str = "") -> str:
         lineas.append("Notas: " + str(r["notas"])[:300])
     if r.get("numero"):
         lineas.append("Nº " + str(r["numero"]))
+    c = r.get("consentimiento")
+    if isinstance(c, dict) and c.get("acepta"):  # intermediación: prueba del permiso para pasar sus datos
+        lineas.append("✅ Permiso para pasar sus datos: sí" + (f" · {c['como']}" if c.get("como") else ""))
     return "\n".join(l for l in lineas if l.strip())
 
 

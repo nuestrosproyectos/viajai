@@ -51,6 +51,7 @@ export function datosNavegador(W, A) {
     resumenAviso: W.resumenAviso, panelLugar: W.panelLugar, panelExtra: W.panelExtra || [],
     preparar: W.preparar ? { reglas: W.preparar.reglas } : null,
     destinos: Object.fromEntries(Object.keys(W.destinos).map(k => [k, resolver(k)])),
+    cesion: W.legal?.cesion || "",   // intermediación: a quién pasamos la solicitud (solo con permiso)
     manual: !!W.manual, fichaAlias: W.fichaAlias || null, campoOrientacion: W.campoOrientacion || "", mapa: W.mapa ? { provincia: W.mapa.provincia, zonaTitulo: W.mapa.zonaTitulo, zonaTexto: W.mapa.zonaTexto, visitaTitulo: W.mapa.visitaTitulo } : null,
     final: W.final, textos: {
       fases: W.textos.fases, escEstado: W.textos.escEstado, waInicial: W.textos.waInicial, waAviso: W.textos.waAviso,
@@ -67,6 +68,8 @@ export function datosNavegador(W, A) {
  */
 export function pagina({ W, N, A, css, js, previa = false }) {
   const T = W.textos, tel = N.telefonoEnlace;
+  // Intermediación: casilla SIN marcar para dar permiso a pasar la solicitud al profesional (RGPD, consentimiento expreso)
+  const permiso = pre => W.legal?.cesion ? `<label class="permiso"><input type="checkbox" id="${pre}-permiso"><span>Acepto que ${attr(N.marca)} pase mis datos a ${attr(W.legal.cesion)} para que me llame. <a href="privacidad.html" target="_blank" rel="noopener">Más información</a></span></label>` : "";
   const fuentesCss = (W.fuentes || []).map(f => `@font-face{font-family:"${f.familia}";src:url(${f.archivo}) format("woff2");font-weight:${f.pesos};${f.stretch ? `font-stretch:${f.stretch};` : ""}${f.estilo ? `font-style:${f.estilo};` : ""}font-display:swap}`).join("\n");
   const precargas = (W.fuentes || []).filter(f => f.precargar !== false).sort((a, b) => (b.primero ? 1 : 0) - (a.primero ? 1 : 0))
     .map(f => `<link rel="preload" href="${f.archivo}" as="font" type="font/woff2" crossorigin>`).join("\n");
@@ -221,8 +224,9 @@ ${datos ? `
           <label class="campo"><span>Tu teléfono</span><input id="r-telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="Escribe tu móvil" required></label>
           <label class="campo"><span>${T.contacto.queNecesitas}</span><input id="r-averia" placeholder="${attr(T.contacto.ejemplo)}"></label>
           <input class="trampa" type="text" id="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+          ${permiso("r")}
           <button class="boton boton-principal ancho" type="submit">Que me llamen</button>
-          <p class="legal">${T.contacto.legal} <a href="privacidad.html">Política de privacidad</a>.</p>
+          <p class="legal">${W.legal?.cesion ? `Solo la recibe ${W.legal.cesion}; no la repartimos entre varias empresas.` : T.contacto.legal} <a href="privacidad.html">Política de privacidad</a>.</p>
         </form>
         <div class="form-ok" role="status"><h3>¡Recibido!</h3><p>${T.contacto.ok}</p></div>
       </div>
@@ -309,6 +313,7 @@ ${datos ? `
           ${ocultos.map(c => `<input type="hidden" id="f-${c.id}">`).join("")}
         </div>
         ${datalist}
+        ${permiso("f")}
         <button class="boton boton-principal ancho sol-enviar" type="submit" id="solEnviar" hidden>${T.botonEnviar}</button>
       </form>
       ${W.mapa ? `<!-- Mapa de la dirección: aparece cuando el cliente dice dónde es la visita -->

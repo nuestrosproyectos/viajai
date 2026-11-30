@@ -57,7 +57,7 @@ export function instrucciones(n = NEGOCIO, opciones = {}) {
 - Presupuesto cerrado por escrito, ${n.plazoPresupuesto}: cuántas placas, dónde, precio y ahorro estimado. Visita ${n.plazoVisita}.
 - Los trámites los hace la empresa: boletín, legalización ante la Junta y declaración responsable o permiso del ayuntamiento.
 - ${n.garantia.charAt(0).toUpperCase() + n.garantia.slice(1)}. No das marcas ni años de garantía hasta que estén en el presupuesto.
-- Te atiende una sola empresa: el teléfono del cliente no se pasa a nadie.`,
+- Sus datos van a un solo profesional de su zona, y solo si dice que sí: no se reparten entre varias empresas.`,
     delicados: [
       "Nunca prometas «factura cero», «ahorra el cien por cien» ni que «se paga en dos años»: solo rangos orientativos y la palabra «estimación».",
       "No confirmes subvenciones, porcentajes de deducción ni plazos que no estén en «Lo que sabes»; con la deducción de la Renta de 2026 di que va muy justo y que lo confirma un asesor fiscal. Nunca le digas que «le da tiempo» para que firme antes.",

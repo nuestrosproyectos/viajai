@@ -191,7 +191,8 @@ export default function web(N) {
     revelar: [".trabajo figure"],
     legal: {
       emergencia: "Ante una emergencia (agua cerca de enchufes, olor a gas o peligro para alguien), llama al 112; si huele a gas, también a la distribuidora.",
-      actividad: `es una empresa de fontanería y desatascos que trabaja en ${N.zona}. Los diagnósticos, los presupuestos y las reparaciones los hace siempre un fontanero de la empresa.`,
+      actividad: `es un servicio que pone en contacto a quien tiene una avería de fontanería o un atasco en ${N.zona} con una empresa de fontanería de su zona. Los diagnósticos, los presupuestos y las reparaciones los hace siempre esa empresa.`,
+      cesion: "una empresa de fontanería de tu zona",   // modelo de intermediación (Juan, 30-11-2026): a quién pasamos la solicitud, con su permiso
       orienta: "Te orienta de forma general sobre tu avería (qué hacer mientras tanto, precios orientativos, seguro y comunidad) y organiza la visita del fontanero, urgente o programada.",
       decide: "el diagnóstico, el precio y la reparación los decide siempre el fontanero al ver la avería",
       precios: ["Los precios de la web son orientativos e indican si llevan IVA; el precio vinculante es el del presupuesto por escrito que aceptas antes de empezar.", "Antes de ir te decimos el precio de la salida y, si es de noche, en fin de semana o festivo, el recargo.", "Las reparaciones tienen la garantía que figure por escrito en la factura, además de la que marque la ley."],

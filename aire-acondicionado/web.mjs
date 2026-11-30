@@ -89,7 +89,7 @@ export default function web(N) {
         titulo: "¿Prefieres que <em>te llamemos</em>?",
         texto: `Déjanos tu teléfono y te llamamos en horario de oficina (<span id="horarioTxt">${N.horario}</span>). O llámanos tú:`,
         form: "Que me llamen", queNecesitas: "¿Qué necesitas? (opcional)", ejemplo: "No enfría, instalar un split…",
-        legal: "Usaremos tu teléfono solo para atender tu consulta. No lo pasamos a otras empresas.", ok: "Te llamamos en horario de oficina."
+        legal: "Usaremos tu teléfono solo para atender tu consulta.", ok: "Te llamamos en horario de oficina."
       },
       panel: { texto: `Las visitas que registra ${N.tecnico} y las peticiones de llamada aparecen aquí al momento.`, columnas: ["Qué necesita", "Municipio y cuándo"] },
       pie: {
@@ -199,7 +199,8 @@ export default function web(N) {
     revelar: [],
     legal: {
       emergencia: "Si hay olor a quemado, humo o chispas, apaga el aparato y baja su automático. Si alguien se encuentra mal por el calor (confuso, mareado, muy caliente o se desmaya), llama al 112.",
-      actividad: "es una empresa instaladora de aire acondicionado que instala, repara y mantiene equipos de climatización en " + N.ciudad + " y su área metropolitana. No es servicio técnico oficial de ningún fabricante. Las visitas, los presupuestos y los trabajos los hace siempre el equipo de la empresa.",
+      actividad: "es un servicio que pone en contacto a quien necesita instalar, reparar o mantener su aire acondicionado en " + N.ciudad + " y su área metropolitana con una empresa instaladora habilitada de su zona. No es servicio técnico oficial de ningún fabricante. Las visitas, los presupuestos y los trabajos los hace siempre esa empresa.",
+      cesion: "una empresa instaladora de aire acondicionado de tu zona, habilitada en gases fluorados",   // modelo de intermediación (Juan, 30-11-2026): a quién pasamos la solicitud, con su permiso
       orienta: "Te orienta de forma general sobre tu aparato o tu instalación (lo más probable, potencia, precios de mercado orientativos, normas y comunidad) y organiza la visita del técnico.",
       decide: "el diagnóstico, la potencia del equipo y el precio cerrado los decide siempre un técnico después de ver el aparato o la vivienda",
       precios: [`La visita por avería cuesta ${V.precio} (${V.sinIva}) y se descuenta si se hace la reparación.`, `La visita para el presupuesto de instalación es ${N.presupuesto.precio.toLowerCase()}.`, "Los precios que figuran en la web son orientativos, de mercado; el precio vinculante es el del presupuesto aceptado por escrito.", "Los trabajos tienen las garantías que figuren en el presupuesto y la factura, además de las que marque la ley."],

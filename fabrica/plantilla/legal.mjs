@@ -5,7 +5,9 @@
 //  Datos propios de cada web en W.legal: {actividad, independiente, orienta, decide,
 //  precios[], datosCaso, datosSalud, conserva}
 // =====================================================================
+import { TITULAR as T } from "./titular.mjs";
 const P = t => `<span class="pend">[PENDIENTE: ${t}]</span>`;
+const o = (v, t) => v || P(t);   // el dato del titular, o [PENDIENTE] si aún no está
 const estilo = `<style>
 :root{--papel:#F4F5F7;--tinta:#16191D;--tinta-2:#3E454E;--tinta-3:#6A717A;--pend:#FBE3C8;color-scheme:light}
 @media (prefers-color-scheme:dark){:root{--papel:#111417;--tinta:#ECEDEF;--tinta-2:#BCC1C8;--tinta-3:#8E959E;--pend:#3D2A14;color-scheme:dark}}
@@ -24,7 +26,7 @@ const cabeza = (titulo, N) => `<!doctype html>
 <title>${titulo} · ${N.marca}</title><meta name="robots" content="noindex">
 ${estilo}</head><body><main>
 <a class="volver" href="./">← Volver a ${N.marca}</a>`;
-const fecha = "27 de noviembre de 2026";
+const fecha = "30 de noviembre de 2026";
 
 export function avisoLegal(N, W) {
   const L = W.legal;
@@ -35,15 +37,16 @@ export function avisoLegal(N, W) {
 <h2>1. Titular de la web</h2>
 <p>En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI), te informamos de que esta web pertenece a:</p>
 <ul>
-<li><b>Titular:</b> ${P("razón social")}</li>
-<li><b>NIF:</b> ${P("NIF")}</li>
-<li><b>Domicilio:</b> ${P("dirección completa")}, ${N.provincia || N.ciudad} (España)</li>
-<li><b>Registro Mercantil:</b> ${P("datos registrales, si es sociedad")}</li>
-${L.colegio && !L.abogacia ? `<li><b>Colegio profesional:</b> ${P(L.colegio)}</li>\n` : ""}<li><b>Contacto:</b> ${P("teléfono y correo")}</li>
+<li><b>Titular:</b> ${T.razon}</li>
+<li><b>NIF:</b> ${o(T.nif, "CIF")}</li>
+<li><b>Domicilio:</b> ${o(T.domicilio, "dirección completa")}, ${T.ciudad} (España)</li>
+<li><b>Registro Mercantil:</b> ${o(T.registro, "datos registrales")}</li>
+${L.colegio && !L.abogacia ? `<li><b>Colegio profesional:</b> ${P(L.colegio)}</li>\n` : ""}<li><b>Contacto:</b> ${[T.telefono, T.correo].filter(Boolean).join(" · ") || P("teléfono y correo")}</li>
 </ul>
 
 <h2>2. Qué hacemos</h2>
 <p>${N.marca} ${L.actividad}${L.independiente ? " " + L.independiente : ""}</p>
+${L.cesion ? `<p><b>${N.marca} no hace los trabajos.</b> Es un servicio de ${T.razon} que pone en contacto a quien lo necesita con ${L.cesion}. Ese profesional es quien te llama, te da el presupuesto, hace el trabajo, te lo factura y responde de él y de su garantía. Nosotros solo le pasamos tu solicitud, y solo si nos das permiso.</p>` : ""}
 ${L.abogacia ? `<p>Los servicios jurídicos los presta ${P("nombre del abogado o despacho")}, abogado colegiado en el Ilustre Colegio de la Abogacía de ${N.provincia} con el número ${P("nº de colegiado")}, sujeto al Estatuto General de la Abogacía Española (RD 135/2021) y al Código Deontológico de la Abogacía Española. Seguro de responsabilidad civil profesional: ${P("aseguradora")}.</p>` : ""}
 
 <h2>3. ${N.tecnico} es una inteligencia artificial</h2>
@@ -52,7 +55,9 @@ ${L.abogacia ? `<p>Los servicios jurídicos los presta ${P("nombre del abogado o
 <h2>4. Precios y condiciones</h2>
 <ul>
 ${L.precios.map(p => `<li>${p}</li>`).join("\n")}
-<li>Los precios, plazos y cifras que pueda darte el asistente son <b>orientativos</b>; lo que vale es el presupuesto o la hoja de encargo por escrito.</li>
+<li>Los precios, plazos y cifras que pueda darte el asistente son <b>orientativos</b>; lo que vale es el presupuesto o la hoja de encargo por escrito${L.cesion ? " del profesional" : ""}.</li>
+${L.cesion ? `<li>Usar la web y hablar con ${N.tecnico} es gratis para ti. ${T.razon} puede cobrar al profesional por ponerle en contacto contigo; eso no cambia el precio que él te dé.</li>
+` : ""}
 <li>Tienes a tu disposición hojas de reclamaciones.</li>
 </ul>
 
@@ -75,7 +80,7 @@ export function privacidad(N, W) {
 <p class="fecha">Última actualización: ${fecha}</p>
 
 <h2>1. Quién trata tus datos</h2>
-<p>${P("razón social")}, NIF ${P("NIF")}, con domicilio en ${P("dirección")}, ${N.provincia || N.ciudad}. Contacto para privacidad: ${P("correo")}.</p>
+<p>${T.razon}, NIF ${o(T.nif, "CIF")}, con domicilio en ${o(T.domicilio, "dirección")}, ${T.ciudad}. Contacto para privacidad: ${o(T.correo, "correo")}.</p>
 
 <h2>2. Qué datos tratamos</h2>
 <ul>
@@ -87,20 +92,29 @@ ${L.datosSalud ? `<li><b>Datos de salud:</b> ${L.datosSalud}</li>\n` : ""}</ul>
 <h2>3. Para qué y con qué base legal</h2>
 <ul>
 <li><b>Atender tu consulta y organizar ${W.legal.cita || "la cita"}</b> que nos pides. Base legal: las medidas previas al contrato que solicitas (artículo 6.1.b del RGPD).</li>
+${L.cesion ? `<li><b>Pasar tu solicitud a ${L.cesion}</b> para que te llame y te atienda. Base legal: tu consentimiento (artículo 6.1.a del RGPD), que te pedimos antes de enviarla (con una casilla en la web o, si hablas con ${N.tecnico}, preguntándotelo). Sin tu permiso no la pasamos a nadie. Puedes retirarlo cuando quieras, sin que afecte a lo ya enviado.</li>
+` : ""}
 <li><b>Cumplir obligaciones legales</b> (facturación, garantías). Base legal: obligación legal (artículo 6.1.c del RGPD).</li>
 ${L.datosSalud ? `<li><b>Datos de salud</b>, solo con tu consentimiento expreso (artículo 9.2.a del RGPD), que puedes retirar cuando quieras.</li>\n` : ""}</ul>
-<p>${L.abogacia ? "Lo que nos cuentas queda amparado por el secreto profesional del abogado. " : ""}No usamos tus datos para publicidad ni los vendemos o cedemos a otras empresas. No tomamos decisiones automatizadas con efectos jurídicos sobre ti: el asistente solo orienta y organiza la cita.</p>
+<p>${L.abogacia ? "Lo que nos cuentas queda amparado por el secreto profesional del abogado. " : ""}${L.cesion ? "" : "No usamos tus datos para publicidad ni los vendemos o cedemos a otras empresas. "}No tomamos decisiones automatizadas con efectos jurídicos sobre ti: el asistente solo orienta y organiza la cita.</p>
 
-<h2>4. Inteligencia artificial y proveedores</h2>
+${L.cesion ? `<h2>4. A quién damos tus datos</h2>
+<ul>
+<li><b>A un solo profesional</b>: ${L.cesion}, y solo cuando aceptas que te llame. Le pasamos tu nombre, tu teléfono, tu municipio o dirección, cuándo te viene bien y lo que nos has contado de tu caso. <b>No repartimos tu solicitud entre varias empresas</b>.</li>
+<li>Desde que la recibe, ese profesional trata tus datos como responsable por su cuenta, para atenderte y, si le contratas, para el trabajo y la factura. Si nos lo pides, te decimos quién es.</li>
+<li>No usamos tus datos para publicidad ni se los damos a nadie más, salvo a los proveedores técnicos del punto siguiente o si lo exige la ley.</li>
+</ul>
+
+` : ""}<h2>${L.cesion ? 5 : 4}. Inteligencia artificial y proveedores</h2>
 <p>El asistente funciona con un modelo de inteligencia artificial de <b>Anthropic</b>, que actúa como encargado del tratamiento: procesa el texto de la conversación para generar las respuestas y no lo usa para entrenar sus modelos. Para hablar por voz usamos ${P("proveedores de voz: p. ej. LiveKit, Deepgram y ElevenLabs")}, y un proveedor de alojamiento web (${P("p. ej. Cloudflare")}). Algunos pueden tratar datos fuera del Espacio Económico Europeo, siempre con las garantías del RGPD (cláusulas contractuales tipo o marco de privacidad UE-EE. UU.).</p>
 
-<h2>5. Cuánto tiempo los guardamos</h2>
-<p>Las conversaciones que no terminan en una cita, como máximo ${P("p. ej. 90 días")}. ${L.conserva}</p>
+<h2>${L.cesion ? 6 : 5}. Cuánto tiempo los guardamos</h2>
+<p>Las conversaciones que no terminan en una cita, como máximo ${P("p. ej. 90 días")}. ${L.cesion ? "Las solicitudes que pasamos a un profesional, con la prueba de tu permiso, durante tres años, por si hubiera que demostrar qué enviamos y con qué permiso; después se borran." : L.conserva}</p>
 
-<h2>6. Tus derechos</h2>
-<p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos escribiendo a ${P("correo")}. Si crees que no lo hemos hecho bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+<h2>${L.cesion ? 7 : 6}. Tus derechos</h2>
+<p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos, y retirar tu consentimiento, escribiendo a ${o(T.correo, "correo")}. Si crees que no lo hemos hecho bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
 
-<h2>7. Cookies</h2>
+<h2>${L.cesion ? 8 : 7}. Cookies</h2>
 <p>Esta web no usa cookies de publicidad ni de analítica. Si en el futuro las añadimos, te pediremos permiso antes.</p>
 </main></body></html>
 `;

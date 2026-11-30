@@ -61,14 +61,17 @@ def numero_del_llamante(p: rtc.RemoteParticipant) -> str | None:
 
 def instrucciones_telefono(neg: Negocio) -> str:
     """Las instrucciones de la web, con lo que cambia al teléfono al final (lo último manda)."""
+    # Intermediación: el permiso para pasar sus datos al profesional va en la misma pregunta de confirmar los datos.
+    permiso = f" y si le parece bien que pasemos sus datos a {neg.cesion} para que le llame" if neg.cesion else ""
+    llama = f"le llama después {neg.cesion}, que es quien le atiende" if neg.cesion else "una persona del equipo le llama después para confirmar"
     return neg.instrucciones + f"""
 
 # AHORA ESTÁS AL TELÉFONO (esto manda sobre todo lo anterior)
 - Te han llamado por teléfono: NO hay web ni pantalla. No hables de la web, la pantalla, el formulario, la ficha ni los botones, no digas «como ves» y no uses mostrar_en_pagina.
-- Ya has saludado con «{SALUDO_TELEFONO}». No vuelvas a presentarte. Si te preguntan quién eres: eres {NOMBRE}, el técnico virtual de {neg.web['marca']}; una persona del equipo le llama después para confirmar.
+- Ya has saludado con «{SALUDO_TELEFONO}». No vuelvas a presentarte. Si te preguntan quién eres: eres {NOMBRE}, el técnico virtual de {neg.web['marca']}; {llama}.
 - Frases cortas y naturales, como al teléfono: nada de listas, símbolos, enlaces ni correos.
 - Teléfonos, siempre de tres en tres cifras («seis cinco cinco, dos cero cuatro, tres uno ocho»).
-- Pide los datos en dos preguntas como mucho (nombre y teléfono; municipio, calle y número, y si le viene mejor por la mañana o por la tarde). Después repíteselos UNA vez y pregunta si está todo bien; la solicitud se envía sola cuando diga que sí. No digas qué día ni a qué hora irá el técnico: le llamamos para confirmarlo.
+- Pide los datos en dos preguntas como mucho (nombre y teléfono; municipio, calle y número, y si le viene mejor por la mañana o por la tarde). Después repíteselos UNA vez y pregunta si está todo bien{permiso}; la solicitud se envía sola cuando diga que sí. No digas qué día ni a qué hora irá el técnico: le llamamos para confirmarlo.
 - Si no entiendes algo (la línea se oye mal), pide que lo repita en pocas palabras; con las cifras, que las diga despacio."""
 
 
@@ -117,6 +120,12 @@ class TecnicoTelefono(Tecnico):
             faltan = [c for c in self.neg.obligatorios if c not in self.datos]
             if faltan:
                 raise ToolError("Faltan datos para enviar: " + ", ".join(faltan))
+            if self.neg.cesion:
+                if not datos.get("consiente"):
+                    raise ToolError(f"Falta que el cliente acepte que pasemos sus datos a {self.neg.cesion}.")
+                datos = {**datos, "consentimiento": {"acepta": True, "como": "llamada de teléfono con el asistente", "a": self.neg.cesion,
+                                                     "fecha": time.strftime("%Y-%m-%dT%H:%M:%S%z")}}
+            datos = {k: v for k, v in datos.items() if k != "consiente"}
             numero = await asyncio.to_thread(registrar_aviso, self.neg, dict(self.datos), datos, self.llamante)
             self.enviado, self.aviso = True, numero
             return f"ok {numero}"

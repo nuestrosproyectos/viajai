@@ -183,7 +183,8 @@ export default function web(N) {
     legal: {
       abogacia: true,
       emergencia: "Si hay peligro para alguien, llama al 112.",
-      actividad: "es un servicio de abogados especialistas en herencias que atiende en la provincia de " + N.provincia + ". Los asuntos los estudia y los firma siempre un abogado colegiado.",
+      actividad: "es un servicio que pone en contacto a quien tiene que resolver una herencia en la provincia de " + N.provincia + " con un abogado especializado. Los asuntos los estudia y los firma siempre ese abogado colegiado.",
+      cesion: "un abogado colegiado colaborador de la provincia, especializado en herencias",   // modelo de intermediación (Juan, 30-11-2026): a quién pasamos la solicitud, con su permiso
       colegio: "Ilustre Colegio de Abogados en el que está colegiado el abogado responsable y su número",
       orienta: "No es una persona ni un abogado: da información general y orientativa sobre herencias y organiza la primera consulta, pero no es asesoramiento jurídico.",
       decide: "tu caso lo estudia siempre un abogado con tus documentos",

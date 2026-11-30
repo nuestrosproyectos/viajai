@@ -176,7 +176,8 @@ export default function web(N) {
     revelar: [],
     legal: {
       emergencia: "Ante una emergencia (olor a gas, humo, riesgo eléctrico o peligro para alguien), llama al 112.",
-      actividad: "es una empresa de reformas de viviendas y locales que trabaja en la provincia de " + N.provincia + ". Las mediciones, los presupuestos y las obras los hace siempre el equipo de la empresa.",
+      actividad: "es un servicio que pone en contacto a quien quiere reformar su vivienda o local en la provincia de " + N.provincia + " con una empresa de reformas de su zona. Las mediciones, los presupuestos y las obras los hace siempre esa empresa.",
+      cesion: "una empresa de reformas de tu provincia",   // modelo de intermediación (Juan, 30-11-2026): a quién pasamos la solicitud, con su permiso
       orienta: "Te orienta de forma general sobre tu reforma (precios orientativos, plazos y trámites) y organiza la visita de medición.",
       decide: "el precio cerrado y lo que se puede hacer en tu casa los decide siempre un técnico después de la visita",
       precios: ["La visita de medición es " + N.visita.precio.toLowerCase() + " y sin compromiso.", "Los precios que figuran en la web son orientativos e indican si llevan IVA; el precio vinculante es el del presupuesto firmado.", "Las obras tienen la garantía que figure en el contrato, además de las que marque la ley."],

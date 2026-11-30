@@ -89,7 +89,7 @@ export async function construir(nombre, { silencioso = false } = {}) {
       campos: W.campos.map(c => ({ id: c.id, etiqueta: c.etiqueta || c.id, pista: c.pista || "", grupo: c.grupo || "" })),
       obligatorios: W.obligatorios.map(([c]) => c), palabrasClave: W.palabrasClave || [N.marca],
       tipos: [W.tipoPrincipal, "llamada", ...(W.tiposExtra || [])], urgente: W.urgenteAgente || "",
-      destinos: Object.keys(W.destinos)
+      destinos: Object.keys(W.destinos), cesion: W.legal?.cesion || ""
     }, null, 2));
   }
   if (!silencioso) {

@@ -198,7 +198,8 @@ export default function web(N) {
     legal: {
       abogacia: true,
       emergencia: "Si hay heridos o peligro, llama al 112.",
-      actividad: "es un servicio de abogados que reclama indemnizaciones por accidentes de tráfico en la provincia de " + N.provincia + ". Los casos los estudia y los lleva siempre un abogado colegiado; la web no ofrece servicios a quien no los ha pedido.",
+      actividad: "es un servicio que pone en contacto a quien ha tenido un accidente de tráfico en la provincia de " + N.provincia + " con un abogado especializado en reclamar indemnizaciones. Los casos los estudia y los lleva siempre ese abogado colegiado; la web no ofrece servicios a quien no los ha pedido.",
+      cesion: "un abogado colegiado colaborador de la provincia, especializado en accidentes de tráfico",   // modelo de intermediación (Juan, 30-11-2026): a quién pasamos la solicitud, con su permiso
       colegio: N.colegio + " y número de colegiado del abogado responsable",
       orienta: "Te orienta de forma general (qué hacer después del accidente, qué guardar, cómo funciona la reclamación) y organiza la primera consulta, pero no es un abogado, no da asesoramiento jurídico y no dice cuánto vas a cobrar.",
       decide: "tu caso, las cantidades y los plazos los estudia siempre un abogado con tus informes",

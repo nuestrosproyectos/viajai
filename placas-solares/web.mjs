@@ -39,7 +39,7 @@ export default function web(N) {
       confianza: [
         ["sol", `<b>Estudio y visita técnica ${gratis ? "gratis" : ""}</b>, sin compromiso`],
         ["documento", "<b>Presupuesto cerrado por escrito</b> antes de firmar"],
-        ["escudo", "<b>Te atiende una sola empresa:</b> tu teléfono no se reparte"]
+        ["escudo", "<b>Te atiende un solo profesional:</b> tu teléfono no se reparte"]
       ],
       situaciones: { antetitulo: "Cada tejado es distinto", titulo: "¿Dónde quieres <em>las placas</em>?", bajada: `Toca lo tuyo y <span data-n="tecnico">${N.tecnico}</span> te dice tamaño, precio orientativo y qué hace falta en tu caso.` },
       zona: { titulo: "Dónde trabajamos", texto: "En " + N.zona + "." },
@@ -69,7 +69,7 @@ export default function web(N) {
         titulo: "¿Prefieres que <em>te llamemos</em>?",
         texto: `Déjanos tu teléfono y te llamamos en horario de oficina (<span id="horarioTxt">${N.horario}</span>). O llámanos tú:`,
         form: "Que me llamen", queNecesitas: "¿Qué te interesa? (opcional)", ejemplo: "Placas para mi casa, una batería…",
-        legal: "Usaremos tu teléfono solo para atender tu consulta. No lo pasamos a otras empresas.", ok: "Te llamamos en horario de oficina."
+        legal: "Usaremos tu teléfono solo para atender tu consulta.", ok: "Te llamamos en horario de oficina."
       },
       panel: { texto: `Los estudios que registra ${N.tecnico} y las peticiones de llamada aparecen aquí al momento.`, columnas: ["Instalación", "Municipio y cuándo"] },
       pie: {
@@ -178,7 +178,8 @@ export default function web(N) {
     revelar: [],
     legal: {
       emergencia: "Ante una emergencia (humo, olor a quemado, riesgo eléctrico o peligro para alguien), llama al 112.",
-      actividad: "es una empresa instaladora de placas solares, baterías y autoconsumo que trabaja en la provincia de " + N.provincia + ". Los estudios, los presupuestos y las instalaciones los hace siempre el equipo de la empresa.",
+      actividad: "es un servicio que pone en contacto a quien quiere instalar placas solares, baterías o autoconsumo en la provincia de " + N.provincia + " con una empresa instaladora de su zona. Los estudios, los presupuestos, las instalaciones y los trámites los hace siempre esa empresa.",
+      cesion: "una empresa instaladora de placas solares de tu provincia",   // modelo de intermediación (Juan, 30-11-2026): a quién pasamos la solicitud, con su permiso
       orienta: "Te orienta de forma general sobre tu instalación (tamaño, precios orientativos, ahorro estimado, trámites y ayudas) y organiza el estudio y la visita técnica.",
       decide: "el tamaño de la instalación, el precio cerrado y el ahorro estimado los decide siempre un técnico después del estudio",
       precios: ["El estudio y la visita técnica son " + N.estudio.precio.toLowerCase() + " y sin compromiso.", "Los precios y ahorros que figuran en la web son orientativos; el precio vinculante es el del presupuesto firmado.", "Las instalaciones tienen las garantías que figuren en el presupuesto y el contrato, además de las que marque la ley."],
