@@ -114,6 +114,15 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .matriz thead th{color:var(--fg2);font-weight:700}
 .celda{display:inline-block;width:22px;height:22px;border-radius:6px;line-height:22px;font-weight:800}
 .c-hecha{background:var(--ok);color:var(--card)}.c-cola{background:var(--info-soft);color:var(--info);border:1px solid var(--info)}.c-marcha{background:var(--warn);color:var(--card)}.c-nada{background:var(--bg);border:1px dashed var(--line)}
+.rk{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.rk table{border-collapse:collapse;width:100%;font-size:.88rem;font-variant-numeric:tabular-nums}
+.rk th,.rk td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.rk th{color:var(--fg2);font-weight:700;white-space:nowrap;background:var(--bg)}
+.rk td.num{white-space:nowrap}
+.rk details summary{cursor:pointer;color:var(--accent);font-weight:700}
+.rk .fuentes{font-size:.8rem;display:grid;gap:2px;margin-top:4px}
+.rk .fuentes a{font-weight:400;overflow-wrap:anywhere}
+.est{color:var(--warn);font-size:.75rem;font-weight:700}
 .leyenda{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--fg2);align-items:center}
 .leyenda span{display:inline-flex;gap:6px;align-items:center}
 @media (max-width:560px){.tarea{grid-template-columns:auto 1fr}.acciones{grid-column:1/-1;justify-content:flex-start}}
@@ -130,6 +139,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
     <button type="button" role="tab" id="t-panel" aria-selected="true" data-vista="panel">Resumen</button>
     <button type="button" role="tab" id="t-montar" aria-selected="false" data-vista="montar">Montar webs</button>
     <button type="button" role="tab" id="t-cola" aria-selected="false" data-vista="cola">Cola <span class="cuenta" id="cuentaCola">0</span></button>
+    <button type="button" role="tab" id="t-ranking" aria-selected="false" data-vista="ranking">Ranking</button>
     <button type="button" role="tab" id="t-cobertura" aria-selected="false" data-vista="cobertura">Cobertura</button>
     <button type="button" role="tab" id="t-asistente" aria-selected="false" data-vista="asistente">Cambiar asistente</button>
   </nav>
@@ -176,7 +186,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
       <div class="paso">
         <div class="paso-t"><span class="num">Paso 3</span><h2>Tipo de web</h2>
           <span class="fila"><button type="button" class="enlace" id="mejores">Solo los mejores (nota 8 o más)</button><button type="button" class="enlace" id="ningunSec">Quitar todos</button></span></div>
-        <p class="ayuda">La cifra es la nota de potencial de dinero en España, de 1 a 10. En rojo, los que no conviene (sin anuncios, ticket bajo o ley en contra). Con borde discontinuo, los que ya están hechos en Granada.</p>
+        <p class="ayuda" id="ayudaSectores">La cifra es la nota de rentabilidad en el país elegido, de 1 a 10 (pestaña «Ranking» para ver los datos). En rojo, los que no conviene (sin anuncios, ticket bajo o ley en contra). Con borde discontinuo, los que ya están hechos en Granada.</p>
         <div class="chips" id="sectores"></div>
       </div>
 
@@ -215,6 +225,14 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
       </div>
       <p class="ayuda">Claude coge la primera «En cola», la monta, la prueba y la deja como «Hecha» con su vista previa. Sube o baja webs para cambiar el orden y pausa las que quieras dejar para más tarde.</p>
       <div class="cola" id="listaCola"><p class="vacio">Cargando la cola…</p></div>
+    </div>
+  </section>
+
+  <!-- ============ RANKING ============ -->
+  <section class="vista" id="v-ranking" hidden>
+    <div class="hoja">
+      <div class="fila" style="justify-content:space-between"><h2>Negocios más rentables</h2><div class="chips" id="rkPais"></div></div>
+      <div id="rkCuerpo"><p class="vacio">Cargando el ranking…</p></div>
     </div>
   </section>
 
@@ -295,10 +313,19 @@ const coma = n => String(n.toFixed(n % 1 ? 2 : 0)).replace(".", ",").replace(/,(
 const claseNota = n => n >= 7.5 ? "n-a" : n >= 6.5 ? "n-m" : "n-b";
 const ESTADOS = { "en cola": ["p-cola", "En cola"], "en marcha": ["p-marcha", "En marcha"], "hecha": ["p-hecha", "Hecha"], "pausada": ["p-pausa", "Pausada"], "descartada": ["p-no", "Descartada"] };
 const pillEstado = e => { const [c, t] = ESTADOS[e] || ESTADOS["en cola"]; return `<span class="pill ${c}">${t}</span>`; };
-const nombreSector = id => (SECTORES.find(s => s[0] === id) || [0, "?"])[1];
+/* Ranking de los analistas por país (fabrica/mercado/<pais>.json, publicados junto a la página) */
+const ARCHIVO = { espana: "espana", colombia: "colombia", mexico: "mexico", eeuu: "eeuu", portugal: "portugal", reinounido: "reino-unido" };
+const MERCADO = {};
+const datoDe = (pais, id) => MERCADO[pais]?.sectores?.find(x => Number(x.id) === Number(id));
+const nombreSector = id => (SECTORES.find(s => s[0] === id) || [0, Object.values(MERCADO).map(m => m.sectores?.find(x => Number(x.id) === id)?.nombre).find(Boolean) || "?"])[1];
+const notaDe = (pais, id) => { const d = datoDe(pais, id); if (d && typeof d.nota === "number") return d.nota; return pais === "espana" || !MERCADO[pais] ? (SECTORES.find(s => s[0] === id) || [])[2] ?? null : null; };
+const sectoresDe = pais => { const ids = new Set(SECTORES.map(s => s[0])); (MERCADO[pais]?.sectores || []).forEach(x => ids.add(Number(x.id))); return [...ids]; };
+const precioDe = (pais, id) => { const pj = datoDe(pais, id)?.precio_juan; if (pj && Number(pj.montaje_eur) && Number(pj.mes_eur)) return [Number(pj.montaje_eur), Number(pj.mes_eur)]; return PRECIOS[id] || null; };
+const motivoNo = (pais, id) => { const s = SECTORES.find(x => x[0] === id); const n = notaDe(pais, id); return (pais === "espana" && s?.[3]) || (n != null && n < 4.5 ? "Nota baja en este país" : ""); };
+const MEJORES_DE = pais => { const ids = sectoresDe(pais).filter(id => notaDe(pais, id) != null && !motivoNo(pais, id)).sort((a, b) => notaDe(pais, b) - notaDe(pais, a)); return new Set(ids.filter(id => notaDe(pais, id) >= 8).length >= 5 ? ids.filter(id => notaDe(pais, id) >= 8) : ids.slice(0, 8)); };
 
 /* ---------------------------------------------------------------- pestañas */
-const VISTAS = ["panel", "montar", "cola", "cobertura", "asistente"];
+const VISTAS = ["panel", "montar", "ranking", "cola", "cobertura", "asistente"];
 function mostrar(v) {
   if (!VISTAS.includes(v)) v = "panel";
   document.querySelectorAll(".pestanas button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.vista === v)));
@@ -350,7 +377,8 @@ function pintarRegiones() {
   }));
 }
 function pintarSectores() {
-  $("#sectores").innerHTML = SECTORES.slice().sort((a, b) => b[2] - a[2] || a[0] - b[0]).map(([id, n, nota, no]) => {
+  $("#sectores").innerHTML = sectoresDe(S.pais).map(id => [id, nombreSector(id), notaDe(S.pais, id), motivoNo(S.pais, id)]).sort((a, b) => (b[2] ?? -1) - (a[2] ?? -1) || a[0] - b[0]).map(([id, n, nota0, no]) => {
+    const nota = nota0 == null ? "?" : String(nota0).replace(".", ",");
     const hecho = S.pais === "espana" && [...S.regiones].some(r => hechoEn(id, r, S.pais));
     return `<button type="button" class="chip${no ? " noconv" : ""}${hecho ? " hecho" : ""}" data-sector="${id}" aria-pressed="${S.sectores.has(id)}" title="${esc(no || (hecho ? "Ya hay una web de esto en alguna provincia elegida" : ""))}">${esc(n)} <span class="mini">${nota}</span></button>`;
   }).join("");
@@ -359,7 +387,7 @@ function pintarSectores() {
 $("#buscarReg").addEventListener("input", () => pintarRegiones());
 $("#todasReg").addEventListener("click", () => { Object.values(PAISES[S.pais].grupos).flat().forEach(r => S.regiones.add(r)); pintarRegiones(); pintarResumen(); });
 $("#ningunaReg").addEventListener("click", () => { S.regiones.clear(); pintarRegiones(); pintarResumen(); });
-$("#mejores").addEventListener("click", () => { S.sectores = new Set(SECTORES.filter(s => s[2] >= 8 && !s[3]).map(s => s[0])); pintarSectores(); pintarResumen(); });
+$("#mejores").addEventListener("click", () => { S.sectores = MEJORES_DE(S.pais); pintarSectores(); pintarResumen(); });
 $("#ningunSec").addEventListener("click", () => { S.sectores.clear(); pintarSectores(); pintarResumen(); });
 $("#fVoz").innerHTML = VOCES.map(v => `<option value="${v.id}">${esc(v.nombre)} (${v.genero})</option>`).join("");
 
@@ -377,17 +405,17 @@ function pintarResumen() {
   $("#rTotal").textContent = `${nuevas.length} ${nuevas.length === 1 ? "web" : "webs"}`;
   $("#rTexto").textContent = !c.length ? "Elige al menos una provincia y un tipo de web."
     : `${S.sectores.size} ${S.sectores.size === 1 ? "tipo" : "tipos"} × ${S.regiones.size} ${S.regiones.size === 1 ? p.region.toLowerCase().replace(/s$/, "") : p.region.toLowerCase()} en ${p.nombre}${ya ? `. ${ya} ya ${ya === 1 ? "está hecha o en la cola" : "están hechas o en la cola"} y no se repite${ya === 1 ? "" : "n"}` : ""}.`;
-  const conPrecio = nuevas.filter(x => PRECIOS[x.sector]);
-  const montaje = conPrecio.reduce((a, x) => a + PRECIOS[x.sector][0], 0), mes = conPrecio.reduce((a, x) => a + PRECIOS[x.sector][1], 0);
+  const conPrecio = nuevas.filter(x => precioDe(S.pais, x.sector));
+  const montaje = conPrecio.reduce((a, x) => a + precioDe(S.pais, x.sector)[0], 0), mes = conPrecio.reduce((a, x) => a + precioDe(S.pais, x.sector)[1], 0);
   const eur = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €";
   $("#rDinero").innerHTML = nuevas.length ? `
     <div><b>${eur(montaje)}</b><span>de montaje si vendes cada web a un negocio</span></div>
     <div><b>${eur(mes)}/mes</b><span>de cuota con todas vendidas</span></div>
     <div><b>${eur(montaje + mes * 12)}</b><span>el primer año (montaje + 12 cuotas)</span></div>
-    <p class="ayuda" style="grid-column:1/-1">Estimación del informe de mercado con precios de España${S.pais !== "espana" ? `: en ${esc(p.nombre)} hay que ajustarlos al país` : ""}. Cada web se vende a un negocio local de esa provincia, y la venta no es automática: según el informe, una persona sola capta de 2 a 4 negocios al mes.</p>` : "";
+    <p class="ayuda" style="grid-column:1/-1">${MERCADO[S.pais] ? `Precios que podrías cobrar en ${esc(p.nombre)} según los analistas (estimación, en euros)` : `Estimación del informe de mercado con precios de España${S.pais !== "espana" ? `: en ${esc(p.nombre)} hay que ajustarlos al país` : ""}`}. Cada web se vende a un negocio local de esa provincia, y la venta no es automática: según el informe, una persona sola capta de 2 a 4 negocios al mes.</p>` : "";
   const avisos = [];
-  const noConv = [...S.sectores].map(id => SECTORES.find(s => s[0] === id)).filter(s => s[3]);
-  if (noConv.length) avisos.push(["a-bad", `No conviene: ${noConv.map(s => `${s[1]} (${s[3].toLowerCase()})`).join("; ")}. Puedes pedirlas igual.`]);
+  const noConv = [...S.sectores].filter(id => motivoNo(S.pais, id));
+  if (noConv.length) avisos.push(["a-bad", `No conviene: ${noConv.map(id => `${nombreSector(id)} (${motivoNo(S.pais, id).toLowerCase()})`).join("; ")}. Puedes pedirlas igual.`]);
   if (nuevas.length > 20) avisos.push(["a-warn", `Son muchas: cada web lleva su investigación, su marca y sus pruebas. Claude las hace de una en una por orden; las verás ir pasando a «Hecha».`]);
   if (S.pais !== "espana" && nuevas.length) avisos.push(["a-info", `Fuera de España, la primera web de ${p.nombre} lleva más trabajo: conocimiento, precios y leyes del país. Las siguientes reutilizan lo aprendido.`]);
   if ($("#fFotos").value.startsWith("Creadas con IA") && nuevas.length) avisos.push(["a-warn", "Fotos con IA: antes de generar nada, Claude te dice cuánto cuesta y espera tu OK."]);
@@ -398,11 +426,11 @@ function pintarResumen() {
   $("#anadir").textContent = nuevas.length ? `Añadir ${nuevas.length} a la cola` : "Añadir a la cola";
 }
 ["#fFotos"].forEach(s => $(s).addEventListener("change", pintarResumen));
-const MEJORES = () => new Set(SECTORES.filter(s => s[2] >= 8 && !s[3]).map(s => s[0]));
+const MEJORES = () => MEJORES_DE(S.pais);
 const ATAJOS = [
   ["Andalucía · los mejores", () => { S.pais = "espana"; S.regiones = new Set(PAISES.espana.grupos["Andalucía"]); S.sectores = MEJORES(); }],
   ["Las 10 provincias más grandes · los mejores", () => { S.pais = "espana"; S.regiones = new Set(GRANDES); S.sectores = MEJORES(); }],
-  ["Granada · lo que falta (nota 7+)", () => { S.pais = "espana"; S.regiones = new Set(["Granada"]); S.sectores = new Set(SECTORES.filter(s => s[2] >= 7 && !s[3] && !hechoEn(s[0], "Granada", "espana")).map(s => s[0])); }],
+  ["Granada · lo que falta (nota 7+)", () => { S.pais = "espana"; S.regiones = new Set(["Granada"]); S.sectores = new Set(sectoresDe("espana").filter(id => notaDe("espana", id) >= 7 && !motivoNo("espana", id) && !hechoEn(id, "Granada", "espana"))); }],
   ["Colombia · 4 grandes ciudades", () => { S.pais = "colombia"; S.regiones = new Set(["Bogotá D.C.", "Antioquia", "Valle del Cauca", "Atlántico"]); S.sectores = MEJORES(); }],
   ["Lo que ya funciona, a Málaga y Sevilla", () => { S.pais = "espana"; S.regiones = new Set(["Málaga", "Sevilla"]); S.sectores = new Set(WEBS.map(w => w.sector)); }]
 ];
@@ -475,6 +503,45 @@ function pintarCola() {
   $("#kHechas").textContent = WEBS.length + cola.filter(e => e.estado === "hecha" && e.tipo !== "cambiar asistente").length;
   enlazarAcciones();
 }
+let rkPais = "espana";
+const fmt = v => v == null ? "—" : typeof v === "object" ? (v.eur ?? v.local ?? v.valor ?? "—") + (v.estimacion ? ' <span class="est">est.</span>' : "") : esc(v);
+const enlaceFuente = u => /^https:\/\//.test(String(u || "")) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(String(u).replace(/^https:\/\/(www\.)?/, "").slice(0, 60))}</a>` : "";
+function pintarRanking() {
+  $("#rkPais").innerHTML = Object.entries(PAISES).map(([k, p]) => `<button type="button" class="chip" data-rk="${k}" aria-pressed="${rkPais === k}">${esc(p.nombre)}${MERCADO[k] ? "" : " (pendiente)"}</button>`).join("");
+  document.querySelectorAll("[data-rk]").forEach(b => b.addEventListener("click", () => { rkPais = b.dataset.rk; pintarRanking(); }));
+  const m = MERCADO[rkPais];
+  if (!m) { $("#rkCuerpo").innerHTML = `<p class="vacio">Los analistas todavía están investigando ${esc(PAISES[rkPais].nombre)}. Mientras, «Montar webs» usa las notas de España del informe anterior.</p>`; return; }
+  const filas = (m.sectores || []).slice().sort((a, b) => (b.nota ?? -1) - (a.nota ?? -1));
+  const eurTxt = v => v == null ? "—" : typeof v === "object" ? (v.eur != null ? String(v.eur) + (/€/.test(String(v.eur)) ? "" : " €") : v.local ?? "—") : String(v);
+  $("#rkCuerpo").innerHTML = `
+    ${m.top5 ? `<p class="aviso a-ok"><b>Lo mejor en ${esc(m.pais || PAISES[rkPais].nombre)}:</b> ${esc(m.top5)}</p>` : ""}
+    <div class="fila"><button type="button" class="atajo" id="rkMontar">Montar los 5 mejores de ${esc(PAISES[rkPais].nombre)}</button><span class="estado-db">Datos del ${esc(m.fecha || "")}${m.cambio?.fuente ? " · cambio: " + esc(m.cambio.fuente) : ""}</span></div>
+    <div class="rk"><table><thead><tr><th>#</th><th>Negocio</th><th>Nota</th><th>Clic en Google</th><th>Ticket</th><th>Valor de un cliente</th><th>Urgencia</th><th>Podrías cobrar</th><th>Detalle</th></tr></thead><tbody>
+    ${filas.map((x, i) => `<tr><td class="num">${i + 1}</td><td><b>${esc(x.nombre)}</b><br><small>${esc(x.porque || "")}</small></td>
+      <td><span class="nota ${claseNota(x.nota ?? 0)}">${x.nota == null ? "?" : String(x.nota).replace(".", ",")}</span></td>
+      <td class="num">${esc(eurTxt(x.cpc))}${x.cpc?.estimacion ? ' <span class="est">est.</span>' : ""}</td>
+      <td class="num">${esc(eurTxt(x.ticket))}${x.ticket?.estimacion ? ' <span class="est">est.</span>' : ""}</td>
+      <td class="num">${esc(eurTxt(x.valor_cliente))}${x.valor_cliente?.estimacion ? ' <span class="est">est.</span>' : ""}</td>
+      <td>${esc(x.urgencia || "—")}</td>
+      <td class="num">${x.precio_juan?.montaje_eur ? `${esc(x.precio_juan.montaje_eur)} € + ${esc(x.precio_juan.mes_eur)} €/mes` : "—"}</td>
+      <td><details><summary>Ver</summary>
+        <p><b>Negocios en el país:</b> ${esc(x.negocios?.valor ?? "sin dato")}</p>
+        <p><b>Coste por contacto:</b> ${esc(eurTxt(x.coste_contacto))}</p>
+        <p><b>Competencia de IA:</b> ${esc(x.competencia_ia || "—")}</p>
+        <p><b>Barreras:</b> ${esc(x.barreras || "—")}</p>
+        ${x.precio_juan?.porque ? `<p><b>Precio:</b> ${esc(x.precio_juan.porque)}</p>` : ""}
+        <div class="fuentes">${[x.cpc?.fuente, x.ticket?.fuente, x.valor_cliente?.fuente, x.negocios?.fuente, x.coste_contacto?.fuente].filter(Boolean).map(enlaceFuente).join("")}</div>
+      </details></td></tr>`).join("")}
+    </tbody></table></div>`;
+  $("#rkMontar").addEventListener("click", () => {
+    S.pais = rkPais; S.regiones.clear(); S.sectores = new Set(filas.filter(x => x.nota != null).slice(0, 5).map(x => Number(x.id)));
+    $("#buscarReg").value = ""; pintarMontar(); mostrar("montar"); try { history.replaceState(null, "", "#montar"); } catch {}
+    $("#estadoAnadir").textContent = "Ahora elige las provincias o ciudades.";
+  });
+}
+pintarRanking();
+Promise.all(Object.entries(ARCHIVO).map(([k, f]) => fetch("mercado/" + f + ".json").then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.sectores)) MERCADO[k] = j; }).catch(() => {})))
+  .then(() => { pintarRanking(); pintarMontar(); });
 let cobPais = "espana";
 function pintarCobertura() {
   $("#cobPais").innerHTML = Object.entries(PAISES).map(([k, p]) => `<button type="button" class="chip" data-cob="${k}" aria-pressed="${cobPais === k}">${esc(p.nombre)}</button>`).join("");
