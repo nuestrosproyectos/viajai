@@ -28,6 +28,6 @@ Decidido por Juan en la entrevista del 30-11-2026.
 
 ## Pendiente para ponerlo en marcha
 - **Envío de los avisos por correo al técnico de cada zona**: hay que montarlo en el servidor de las webs (hoy solo te avisa a ti por WhatsApp). Falta una tabla de técnicos y municipios y un correo de envío.
-- **Facturación**: Area Internet Business Group factura cada aviso (+21 % IVA). ¿Con qué programa facturas en electrodomésticos?
+- **Facturación** (decidido por Juan, 01-12-2026): con el mismo programa y la misma forma que en electrodomésticos. Area Internet Business Group factura cada aviso (+21 % IVA). La hoja de avisos tiene que darle a Juan, cada día, qué avisos ha recibido cada técnico para facturarlos al día siguiente.
 - **Acuerdo con el técnico** (para Néstor): que solo use los datos para atender ese aviso, que no los ceda y que los borre si no hay trabajo.
 - **Los 3 avisos gratis**: preguntar a la gestoría cómo se facturan (por ejemplo, factura con descuento del 100 %).
