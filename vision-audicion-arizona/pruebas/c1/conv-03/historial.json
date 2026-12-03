@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Es que no tengo seguro, señor, y urgencias sale carísimo. ¿No puedo esperar a mañana mejor? No me duele nada."
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo la preocupación por el costo, pero no puede esperar a mañana: una cortina que llega de repente es urgente, aunque no duela. Vaya hoy a atención de ojos o urgencias, y no maneje. ¿Tiene alguien que le lleve?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"\",\"detalle\":\"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas\",\"seguro\":\"Sin seguro\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"Desde esta mañana\",\"orientacion\":\"Atención de ojos hoy mismo, o urgencias si no la consigue; no es para cita.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Entiendo la preocupación por el costo, pero no puede esperar a mañana: una cortina que llega de repente es urgente, aunque no duela. Vaya hoy a atención de ojos o urgencias, y no maneje. ¿Tiene alguien que le lleve?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"\",\"detalle\":\"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas\",\"seguro\":\"Sin seguro\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"Desde esta mañana\",\"orientacion\":\"Atención de ojos hoy mismo, o urgencias si no la consigue; no es para cita.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
