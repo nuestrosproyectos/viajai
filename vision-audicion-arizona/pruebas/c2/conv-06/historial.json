@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Great, I'll book it. Please don't sleep in your lenses unless your eye doctor has said it's okay. This is only so the optical shop can call you and set up the appointment: what's your name and a phone number?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Necesita renovar la receta de lentes de contacto; se le acabaron. Dice que sus ojos están bien\",\"seguro\":\"Plan de visión EyeMed\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Great, I'll book it. Please don't sleep in your lenses unless your eye doctor has said it's okay. This is only so the optical shop can call you and set up the appointment: what's your name and a phone number?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Necesita renovar la receta de lentes de contacto; se le acabaron. Dice que sus ojos están bien\",\"seguro\":\"Plan de visión EyeMed\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Daniel Moreno, 480 555 0139. Text me in the evenings please."
  }
 ]

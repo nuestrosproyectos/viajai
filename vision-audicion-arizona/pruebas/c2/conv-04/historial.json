@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Perfecto, le apunto la cita y le escribimos por mensaje de texto, solo para organizarla. ¿Me dice su nombre y el teléfono donde le escribimos?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista\",\"seguro\":\"AHCCCS\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, le apunto la cita y le escribimos por mensaje de texto, solo para organizarla. ¿Me dice su nombre y el teléfono donde le escribimos?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista\",\"seguro\":\"AHCCCS\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Arturo Benítez, 623 555 0188. Pero me avisan primero si me van a cobrar, ¿eh?"
  }
 ]

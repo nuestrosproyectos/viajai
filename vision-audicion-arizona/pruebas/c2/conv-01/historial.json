@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Perfecto, le apunto la cita. Mientras tanto, para que vaya preparado: los lentes rondan 350 dólares de media sin seguro, aunque en cadenas y clubes salen mucho más baratos. ¿Me dice su nombre y un teléfono donde le llamemos?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos\",\"seguro\":\"Plan de Humana\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, le apunto la cita. Mientras tanto, para que vaya preparado: los lentes rondan 350 dólares de media sin seguro, aunque en cadenas y clubes salen mucho más baratos. ¿Me dice su nombre y un teléfono donde le llamemos?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos\",\"seguro\":\"Plan de Humana\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Rosa María Delgado, 602 555 0147. Prefiero que me llamen por la mañana, por favor."
  }
 ]

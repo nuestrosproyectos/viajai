@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Perfecto, le apunto la cita para la prueba. Los de venta libre son para adultos con pérdida leve o moderada; el especialista le dice cuál le conviene. Solo es para llamarle y organizar la cita: ¿me dice su nombre y un teléfono?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Pregunta si la prueba de audición es gratis; no quiere ir si le cobran\",\"seguro\":\"Medicare Advantage (UnitedHealthcare)\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada\",\"inicio\":\"\",\"orientacion\":\"Confirmar con el centro si la prueba tiene costo antes de ir; que lo pregunte también a su plan. No se recomienda una marca de audífonos.\",\"porDecir\":\"Lo que incluye un audífono: ajustes, garantía y días de prueba, y que lo pongan por escrito\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, le apunto la cita para la prueba. Los de venta libre son para adultos con pérdida leve o moderada; el especialista le dice cuál le conviene. Solo es para llamarle y organizar la cita: ¿me dice su nombre y un teléfono?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Pregunta si la prueba de audición es gratis; no quiere ir si le cobran\",\"seguro\":\"Medicare Advantage (UnitedHealthcare)\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada\",\"inicio\":\"\",\"orientacion\":\"Confirmar con el centro si la prueba tiene costo antes de ir; que lo pregunte también a su plan. No se recomienda una marca de audífonos.\",\"porDecir\":\"Lo que incluye un audífono: ajustes, garantía y días de prueba, y que lo pongan por escrito\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ernesto Villa, 480 555 0174. Llámenme por la tarde."
  }
 ]

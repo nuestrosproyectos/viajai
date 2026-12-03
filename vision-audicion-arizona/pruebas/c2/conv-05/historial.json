@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Perfecto, le apunto la cita para la prueba. Si le recomiendan audífonos, el par de venta libre ronda unos 500 dólares de media; pregunte qué incluye. Solo es para llamarle y organizar la cita: ¿me dice su nombre y un teléfono?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, le apunto la cita para la prueba. Si le recomiendan audífonos, el par de venta libre ronda unos 500 dólares de media; pregunte qué incluye. Solo es para llamarle y organizar la cita: ¿me dice su nombre y un teléfono?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Socorro Juárez, 602 555 0162. Mejor por la mañana."
  }
 ]
