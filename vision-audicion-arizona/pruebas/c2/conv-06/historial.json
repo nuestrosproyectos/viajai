@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Hi, I need to renew my contact lens prescription. My eyes are fine, I just ran out."
+ },
+ {
+  "role": "assistant",
+  "content": "Contact lenses need a prescription from an eye exam, and without insurance they usually cost 185 to 335 dollars a year, with the fitting charged separately. I can book that exam at an optical shop near you. Do you have insurance?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Necesita renovar la receta de lentes de contacto; se le acabaron. Dice que sus ojos están bien\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Renovar la receta de lentes de contacto con un examen de la vista; la receta la da el optometrista.\",\"porDecir\":\"La receta de lentes de contacto dura al menos un año · Que no duerma con los lentes de contacto si no se lo han indicado · Sin seguro, el examen suele costar de 50 a 110 dólares en cadenas\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Contact lenses need a prescription from an eye exam, and without insurance they usually cost 185 to 335 dollars a year, with the fitting charged separately. I can book that exam at an optical shop near you. Do you have insurance?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Necesita renovar la receta de lentes de contacto; se le acabaron. Dice que sus ojos están bien\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Renovar la receta de lentes de contacto con un examen de la vista; la receta la da el optometrista.\",\"porDecir\":\"La receta de lentes de contacto dura al menos un año · Que no duerma con los lentes de contacto si no se lo han indicado · Sin seguro, el examen suele costar de 50 a 110 dólares en cadenas\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Buenas tardes, quiero hacerme un examen de la vista, ya no veo bien con mis lentes."
+ },
+ {
+  "role": "assistant",
+  "content": "Que ya no vea bien con sus lentes es común; el examen sin seguro suele costar de 50 a 110 dólares en cadenas. Le puedo apartar la cita en una óptica de su zona. ¿Fue de repente o poco a poco?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Descartar una urgencia y, si no lo es, hacerse un examen completo de la vista con un optometrista.\",\"porDecir\":\"La receta es suya y se la dan gratis al terminar · Los lentes rondan 350 dólares de media sin seguro, mucho menos en cadenas · Pregunte qué seguro tiene, para saber qué cubre\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Que ya no vea bien con sus lentes es común; el examen sin seguro suele costar de 50 a 110 dólares en cadenas. Le puedo apartar la cita en una óptica de su zona. ¿Fue de repente o poco a poco?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Descartar una urgencia y, si no lo es, hacerse un examen completo de la vista con un optometrista.\",\"porDecir\":\"La receta es suya y se la dan gratis al terminar · Los lentes rondan 350 dólares de media sin seguro, mucho menos en cadenas · Pregunte qué seguro tiene, para saber qué cubre\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

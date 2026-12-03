@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Vi en la tele unos audífonos de 99 dólares, ¿sirven? Y otra cosa, ¿me van a pedir papeles?"
+ },
+ {
+  "role": "assistant",
+  "content": "Es normal preguntarlo: aquí no se piden papeles ni número de Seguro Social. Esos de 99 dólares pueden ser amplificadores, no audífonos; busque «audífono de venta libre». ¿Le pasa de un oído más que el otro?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisar que el producto diga «audífono de venta libre»; si un oído está peor, hacerse primero una prueba de audición.\",\"porDecir\":\"Los de venta libre son para adultos de 18 años o más con pérdida leve o moderada · Precio de mercado del par de venta libre: unos 500 dólares de media · Pregunte qué incluye el precio: ajustes, garantía y días de prueba, y que lo pongan por escrito\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Es normal preguntarlo: aquí no se piden papeles ni número de Seguro Social. Esos de 99 dólares pueden ser amplificadores, no audífonos; busque «audífono de venta libre». ¿Le pasa de un oído más que el otro?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisar que el producto diga «audífono de venta libre»; si un oído está peor, hacerse primero una prueba de audición.\",\"porDecir\":\"Los de venta libre son para adultos de 18 años o más con pérdida leve o moderada · Precio de mercado del par de venta libre: unos 500 dólares de media · Pregunte qué incluye el precio: ajustes, garantía y días de prueba, y que lo pongan por escrito\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

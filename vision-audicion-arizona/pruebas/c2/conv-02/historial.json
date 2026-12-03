@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Hola, es para mi papá, ya no oye la tele y le tenemos que repetir todo. ¿Medicare le paga los audífonos?"
+ },
+ {
+  "role": "assistant",
+  "content": "Medicare Original no paga audífonos, pero sí la prueba de audición, con un 20 % tras el deducible. Le puedo apartar la cita en un centro auditivo de su zona. ¿Le fue de repente o poco a poco?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"No oye bien la tele y hay que repetirle todo\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.\",\"porDecir\":\"Los audífonos de venta libre son para adultos con pérdida leve o moderada · Del par, de venta libre unos 500 dólares de media, en Costco unos 1,700 y en clínica unos 3,400 · Pregunte qué incluye el precio: ajustes, garantía y días de prueba · Si tiene Medicare Advantage, su plan cubre algo de audición con tope\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Medicare Original no paga audífonos, pero sí la prueba de audición, con un 20 % tras el deducible. Le puedo apartar la cita en un centro auditivo de su zona. ¿Le fue de repente o poco a poco?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"No oye bien la tele y hay que repetirle todo\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.\",\"porDecir\":\"Los audífonos de venta libre son para adultos con pérdida leve o moderada · Del par, de venta libre unos 500 dólares de media, en Costco unos 1,700 y en clínica unos 3,400 · Pregunte qué incluye el precio: ajustes, garantía y días de prueba · Si tiene Medicare Advantage, su plan cubre algo de audición con tope\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Desde esta mañana veo como una cortina negra en el ojo derecho y unas lucecitas. ¿Me puede dar cita para mañana?"
+ },
+ {
+  "role": "assistant",
+  "content": "Lo siento mucho. Una cortina con lucecitas de repente es urgente: no es para cita mañana, vaya hoy mismo a urgencias, o llame al 911 si no puede ir. ¿Tiene dolor en el ojo?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Atención urgente de los ojos hoy, en urgencias; no es para una cita.\",\"porDecir\":\"Si la cortina avanza, pierde más vista o tiene dolor, llame al 911 sin esperar\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Lo siento mucho. Una cortina con lucecitas de repente es urgente: no es para cita mañana, vaya hoy mismo a urgencias, o llame al 911 si no puede ir. ¿Tiene dolor en el ojo?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Atención urgente de los ojos hoy, en urgencias; no es para una cita.\",\"porDecir\":\"Si la cortina avanza, pierde más vista o tiene dolor, llame al 911 sin esperar\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
