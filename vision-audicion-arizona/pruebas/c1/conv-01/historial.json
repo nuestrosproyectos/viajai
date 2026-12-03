@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Perfecto, le apunto la cita. La receta es suya: al terminar se la tienen que dar, y puede comprar los lentes donde quiera. Es solo para llamarle y organizar la cita: ¿me dice su nombre y un teléfono donde le contesten?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años\",\"seguro\":\"Medicare Advantage\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, le apunto la cita. La receta es suya: al terminar se la tienen que dar, y puede comprar los lentes donde quiera. Es solo para llamarle y organizar la cita: ¿me dice su nombre y un teléfono donde le contesten?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años\",\"seguro\":\"Medicare Advantage\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Rosa María Delgado, 602 555 0147. Si me pueden llamar por la mañana, mejor."
  }
 ]

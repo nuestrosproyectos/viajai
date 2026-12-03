@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Thanks, Daniel. I've noted text messages in the evening. This is only so the center can contact you and schedule your exam. Bring your lens box and your last prescription. Which city or ZIP code are you in?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness\",\"seguro\":\"Vision plan (EyeMed)\",\"nombre\":\"Daniel Moreno\",\"telefono\":\"480-555-0139\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Text message, evenings\",\"inicio\":\"3 months ago\",\"orientacion\":\"An eye exam with an optometrist to renew the contact lens prescription.\",\"porDecir\":\"Your prescription is yours: they must give it to you at the end, and you can buy the lenses wherever you want\",\"fase\":\"datos\"}</ficha>",
   "original": "Thanks, Daniel. I've noted text messages in the evening. This is only so the center can contact you and schedule your exam. Bring your lens box and your last prescription. Which city or ZIP code are you in?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness\",\"seguro\":\"Vision plan (EyeMed)\",\"nombre\":\"Daniel Moreno\",\"telefono\":\"480-555-0139\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Text message, evenings\",\"inicio\":\"3 months ago\",\"orientacion\":\"An eye exam with an optometrist to renew the contact lens prescription.\",\"porDecir\":\"Your prescription is yours: they must give it to you at the end, and you can buy the lenses wherever you want\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "85281, Tempe."
  }
 ]
