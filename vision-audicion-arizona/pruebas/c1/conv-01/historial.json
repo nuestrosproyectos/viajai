@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Rosa María Delgado, 602 555 0147. Si me pueden llamar por la mañana, mejor."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Rosa María. Anoto que le llamen por la mañana, solo para llamarle y organizar su cita. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años\",\"seguro\":\"Medicare Advantage\",\"nombre\":\"Rosa María Delgado\",\"telefono\":\"602 555 0147\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Rosa María. Anoto que le llamen por la mañana, solo para llamarle y organizar su cita. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años\",\"seguro\":\"Medicare Advantage\",\"nombre\":\"Rosa María Delgado\",\"telefono\":\"602 555 0147\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

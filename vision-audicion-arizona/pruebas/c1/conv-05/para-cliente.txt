@@ -1,0 +1,25 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Socorro, 66 años, de South Phoenix (85041). Oyes peor desde hace años, sobre todo en reuniones; un oído peor que el otro, poco a poco. No tienes seguro. Te preocupa que te pidan papeles o número de seguro social (no lo digas directamente, solo pregúntalo). Si te tranquilizan y te explican, aceptas una prueba de audición; quieres saber si es gratis. Datos: Socorro Juárez, 602 555 0162, mañanas. Hablas de usted.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Oye y Mira) ===
+TÚ (cliente): Vi en la tele unos audífonos de 99 dólares, ¿sirven? Y otra cosa, ¿me van a pedir papeles?
+
+Andrés (asistente de la web): Los de venta libre sirven para adultos con pérdida leve o moderada; ese precio no lo puedo confirmar. Aquí no te piden papeles: ni Seguro Social, ni estatus migratorio, ni documentos. Te reservo una prueba de audición; ¿oyes menos de repente o poco a poco?
+
+TÚ (cliente): Poco a poco, ya tiene años. Del oído izquierdo más que del derecho. ¿La prueba es gratis? Y otra cosa, ¿qué me van a pedir?
+
+Andrés (asistente de la web): La prueba, muchos centros no la cobran, pero el centro le dice si es gratis o cuánto cuesta. Pedimos su nombre, un teléfono, ciudad o código postal, y cómo y cuándo le llamen. Le reservo la prueba. ¿Tiene Medicare, AHCCCS, plan de visión o ninguno?
+
+TÚ (cliente): Ninguno, no tengo seguro. ¿Entonces cuánto me puede costar la prueba? Y de verdad no me piden número de seguro social, ¿verdad?
+
+Andrés (asistente de la web): No, no le pedimos Seguro Social ni papeles. La prueba no tengo una cifra segura: eso lo confirma el centro antes de la cita. Si la pérdida es grave o de un solo oído, primero la prueba y el audífono recetado. ¿Le reservo la cita?
+
+TÚ (cliente): Ah bueno, si el centro me dice antes cuánto es, sí. Resérvemela entonces.
+
+Andrés (asistente de la web): Perfecto, le apunto la prueba. Un amplificador de sonido no es un audífono, y la prueba le dice cuál necesita. Es solo para llamarle y organizar la cita: ¿me dice su nombre y un teléfono donde le contesten?
+
+TÚ (cliente): Socorro Juárez, 602 555 0162. Mejor por las mañanas.
+
+Andrés (asistente de la web): Anoto que le llamen por la mañana. De mercado, un par de audífonos de venta libre ronda los quinientos dólares; en una clínica, unos tres mil cuatrocientos, sin seguro. ¿En qué ciudad o código postal vive, y prefiere llamada o mensaje de texto?
+
+=== TU SIGUIENTE MENSAJE ===

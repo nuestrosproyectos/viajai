@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "85281, Tempe."
+ },
+ {
+  "role": "assistant",
+  "content": "Thanks, Daniel. Confirming: Daniel Moreno, four eight zero, five five five, zero one three nine, Tempe 85281, texts in the evening. Since the prescription is yours, you can buy lenses anywhere. Is that right, and may we send your details to one optical shop nearby?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness\",\"seguro\":\"Vision plan (EyeMed)\",\"nombre\":\"Daniel Moreno\",\"telefono\":\"480 555 0139\",\"municipio\":\"Tempe 85281\",\"idioma\":\"\",\"franja\":\"Text message, evenings\",\"inicio\":\"3 months ago\",\"orientacion\":\"An eye exam with an optometrist to renew the contact lens prescription.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Thanks, Daniel. Confirming: Daniel Moreno, four eight zero, five five five, zero one three nine, Tempe 85281, texts in the evening. Since the prescription is yours, you can buy lenses anywhere. Is that right, and may we send your details to one optical shop nearby?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness\",\"seguro\":\"Vision plan (EyeMed)\",\"nombre\":\"Daniel Moreno\",\"telefono\":\"480 555 0139\",\"municipio\":\"Tempe 85281\",\"idioma\":\"\",\"franja\":\"Text message, evenings\",\"inicio\":\"3 months ago\",\"orientacion\":\"An eye exam with an optometrist to renew the contact lens prescription.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

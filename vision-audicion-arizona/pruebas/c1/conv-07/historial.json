@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Chandler, 85225."
+ },
+ {
+  "role": "assistant",
+  "content": "Ernesto Villa, cuatro ocho cero, cinco cinco cinco, cero uno siete cuatro, Chandler, por la tarde. De mercado, sin seguro, el par de audífonos de venta libre ronda los quinientos dólares. ¿Todo bien, y le parece bien pasar sus datos a un centro auditivo?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"\",\"detalle\":\"Pregunta si la prueba de audición es gratis; si le cobran, no va. Lo nota poco a poco\",\"seguro\":\"Medicare Advantage\",\"nombre\":\"Ernesto Villa\",\"telefono\":\"480 555 0174\",\"municipio\":\"Chandler 85225\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"Poco a poco\",\"orientacion\":\"Hacer la prueba de audición; el centro le confirma si la cobra y cuánto.\",\"porDecir\":\"Pregunte qué incluye: ajustes, limpiezas, garantía, días de prueba y devolución, y que lo pongan por escrito\",\"fase\":\"datos\"}</ficha>",
+  "original": "Ernesto Villa, cuatro ocho cero, cinco cinco cinco, cero uno siete cuatro, Chandler, por la tarde. De mercado, sin seguro, el par de audífonos de venta libre ronda los quinientos dólares. ¿Todo bien, y le parece bien pasar sus datos a un centro auditivo?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"\",\"detalle\":\"Pregunta si la prueba de audición es gratis; si le cobran, no va. Lo nota poco a poco\",\"seguro\":\"Medicare Advantage\",\"nombre\":\"Ernesto Villa\",\"telefono\":\"480 555 0174\",\"municipio\":\"Chandler 85225\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"Poco a poco\",\"orientacion\":\"Hacer la prueba de audición; el centro le confirma si la cobra y cuánto.\",\"porDecir\":\"Pregunte qué incluye: ajustes, limpiezas, garantía, días de prueba y devolución, y que lo pongan por escrito\",\"fase\":\"datos\"}</ficha>"
  }
 ]
