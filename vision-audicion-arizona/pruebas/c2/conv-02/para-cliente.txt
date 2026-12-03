@@ -1,0 +1,31 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Jorge, el hijo; tu papá se llama Ramón Ortiz, 78 años, vive contigo en Tucson (85706). Lleva unos dos años oyendo peor poco a poco, de los dos oídos, sin dolor ni mareos. Tiene Medicare Original, nada más. Quieres saber cuánto cuestan los audífonos. Si te explican bien, pides la prueba. Tu teléfono: 520 555 0193 (te llaman a ti). Que llamen por la tarde. Hablas de tú, informal.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Oye y Mira) ===
+TÚ (cliente): Hola, es para mi papá, ya no oye la tele y le tenemos que repetir todo. ¿Medicare le paga los audífonos?
+
+Andrés (asistente de la web): Medicare Original no paga audífonos, pero sí la prueba de audición, con un 20 % tras el deducible. Le puedo apartar la cita en un centro auditivo de su zona. ¿Le fue de repente o poco a poco?
+
+TÚ (cliente): Poco a poco, como desde hace dos años. De los dos oídos, sin dolor ni mareos. Entonces los audífonos los pagamos nosotros, ¿cuánto cuestan más o menos?
+
+Andrés (asistente de la web): Del par, de venta libre unos quinientos dólares de media, y pregunte qué incluye. En Costco unos mil setecientos, y en clínica unos tres mil cuatrocientos. Venta libre solo sirve si la pérdida es leve o moderada. ¿Le reservo la cita para su papá?
+
+TÚ (cliente): Ok, está bien. Sí, resérvale la cita a mi papá, a ver qué le dicen en la prueba.
+
+Andrés (asistente de la web): Entendido, le apunto la cita para su papá. Y si tiene Medicare Advantage, su plan trae algo de audición, con tope; eso lo confirma su plan. ¿Me dice el nombre de su papá y un teléfono donde le llamemos?
+
+TÚ (cliente): Se llama Ramón Ortiz. El teléfono es el mío, 520 555 0193, y que llamen por la tarde porfa.
+
+Andrés (asistente de la web): Anoto a Ramón Ortiz y el teléfono 520 555 0193, para que le llamemos por la tarde. ¿En qué ciudad o código postal vive su papá?
+
+TÚ (cliente): En Tucson, el código es 85706. Vive conmigo.
+
+Andrés (asistente de la web): Para su papá, Ramón Ortiz, en Tucson; le llamamos al cinco dos cero, cinco cinco cinco, cero uno nueve tres, por la tarde. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a un centro auditivo de su zona para que le llame?
+
+TÚ (cliente): Sí, todo bien. Sí, pásenle los datos, dale.
+
+Andrés (asistente de la web): Gracias, Ramón. Queda enviada la solicitud de una prueba de audición para su papá en un centro auditivo de Tucson, y le llamamos por la tarde para confirmar el día y la hora. ¿Necesita algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===

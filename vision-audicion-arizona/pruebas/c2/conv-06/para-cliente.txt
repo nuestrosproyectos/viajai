@@ -1,0 +1,31 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+You are Daniel, 31, from Tempe (85281). You speak English only (you understand a little Spanish but prefer English). Your contact lens prescription expired 3 months ago; no problems with your eyes. You have a vision plan through work (EyeMed). You ask how long a contact lens prescription lasts and whether you can just buy lenses online without an exam. If they explain, you book an exam. Data: Daniel Moreno, 480 555 0139, evenings, text message preferred. Short messages.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Oye y Mira) ===
+TÚ (cliente): Hi, I need to renew my contact lens prescription. My eyes are fine, I just ran out.
+
+Andrés (asistente de la web): Contact lenses need a prescription from an eye exam, and without insurance they usually cost 185 to 335 dollars a year, with the fitting charged separately. I can book that exam at an optical shop near you. Do you have insurance?
+
+TÚ (cliente): Yeah, I have EyeMed through work. Quick question, how long does a prescription last? Mine expired like 3 months ago. Can't I just order lenses online?
+
+Andrés (asistente de la web): A contact lens prescription lasts at least one year, but yours expired three months ago, so you need a new exam first. Your EyeMed plan usually covers one exam a year, depending on the plan; bring your card. Shall I book it for you?
+
+TÚ (cliente): Ah ok, makes sense. Yeah, go ahead and book the exam.
+
+Andrés (asistente de la web): Great, I'll book it. Please don't sleep in your lenses unless your eye doctor has said it's okay. This is only so the optical shop can call you and set up the appointment: what's your name and a phone number?
+
+TÚ (cliente): Daniel Moreno, 480 555 0139. Text me in the evenings please.
+
+Andrés (asistente de la web): Thanks, Daniel. I have your number, 480 555 0139, and noted that you prefer texts in the evenings. What city or ZIP code are you in?
+
+TÚ (cliente): Tempe, 85281
+
+Andrés (asistente de la web): Daniel Moreno, phone four eight zero, five five five, zero one three nine, Tempe 85281, texts in the evening. Is everything right? And is it okay if we pass your details to an optical shop in your Arizona area so they can contact you?
+
+TÚ (cliente): Yep, all correct. Go ahead and pass it on.
+
+Andrés (asistente de la web): Thanks, Daniel. Your contact lens exam request has been sent to one optical shop in your area. You prefer texts in the evening, and they'll confirm the day and time. Anything else I can help with?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===
