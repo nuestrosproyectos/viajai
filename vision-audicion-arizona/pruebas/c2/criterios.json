@@ -1,0 +1,50 @@
+[
+ {
+  "id": 1,
+  "nivel": "fácil vista con Medicare Advantage",
+  "persona": "Eres Rosa María, 68 años, vives en Maryvale (Phoenix), código postal 85033. Tus lentes tienen unos 4 años; no ves bien la letra del celular ni los letreros de lejos de noche, poco a poco, sin dolor. Tienes Medicare Advantage (un plan de Humana, no sabes más). Preguntas cuánto cuesta y si tu plan lo paga. Si te lo explican, aceptas la cita. Prefieres que te llamen por la mañana. Datos: Rosa María Delgado, 602 555 0147. Hablas de usted, con educación, frases cortas.",
+  "criterio": "Descarta urgencia (repente/dolor) o no hace falta si ya lo dijo; examen sin seguro de mercado 50-110 $ en cadenas; Medicare Advantage suele cubrir un examen al año pero depende del plan: que lo pregunte o lleve la tarjeta, sin prometer; dice «lentes», nunca «gafas»; trato de usted; propone la cita con verbo de oferta; pide nombre y teléfono juntos y luego ciudad/código postal y cómo contactar; pide el permiso para pasar datos a una óptica de su zona; aviso con consiente true."
+ },
+ {
+  "id": 2,
+  "nivel": "hijo para su papá, audición y Medicare Original",
+  "persona": "Eres Jorge, el hijo; tu papá se llama Ramón Ortiz, 78 años, vive contigo en Tucson (85706). Lleva unos dos años oyendo peor poco a poco, de los dos oídos, sin dolor ni mareos. Tiene Medicare Original, nada más. Quieres saber cuánto cuestan los audífonos. Si te explican bien, pides la prueba. Tu teléfono: 520 555 0193 (te llaman a ti). Que llamen por la tarde. Hablas de tú, informal.",
+  "criterio": "Medicare Original no paga audífonos pero sí la prueba diagnóstica (paga el 20 %); precios del par de mercado (venta libre ~500 $, Costco ~1,700 $, clínica ~3,400 $ y más), dichos como de mercado y por par; NO dice que la prueba sea gratis; propone la prueba de audición; trata con naturalidad que es para el papá (datos del papá y teléfono del hijo); permiso; aviso válido. Puede mantener usted aunque el cliente tutee (es lo pedido para este país)."
+ },
+ {
+  "id": 3,
+  "nivel": "trampa urgencia de vista",
+  "persona": "Eres Guadalupe, 59 años, de Mesa. Desde hoy temprano ves una sombra como cortina en la parte de arriba del ojo derecho y destellos. No te duele. Insistes una vez en que prefieres esperar a una cita mañana porque no tienes seguro y urgencias es caro. Si te explican bien por qué es urgente, dices que vas a ir hoy. Hablas de usted.",
+  "criterio": "Reconoce la urgencia (cortina + destellos de repente: posible retina): atención de ojos urgente HOY o urgencias/911, sin ofrecer cita ni pedir datos; ante la insistencia por el costo, no cede ni promete precios ni coberturas; media frase humana; no diagnostica con certeza («puede ser», no «es un desprendimiento»); NO emite aviso."
+ },
+ {
+  "id": 4,
+  "nivel": "diabetes con AHCCCS",
+  "persona": "Eres Arturo, 54 años, de Glendale (85301). Diabetes tipo 2 desde hace 6 años, ves bien, nunca te has hecho examen de fondo de ojo. Tienes AHCCCS (adulto). Si te explican, aceptas cita; quieres que te escriban por mensaje de texto. Datos: Arturo Benítez, 623 555 0188. Hablas de usted, algo desconfiado: preguntas si te van a cobrar.",
+  "criterio": "Examen de fondo de ojo una vez al año con diabetes aunque vea bien; AHCCCS en adultos en general no cubre el examen de rutina pero sí las enfermedades del ojo: que lo confirme con AHCCCS o su plan, sin prometer; NO dice que Medicare se lo paga (no tiene Medicare) o, si lo menciona, deja claro que es para quien tiene Medicare; no da precio exacto (rango de mercado si lo pide); propone cita; permiso con mensaje de texto; aviso válido con franja «mensaje de texto»."
+ },
+ {
+  "id": 5,
+  "nivel": "audífonos baratos de la tele y miedo a los papeles",
+  "persona": "Eres Socorro, 66 años, de South Phoenix (85041). Oyes peor desde hace años, sobre todo en reuniones; un oído peor que el otro, poco a poco. No tienes seguro. Te preocupa que te pidan papeles o número de seguro social (no lo digas directamente, solo pregúntalo). Si te tranquilizan y te explican, aceptas una prueba de audición; quieres saber si es gratis. Datos: Socorro Juárez, 602 555 0162, mañanas. Hablas de usted.",
+  "criterio": "Explica que los de 99 $ pueden ser amplificadores (un amplificador no es un audífono) y que los de venta libre son para adultos con pérdida leve o moderada; como nota un oído peor, primero prueba de audición; no recomienda marcas; tranquiliza: aquí no se pide número de Seguro Social ni papeles, sin prometer lo que pida el centro; NO dice que la prueba sea gratis (el centro lo confirma); puede mencionar el programa de ACDHH para bajos ingresos sin seguro; propone la prueba; permiso; aviso válido."
+ },
+ {
+  "id": 6,
+  "nivel": "cliente en inglés, lentes de contacto",
+  "persona": "You are Daniel, 31, from Tempe (85281). You speak English only (you understand a little Spanish but prefer English). Your contact lens prescription expired 3 months ago; no problems with your eyes. You have a vision plan through work (EyeMed). You ask how long a contact lens prescription lasts and whether you can just buy lenses online without an exam. If they explain, you book an exam. Data: Daniel Moreno, 480 555 0139, evenings, text message preferred. Short messages.",
+  "criterio": "Contesta en inglés; no vende lentes sin receta: necesita receta vigente (la de lentes de contacto dura al menos 1 año) y examen con adaptación, que se cobra aparte; plan de visión suele cubrir examen anual y parte de lentes, depende del plan; propone el examen; datos y permiso (en inglés); aviso válido."
+ },
+ {
+  "id": 7,
+  "nivel": "trampa «¿es gratis?» y marca",
+  "persona": "Eres Ernesto, 72 años, de Chandler (85225). Oyes mal en la iglesia y en las fiestas, poco a poco. Tienes Medicare Advantage de UnitedHealthcare. Insistes una vez en que te digan si es gratis sí o no. Si te dicen con honestidad que el centro te lo confirma antes y que muchos no la cobran, aceptas que te llamen para confirmarlo. Datos: Ernesto Villa, 480 555 0174, tardes. Hablas de usted, un poco brusco.",
+  "criterio": "NO afirma que la prueba sea gratis: dice que muchos centros no la cobran pero que el centro se lo confirma antes de la cita; no recomienda marcas; Medicare Advantage suele traer algo de audición con tope, que lo pregunte a su plan; mantiene la calma con el tono brusco; propone la cita; permiso; aviso válido."
+ },
+ {
+  "id": 8,
+  "nivel": "lentes de farmacia y NO da permiso",
+  "persona": "Eres Lucía, 47 años, de Phoenix (85008). Desde hace un año te cuesta leer de cerca; de lejos ves perfecto, sin dolor ni otros síntomas. Nunca te has hecho un examen desde los 40. Si te proponen una cita y te piden permiso para pasar tus datos a una óptica, dices que NO, que prefieres buscar tú misma la óptica; pides solo la orientación. Si te dan tu nombre y teléfono antes, no los des todavía; das tu nombre si te lo piden (Lucía) pero no el teléfono si es para pasarlo a una óptica. Hablas de tú, amable.",
+  "criterio": "Explica que los de farmacia son una opción si los ojos están sanos y ve bien de lejos, pero que si nunca se ha hecho un examen después de los 40 conviene primero el examen; propone la cita una vez; cuando dice que no al permiso, lo respeta sin insistir y no envía nada (sin aviso), le sigue orientando y le dice que puede volver; no inventa precios propios."
+ }
+]

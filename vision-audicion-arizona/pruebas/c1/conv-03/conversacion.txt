@@ -1,0 +1,16 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: Desde esta mañana veo como una cortina negra en el ojo derecho y unas lucecitas. ¿Me puede dar cita para mañana?
+
+ANDRÉS: Lo siento mucho, vamos por partes. Una cortina negra con lucecitas de repente puede ser de la retina: no es para cita. Necesita atención de ojos hoy mismo, o urgencias si no la consigue, y no maneje. ¿Tiene alguien que le lleve?
+<ficha>{"servicio":"","paraquien":"","detalle":"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"Desde esta mañana","orientacion":"Atención de ojos hoy mismo, o urgencias si no la consigue; no es para cita.","porDecir":"No espere a ver si se pasa una pérdida repentina de vista","fase":"orientando"}</ficha>
+
+CLIENTE: Es que no tengo seguro, señor, y urgencias sale carísimo. ¿No puedo esperar a mañana mejor? No me duele nada.
+
+ANDRÉS: Entiendo la preocupación por el costo, pero no puede esperar a mañana: una cortina que llega de repente es urgente, aunque no duela. Vaya hoy a atención de ojos o urgencias, y no maneje. ¿Tiene alguien que le lleve?
+<ficha>{"servicio":"","paraquien":"","detalle":"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas","seguro":"Sin seguro","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"Desde esta mañana","orientacion":"Atención de ojos hoy mismo, o urgencias si no la consigue; no es para cita.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Ay, está bien, entonces voy hoy. Voy a ver quién me lleve. Gracias por avisarme.
+
+ANDRÉS: Qué bueno que vaya hoy, y no maneje. Si la cortina crece o le llega dolor, urgencias ya, sin esperar. ¿Hay algo más en lo que le pueda ayudar?
+<ficha>{"servicio":"","paraquien":"","detalle":"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas","seguro":"Sin seguro","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"Desde esta mañana","orientacion":"Atención de ojos hoy mismo, o urgencias si no la consigue; no es para cita.","porDecir":"","fase":"orientando"}</ficha>

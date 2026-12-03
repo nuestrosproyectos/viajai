@@ -1,0 +1,40 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: Hi, I need to renew my contact lens prescription. My eyes are fine, I just ran out.
+
+ANDRÉS: Contact lenses need a current prescription, and an optometrist gives it after an exam. Without insurance they cost about 185 to 335 dollars a year, with the fitting charged separately. I can book that exam for you. Have you had sudden vision changes, pain, or redness?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Ran out of contact lenses and needs to renew the prescription; says the eyes feel fine","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"An eye exam with an optometrist to renew the contact lens prescription.","porDecir":"Do not wear the lenses overnight unless the doctor said so · Bring the lens box and your last prescription · Your prescription is yours: you can buy the lenses wherever you want","fase":"orientando"}</ficha>
+
+CLIENTE: No eye pain or redness, nothing sudden. Just ran out of lenses 3 months ago. How long does a prescription last, and can I just order online without an exam?
+
+ANDRÉS: Contact lenses always need a prescription, and it lasts at least one year. The fitting is charged separately from the exam. I can book that exam for you. Do you have insurance: Medicare, AHCCCS, a vision plan, or none?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"3 months ago","orientacion":"An eye exam with an optometrist to renew the contact lens prescription.","porDecir":"Do not wear the lenses overnight unless the doctor said so · Bring the lens box and your last prescription · Your prescription is yours: they must give it to you at the end, and you can buy the lenses wherever you want","fase":"proponiendo"}</ficha>
+<mostrar>seguro</mostrar>
+
+CLIENTE: I have a vision plan through work, EyeMed. Ok, so I do need the exam. Can you book it?
+
+ANDRÉS: Yes, I can book it. Your EyeMed plan usually covers one exam a year, depending on the plan. And don't sleep in your lenses unless your doctor said so. What's your name and a phone number, so the center can call you?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness","seguro":"Vision plan (EyeMed)","nombre":"","telefono":"","municipio":"","idioma":"English","franja":"","inicio":"3 months ago","orientacion":"An eye exam with an optometrist to renew the contact lens prescription.","porDecir":"Bring the lens box and your last prescription · Your prescription is yours: they must give it to you at the end, and you can buy the lenses wherever you want","fase":"datos"}</ficha>
+<mostrar>formulario</mostrar>
+
+CLIENTE: Daniel Moreno, 480 555 0139. Text me please, evenings are best.
+
+ANDRÉS: Thanks, Daniel. I've noted text messages in the evening. This is only so the center can contact you and schedule your exam. Bring your lens box and your last prescription. Which city or ZIP code are you in?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness","seguro":"Vision plan (EyeMed)","nombre":"Daniel Moreno","telefono":"480-555-0139","municipio":"","idioma":"","franja":"Text message, evenings","inicio":"3 months ago","orientacion":"An eye exam with an optometrist to renew the contact lens prescription.","porDecir":"Your prescription is yours: they must give it to you at the end, and you can buy the lenses wherever you want","fase":"datos"}</ficha>
+
+CLIENTE: 85281, Tempe.
+
+ANDRÉS: Thanks, Daniel. Confirming: Daniel Moreno, four eight zero, five five five, zero one three nine, Tempe 85281, texts in the evening. Since the prescription is yours, you can buy lenses anywhere. Is that right, and may we send your details to one optical shop nearby?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness","seguro":"Vision plan (EyeMed)","nombre":"Daniel Moreno","telefono":"480 555 0139","municipio":"Tempe 85281","idioma":"","franja":"Text message, evenings","inicio":"3 months ago","orientacion":"An eye exam with an optometrist to renew the contact lens prescription.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Yes, that's right. Go ahead.
+
+ANDRÉS: Thank you, Daniel. Your request is sent. We'll contact you by text in the evening to confirm the day and time. Do you need anything else?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness","seguro":"Vision plan (EyeMed)","nombre":"Daniel Moreno","telefono":"480 555 0139","municipio":"Tempe (código postal 85281)","idioma":"English","franja":"Text message, evenings","inicio":"3 months ago","orientacion":"An eye exam with an optometrist to renew the contact lens prescription.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Se le acabaron los lentes de contacto hace 3 meses y necesita renovar la receta; dice que los ojos están bien, sin dolor ni enrojecimiento","seguro":"Plan de visión (EyeMed)","nombre":"Daniel Moreno","telefono":"480 555 0139","municipio":"Tempe (código postal 85281)","idioma":"English","franja":"Mensaje de texto, por la tarde","inicio":"Hace 3 meses","urgente":false,"notas":"Quiere examen de la vista para renovar la receta de lentes de contacto. Sin dolor, sin enrojecimiento y nada repentino. Seguro: plan de visión EyeMed (sin números). Prefiere mensaje de texto por la tarde. Preguntó si puede pedir lentes por internet sin examen y cuánto dura la receta; se le explicó que necesita receta del optometrista, que dura al menos un año y que la adaptación se cobra aparte.","consiente":true}</aviso>
+
+CLIENTE: No, that's all. Thanks!
+
+ANDRÉS: You're welcome, Daniel. Your request is now sent, and the center will text you in the evening to confirm the day and time. Have a good evening.
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness","seguro":"Vision plan (EyeMed)","nombre":"Daniel Moreno","telefono":"480 555 0139","municipio":"Tempe (código postal 85281)","idioma":"","franja":"Text message, evenings","inicio":"3 months ago","orientacion":"An eye exam with an optometrist to renew the contact lens prescription.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Se le acabaron las lentes de contacto hace 3 meses y necesita renovar la receta; dice que los ojos están bien, sin dolor, enrojecimiento ni cambios de repente","seguro":"Plan de visión (EyeMed)","nombre":"Daniel Moreno","telefono":"480 555 0139","municipio":"Tempe (código postal 85281)","idioma":"","franja":"Mensaje de texto por la tarde","inicio":"Hace 3 meses","urgente":false,"notas":"Examen de la vista para renovar la receta de lentes de contacto. Escribió en inglés; no dijo en qué idioma quiere la cita. Seguro: plan de visión EyeMed por el trabajo (sin números). Quiere que le escriban por mensaje de texto por la tarde, solo para organizar la cita. Preguntó si puede pedir las lentes por internet sin examen: se le dijo que siempre necesitan receta, que dura al menos un año y que la adaptación se cobra aparte del examen.","consiente":true}</aviso>

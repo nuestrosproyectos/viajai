@@ -17,6 +17,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { construir, RAIZ } from "../construir.mjs";
+import { paisDe } from "../plantilla/paises.mjs";
 
 const MAX_TURNOS = 9;   // respuestas del asistente como mucho
 const [orden, web, ronda] = process.argv.slice(2);
@@ -74,8 +75,11 @@ if (orden === "asistente") {
     if (ma && !yaHabia) {
       let a = {}; try { a = JSON.parse(ma[1].slice(0, ma[1].lastIndexOf("}") + 1)); } catch { }
       const faltan = W.obligatorios.filter(([c]) => !a[c]).map(([, n]) => n);
-      valido = !faltan.length && /^(\+?34)?[6789]\d{8}$/.test(String(a.telefono || "").replace(/[^\d+]/g, ""));
-      if (!valido) nota = `(NO registrado: faltan ${faltan.length ? faltan.join(", ") : "un teléfono válido"}; envíalo otra vez cuando los tengas y el cliente los confirme)`;
+      // como en la web: teléfono del país de la web y, si es intermediación, el «sí» al permiso
+      const telOk = new RegExp(paisDe(NEGOCIO).telefono.regex).test(String(a.telefono || "").replace(/[^\d+]/g, ""));
+      const sinPermiso = !!W.legal?.cesion && !(a.consiente === true || /^(s[ií]|true)$/i.test(String(a.consiente ?? "")));
+      valido = !faltan.length && telOk && !sinPermiso;
+      if (!valido) nota = !faltan.length && telOk ? `(NO registrado: falta que el cliente acepte que pasemos sus datos a ${W.legal.cesion}; pregúntaselo y, si dice que sí, envíalo con "consiente": true)` : `(NO registrado: faltan ${faltan.length ? faltan.join(", ") : "un teléfono válido"}; envíalo otra vez cuando los tengas y el cliente los confirme)`;
     }
     h.push({ role: "assistant", content: t.replace(/<aviso>[\s\S]*?(<\/aviso>|$)/, `<aviso>${nota}</aviso>`), original: t });
     guardarH(e, h); rmSync(r); rmSync(join(c, "turno.txt"), { force: true }); n++;

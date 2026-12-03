@@ -1,0 +1,40 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: Buenas tardes, quiero hacerme un examen de la vista, ya no veo bien con mis lentes.
+
+ANDRÉS: Con gusto le ayudo. Lo que más le sirve es un examen completo con un optometrista, que revisa su vista y le da la receta nueva. Le reservo la cita en una óptica de su zona; antes, ¿lo notó de repente o poco a poco?
+<ficha>{"servicio":"Examen de la vista","paraquien":"","detalle":"Ya no ve bien con sus lentes","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.","porDecir":"Examen completo de base a los 40 y, de 65 en adelante, cada uno o dos años · Sin seguro, en cadenas el examen suele costar de 50 a 110 dólares, unos 136 de media en el país · Los lentes rondan los 350 dólares sin seguro, mucho menos en cadenas y clubes · La receta es suya: se la tienen que dar al terminar y puede comprar los lentes donde quiera","fase":"orientando"}</ficha>
+
+CLIENTE: Poco a poco, Andrés. Ya tiene como cuatro años que me hice estos lentes. ¿Y cuánto cuesta? ¿Mi plan lo paga?
+
+ANDRÉS: Sin seguro, en cadenas suele costar 50 a 110 dólares. Eso depende de su plan: lleve la tarjeta. El examen, de 65 en adelante, suele ser cada uno o dos años. Le reservo la cita. ¿Tiene Medicare, AHCCCS, plan de visión o ninguno?
+<ficha>{"servicio":"Examen de la vista","paraquien":"","detalle":"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.","porDecir":"Los lentes rondan los 350 dólares sin seguro, mucho menos en cadenas y clubes · La receta es suya: se la tienen que dar al terminar y puede comprar los lentes donde quiera","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Tengo Medicare Advantage, de Humana. No sé más, la verdad. ¿Entonces sí me lo cubre o no?
+
+ANDRÉS: Eso depende de su plan: casi todos los Medicare Advantage traen algo de vista, con tope. Lleve la tarjeta y el centro lo comprueba. Y si necesita lentes nuevos, rondan los trescientos cincuenta dólares sin seguro, mucho menos en cadenas. ¿Le reservo la cita?
+<ficha>{"servicio":"Examen de la vista","paraquien":"","detalle":"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años","seguro":"Medicare Advantage","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.","porDecir":"La receta es suya: se la tienen que dar al terminar y puede comprar los lentes donde quiera","fase":"proponiendo"}</ficha>
+<mostrar>seguro</mostrar>
+
+CLIENTE: Ah, ya entiendo. Sí, por favor, resérvemela.
+
+ANDRÉS: Perfecto, le apunto la cita. La receta es suya: al terminar se la tienen que dar, y puede comprar los lentes donde quiera. Es solo para llamarle y organizar la cita: ¿me dice su nombre y un teléfono donde le contesten?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años","seguro":"Medicare Advantage","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Rosa María Delgado, 602 555 0147. Si me pueden llamar por la mañana, mejor.
+
+ANDRÉS: Gracias, Rosa María. Anoto que le llamen por la mañana, solo para llamarle y organizar su cita. ¿En qué ciudad o código postal vive?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años","seguro":"Medicare Advantage","nombre":"Rosa María Delgado","telefono":"602 555 0147","municipio":"","idioma":"","franja":"Llamada por la mañana","inicio":"","orientacion":"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Vivo en Maryvale, en Phoenix. El código es 85033.
+
+ANDRÉS: Repito: Rosa María Delgado, teléfono seis cero dos, cinco cinco cinco, cero uno cuatro siete, Maryvale, Phoenix, llamada por la mañana. ¿Está todo bien, y le parece bien que pasemos sus datos a una óptica de su zona en Arizona para que le llame?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años","seguro":"Medicare Advantage","nombre":"Rosa María Delgado","telefono":"602 555 0147","municipio":"Maryvale, Phoenix (código postal 85033)","idioma":"","franja":"Llamada por la mañana","inicio":"","orientacion":"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien. Gracias, que me llamen.
+
+ANDRÉS: Listo, Rosa María: la solicitud queda enviada y le llamamos por la mañana para confirmar el día y la hora de su examen. Lleve a la cita su tarjeta de Medicare y sus lentes actuales. ¿Necesita algo más?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años","seguro":"Medicare Advantage","nombre":"Rosa María Delgado","telefono":"602 555 0147","municipio":"Maryvale, Phoenix (código postal 85033)","idioma":"","franja":"Llamada por la mañana","inicio":"","orientacion":"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.","porDecir":"","fase":"registrado"}</ficha>
+<mostrar>llamada</mostrar>
+<aviso>{"tipo":"cita","servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años","seguro":"Medicare Advantage","nombre":"Rosa María Delgado","telefono":"602 555 0147","municipio":"Maryvale, Phoenix (código postal 85033)","idioma":"","franja":"Llamada por la mañana","inicio":"","urgente":false,"notas":"Necesita un examen de la vista para ella misma. Ya no ve bien con sus lentes, poco a poco; los lentes tienen unos cuatro años. Seguro: Medicare Advantage (sin números). Quiere que le llamen por la mañana, solo para organizar la cita. Preguntó cuánto cuesta y si su plan lo paga: se le dio el rango de mercado sin seguro y se le dijo que el plan lo confirma el centro. Idioma de la cita: no lo dijo.","consiente":true}</aviso>

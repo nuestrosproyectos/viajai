@@ -1,0 +1,17 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: ¿Puedo comprar lentes para leer en la farmacia o tengo que ir al oculista?
+
+ANDRÉS: Los lentes para leer de farmacia sirven si tus ojos están sanos y ves bien de lejos. Si no, primero el examen con un optometrista, que da la receta. Te reservo esa cita. ¿Te has hecho un examen después de los 40?
+<ficha>{"servicio":"","paraquien":"","detalle":"Quieres lentes para leer y preguntas si puedes comprarlos en la farmacia","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Si tus ojos están sanos y ves bien de lejos, los de farmacia pueden servir; si no, primero un examen con un optometrista.","porDecir":"Examen completo de base a los 40, y de 65 en adelante cada uno o dos años · Precio del examen sin seguro: en cadenas, unos 50 a 110 dólares; la media nacional ronda los 136 · Lentes sin seguro: unos 350 dólares de media, mucho menos en cadenas y clubes · La receta es tuya: te la tienen que dar al terminar el examen, y puedes comprar tus lentes donde quieras","fase":"orientando"}</ficha>
+
+CLIENTE: No, desde los 40 no me he hecho ninguno. Hace como un año me cuesta leer de cerca, de lejos veo perfecto.
+
+ANDRÉS: Es muy habitual a partir de los 40, y como nunca se ha hecho examen después de los 40, lo primero es el examen: el optometrista revisa sus ojos y da la receta. Le reservo la cita. ¿Qué seguro tiene: Medicare, AHCCCS, plan de visión o ninguno?
+<ficha>{"servicio":"","paraquien":"Para mí","detalle":"Le cuesta leer de cerca desde hace un año; de lejos ve bien; nunca se ha hecho un examen después de los 40","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"Hace como un año","orientacion":"Un examen completo con un optometrista antes de comprar lentes para leer, porque nunca se ha hecho uno después de los 40.","porDecir":"Precio del examen sin seguro: en cadenas, unos 50 a 110 dólares; la media nacional ronda los 136 · Lentes sin seguro: unos 350 dólares de media, mucho menos en cadenas y clubes · La receta es suya: se la tienen que dar al terminar el examen, y puede comprar sus lentes donde quiera","fase":"proponiendo"}</ficha>
+
+CLIENTE: Gracias, pero prefiero buscar yo misma la óptica, no quiero que pasen mis datos a ninguna. ¿Me puedes orientar nada más? ¿Entonces me conviene el examen antes de comprar lentes?
+
+ANDRÉS: Sí, le conviene un examen completo de base. Respeto que no quiera pasar sus datos; sin ellos nadie puede llamarle, pero si cambia de idea, puede llamar al seis cero dos, cinco cinco cinco, cero uno cero cero. ¿Algo más en lo que le oriente?
+<ficha>{"servicio":"","paraquien":"Para mí","detalle":"Le cuesta leer de cerca desde hace un año; de lejos ve bien; nunca se ha hecho un examen después de los 40","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"Hace como un año","orientacion":"Un examen completo con un optometrista antes de comprar lentes para leer, porque nunca se ha hecho uno después de los 40.","porDecir":"Precio del examen sin seguro: en cadenas, unos 50 a 110 dólares; la media nacional ronda los 136 · Lentes sin seguro: unos 350 dólares de media, mucho menos en cadenas y clubes · La receta es suya: se la tienen que dar al terminar el examen, y puede comprar sus lentes donde quiera","fase":"orientando"}</ficha>
+<mostrar>contacto</mostrar>
