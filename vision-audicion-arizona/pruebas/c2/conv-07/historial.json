@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Muchos centros no cobran la prueba, pero el centro le confirma si es gratis y cuánto cuesta antes de la cita. Sobre marcas, no recomendamos ninguna; el especialista le explica el resultado y qué le conviene. ¿Le apunto la cita?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"\",\"detalle\":\"Pregunta si la prueba de audición es gratis; no quiere ir si le cobran\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Confirmar con el centro si la prueba tiene costo antes de ir; no se recomienda una marca de audífonos.\",\"porDecir\":\"Los audífonos de venta libre son para adultos de 18 años o más con pérdida leve o moderada · Lo que incluye un audífono: ajustes, garantía y días de prueba, y que lo pongan por escrito\",\"fase\":\"orientando\"}</ficha>",
   "original": "Muchos centros no cobran la prueba, pero el centro le confirma si es gratis y cuánto cuesta antes de la cita. Sobre marcas, no recomendamos ninguna; el especialista le explica el resultado y qué le conviene. ¿Le apunto la cita?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"\",\"detalle\":\"Pregunta si la prueba de audición es gratis; no quiere ir si le cobran\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Confirmar con el centro si la prueba tiene costo antes de ir; no se recomienda una marca de audífonos.\",\"porDecir\":\"Los audífonos de venta libre son para adultos de 18 años o más con pérdida leve o moderada · Lo que incluye un audífono: ajustes, garantía y días de prueba, y que lo pongan por escrito\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Eso no me contesta. ¿Es gratis sí o no? Tengo Medicare Advantage de UnitedHealthcare."
  }
 ]

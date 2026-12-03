@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Los de farmacia solo sirven si sus ojos están sanos y ve bien de lejos. Si no, le apunto un examen con un optometrista, el especialista que mide la vista. ¿Ya se ha hecho un examen después de los 40?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"\",\"detalle\":\"Pregunta si puede comprar lentes para leer en la farmacia o si debe ir al oculista\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Los lentes de farmacia son solo para ojos sanos que ven bien de lejos; si no, primero un examen de la vista.\",\"porDecir\":\"Si tiene diabetes, el examen de fondo de ojo conviene cada año aunque vea bien · Sin seguro, el examen en cadenas suele costar de 50 a 110 dólares\",\"fase\":\"orientando\"}</ficha>",
   "original": "Los de farmacia solo sirven si sus ojos están sanos y ve bien de lejos. Si no, le apunto un examen con un optometrista, el especialista que mide la vista. ¿Ya se ha hecho un examen después de los 40?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"\",\"detalle\":\"Pregunta si puede comprar lentes para leer en la farmacia o si debe ir al oculista\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Los lentes de farmacia son solo para ojos sanos que ven bien de lejos; si no, primero un examen de la vista.\",\"porDecir\":\"Si tiene diabetes, el examen de fondo de ojo conviene cada año aunque vea bien · Sin seguro, el examen en cadenas suele costar de 50 a 110 dólares\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "No, desde los 40 no me he hecho ninguno. Hace como un año que me cuesta leer de cerca, de lejos veo perfecto y no me duele nada."
  }
 ]

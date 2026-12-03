@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Con AHCCCS, a los adultos, en general, no les cubren el examen de rutina ni los lentes, pero sí las enfermedades del ojo; el centro confirma si el examen por diabetes entra. Le puedo apartar la cita. ¿Nota algún cambio en la vista?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos\",\"seguro\":\"AHCCCS\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"La diabetes puede dañar la vista sin avisar, por eso conviene el examen cada año aunque vea bien · AHCCCS sí cubre las enfermedades y urgencias del ojo a adultos\",\"fase\":\"orientando\"}</ficha>",
   "original": "Con AHCCCS, a los adultos, en general, no les cubren el examen de rutina ni los lentes, pero sí las enfermedades del ojo; el centro confirma si el examen por diabetes entra. Le puedo apartar la cita. ¿Nota algún cambio en la vista?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos\",\"seguro\":\"AHCCCS\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"La diabetes puede dañar la vista sin avisar, por eso conviene el examen cada año aunque vea bien · AHCCCS sí cubre las enfermedades y urgencias del ojo a adultos\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "No, veo bien, no he notado cambios. Nada más me lo mandó el doctor porque nunca me he revisado los ojos. Pero entonces, ¿me van a cobrar o no?"
  }
 ]
