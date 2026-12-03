@@ -1,0 +1,127 @@
+/* =====================================================================
+   PIEL «MEDIODÍA EN EL BARRIO» · Vista y audición para hispanos de Arizona (Phoenix y Tucson)
+   La pared blanca de la clínica del barrio, el VERDE NOPAL para todo lo que hace la persona,
+   el AÑIL MEZCLILLA para Andrés y la BUGANVILLA en dosis pequeñas (marca, número de paso).
+   Público mayor: TODO el texto con contraste 7:1 o más (AAA), cuerpo de 19 px, botones de 56 px.
+   Contrastes calculados en el estudio (estudio/estudio-marca-diseno.md, 4.1):
+   - nopal #265C2C con blanco encima 7,9:1; añil #1F3A5F con blanco 11,5:1; buganvilla #9A1652 7,4:1 sobre fondo.
+   - Sobre el añil oscuro de la tarjeta y la conversación, Andrés va en añil claro #9FBCE0 con tinta (9,4:1).
+   Sin degradados,
+   sin crema ni terracota, sin emojis. Esquinas de 12 px.
+   Lo común (colocación, conversación) está en fabrica/plantilla/: aquí solo lo propio.
+   ===================================================================== */
+:root,:root[data-theme="light"]{
+  --fondo:#F4F6F8; --fondo-2:#E9EDF1; --fondo-3:#D3DAE0; --tarjeta:#FFFFFF;
+  --tinta:#14202B; --tinta-2:#45525E; --tinta-3:#45525E;
+  --linea:#D3DAE0; --linea-fuerte:#6B7885;
+  /* nopal: acciones de la persona */
+  --nopal:#265C2C; --nopal-pulsado:#1C4721; --nopal-suave:#E8F2E9;
+  --acento:#265C2C; --acento-pulsado:#1C4721; --acento-suave:#E8F2E9; --sobre-acento:#FFFFFF;
+  --almagra:#265C2C; --almagra-pulsado:#1C4721; --almagra-suave:#E8F2E9; --sobre-almagra:#FFFFFF;
+  /* añil mezclilla: todo lo que es Andrés */
+  --anil:#1F3A5F; --anil-claro:#9FBCE0; --anil-suave:#E7EDF4;
+  --cobalto:#1F3A5F; --cobalto-pulsado:#152A46; --cobalto-suave:#E7EDF4; --sobre-cobalto:#FFFFFF;
+  /* buganvilla: acento pequeño */
+  --buganvilla:#9A1652;
+  --laton:#9A1652;
+  --ok:#265C2C; --ok-suave:#E8F2E9; --rojo:#B3261E; --sobre-rojo:#FFFFFF;
+  --consola:#16263B; --consola-2:#1F3A5F; --consola-txt:#E8EEF3; --consola-txt-2:#B9C6D2; --consola-linea:rgba(232,238,243,.16);
+  --consola-acento:#9FBCE0;
+  --titular:"Libre Franklin",var(--texto);
+  --texto:"Lexend",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sombra:0 1px 2px rgba(20,32,43,.06),0 12px 28px -20px rgba(20,32,43,.45);
+  --r-tarjeta:12px; --r-campo:10px;
+  --cab-fondo:rgba(244,246,248,.95);
+  --foco:#1F3A5F;
+  color-scheme:light;
+}
+/* letra más grande para gente mayor: cuerpo de 18 px (el resto de tamaños, como en la plantilla) */
+body{font-size:1.125rem;line-height:1.6}
+h1{font-size:clamp(1.9rem,7.4vw,3.3rem)}
+::selection{background:var(--anil-claro);color:var(--tinta)}
+:focus-visible{outline:3px solid var(--anil);outline-offset:3px}
+
+/* letras: Libre Franklin para titulares, Lexend para leer; cifras alineadas */
+h1,h2,h3,.logo-txt b{font-family:var(--titular);font-stretch:normal;font-weight:800;letter-spacing:-.02em}
+h3{font-weight:700;letter-spacing:-.01em}
+.tarifa .cifra,.bd-caso .bd-cifra,.precio-linea b{font-family:var(--titular);font-variant-numeric:tabular-nums}
+h1 em,h2 em{color:var(--buganvilla);font-style:normal}
+.sobretitulo{color:var(--buganvilla);font-weight:600}
+.llamame-enlace,.confianza svg,.faq summary::after,.aparato:not(.aparato-foto) svg{color:var(--nopal)}
+
+/* ---------- botones: nopal (persona) con blanco; añil (Andrés) con blanco. Altos de 56 px ---------- */
+.boton{border-radius:12px;min-height:56px;font-weight:700}
+.tarjeta-andres .boton-hablar{border-radius:12px}
+.boton-principal{background:var(--nopal);color:#fff;border:0;box-shadow:0 2px 0 #12331A}
+.boton-principal:active{background:var(--nopal-pulsado);box-shadow:none}
+.boton-borde{border:2px solid var(--linea-fuerte);color:var(--tinta)}
+.boton-andres{background:var(--anil)!important;color:#fff!important;box-shadow:0 2px 0 #0D1B2E!important}
+.boton-andres:active{background:var(--cobalto-pulsado)!important;box-shadow:none!important}
+/* sobre el añil oscuro (tarjeta de Andrés, conversación, mini) Andrés va en añil claro con tinta */
+.tarjeta-andres .boton-andres,.mini .boton-andres{background:var(--anil-claro)!important;color:var(--tinta)!important;box-shadow:0 2px 0 #6F8FB8!important}
+.hoja .boton-andres{background:var(--anil)!important;color:#fff!important;box-shadow:none!important}
+.mando-central .circ{background:var(--anil-claro);color:var(--tinta)}
+[data-estado="escuchando"] .mando-central .circ{background:#8FD19A;color:var(--tinta)}
+.conv-escribir .enviar{background:var(--nopal);border-color:var(--nopal);color:#fff}
+.burbuja.tec::before{color:var(--anil-claro)}
+.tarjeta-info{border-left-color:var(--nopal)}
+.tarjeta-info button{color:var(--nopal)}
+.cta-cita{border-color:var(--nopal);background:var(--nopal);color:#fff}
+.senalado{outline-color:var(--buganvilla)}
+.senal-etiqueta{background:var(--buganvilla);color:#fff}
+.permiso{font-size:1rem}
+.permiso input{width:26px;height:26px;accent-color:var(--nopal)}
+
+/* el orbe de Andrés: una lente redonda en añil con su reflejo */
+.orbe{background:var(--anil-claro);box-shadow:inset 0 0 0 3px #6F8FB8}
+.orbe::before{inset:16%;background:var(--anil);box-shadow:inset 0 0 0 2px rgba(0,0,0,.25)}
+.orbe::after{content:"";position:absolute;top:24%;left:26%;width:20%;height:12%;border-radius:50%;background:rgba(232,238,243,.85);transform:rotate(-25deg)}
+[data-estado="hablando"] .orbe{box-shadow:inset 0 0 0 3px #6F8FB8,0 0 0 5px rgba(159,188,224,.45)}
+[data-estado="escuchando"] .orbe{box-shadow:inset 0 0 0 3px #6F8FB8,0 0 0 5px rgba(143,209,154,.55)}
+
+/* ---------- marca y portada ---------- */
+.logo-marca{background:var(--anil);border-radius:12px}
+.precio-linea{background:var(--tarjeta);border:1px solid var(--linea);border-left:4px solid var(--nopal)}
+.precio-linea b{color:var(--tinta)}
+.hero-foto img{object-position:50% 35%}
+.tarjeta-andres{border-top:4px solid var(--buganvilla)}
+
+/* ---------- situaciones ---------- */
+.aparato:not(.aparato-foto) svg{background:var(--nopal-suave);border-radius:10px;padding:6px;width:48px;height:48px}
+@media (hover:hover){.aparato:not(.aparato-foto):hover{border-color:var(--nopal);box-shadow:inset 0 -3px 0 var(--nopal)}}
+
+/* ---------- seguros y familia (bajo las situaciones) ---------- */
+.va-cajas{display:grid;gap:12px;margin-top:14px}
+.va-cajas .zona-caja{display:block;padding:18px 20px}
+.va-cajas .zona-caja>b{display:block;line-height:1.25;text-wrap:balance;font-family:var(--titular);font-size:1.2rem;margin-bottom:8px}
+.va-cajas p,.va-cajas li{color:var(--tinta-2);margin:0 0 10px}
+.va-cajas ul{padding-left:20px;margin:0 0 10px}
+.va-cajas p:last-child{margin-bottom:0}
+.va-seguro{border-left:4px solid var(--anil)!important}
+.va-familia{border-left:4px solid var(--buganvilla)!important}
+@media (min-width:900px){.va-cajas{grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}}
+
+/* ---------- precios de mercado: cifras en tinta ---------- */
+.bd-caso{border-radius:12px}
+.bd-caso .bd-cifra{color:var(--tinta);font-weight:800;letter-spacing:-.01em;font-size:1.5rem}
+.bd-caso b{font-family:var(--titular);font-weight:700;color:var(--tinta-2);font-size:1rem}
+@media (min-width:640px){#precios-orientativos .bloque-datos{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){#precios-orientativos .bloque-datos{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- pasos y tarifa ---------- */
+.paso::before{background:var(--buganvilla);color:#fff;border-radius:10px}
+.tarifa{border-color:var(--anil)}
+.tarifa .cifra{font-weight:800}
+.descuento{background:var(--nopal-suave);color:var(--tinta);border:1px solid var(--nopal);border-radius:10px;font-weight:700}
+.panel-dueno{border-color:var(--nopal)}
+
+/* ---------- solicitud en grande (ordenador) ---------- */
+.escenario .esc-cab small,.esc-estado{color:var(--nopal)}
+@media (min-width:900px){
+  .escenario{background-color:var(--fondo-2)}
+  .escenario .sol-campos .campo.relleno::after{background:var(--nopal)}
+  .escenario .sol-docs li::before{border-color:var(--nopal)}
+}
+@media (max-width:560px) and (max-height:700px){.ta-quien b span{display:inline}}
+/* sobre el añil oscuro el foco va en añil claro */
+.conv :focus-visible,.tarjeta-andres :focus-visible,.mini :focus-visible,.franja-info :focus-visible{outline-color:var(--anil-claro)}

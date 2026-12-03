@@ -1,0 +1,125 @@
+{
+  "web": "vision-audicion-arizona",
+  "marca": "Oye y Mira",
+  "sector": "vista y audición",
+  "asistente": {
+    "nombre": "Andrés",
+    "genero": "hombre",
+    "tono": "cálido, paciente y claro, de usted, como el sobrino que acompaña a su tía a la óptica y le explica todo sin prisas",
+    "voz": {
+      "proveedor": "elevenlabs",
+      "id": "1PMzENuZ9EgltcPvPcD7",
+      "nombre": "José de Jesús",
+      "acento": "latino neutro (mexicano)",
+      "modelo": "eleven_flash_v2_5",
+      "estabilidad": 0.45,
+      "parecido": 0.8,
+      "velocidad": 0.92
+    }
+  },
+  "campos": [
+    {
+      "id": "servicio",
+      "etiqueta": "Qué necesita",
+      "pista": "",
+      "grupo": "caso"
+    },
+    {
+      "id": "paraquien",
+      "etiqueta": "Para quién",
+      "pista": "",
+      "grupo": "caso"
+    },
+    {
+      "id": "detalle",
+      "etiqueta": "Qué le pasa",
+      "pista": "",
+      "grupo": "caso"
+    },
+    {
+      "id": "seguro",
+      "etiqueta": "Seguro",
+      "pista": "",
+      "grupo": "caso"
+    },
+    {
+      "id": "nombre",
+      "etiqueta": "Nombre",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "telefono",
+      "etiqueta": "Teléfono",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "municipio",
+      "etiqueta": "Ciudad o código postal",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "idioma",
+      "etiqueta": "Idioma de la cita",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "franja",
+      "etiqueta": "Cómo y cuándo le contactan",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "inicio",
+      "etiqueta": "inicio",
+      "pista": "",
+      "grupo": ""
+    }
+  ],
+  "obligatorios": [
+    "telefono",
+    "nombre",
+    "servicio",
+    "municipio"
+  ],
+  "palabrasClave": [
+    "Oye y Mira"
+  ],
+  "tipos": [
+    "cita",
+    "llamada"
+  ],
+  "urgente": "",
+  "destinos": [
+    "precios",
+    "orientativos",
+    "cuanto",
+    "audifonos",
+    "examen",
+    "seguro",
+    "medicare",
+    "ahcccs",
+    "familia",
+    "familiar",
+    "como",
+    "permiso",
+    "gratis",
+    "zona",
+    "situaciones",
+    "contacto",
+    "llamada",
+    "formulario",
+    "preparar"
+  ],
+  "cesion": "una óptica o un centro auditivo de su zona en Arizona",
+  "pais": {
+    "id": "us",
+    "idioma": "es-US",
+    "cifras": 10,
+    "prefijo": "1",
+    "leer": "como se dicen en EE. UU.: el código de área y después el número («seis cero dos, cinco cinco cinco, uno dos tres cuatro»), nunca cifra a cifra todo seguido"
+  }
+}
