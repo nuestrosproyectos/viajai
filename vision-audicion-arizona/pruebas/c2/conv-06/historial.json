@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Thanks, Daniel. I have your number, 480 555 0139, and noted that you prefer texts in the evenings. What city or ZIP code are you in?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Se le acabaron los lentes de contacto; la receta venció hace unos 3 meses. Sus ojos están bien. Tiene EyeMed por el trabajo\",\"seguro\":\"Plan de visión EyeMed\",\"nombre\":\"Daniel Moreno\",\"telefono\":\"480 555 0139\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Mensaje de texto por la noche\",\"inicio\":\"\",\"orientacion\":\"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Thanks, Daniel. I have your number, 480 555 0139, and noted that you prefer texts in the evenings. What city or ZIP code are you in?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Se le acabaron los lentes de contacto; la receta venció hace unos 3 meses. Sus ojos están bien. Tiene EyeMed por el trabajo\",\"seguro\":\"Plan de visión EyeMed\",\"nombre\":\"Daniel Moreno\",\"telefono\":\"480 555 0139\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Mensaje de texto por la noche\",\"inicio\":\"\",\"orientacion\":\"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Tempe, 85281"
  }
 ]

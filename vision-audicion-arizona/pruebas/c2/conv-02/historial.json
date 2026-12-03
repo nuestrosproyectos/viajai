@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Anoto a Ramón Ortiz y el teléfono 520 555 0193, para que le llamemos por la tarde. ¿En qué ciudad o código postal vive su papá?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos\",\"seguro\":\"Medicare\",\"nombre\":\"Ramón Ortiz\",\"telefono\":\"520 555 0193\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Anoto a Ramón Ortiz y el teléfono 520 555 0193, para que le llamemos por la tarde. ¿En qué ciudad o código postal vive su papá?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos\",\"seguro\":\"Medicare\",\"nombre\":\"Ramón Ortiz\",\"telefono\":\"520 555 0193\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "En Tucson, el código es 85706. Vive conmigo."
  }
 ]

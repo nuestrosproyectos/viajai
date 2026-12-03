@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Rosa María, anoto su número y que prefiere la llamada por la mañana. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos\",\"seguro\":\"Plan de Humana\",\"nombre\":\"Rosa María Delgado\",\"telefono\":\"602 555 0147\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Rosa María, anoto su número y que prefiere la llamada por la mañana. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos\",\"seguro\":\"Plan de Humana\",\"nombre\":\"Rosa María Delgado\",\"telefono\":\"602 555 0147\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vivo en Maryvale, en Phoenix. El código postal es 85033."
  }
 ]

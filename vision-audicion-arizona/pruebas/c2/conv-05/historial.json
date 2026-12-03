@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Socorro, anoto su teléfono y que prefiere la llamada por la mañana. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones\",\"seguro\":\"\",\"nombre\":\"Socorro Juárez\",\"telefono\":\"602 555 0162\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Socorro, anoto su teléfono y que prefiere la llamada por la mañana. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones\",\"seguro\":\"\",\"nombre\":\"Socorro Juárez\",\"telefono\":\"602 555 0162\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vivo en el sur de Phoenix, 85041."
  }
 ]
