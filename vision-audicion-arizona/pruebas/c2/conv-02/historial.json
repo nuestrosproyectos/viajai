@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Ok, está bien. Sí, resérvale la cita a mi papá, a ver qué le dicen en la prueba."
+ },
+ {
+  "role": "assistant",
+  "content": "Entendido, le apunto la cita para su papá. Y si tiene Medicare Advantage, su plan trae algo de audición, con tope; eso lo confirma su plan. ¿Me dice el nombre de su papá y un teléfono donde le llamemos?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos\",\"seguro\":\"Medicare\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Entendido, le apunto la cita para su papá. Y si tiene Medicare Advantage, su plan trae algo de audición, con tope; eso lo confirma su plan. ¿Me dice el nombre de su papá y un teléfono donde le llamemos?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos\",\"seguro\":\"Medicare\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

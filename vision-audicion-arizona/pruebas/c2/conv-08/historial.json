@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Gracias, qué claro. Oye, ¿y eso de reservar la cita cómo es? ¿Le pasarían mis datos a alguna óptica?"
+ },
+ {
+  "role": "assistant",
+  "content": "Le pasamos sus datos a una sola óptica de su zona, solo si usted nos dice que sí. El profesional le llama para dar día y hora, y el presupuesto. ¿Le apunto la cita del examen?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Pregunta si puede comprar lentes para leer en la farmacia o si debe ir al oculista. Desde hace como un año le cuesta leer de cerca; de lejos ve bien y no le duele nada. Nunca se ha hecho un examen de la vista después de los 40\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero un examen de la vista con un optometrista; los lentes de farmacia solo si los ojos están sanos y ve bien de lejos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Le pasamos sus datos a una sola óptica de su zona, solo si usted nos dice que sí. El profesional le llama para dar día y hora, y el presupuesto. ¿Le apunto la cita del examen?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Pregunta si puede comprar lentes para leer en la farmacia o si debe ir al oculista. Desde hace como un año le cuesta leer de cerca; de lejos ve bien y no le duele nada. Nunca se ha hecho un examen de la vista después de los 40\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero un examen de la vista con un optometrista; los lentes de farmacia solo si los ojos están sanos y ve bien de lejos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

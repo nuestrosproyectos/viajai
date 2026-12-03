@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Ay, está bien, no sabía que era tan serio. Voy a ir hoy mismo a urgencias. Gracias."
+ },
+ {
+  "role": "assistant",
+  "content": "Hace bien en ir hoy mismo, no espere. Si la cortina avanza, pierde más vista o le duele, llame al 911 sin esperar. Cuídese mucho, y que le atiendan pronto.\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas; sin dolor\",\"seguro\":\"Sin seguro\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Atención de ojos urgente hoy, en urgencias; no es para cita.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Hace bien en ir hoy mismo, no espere. Si la cortina avanza, pierde más vista o le duele, llame al 911 sin esperar. Cuídese mucho, y que le atiendan pronto.\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas; sin dolor\",\"seguro\":\"Sin seguro\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Atención de ojos urgente hoy, en urgencias; no es para cita.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
