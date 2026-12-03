@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Para su papá, Ramón Ortiz, en Tucson; le llamamos al cinco dos cero, cinco cinco cinco, cero uno nueve tres, por la tarde. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a un centro auditivo de su zona para que le llame?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos\",\"seguro\":\"Medicare\",\"nombre\":\"Ramón Ortiz\",\"telefono\":\"520 555 0193\",\"municipio\":\"Tucson, 85706\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Para su papá, Ramón Ortiz, en Tucson; le llamamos al cinco dos cero, cinco cinco cinco, cero uno nueve tres, por la tarde. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a un centro auditivo de su zona para que le llame?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos\",\"seguro\":\"Medicare\",\"nombre\":\"Ramón Ortiz\",\"telefono\":\"520 555 0193\",\"municipio\":\"Tucson, 85706\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien. Sí, pásenle los datos, dale."
  }
 ]

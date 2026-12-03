@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Socorro, anoto: teléfono seis cero dos, cinco cinco cinco, cero uno seis dos, en el sur de Phoenix, llamada por la mañana. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a un centro auditivo de su zona en Arizona para que le llame?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones\",\"seguro\":\"\",\"nombre\":\"Socorro Juárez\",\"telefono\":\"602 555 0162\",\"municipio\":\"Sur de Phoenix, 85041\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Socorro, anoto: teléfono seis cero dos, cinco cinco cinco, cero uno seis dos, en el sur de Phoenix, llamada por la mañana. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a un centro auditivo de su zona en Arizona para que le llame?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones\",\"seguro\":\"\",\"nombre\":\"Socorro Juárez\",\"telefono\":\"602 555 0162\",\"municipio\":\"Sur de Phoenix, 85041\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo está bien. Sí, puede pasar mis datos. Gracias."
  }
 ]
