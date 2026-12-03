@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Arturo Benítez, 623 555 0188. Pero me avisan primero si me van a cobrar, ¿eh?"
+ },
+ {
+  "role": "assistant",
+  "content": "Arturo, anoto su teléfono y que prefiere mensajes de texto. Sobre el precio, el centro le da el suyo antes de la cita. ¿En qué ciudad o código postal vive, y prefiere mañanas o tardes?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista\",\"seguro\":\"AHCCCS\",\"nombre\":\"Arturo Benítez\",\"telefono\":\"623 555 0188\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Arturo, anoto su teléfono y que prefiere mensajes de texto. Sobre el precio, el centro le da el suyo antes de la cita. ¿En qué ciudad o código postal vive, y prefiere mañanas o tardes?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista\",\"seguro\":\"AHCCCS\",\"nombre\":\"Arturo Benítez\",\"telefono\":\"623 555 0188\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

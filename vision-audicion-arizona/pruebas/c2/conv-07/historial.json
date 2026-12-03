@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Ernesto Villa, 480 555 0174. Llámenme por la tarde."
+ },
+ {
+  "role": "assistant",
+  "content": "Ernesto, anoto su teléfono y que prefiere llamada por la tarde. Si al final le recomiendan audífonos, pregunte qué incluye el precio: ajustes, garantía y días de prueba. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Pregunta si la prueba de audición es gratis; no quiere ir si le cobran\",\"seguro\":\"Medicare Advantage (UnitedHealthcare)\",\"nombre\":\"Ernesto Villa\",\"telefono\":\"480 555 0174\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Confirmar con el centro si la prueba tiene costo antes de ir; que lo pregunte también a su plan. No se recomienda una marca de audífonos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Ernesto, anoto su teléfono y que prefiere llamada por la tarde. Si al final le recomiendan audífonos, pregunte qué incluye el precio: ajustes, garantía y días de prueba. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Pregunta si la prueba de audición es gratis; no quiere ir si le cobran\",\"seguro\":\"Medicare Advantage (UnitedHealthcare)\",\"nombre\":\"Ernesto Villa\",\"telefono\":\"480 555 0174\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Confirmar con el centro si la prueba tiene costo antes de ir; que lo pregunte también a su plan. No se recomienda una marca de audífonos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

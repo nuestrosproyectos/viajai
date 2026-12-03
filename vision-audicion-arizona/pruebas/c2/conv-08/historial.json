@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "No gracias, prefiero buscar yo la óptica. Solo quería la orientación, ya me quedó claro. Gracias."
+ },
+ {
+  "role": "assistant",
+  "content": "Entendido, y le agradezco la confianza. Sin sus datos nadie de aquí puede llamarle ni ir, pero si cambia de idea, puede volver a escribirnos o llamar al teléfono de la web. Que le vaya bien.\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Desde hace como un año le cuesta leer de cerca; de lejos ve bien y no le duele nada. Nunca se ha hecho un examen de la vista después de los 40\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero un examen de la vista con un optometrista; los lentes de farmacia solo si los ojos están sanos y ve bien de lejos. Prefiere buscar la óptica por su cuenta.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Entendido, y le agradezco la confianza. Sin sus datos nadie de aquí puede llamarle ni ir, pero si cambia de idea, puede volver a escribirnos o llamar al teléfono de la web. Que le vaya bien.\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Desde hace como un año le cuesta leer de cerca; de lejos ve bien y no le duele nada. Nunca se ha hecho un examen de la vista después de los 40\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero un examen de la vista con un optometrista; los lentes de farmacia solo si los ojos están sanos y ve bien de lejos. Prefiere buscar la óptica por su cuenta.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
