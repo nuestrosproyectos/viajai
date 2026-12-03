@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "En Glendale, 85301. Mejor por la mañana."
+ },
+ {
+  "role": "assistant",
+  "content": "Arturo, anoto: teléfono seis dos tres, cinco cinco cinco, cero uno ocho ocho, Glendale, por mensaje de texto y por la mañana. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a una óptica de su zona en Arizona para que le escriba?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista\",\"seguro\":\"AHCCCS\",\"nombre\":\"Arturo Benítez\",\"telefono\":\"623 555 0188\",\"municipio\":\"Glendale, 85301\",\"idioma\":\"\",\"franja\":\"Mensaje de texto por la mañana\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Arturo, anoto: teléfono seis dos tres, cinco cinco cinco, cero uno ocho ocho, Glendale, por mensaje de texto y por la mañana. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a una óptica de su zona en Arizona para que le escriba?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista\",\"seguro\":\"AHCCCS\",\"nombre\":\"Arturo Benítez\",\"telefono\":\"623 555 0188\",\"municipio\":\"Glendale, 85301\",\"idioma\":\"\",\"franja\":\"Mensaje de texto por la mañana\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

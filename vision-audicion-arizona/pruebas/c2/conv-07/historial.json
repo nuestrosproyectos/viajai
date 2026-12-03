@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Chandler, 85225."
+ },
+ {
+  "role": "assistant",
+  "content": "Ernesto Villa, anoto: teléfono cuatro ocho cero, cinco cinco cinco, cero uno siete cuatro, en Chandler, llamada por la tarde. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a un centro auditivo de su zona en Arizona para que le llame?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Pregunta si la prueba de audición es gratis; no quiere ir si le cobran\",\"seguro\":\"Medicare Advantage (UnitedHealthcare)\",\"nombre\":\"Ernesto Villa\",\"telefono\":\"480 555 0174\",\"municipio\":\"Chandler, 85225\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Confirmar con el centro si la prueba tiene costo antes de ir; que lo pregunte también a su plan. No se recomienda una marca de audífonos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Ernesto Villa, anoto: teléfono cuatro ocho cero, cinco cinco cinco, cero uno siete cuatro, en Chandler, llamada por la tarde. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a un centro auditivo de su zona en Arizona para que le llame?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para mí\",\"detalle\":\"Pregunta si la prueba de audición es gratis; no quiere ir si le cobran\",\"seguro\":\"Medicare Advantage (UnitedHealthcare)\",\"nombre\":\"Ernesto Villa\",\"telefono\":\"480 555 0174\",\"municipio\":\"Chandler, 85225\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Confirmar con el centro si la prueba tiene costo antes de ir; que lo pregunte también a su plan. No se recomienda una marca de audífonos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
