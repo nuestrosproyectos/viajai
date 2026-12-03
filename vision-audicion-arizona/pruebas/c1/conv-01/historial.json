@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Vivo en Maryvale, en Phoenix. El código es 85033."
+ },
+ {
+  "role": "assistant",
+  "content": "Repito: Rosa María Delgado, teléfono seis cero dos, cinco cinco cinco, cero uno cuatro siete, Maryvale, Phoenix, llamada por la mañana. ¿Está todo bien, y le parece bien que pasemos sus datos a una óptica de su zona en Arizona para que le llame?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años\",\"seguro\":\"Medicare Advantage\",\"nombre\":\"Rosa María Delgado\",\"telefono\":\"602 555 0147\",\"municipio\":\"Maryvale, Phoenix (código postal 85033)\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Repito: Rosa María Delgado, teléfono seis cero dos, cinco cinco cinco, cero uno cuatro siete, Maryvale, Phoenix, llamada por la mañana. ¿Está todo bien, y le parece bien que pasemos sus datos a una óptica de su zona en Arizona para que le llame?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años\",\"seguro\":\"Medicare Advantage\",\"nombre\":\"Rosa María Delgado\",\"telefono\":\"602 555 0147\",\"municipio\":\"Maryvale, Phoenix (código postal 85033)\",\"idioma\":\"\",\"franja\":\"Llamada por la mañana\",\"inicio\":\"\",\"orientacion\":\"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
