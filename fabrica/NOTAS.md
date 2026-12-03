@@ -81,3 +81,26 @@ Una herramienta para crear, para cualquier negocio, una web como Reparo y Herenc
 - Pendiente:
   - Los textos de venta siguen hablando en «nosotros» (como Habitissimo con «nuestros profesionales»). Lo que no sea cierto cuando haya profesional (años de experiencia, garantías, habilitaciones) se rellena con los datos reales del profesional.
   - Abogados (herencias, accidentes): el Código Deontológico limita pagar por captar clientes; consultarlo con el Colegio antes de cobrar por esos contactos.
+
+## Varios países y primera web de EE. UU. (03-12-2026)
+- **Plantilla por país** (`fabrica/plantilla/paises.mjs`; cada web pone `pais` en cerebro.mjs, por defecto "es"):
+  - Idioma y trato: España igual; "us" = español latino de usted (celular, lentes, manejar); contesta en inglés si le escriben en inglés.
+  - Teléfono (9 o 10 cifras), dólares, voz del navegador y mapa del país.
+  - Casilla de permiso con el texto de la TCPA (llamadas y mensajes automáticos; no obligatorio; STOP).
+  - Textos fijos de la plantilla localizados.
+  - Páginas legales de EE. UU. en `legal.mjs` (términos de uso y privacidad).
+  - Agente de voz: cifras y prefijo del país en `web.json` → apuntador.
+  - Comprobado: las webs de España no cambian (instrucciones idénticas; pruebas de permiso, de pantalla y de teléfono bien).
+- **Web `vision-audicion-arizona`** (encargo del panel: «Ópticas y audífonos · Arizona», español latino):
+  - Marca provisional «Oye y Mira» (oyeymira.com libre el 03-12-2026, sin comprar).
+  - Voz ElevenLabs «José de Jesús» (latino, acento mexicano neutro).
+  - Piel «mediodía en el barrio»: nopal, añil y buganvilla; Libre Franklin + Lexend (Fontsource, OFL).
+  - Fotos de Pexels: portada, vista y familia. Falta la de audición: en Pexels solo hay implantes cocleares.
+  - Conocimiento con fuentes en `conocimiento/`, pasado a latino de usted (resumen para Andrés).
+  - Estudio en `estudio/`: nadie lo hace en español; un solo centro como argumento.
+- Pendiente antes de publicar:
+  - Marca (USPTO y Arizona Corporation Commission).
+  - Teléfono de EE. UU.
+  - Centros colaboradores: nombre en el permiso, precios, si la prueba es gratis y si atienden en español.
+  - Abogado de EE. UU.: TCPA, datos de salud, entidad (LLC) y ley aplicable.
+  - Foto de audición y versión en inglés de las páginas legales.
