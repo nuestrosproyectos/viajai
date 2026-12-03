@@ -118,5 +118,12 @@
     "formulario",
     "preparar"
   ],
-  "cesion": "un servicio técnico de calderas de tu zona"
+  "cesion": "un servicio técnico de calderas de tu zona",
+  "pais": {
+    "id": "es",
+    "idioma": "es-ES",
+    "cifras": 9,
+    "prefijo": "34",
+    "leer": "en grupos de tres («seis cuatro cuatro, cinco cinco cinco…», nunca cifra a cifra)"
+  }
 }

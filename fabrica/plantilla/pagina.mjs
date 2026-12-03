@@ -41,7 +41,9 @@ const attr = s => String(s ?? "").replace(/&/g, "&amp;").replace(/"/g, "&quot;")
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 /** Datos que necesita la conversación en el navegador (se incrustan como JSON) */
-export function datosNavegador(W, A) {
+import { paisDe, paisNavegador, localizar } from "./paises.mjs";
+
+export function datosNavegador(W, A, N) {
   const resolver = d => { let x = W.destinos[d]; while (typeof x === "string") x = W.destinos[x]; return x; };
   return {
     asistente: { nombre: A.nombre, genero: A.genero || "hombre" },
@@ -51,7 +53,8 @@ export function datosNavegador(W, A) {
     resumenAviso: W.resumenAviso, panelLugar: W.panelLugar, panelExtra: W.panelExtra || [],
     preparar: W.preparar ? { reglas: W.preparar.reglas } : null,
     destinos: Object.fromEntries(Object.keys(W.destinos).map(k => [k, resolver(k)])),
-    cesion: W.legal?.cesion || "",   // intermediación: a quién pasamos la solicitud (solo con permiso)
+    cesion: W.legal?.cesion || "",
+    pais: paisNavegador(paisDe(N)),   // teléfono, idioma y país de la web (plantilla/paises.mjs)   // intermediación: a quién pasamos la solicitud (solo con permiso)
     manual: !!W.manual, fichaAlias: W.fichaAlias || null, campoOrientacion: W.campoOrientacion || "", mapa: W.mapa ? { provincia: W.mapa.provincia, zonaTitulo: W.mapa.zonaTitulo, zonaTexto: W.mapa.zonaTexto, visitaTitulo: W.mapa.visitaTitulo } : null,
     final: W.final, textos: {
       fases: W.textos.fases, escEstado: W.textos.escEstado, waInicial: W.textos.waInicial, waAviso: W.textos.waAviso,
@@ -67,9 +70,9 @@ export function datosNavegador(W, A) {
  * @param {object} p  { W, N, A, css, js, previa }  previa=true quita doctype/html/head/body (vista privada de claude.ai)
  */
 export function pagina({ W, N, A, css, js, previa = false }) {
-  const T = W.textos, tel = N.telefonoEnlace;
+  const T = W.textos, tel = N.telefonoEnlace, PA = paisDe(N);
   // Intermediación: casilla SIN marcar para dar permiso a pasar la solicitud al profesional (RGPD, consentimiento expreso)
-  const permiso = pre => W.legal?.cesion ? `<label class="permiso"><input type="checkbox" id="${pre}-permiso"><span>Acepto que ${attr(N.marca)} pase mis datos a ${attr(W.legal.cesion)} para que me llame. <a href="privacidad.html" target="_blank" rel="noopener">Más información</a></span></label>` : "";
+  const permiso = pre => W.legal?.cesion ? `<label class="permiso"><input type="checkbox" id="${pre}-permiso"><span>${attr(PA.permiso(N.marca, W.legal.cesion))} <a href="privacidad.html" target="_blank" rel="noopener">Más información</a></span></label>` : "";
   const fuentesCss = (W.fuentes || []).map(f => `@font-face{font-family:"${f.familia}";src:url(${f.archivo}) format("woff2");font-weight:${f.pesos};${f.stretch ? `font-stretch:${f.stretch};` : ""}${f.estilo ? `font-style:${f.estilo};` : ""}font-display:swap}`).join("\n");
   const precargas = (W.fuentes || []).filter(f => f.precargar !== false).sort((a, b) => (b.primero ? 1 : 0) - (a.primero ? 1 : 0))
     .map(f => `<link rel="preload" href="${f.archivo}" as="font" type="font/woff2" crossorigin>`).join("\n");
@@ -378,7 +381,7 @@ ${datos ? `
 </section>
 
 <script src="contenido.js"></script>
-<script type="application/json" id="web-datos">${JSON.stringify(datosNavegador(W, A)).replace(/</g, "\\u003c")}</script>
+<script type="application/json" id="web-datos">${JSON.stringify(datosNavegador(W, A, N)).replace(/</g, "\\u003c")}</script>
 <script type="module">
 ${js}
 </script>
@@ -386,16 +389,18 @@ ${js}
 ${JSON.stringify(ld)}
 </script>`;
 
-  if (previa) return `${cabeza}\n\n\n${cuerpo}\n`;
+  // textos fijos de la plantilla en el idioma del país (España no cambia nada)
+  const cuerpoPais = localizar(cuerpo, PA);
+  if (previa) return `${cabeza}\n\n\n${cuerpoPais}\n`;
   return `<!doctype html>
-<html lang="es" data-theme="light">
+<html lang="${PA.idioma}" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 ${cabeza}
 </head>
 <body>
-${cuerpo}
+${cuerpoPais}
 </body>
 </html>
 `;

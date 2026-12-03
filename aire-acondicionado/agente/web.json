@@ -114,5 +114,12 @@
     "formulario",
     "preparar"
   ],
-  "cesion": "una empresa instaladora de aire acondicionado de tu zona, habilitada en gases fluorados"
+  "cesion": "una empresa instaladora de aire acondicionado de tu zona, habilitada en gases fluorados",
+  "pais": {
+    "id": "es",
+    "idioma": "es-ES",
+    "cifras": 9,
+    "prefijo": "34",
+    "leer": "en grupos de tres («seis cuatro cuatro, cinco cinco cinco…», nunca cifra a cifra)"
+  }
 }

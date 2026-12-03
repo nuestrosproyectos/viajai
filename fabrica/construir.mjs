@@ -15,6 +15,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { pagina } from "./plantilla/pagina.mjs";
 import { avisoLegal, privacidad } from "./plantilla/legal.mjs";
+import { paisDe } from "./plantilla/paises.mjs";
 
 const FABRICA = dirname(fileURLToPath(import.meta.url));
 export const RAIZ = resolve(FABRICA, "..");
@@ -55,6 +56,8 @@ export async function construir(nombre, { silencioso = false } = {}) {
   const A = escribirAsistente(dir);
   // copia del cerebro común junto a la web (la vista previa y el servidor no pueden subir de carpeta)
   writeFileSync(join(dir, "base-instrucciones.mjs"), "// GENERADO: copia de fabrica/plantilla/instrucciones-base.mjs (no editar aquí).\n" + readFileSync(join(PL, "instrucciones-base.mjs"), "utf8"));
+  // los países (idioma, teléfono, trato): los importa base-instrucciones.mjs, también en el navegador
+  writeFileSync(join(dir, "paises.mjs"), "// GENERADO: copia de fabrica/plantilla/paises.mjs (no editar aquí).\n" + readFileSync(join(PL, "paises.mjs"), "utf8"));
   // conocimiento compacto del asistente (conocimiento/resumen-para-andres.md) → saber.mjs, para que lo lean
   // igual la vista previa (navegador), el servidor y el agente de voz. Las fuentes siguen en el archivo grande.
   const resumen = join(dir, "conocimiento", "resumen-para-andres.md");
@@ -89,7 +92,8 @@ export async function construir(nombre, { silencioso = false } = {}) {
       campos: W.campos.map(c => ({ id: c.id, etiqueta: c.etiqueta || c.id, pista: c.pista || "", grupo: c.grupo || "" })),
       obligatorios: W.obligatorios.map(([c]) => c), palabrasClave: W.palabrasClave || [N.marca],
       tipos: [W.tipoPrincipal, "llamada", ...(W.tiposExtra || [])], urgente: W.urgenteAgente || "",
-      destinos: Object.keys(W.destinos), cesion: W.legal?.cesion || ""
+      destinos: Object.keys(W.destinos), cesion: W.legal?.cesion || "",
+      pais: (({ id, idioma, telefono }) => ({ id, idioma, cifras: telefono.cifras, prefijo: telefono.prefijo, leer: telefono.leer }))(paisDe(N))
     }, null, 2));
   }
   if (!silencioso) {

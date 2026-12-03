@@ -23,6 +23,7 @@ class Apuntador:
 
     def __init__(self, web: dict) -> None:
         self.CAMPOS, self.TIPOS, self.SISTEMA, self.TEMAS = _preparar(web)
+        self.CIFRAS, self.PREFIJO = _telefono(web)
 
     async def apuntar(self, turnos: list[dict], ya: dict | None = None) -> dict:
         return await _apuntar(self, turnos, ya)
@@ -37,11 +38,19 @@ class _Global:
     TIPOS: tuple[str, ...] = ("visita", "llamada")
     SISTEMA = ""
     TEMAS: list[tuple[str, re.Pattern]] = []
+    CIFRAS, PREFIJO = 9, "34"
 
 
 def configurar(web: dict) -> None:
     """Prepara el apuntador con los campos, tipos y criterios de urgencia de la web."""
     _Global.CAMPOS, _Global.TIPOS, _Global.SISTEMA, _Global.TEMAS = _preparar(web)
+    _Global.CIFRAS, _Global.PREFIJO = _telefono(web)
+
+
+def _telefono(web: dict) -> tuple[int, str]:
+    """Cifras y prefijo del teléfono del país de la web (España por defecto)."""
+    p = web.get("pais") or {}
+    return int(p.get("cifras", 9)), str(p.get("prefijo", "34"))
 
 
 def _preparar(web: dict):
@@ -53,7 +62,7 @@ def _preparar(web: dict):
 
 Campos de datos (omite los que no se sepan; no inventes ni deduzcas nada que el cliente no haya dicho):
 {lineas}
-- telefono: 9 cifras seguidas, sin espacios
+- telefono: {(web.get("pais") or {}).get("cifras", 9)} cifras seguidas, sin espacios ni prefijo de país
 
 Campos de estado (siempre):
 - tipo: {", ".join(f'"{t}"' for t in TIPOS)} ("llamada" si solo quiere que le llamen)
@@ -66,7 +75,7 @@ MUY IMPORTANTE: los datos salen solo de las frases del CLIENTE. Lo que dice {asi
     destinos = set(web.get("destinos") or [])
     candidatos = [
         ("garantia", re.compile(r"\bgarant[ií]a", re.I)),
-        ("precios", re.compile(r"\b(euros?|€|precio|presupuesto|cuesta|sale por|gratis)", re.I)),
+        ("precios", re.compile(r"\b(euros?|€|d[oó]lares?|\$|precio|presupuesto|cuesta|sale por|gratis)", re.I)),
         ("plazo", re.compile(r"\b(plazo|d[ií]as|semanas|meses)\b", re.I)),
         ("zona", re.compile(r"\b(zona|llegamos a|área metropolitana|provincia)\b", re.I)),
     ]
@@ -120,11 +129,12 @@ def limpiar(datos: dict, turnos: list[dict], cfg=_Global) -> dict:
             limpio[c] = str(v).strip()
     if "telefono" in limpio:
         cifras = re.sub(r"\D", "", limpio["telefono"])
-        cifras = cifras[2:] if len(cifras) == 11 and cifras.startswith("34") else cifras
-        # Solo vale un teléfono de 9 cifras que haya dicho el CLIENTE (lo que lee el asistente no cuenta).
+        n, pre = cfg.CIFRAS, cfg.PREFIJO  # teléfono del país de la web (9 cifras en España, 10 en EE. UU.)
+        cifras = cifras[len(pre):] if len(cifras) == n + len(pre) and cifras.startswith(pre) else cifras
+        # Solo vale un teléfono completo que haya dicho el CLIENTE (lo que lee el asistente no cuenta).
         dicho = [re.sub(r"\D", "", t["content"]) for t in turnos if t["role"] == "user"]
         hay_cifras = any(len(d) >= 7 for d in dicho)
-        if len(cifras) == 9 and (not hay_cifras or any(cifras in d for d in dicho)):
+        if len(cifras) == n and (not hay_cifras or any(cifras in d for d in dicho)):
             limpio["telefono"] = cifras
         else:
             del limpio["telefono"]

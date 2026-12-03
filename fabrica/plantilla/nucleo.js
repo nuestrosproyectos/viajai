@@ -8,6 +8,8 @@ import { NEGOCIO as N, saludo, lista } from "./cerebro.mjs";
 // Lo que sabe el asistente va en sus instrucciones (instrucciones.mjs), que solo se descargan
 // en la vista previa; con servidor, el móvil del cliente no descarga nada.
 const W = JSON.parse(document.getElementById("web-datos").textContent);
+// el país de la web: teléfono, idioma y nombre (plantilla/paises.mjs)
+const PAIS = W.pais || { nombre: "España", idioma: "es-ES", locale: "es-ES", telefono: { regex: "^(\\+?34)?[6789]\\d{8}$", error: "Escribe un teléfono español de 9 cifras", errorAndres: "el teléfono no parece un teléfono español de 9 cifras" } };
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -167,7 +169,7 @@ function empezarEscucha() {
     return;
   }
   if (RecWeb) {
-    recWeb = new RecWeb(); recWeb.lang = "es-ES"; recWeb.interimResults = true; recWeb.continuous = false;
+    recWeb = new RecWeb(); recWeb.lang = PAIS.idioma; recWeb.interimResults = true; recWeb.continuous = false;
     recWeb.onresult = ev => {
       let fin = "", tmp = "";
       for (const r of ev.results) (r.isFinal ? (fin += r[0].transcript) : (tmp += r[0].transcript));
@@ -269,7 +271,9 @@ pVoz.then(t => {
   });
 });
 function vozEspanola() {
-  const vs = speechSynthesis.getVoices().filter(v => /^es[-_]ES/i.test(v.lang));
+  const todas = speechSynthesis.getVoices(), mismo = todas.filter(v => v.lang.replace("_", "-").toLowerCase() === PAIS.idioma.toLowerCase());
+  // la voz del país (es-ES, es-US…); si el navegador no la tiene, una de español de América y, si no, cualquiera en español
+  const vs = mismo.length ? mismo : PAIS.idioma === "es-ES" ? todas.filter(v => /^es[-_]ES/i.test(v.lang)) : (todas.filter(v => /^es[-_](US|MX|419)/i.test(v.lang)).length ? todas.filter(v => /^es[-_](US|MX|419)/i.test(v.lang)) : todas.filter(v => /^es/i.test(v.lang)));
   // voz del navegador acorde con el asistente (hombre o mujer, en asistente.json)
   const mujer = W.asistente.genero === "mujer";
   const suyo = mujer ? /m[óo]nica|elvira|lucia|luc[ií]a|paulina|helena|laura|elena|female|mujer/i : /jorge|alvaro|[áa]lvaro|pablo|dar[ií]o|enrique|male(?!.*female)|hombre/i;
@@ -283,7 +287,7 @@ function decir(frase) {
   if (vozPlataforma) { vozPlataforma.add([{ text: frase, language: "es" }]).catch(e => { if (e?.code === "not_granted") vozPlataforma = null; }); return; }
   if ("speechSynthesis" in window) {
     const u = new SpeechSynthesisUtterance(frase);
-    u.lang = "es-ES"; u.rate = 1.03; const v = vozEspanola(); if (v) u.voice = v;
+    u.lang = PAIS.idioma; u.rate = 1.03; const v = vozEspanola(); if (v) u.voice = v;
     u.onstart = () => estado("hablando");
     u.onend = u.onerror = () => { if (--hablandoNavegador <= 0) { hablandoNavegador = 0; if (conv.dataset.estado === "hablando") estado("reposo"); } };
     hablandoNavegador++; speechSynthesis.speak(u);
@@ -530,7 +534,7 @@ function pintarMapa(d) {
   const M = W.mapa, sinDatos = !d.direccion && !d.municipio;
   if (sinDatos && !enEscenario()) return;
   const prov = new RegExp(sinTildes(M.provincia), "i");
-  const lugar = sinDatos ? N.ciudad + ", España" : [d.direccion, d.municipio, prov.test(sinTildes(d.municipio)) ? "" : M.provincia, "España"].filter(Boolean).join(", ");
+  const lugar = sinDatos ? N.ciudad + ", " + PAIS.nombre : [d.direccion, d.municipio, prov.test(sinTildes(d.municipio)) ? "" : M.provincia, PAIS.nombre].filter(Boolean).join(", ");
   if (lugar === mapaActual) return;
   mapaActual = lugar;
   clearTimeout(mapaEspera);
@@ -696,7 +700,7 @@ async function reducirFoto(file) {
 // solicitud (la rellena el asistente mientras hablan; el cliente puede corregir cualquier dato)
 const CAMPOS_FORM = W.campos.map(c => c.id);
 function datosFormulario() { return Object.fromEntries(CAMPOS_FORM.map(c => { const el = $("#f-" + c); return [c, (el?.dataset.valor ?? el?.value ?? "").trim()]; })); }
-function telefonoValido(t) { return /^(\+?34)?[6789]\d{8}$/.test(String(t).replace(/[^\d+]/g, "")); }
+function telefonoValido(t) { return new RegExp(PAIS.telefono.regex).test(String(t).replace(/[^\d+]/g, "")); }
 function ponerCampo(campo, valor, resaltar) {
   const el = $("#f-" + campo); if (!el || !valor || (el.dataset.valor ?? el.value) === valor) return;
   clearInterval(el._tecleo); delete el.dataset.valor;
@@ -739,7 +743,7 @@ async function enviarSolicitud({ tipo = W.tipoPrincipal, urgente = false, notas 
   const d = datosFormulario();
   const faltan = obligatorios(tipo).filter(([c]) => origen === "formulario" ? c === "telefono" && !d[c] : !d[c]).map(([, t]) => t);
   if (faltan.length) return "error: falta " + faltan.join(", ");
-  if (!telefonoValido(d.telefono)) return "error: el teléfono no parece un teléfono español de 9 cifras";
+  if (!telefonoValido(d.telefono)) return "error: " + PAIS.telefono.errorAndres;
   const guardado = await registrarAviso({ ...d, tipo, urgente, notas, origen, ...(consentimiento ? { consentimiento } : {}) });
   return guardado ? "ok: solicitud registrada" : "ok: preparada, pero sin conexión con el servidor; que la mande también por WhatsApp";
 }
@@ -747,7 +751,7 @@ async function enviarSolicitud({ tipo = W.tipoPrincipal, urgente = false, notas 
 $("#formSolicitud").addEventListener("submit", async e => {
   e.preventDefault();
   const tel = $("#f-telefono");
-  if (!telefonoValido(tel.value)) { tel.setCustomValidity("Escribe un teléfono español de 9 cifras"); tel.reportValidity(); tel.setCustomValidity(""); return; }
+  if (!telefonoValido(tel.value)) { tel.setCustomValidity(PAIS.telefono.error); tel.reportValidity(); tel.setCustomValidity(""); return; }
   if (faltaPermiso("#f-permiso")) return;
   const r = await enviarSolicitud({ tipo: W.tipoPrincipal, origen: "cliente", consentimiento: permisoDado("casilla de la solicitud en la web") });
   if (llamada && r.startsWith("ok")) llamada.localParticipant.sendText("He confirmado mis datos y he enviado la solicitud desde la pantalla.", { topic: "lk.chat" }).catch(() => {});
@@ -757,7 +761,7 @@ $("#formRapido").addEventListener("submit", async e => {
   e.preventDefault();
   if ($("#web").value) return;
   const inp = $("#r-telefono");
-  if (!telefonoValido(inp.value)) { inp.setCustomValidity("Escribe un teléfono español de 9 cifras"); inp.reportValidity(); inp.setCustomValidity(""); return; }
+  if (!telefonoValido(inp.value)) { inp.setCustomValidity(PAIS.telefono.error); inp.reportValidity(); inp.setCustomValidity(""); return; }
   if (faltaPermiso("#r-permiso")) return;
   ponerCampo("telefono", inp.value.trim()); ponerCampo(W.campoResumen, $("#r-averia").value.trim());
   await enviarSolicitud({ tipo: "llamada", origen: "formulario", consentimiento: permisoDado("casilla del formulario «Que me llamen»") });
@@ -772,7 +776,7 @@ pUser.then(async u => {
   db.collection("avisos").orderBy("creado", "desc").limit(50).onSnapshot(snap => {
     const filas = snap.docs.map(d => d.data());
     const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    $("#tablaAvisos").innerHTML = filas.length ? filas.map(a => `<tr><td>${esc(new Date(a.creado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }))}</td><td>${esc(a.tipo)}</td><td>${esc(a.nombre)}</td><td>${esc(a.telefono)}</td><td>${esc([...W.resumenAviso.map(([c, pre]) => a[c] && pre + a[c]), ...W.panelExtra.map(c => a[c])].filter(Boolean).join(" · "))}<br><small>${esc(a.notas)}</small></td><td>${esc(W.panelLugar.map(c => a[c]).filter(Boolean).join(" · "))}</td></tr>`).join("") : '<tr><td colspan="6">Todavía no hay solicitudes.</td></tr>';
+    $("#tablaAvisos").innerHTML = filas.length ? filas.map(a => `<tr><td>${esc(new Date(a.creado).toLocaleString(PAIS.locale, { dateStyle: "short", timeStyle: "short" }))}</td><td>${esc(a.tipo)}</td><td>${esc(a.nombre)}</td><td>${esc(a.telefono)}</td><td>${esc([...W.resumenAviso.map(([c, pre]) => a[c] && pre + a[c]), ...W.panelExtra.map(c => a[c])].filter(Boolean).join(" · "))}<br><small>${esc(a.notas)}</small></td><td>${esc(W.panelLugar.map(c => a[c]).filter(Boolean).join(" · "))}</td></tr>`).join("") : '<tr><td colspan="6">Todavía no hay solicitudes.</td></tr>';
   }, () => {});
 });
 

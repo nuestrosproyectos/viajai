@@ -127,5 +127,12 @@
     "preparar",
     "documentos"
   ],
-  "cesion": "un abogado colegiado colaborador de la provincia, especializado en accidentes de tráfico"
+  "cesion": "un abogado colegiado colaborador de la provincia, especializado en accidentes de tráfico",
+  "pais": {
+    "id": "es",
+    "idioma": "es-ES",
+    "cifras": 9,
+    "prefijo": "34",
+    "leer": "en grupos de tres («seis cuatro cuatro, cinco cinco cinco…», nunca cifra a cifra)"
+  }
 }

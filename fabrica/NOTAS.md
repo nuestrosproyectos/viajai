@@ -8,7 +8,7 @@ Una herramienta para crear, para cualquier negocio, una web como Reparo y Herenc
 ## Cómo está hecha
 - **Plantilla común** (`fabrica/plantilla/`): `nucleo.css` + `piel.css` (diseño), `nucleo.js` (conversación, voz, micrófono, solicitud, escenario de ordenador, avisos, panel del dueño, llamada LiveKit), `pagina.mjs` (genera la página), `legal.mjs` (aviso legal y privacidad), `instrucciones-base.mjs` (cerebro común con la REGLA DE ORO), `agente/` (agente de voz LiveKit y apuntador comunes), `nueva/` (esqueleto de una web nueva).
 - **Cada web** se define solo con: `asistente.json` (nombre, voz, tono: el ÚNICO sitio para cambiar el asistente), `cerebro.mjs` (datos y PENDIENTES), `web.mjs` (textos, situaciones e iconos, campos de la solicitud, lo que preparar, destinos, tarjeta final, legal), `instrucciones.mjs` (oficio del sector), `conocimiento/` (fuentes con fecha; `resumen-para-andres.md` → `saber.mjs`), `contenido.js` (bloque de datos y preguntas), `estilo.css`, `fuentes/`, `media/`.
-- **Generado** (no editar a mano): `index.html`, `vista-previa.html`, `aviso-legal.html`, `privacidad.html`, `asistente.mjs`, `saber.mjs`, `base-instrucciones.mjs`, `agente/{instrucciones.txt,saludo.txt,web.json}`.
+- **Generado** (no editar a mano): `index.html`, `vista-previa.html`, `aviso-legal.html`, `privacidad.html`, `asistente.mjs`, `saber.mjs`, `base-instrucciones.mjs`, `paises.mjs`, `agente/{instrucciones.txt,saludo.txt,web.json}`.
 
 ## Órdenes
 - `node fabrica/construir.mjs --todas` (o una web): reconstruye. Una mejora en la plantilla llega a todas así.

@@ -6,6 +6,7 @@
 //  precios[], datosCaso, datosSalud, conserva}
 // =====================================================================
 import { TITULAR as T } from "./titular.mjs";
+import { paisDe } from "./paises.mjs";
 const P = t => `<span class="pend">[PENDIENTE: ${t}]</span>`;
 const o = (v, t) => v || P(t);   // el dato del titular, o [PENDIENTE] si aún no está
 const estilo = `<style>
@@ -29,6 +30,7 @@ ${estilo}</head><body><main>
 const fecha = "30 de noviembre de 2026";
 
 export function avisoLegal(N, W) {
+  if (paisDe(N).legal === "us") return terminosUS(N, W);
   const L = W.legal;
   return `${cabeza("Aviso legal", N)}
 <h1>Aviso legal</h1>
@@ -74,6 +76,7 @@ ${L.cesion ? `<li>Usar la web y hablar con ${N.tecnico} es gratis para ti. ${T.r
 }
 
 export function privacidad(N, W) {
+  if (paisDe(N).legal === "us") return privacidadUS(N, W);
   const L = W.legal;
   return `${cabeza("Política de privacidad", N)}
 <h1>Política de privacidad</h1>
@@ -116,6 +119,96 @@ ${L.cesion ? `<h2>4. A quién damos tus datos</h2>
 
 <h2>${L.cesion ? 8 : 7}. Cookies</h2>
 <p>Esta web no usa cookies de publicidad ni de analítica. Si en el futuro las añadimos, te pediremos permiso antes.</p>
+</main></body></html>
+`;
+}
+
+// =====================================================================
+//  ESTADOS UNIDOS (03-12-2026): términos de uso y privacidad en español latino, de usted.
+//  Modelo de intermediación (W.legal.cesion). Lo marcado [PENDIENTE] lo revisa un abogado de EE. UU.
+//  Leyes tenidas en cuenta: TCPA (permiso escrito para llamadas y mensajes automáticos), FTC Act y
+//  Health Breach Notification Rule (datos de salud del consumidor), COPPA (menores de 13) y, como el
+//  titular es una sociedad española, también el RGPD europeo.
+// =====================================================================
+const cabezaUS = (titulo, N) => cabeza(titulo, N).replace('<html lang="es">', '<html lang="es-US">');
+
+function terminosUS(N, W) {
+  const L = W.legal;
+  return `${cabezaUS("Términos de uso", N)}
+<h1>Términos de uso</h1>
+<p class="fecha">Última actualización: 3 de diciembre de 2026 · ${P("versión en inglés")}</p>
+
+<h2>1. Quiénes somos</h2>
+<p>${N.marca} es un servicio de ${T.razon} (${o(T.nif, "número fiscal")}), sociedad con domicilio en ${o(T.domicilio, "dirección")}, ${T.ciudad} (España). ${P("entidad o representante en EE. UU., si se crea")}. Contacto: ${[T.telefono, T.correo].filter(Boolean).join(" · ") || P("teléfono y correo")}.</p>
+
+<h2>2. Qué hacemos y qué no</h2>
+<p>${N.marca} ${L.actividad}</p>
+<p><b>${N.marca} no es una óptica, una clínica ni un proveedor de servicios de salud</b>, y no hace exámenes, diagnósticos, recetas ni ventas de productos médicos. Con su permiso, le pone en contacto con ${L.cesion}, que es quien le atiende, le da el precio, le hace el examen o la prueba, le vende el producto si usted quiere y responde de todo ello. Usar la web es gratis para usted; ${T.razon} puede cobrar al profesional por el contacto, y eso no cambia el precio que él le dé.</p>
+
+<h2>3. ${N.tecnico} es una inteligencia artificial</h2>
+<p>«${N.tecnico}», el asistente de la web, es un sistema de inteligencia artificial, no una persona. ${L.orienta} No da consejo médico y puede equivocarse: <b>${L.decide}</b>.</p>
+<p><b>${L.emergencia || "Si tiene una emergencia, llame al 911."}</b></p>
+
+<h2>4. Precios</h2>
+<ul>
+${L.precios.map(p => `<li>${p}</li>`).join("\n")}
+<li>Los precios, plazos y coberturas de seguro que le dé el asistente son <b>orientativos</b>. Lo que vale es lo que le confirme por escrito el profesional o su seguro.</li>
+</ul>
+
+<h2>5. Responsabilidad</h2>
+<p>Cuidamos que la información sea correcta y que la web funcione, pero no podemos garantizar que esté siempre disponible ni libre de errores. Nada de lo que dicen la web o el asistente sustituye la opinión de un profesional que le vea en persona. Nada de estos términos limita los derechos que le dan las leyes de protección del consumidor de su estado.</p>
+
+<h2>6. Fotos y propiedad intelectual</h2>
+<p>Los textos, el diseño y el código son del titular o se usan con licencia. Algunas fotos son de bancos de imágenes con licencia de uso (Pexels): ilustran el servicio y las personas que aparecen no son clientes ni empleados.</p>
+
+<h2>7. Ley aplicable</h2>
+<p>${P("ley aplicable y tribunales: lo decide un abogado de EE. UU. (Arizona)")}. Como consumidor, conserva siempre los derechos que le dé la ley de su estado.</p>
+</main></body></html>
+`;
+}
+
+function privacidadUS(N, W) {
+  const L = W.legal;
+  const PA = paisDe(N);
+  return `${cabezaUS("Política de privacidad", N)}
+<h1>Política de privacidad</h1>
+<p class="fecha">Última actualización: 3 de diciembre de 2026 · ${P("versión en inglés")}</p>
+
+<h2>1. Quién trata sus datos</h2>
+<p>${T.razon}, ${o(T.nif, "número fiscal")}, ${o(T.domicilio, "dirección")}, ${T.ciudad} (España). Contacto de privacidad: ${o(T.correo, "correo")}.</p>
+
+<h2>2. Qué datos tratamos</h2>
+<ul>
+<li><b>Lo que le cuenta a ${N.tecnico}</b>, por escrito o por voz: ${L.datosCaso}.</li>
+<li><b>Sus datos de contacto</b> cuando pide ${L.cita || "una cita"} o que le llamen: nombre, teléfono, ciudad o código postal y cuándo le viene bien.</li>
+<li>Si habla por voz, su voz se convierte en texto; <b>no guardamos grabaciones de audio</b>.</li>
+<li><b>Datos de salud.</b> Lo que nos cuenta de su vista o su audición es información de salud del consumidor. La usamos solo para orientarle y para pasar su solicitud, con su permiso, al profesional. <b>No la vendemos para publicidad ni la usamos para mostrarle anuncios.</b></li>
+<li>No pedimos su número de seguro social ni datos de su tarjeta. Si tiene seguro, el profesional se lo pedirá directamente.</li>
+</ul>
+
+<h2>3. A quién damos sus datos</h2>
+<ul>
+<li><b>A un solo profesional</b>: ${L.cesion}, y solo si usted lo acepta (con la casilla de la web o diciéndole que sí a ${N.tecnico}). No repartimos su solicitud entre varias empresas.</li>
+<li>El texto exacto que acepta es: «${PA.permiso(N.marca, L.cesion)}». Ese permiso <b>no es obligatorio</b> para usar la web.</li>
+<li>Desde que lo recibe, el profesional trata sus datos por su cuenta, con sus propias obligaciones (incluida la ley HIPAA si le aplica). Si nos lo pide, le decimos quién es.</li>
+<li>Usamos proveedores técnicos que procesan datos por cuenta nuestra: el asistente funciona con un modelo de inteligencia artificial de <b>Anthropic</b>, que no usa la conversación para entrenar sus modelos; para la voz, ${P("proveedores de voz: LiveKit, Deepgram, ElevenLabs")}; y un alojamiento web (${P("p. ej. Cloudflare")}).</li>
+<li>No damos sus datos a nadie más, salvo que lo exija la ley.</li>
+</ul>
+
+<h2>4. Llamadas y mensajes de texto</h2>
+<p>Si da su permiso, el profesional puede llamarle o escribirle por mensaje de texto al número que indicó, también con sistemas automáticos. Pueden aplicarse las tarifas de mensajes de su compañía. Puede retirar el permiso cuando quiera: responda <b>STOP</b> a un mensaje, dígaselo al profesional o escríbanos a ${o(T.correo, "correo")}.</p>
+
+<h2>5. Cuánto tiempo guardamos sus datos</h2>
+<p>Las conversaciones que no terminan en una solicitud, como máximo ${P("p. ej. 90 días")}. Las solicitudes que pasamos a un profesional, con la prueba de su permiso, durante tres años; después se borran.</p>
+
+<h2>6. Sus derechos</h2>
+<p>Puede pedirnos ver, corregir o borrar sus datos, o retirar su permiso, escribiendo a ${o(T.correo, "correo")}. Le contestamos en un plazo máximo de 30 días. Como el titular es una empresa europea, también le protege el Reglamento General de Protección de Datos (RGPD) y puede reclamar ante la Agencia Española de Protección de Datos (aepd.es). Si hubiera un acceso indebido a sus datos de salud, se lo comunicaríamos como exige la Comisión Federal de Comercio (FTC).</p>
+
+<h2>7. Menores</h2>
+<p>La web no está pensada para menores de 13 años. Si pide cita para un niño, la solicitud la hace usted como su padre, madre o tutor.</p>
+
+<h2>8. Cookies</h2>
+<p>Esta web no usa cookies de publicidad ni de analítica. Si algún día las añadimos, se lo diremos antes.</p>
 </main></body></html>
 `;
 }
