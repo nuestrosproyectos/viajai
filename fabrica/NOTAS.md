@@ -104,3 +104,4 @@ Una herramienta para crear, para cualquier negocio, una web como Reparo y Herenc
   - Centros colaboradores: nombre en el permiso, precios, si la prueba es gratis y si atienden en español.
   - Abogado de EE. UU.: TCPA, datos de salud, entidad (LLC) y ley aplicable.
   - Foto de audición y versión en inglés de las páginas legales.
+- Vista previa privada de Arizona (03-12-2026): https://claude.ai/artifact/VUf3kx3upWme4jwxgtvvts · pruebas: c1 7,13 → c2 8,38, sin datos falsos. Encargo del panel marcado «hecha».

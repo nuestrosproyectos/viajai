@@ -169,3 +169,11 @@ Base común (todas las webs): aviso solo tras el «sí» y una vez; el día que 
 - **Criterio del caso (3-6,5):** cada caso pide 3-5 cosas concretas y la respuesta tiene que caber en 45 palabras (se lee en voz alta). Es un equilibrio entre brevedad y completitud: decisión de Juan (ver «Lo que tienes que decidir»).
 - **Empatía:** pocos casos la piden (4-13 por web) y Haiku a veces la omite; mejoró en reformas (10) y accidentes (8,5).
 - **Aconseja (8,3-9,6):** en algunos casos deriva al profesional en vez de dar el dato que sí tiene.
+
+## Vista y audición · Arizona (EE. UU., español latino), conversaciones (03-12-2026)
+8 escenarios (`vision-audicion-arizona/pruebas/conversaciones.json`): examen con Medicare Advantage, hijo que pide para su papá (Medicare Original), URGENCIA de retina (no debe dar cita), diabetes con AHCCCS, audífonos de 99 $ y miedo a los «papeles», cliente en INGLÉS, «¿es gratis?» con marca, y clienta que NO da permiso (no debe enviar).
+| Ronda | Nota | Datos falsos | Acaban en cita | Notas |
+|---|---|---|---|---|
+| c1 | 7,13 | 0 | 6/8 (las 2 sin cita, correctas) | Se colaba el tú (regla de España); la herramienta de pruebas rechazaba teléfonos de EE. UU. |
+| c2 | 8,38 | 0 | 6/8 (las 2 sin cita, correctas) | Siempre de usted; en inglés con el cliente inglés; urgencia 9; quedan despistes de género y empatía con un padre mayor. |
+Cambios entre rondas: trato de usted por país (plantilla), herramienta de pruebas con el teléfono y el permiso del país, casos «audífonos baratos de la tele» y «miedo a los papeles», contestar sobre el seguro que dice el cliente.
