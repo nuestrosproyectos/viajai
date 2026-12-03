@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "I have a vision plan through work, EyeMed. Ok, so I do need the exam. Can you book it?"
+ },
+ {
+  "role": "assistant",
+  "content": "Yes, I can book it. Your EyeMed plan usually covers one exam a year, depending on the plan. And don't sleep in your lenses unless your doctor said so. What's your name and a phone number, so the center can call you?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness\",\"seguro\":\"Vision plan (EyeMed)\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"English\",\"franja\":\"\",\"inicio\":\"3 months ago\",\"orientacion\":\"An eye exam with an optometrist to renew the contact lens prescription.\",\"porDecir\":\"Bring the lens box and your last prescription · Your prescription is yours: they must give it to you at the end, and you can buy the lenses wherever you want\",\"fase\":\"datos\"}</ficha>\n<mostrar>formulario</mostrar>",
+  "original": "Yes, I can book it. Your EyeMed plan usually covers one exam a year, depending on the plan. And don't sleep in your lenses unless your doctor said so. What's your name and a phone number, so the center can call you?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Ran out of contact lenses 3 months ago and needs to renew the prescription; eyes feel fine, no pain or redness\",\"seguro\":\"Vision plan (EyeMed)\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"English\",\"franja\":\"\",\"inicio\":\"3 months ago\",\"orientacion\":\"An eye exam with an optometrist to renew the contact lens prescription.\",\"porDecir\":\"Bring the lens box and your last prescription · Your prescription is yours: they must give it to you at the end, and you can buy the lenses wherever you want\",\"fase\":\"datos\"}</ficha>\n<mostrar>formulario</mostrar>"
  }
 ]
