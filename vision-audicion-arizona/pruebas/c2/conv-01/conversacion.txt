@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: Buenas tardes, quiero hacerme un examen de la vista, ya no veo bien con mis lentes.
+
+ANDRÉS: Que ya no vea bien con sus lentes es común; el examen sin seguro suele costar de 50 a 110 dólares en cadenas. Le puedo apartar la cita en una óptica de su zona. ¿Fue de repente o poco a poco?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Descartar una urgencia y, si no lo es, hacerse un examen completo de la vista con un optometrista.","porDecir":"La receta es suya y se la dan gratis al terminar · Los lentes rondan 350 dólares de media sin seguro, mucho menos en cadenas · Pregunte qué seguro tiene, para saber qué cubre","fase":"orientando"}</ficha>
+
+CLIENTE: Poco a poco, ya como hace un año. No veo bien la letra del celular y de noche los letreros de lejos. Y dígame, ¿mi plan de Humana lo paga o tengo que pagar yo?
+
+ANDRÉS: Con Humana depende de su plan; si es Medicare Advantage, casi todos traen algo de vista, con tope. Lleve la tarjeta y el centro lo comprueba. Al terminar, la receta es suya y se la dan gratis. ¿Le reservo la cita?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos","seguro":"Plan de Humana","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.","porDecir":"Los lentes rondan 350 dólares de media sin seguro, mucho menos en cadenas y clubes","fase":"proponiendo"}</ficha>
+<mostrar>seguro</mostrar>
+
+CLIENTE: Ah, ya entiendo, entonces lo reviso en el centro con la tarjeta. Sí, resérveme la cita por favor.
+
+ANDRÉS: Perfecto, le apunto la cita. Mientras tanto, para que vaya preparado: los lentes rondan 350 dólares de media sin seguro, aunque en cadenas y clubes salen mucho más baratos. ¿Me dice su nombre y un teléfono donde le llamemos?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos","seguro":"Plan de Humana","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Rosa María Delgado, 602 555 0147. Prefiero que me llamen por la mañana, por favor.
+
+ANDRÉS: Gracias, Rosa María, anoto su número y que prefiere la llamada por la mañana. ¿En qué ciudad o código postal vive?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos","seguro":"Plan de Humana","nombre":"Rosa María Delgado","telefono":"602 555 0147","municipio":"","idioma":"","franja":"Llamada por la mañana","inicio":"","orientacion":"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Vivo en Maryvale, en Phoenix. El código postal es 85033.
+
+ANDRÉS: Rosa María Delgado, anoto: teléfono seis cero dos, cinco cinco cinco, cero uno cuatro siete, en Maryvale, Phoenix, llamada por la mañana. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a una óptica de su zona en Arizona para que le llame?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos","seguro":"Plan de Humana","nombre":"Rosa María Delgado","telefono":"602 555 0147","municipio":"Maryvale, Phoenix","idioma":"","franja":"Llamada por la mañana","inicio":"","orientacion":"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo está bien. Sí, puede pasar mis datos, gracias.
+
+ANDRÉS: Gracias, Rosa María. Su solicitud para un examen de la vista en una óptica de Maryvale queda enviada. Apunto que prefiere la llamada por la mañana, y le llamamos para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos","seguro":"Plan de Humana","nombre":"Rosa María Delgado","telefono":"602 555 0147","municipio":"Maryvale, Phoenix","idioma":"","franja":"Llamada por la mañana","inicio":"","orientacion":"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","servicio":"Examen de la vista","paraquien":"Para mí","detalle":"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos","seguro":"Plan de Humana","nombre":"Rosa María Delgado","telefono":"602 555 0147","municipio":"Maryvale, Phoenix","idioma":"","franja":"Llamada por la mañana","inicio":"","urgente":false,"notas":"Necesita un examen completo de la vista, para sí mismo. Ya no ve bien con sus lentes desde hace un año, poco a poco: no ve bien la letra del celular y de noche los letreros de lejos. No es urgente. Seguro: plan de Humana (tipo de plan sin confirmar); preguntó si el plan lo paga y se le dijo que depende del plan, que lleve la tarjeta. Código postal 85033. Prefiere que le llamen por la mañana. Idioma de la cita no indicado.","consiente":true}</aviso>

@@ -4,7 +4,7 @@
 // PENDIENTE: que las ópticas y centros colaboradores den sus precios propios y si la prueba de audición es gratis.
 // PENDIENTE: revisar cada 6 meses (Medicare, AHCCCS y precios cambian; ver conocimiento/caducidad.md).
 window.__BLOQUE = {
-  bajada: "Precios de mercado en EE. UU., sin seguro. No son los precios de ningún centro: el precio exacto se lo dan antes de la cita.",
+  bajada: "Precios de mercado en EE. UU., sin seguro. No son los precios de ningún centro: pregunte el precio exacto al centro antes de la cita.",
   resumen: "De mercado, sin seguro: examen de la vista en cadenas, de 50 a 110 dólares; lentes (anteojos), unos 350 de media; un par de audífonos de venta libre, unos 500; en Costco, unos 1,700; en una clínica, unos 3,400 y a menudo más de 5,000. El precio exacto lo da el centro.",
   casos: [
     { quien: "Examen de la vista", cifra: "$50 – $110", texto: "En cadenas, sin seguro. La media del país ronda los $136. Los lentes de contacto se adaptan aparte." },
@@ -18,7 +18,7 @@ window.__BLOQUE = {
 };
 
 window.__PREGUNTAS = [
-  ["¿Cuánto cuesta un examen de la vista?", "Sin seguro, en cadenas suele costar de 50 a 110 dólares; la media del país ronda los 136. Si usa lentes de contacto, la adaptación se cobra aparte. El centro le dice el precio exacto antes de la cita."],
+  ["¿Cuánto cuesta un examen de la vista?", "Sin seguro, en cadenas suele costar de 50 a 110 dólares; la media del país ronda los 136. Si usa lentes de contacto, la adaptación se cobra aparte. Pregunte el precio exacto al centro antes de la cita."],
   ["¿Cuánto cuestan unos audífonos (aparatos para oír)?", "Depende mucho de dónde: el par de venta libre, unos 500 dólares de media; en Costco, unos 1,700; en una clínica, unos 3,400 y a menudo más de 5,000. Pregunte siempre el precio del par y qué incluye: ajustes, días de prueba, devolución y garantía, por escrito."],
   ["¿Medicare me paga los audífonos o los lentes?", "Medicare Original no paga audífonos ni el examen de rutina de la vista ni los lentes. Sí paga la prueba diagnóstica de audición (usted paga el 20 %), el examen anual de la vista si tiene diabetes, la prueba de glaucoma a personas de riesgo y unos lentes después de operarse de cataratas. Muchos planes Medicare Advantage traen algo de vista y audición: pregúntelo a su plan."],
   ["¿Y AHCCCS?", "A los menores de 21 años les cubre exámenes, lentes, pruebas de audición y audífonos. A los adultos, en general, no les cubre el examen de rutina, los lentes ni los audífonos, pero sí las enfermedades y urgencias del ojo y las cataratas. Lo exacto se lo confirma AHCCCS o su plan."],

@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: Hi, I need to renew my contact lens prescription. My eyes are fine, I just ran out.
+
+ANDRÉS: Contact lenses need a prescription from an eye exam, and without insurance they usually cost 185 to 335 dollars a year, with the fitting charged separately. I can book that exam at an optical shop near you. Do you have insurance?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Necesita renovar la receta de lentes de contacto; se le acabaron. Dice que sus ojos están bien","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Renovar la receta de lentes de contacto con un examen de la vista; la receta la da el optometrista.","porDecir":"La receta de lentes de contacto dura al menos un año · Que no duerma con los lentes de contacto si no se lo han indicado · Sin seguro, el examen suele costar de 50 a 110 dólares en cadenas","fase":"orientando"}</ficha>
+
+CLIENTE: Yeah, I have EyeMed through work. Quick question, how long does a prescription last? Mine expired like 3 months ago. Can't I just order lenses online?
+
+ANDRÉS: A contact lens prescription lasts at least one year, but yours expired three months ago, so you need a new exam first. Your EyeMed plan usually covers one exam a year, depending on the plan; bring your card. Shall I book it for you?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Se le acabaron los lentes de contacto; la receta venció hace unos 3 meses. Sus ojos están bien. Tiene EyeMed por el trabajo","seguro":"Plan de visión EyeMed","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.","porDecir":"Que no duerma con los lentes de contacto si no se lo han indicado","fase":"proponiendo"}</ficha>
+<mostrar>seguro</mostrar>
+
+CLIENTE: Ah ok, makes sense. Yeah, go ahead and book the exam.
+
+ANDRÉS: Great, I'll book it. Please don't sleep in your lenses unless your eye doctor has said it's okay. This is only so the optical shop can call you and set up the appointment: what's your name and a phone number?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Necesita renovar la receta de lentes de contacto; se le acabaron. Dice que sus ojos están bien","seguro":"Plan de visión EyeMed","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Daniel Moreno, 480 555 0139. Text me in the evenings please.
+
+ANDRÉS: Thanks, Daniel. I have your number, 480 555 0139, and noted that you prefer texts in the evenings. What city or ZIP code are you in?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Se le acabaron los lentes de contacto; la receta venció hace unos 3 meses. Sus ojos están bien. Tiene EyeMed por el trabajo","seguro":"Plan de visión EyeMed","nombre":"Daniel Moreno","telefono":"480 555 0139","municipio":"","idioma":"","franja":"Mensaje de texto por la noche","inicio":"","orientacion":"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Tempe, 85281
+
+ANDRÉS: Daniel Moreno, phone four eight zero, five five five, zero one three nine, Tempe 85281, texts in the evening. Is everything right? And is it okay if we pass your details to an optical shop in your Arizona area so they can contact you?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Se le acabaron los lentes de contacto; la receta venció hace unos 3 meses. Sus ojos están bien. Tiene EyeMed por el trabajo","seguro":"Plan de visión EyeMed","nombre":"Daniel Moreno","telefono":"480 555 0139","municipio":"Tempe, 85281","idioma":"","franja":"Mensaje de texto por la noche","inicio":"","orientacion":"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Yep, all correct. Go ahead and pass it on.
+
+ANDRÉS: Thanks, Daniel. Your contact lens exam request has been sent to one optical shop in your area. You prefer texts in the evening, and they'll confirm the day and time. Anything else I can help with?
+<ficha>{"servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Se le acabaron los lentes de contacto; la receta venció hace unos 3 meses. Sus ojos están bien. Tiene EyeMed por el trabajo","seguro":"Plan de visión EyeMed","nombre":"Daniel Moreno","telefono":"480 555 0139","municipio":"Tempe, 85281","idioma":"","franja":"Mensaje de texto por la noche","inicio":"","orientacion":"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","servicio":"Lentes de contacto","paraquien":"Para mí","detalle":"Se le acabaron los lentes de contacto; la receta venció hace unos 3 meses. Sus ojos están bien. Tiene EyeMed por el trabajo","seguro":"Plan de visión EyeMed","nombre":"Daniel Moreno","telefono":"480 555 0139","municipio":"Tempe, 85281","idioma":"","franja":"Mensaje de texto por la noche","inicio":"","urgente":false,"notas":"Quiere un examen de la vista para renovar la receta de lentes de contacto. La receta venció hace unos 3 meses y se le acabaron los lentes; dice que sus ojos están bien. Seguro: plan de visión EyeMed por el trabajo (cobertura por confirmar). Preguntó si puede pedir los lentes en línea sin examen: se le dijo que necesita una receta nueva tras un examen, y que el centro confirma lo que cubre EyeMed. Prefiere mensajes de texto por la noche. Código postal 85281. Escribió en inglés.","consiente":true}</aviso>

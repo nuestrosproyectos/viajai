@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: Vi en la tele unos audífonos de 99 dólares, ¿sirven? Y otra cosa, ¿me van a pedir papeles?
+
+ANDRÉS: Es normal preguntarlo: aquí no se piden papeles ni número de Seguro Social. Esos de 99 dólares pueden ser amplificadores, no audífonos; busque «audífono de venta libre». ¿Le pasa de un oído más que el otro?
+<ficha>{"servicio":"","paraquien":"","detalle":"Vio en la tele audífonos de 99 dólares y pregunta si sirven","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Revisar que el producto diga «audífono de venta libre»; si un oído está peor, hacerse primero una prueba de audición.","porDecir":"Los de venta libre son para adultos de 18 años o más con pérdida leve o moderada · Precio de mercado del par de venta libre: unos 500 dólares de media · Pregunte qué incluye el precio: ajustes, garantía y días de prueba, y que lo pongan por escrito","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, un oído peor que el otro, y poco a poco, ya desde hace años. Sobre todo en reuniones. ¿La prueba de audición es gratis?
+
+ANDRÉS: No le puedo decir que sea gratis: muchos centros no la cobran, pero eso lo confirma el centro. Como un oído está peor, primero conviene la prueba; los de venta libre son para pérdida leve o moderada. ¿Le reservo la cita para la prueba?
+<ficha>{"servicio":"","paraquien":"","detalle":"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».","porDecir":"Precio de mercado del par de venta libre: unos 500 dólares de media · Pregunte qué incluye el precio: ajustes, garantía y días de prueba, y que lo pongan por escrito","fase":"proponiendo"}</ficha>
+<mostrar>gratis</mostrar>
+
+CLIENTE: Ah ok, entonces sí, resérveme la cita para la prueba. Pregunto en el centro si me la cobran.
+
+ANDRÉS: Perfecto, le apunto la cita para la prueba. Si le recomiendan audífonos, el par de venta libre ronda unos 500 dólares de media; pregunte qué incluye. Solo es para llamarle y organizar la cita: ¿me dice su nombre y un teléfono?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para mí","detalle":"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Socorro Juárez, 602 555 0162. Mejor por la mañana.
+
+ANDRÉS: Socorro, anoto su teléfono y que prefiere la llamada por la mañana. ¿En qué ciudad o código postal vive?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para mí","detalle":"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones","seguro":"","nombre":"Socorro Juárez","telefono":"602 555 0162","municipio":"","idioma":"","franja":"Llamada por la mañana","inicio":"","orientacion":"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Vivo en el sur de Phoenix, 85041.
+
+ANDRÉS: Socorro, anoto: teléfono seis cero dos, cinco cinco cinco, cero uno seis dos, en el sur de Phoenix, llamada por la mañana. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a un centro auditivo de su zona en Arizona para que le llame?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para mí","detalle":"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones","seguro":"","nombre":"Socorro Juárez","telefono":"602 555 0162","municipio":"Sur de Phoenix, 85041","idioma":"","franja":"Llamada por la mañana","inicio":"","orientacion":"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo está bien. Sí, puede pasar mis datos. Gracias.
+
+ANDRÉS: Gracias, Socorro. Queda enviada su solicitud para una prueba de audición en un centro auditivo del sur de Phoenix, y le llamamos por la mañana para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para mí","detalle":"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones","seguro":"","nombre":"Socorro Juárez","telefono":"602 555 0162","municipio":"Sur de Phoenix, 85041","idioma":"","franja":"Llamada por la mañana","inicio":"","orientacion":"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","servicio":"Prueba de audición","paraquien":"Para mí","detalle":"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones","seguro":"","nombre":"Socorro Juárez","telefono":"602 555 0162","municipio":"Sur de Phoenix, 85041","idioma":"","franja":"Llamada por la mañana","inicio":"","urgente":false,"notas":"Prueba de audición para quien escribe. Oye peor de un oído que del otro, poco a poco desde hace años, sobre todo en reuniones. Vio en la tele audífonos de 99 dólares y preguntó si sirven: se le explicó que pueden ser amplificadores y que busque «audífono de venta libre». Preguntó si la prueba es gratis: se le dijo que no se puede asegurar y que el centro lo confirma. Preguntó si le piden papeles: se le dijo que no. Seguro: no indicado. Código postal 85041. Pide que le llamen por la mañana. Idioma de la cita no indicado.","consiente":true}</aviso>

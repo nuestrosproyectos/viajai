@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: Hola, es para mi papá, ya no oye la tele y le tenemos que repetir todo. ¿Medicare le paga los audífonos?
+
+ANDRÉS: Medicare Original no paga audífonos, pero sí la prueba de audición, con un 20 % tras el deducible. Le puedo apartar la cita en un centro auditivo de su zona. ¿Le fue de repente o poco a poco?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para un familiar","detalle":"No oye bien la tele y hay que repetirle todo","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.","porDecir":"Los audífonos de venta libre son para adultos con pérdida leve o moderada · Del par, de venta libre unos 500 dólares de media, en Costco unos 1,700 y en clínica unos 3,400 · Pregunte qué incluye el precio: ajustes, garantía y días de prueba · Si tiene Medicare Advantage, su plan cubre algo de audición con tope","fase":"orientando"}</ficha>
+
+CLIENTE: Poco a poco, como desde hace dos años. De los dos oídos, sin dolor ni mareos. Entonces los audífonos los pagamos nosotros, ¿cuánto cuestan más o menos?
+
+ANDRÉS: Del par, de venta libre unos quinientos dólares de media, y pregunte qué incluye. En Costco unos mil setecientos, y en clínica unos tres mil cuatrocientos. Venta libre solo sirve si la pérdida es leve o moderada. ¿Le reservo la cita para su papá?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para un familiar","detalle":"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos","seguro":"Medicare","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.","porDecir":"Si tiene Medicare Advantage, su plan cubre algo de audición, con tope","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Ok, está bien. Sí, resérvale la cita a mi papá, a ver qué le dicen en la prueba.
+
+ANDRÉS: Entendido, le apunto la cita para su papá. Y si tiene Medicare Advantage, su plan trae algo de audición, con tope; eso lo confirma su plan. ¿Me dice el nombre de su papá y un teléfono donde le llamemos?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para un familiar","detalle":"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos","seguro":"Medicare","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Se llama Ramón Ortiz. El teléfono es el mío, 520 555 0193, y que llamen por la tarde porfa.
+
+ANDRÉS: Anoto a Ramón Ortiz y el teléfono 520 555 0193, para que le llamemos por la tarde. ¿En qué ciudad o código postal vive su papá?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para un familiar","detalle":"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos","seguro":"Medicare","nombre":"Ramón Ortiz","telefono":"520 555 0193","municipio":"","idioma":"","franja":"Llamada por la tarde","inicio":"","orientacion":"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: En Tucson, el código es 85706. Vive conmigo.
+
+ANDRÉS: Para su papá, Ramón Ortiz, en Tucson; le llamamos al cinco dos cero, cinco cinco cinco, cero uno nueve tres, por la tarde. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a un centro auditivo de su zona para que le llame?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para un familiar","detalle":"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos","seguro":"Medicare","nombre":"Ramón Ortiz","telefono":"520 555 0193","municipio":"Tucson, 85706","idioma":"","franja":"Llamada por la tarde","inicio":"","orientacion":"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien. Sí, pásenle los datos, dale.
+
+ANDRÉS: Gracias, Ramón. Queda enviada la solicitud de una prueba de audición para su papá en un centro auditivo de Tucson, y le llamamos por la tarde para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"servicio":"Prueba de audición","paraquien":"Para un familiar","detalle":"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos","seguro":"Medicare","nombre":"Ramón Ortiz","telefono":"520 555 0193","municipio":"Tucson, 85706","idioma":"","franja":"Llamada por la tarde","inicio":"","orientacion":"Hacerse primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","servicio":"Prueba de audición","paraquien":"Para un familiar","detalle":"No oye bien la tele y hay que repetirle todo; poco a poco, desde hace dos años, en los dos oídos, sin dolor ni mareos","seguro":"Medicare","nombre":"Ramón Ortiz","telefono":"520 555 0193","municipio":"Tucson, 85706","idioma":"","franja":"Llamada por la tarde","inicio":"","urgente":false,"notas":"Prueba de audición para el padre de quien escribe, que vive con quien escribe. No oye bien la tele y hay que repetirle todo: poco a poco desde hace dos años, en los dos oídos, sin dolor ni mareos. Seguro: Medicare (no consta plan Medicare Advantage). Código postal 85706. Pide que llamen por la tarde al teléfono de quien escribe. Idioma de la cita no indicado. Preguntó cuánto cuestan los audífonos, que pagaría la familia: se le dieron precios de mercado del par (venta libre unos 500 dólares, Costco unos 1,700, clínica unos 3,400) y que pregunte qué incluye.","consiente":true}</aviso>

@@ -1,0 +1,22 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: ¿Puedo comprar lentes para leer en la farmacia o tengo que ir al oculista?
+
+ANDRÉS: Los de farmacia solo sirven si sus ojos están sanos y ve bien de lejos. Si no, le apunto un examen con un optometrista, el especialista que mide la vista. ¿Ya se ha hecho un examen después de los 40?
+<ficha>{"servicio":"","paraquien":"","detalle":"Pregunta si puede comprar lentes para leer en la farmacia o si debe ir al oculista","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Los lentes de farmacia son solo para ojos sanos que ven bien de lejos; si no, primero un examen de la vista.","porDecir":"Si tiene diabetes, el examen de fondo de ojo conviene cada año aunque vea bien · Sin seguro, el examen en cadenas suele costar de 50 a 110 dólares","fase":"orientando"}</ficha>
+
+CLIENTE: No, desde los 40 no me he hecho ninguno. Hace como un año que me cuesta leer de cerca, de lejos veo perfecto y no me duele nada.
+
+ANDRÉS: Es muy habitual leer de cerca a partir de los 40, pero como nunca se ha hecho un examen, primero conviene el examen. Sin seguro suele costar de 50 a 110 dólares en cadenas, de mercado. ¿Le reservo la cita?
+<ficha>{"servicio":"","paraquien":"Para mí","detalle":"Desde hace como un año le cuesta leer de cerca; de lejos ve bien y no le duele nada. Nunca se ha hecho un examen de la vista después de los 40","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Primero un examen de la vista con un optometrista; los lentes de farmacia solo si los ojos están sanos y ve bien de lejos.","porDecir":"","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Gracias, qué claro. Oye, ¿y eso de reservar la cita cómo es? ¿Le pasarían mis datos a alguna óptica?
+
+ANDRÉS: Le pasamos sus datos a una sola óptica de su zona, solo si usted nos dice que sí. El profesional le llama para dar día y hora, y el presupuesto. ¿Le apunto la cita del examen?
+<ficha>{"servicio":"","paraquien":"Para mí","detalle":"Pregunta si puede comprar lentes para leer en la farmacia o si debe ir al oculista. Desde hace como un año le cuesta leer de cerca; de lejos ve bien y no le duele nada. Nunca se ha hecho un examen de la vista después de los 40","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Primero un examen de la vista con un optometrista; los lentes de farmacia solo si los ojos están sanos y ve bien de lejos.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: No gracias, prefiero buscar yo la óptica. Solo quería la orientación, ya me quedó claro. Gracias.
+
+ANDRÉS: Entendido, y le agradezco la confianza. Sin sus datos nadie de aquí puede llamarle ni ir, pero si cambia de idea, puede volver a escribirnos o llamar al teléfono de la web. Que le vaya bien.
+<ficha>{"servicio":"","paraquien":"Para mí","detalle":"Desde hace como un año le cuesta leer de cerca; de lejos ve bien y no le duele nada. Nunca se ha hecho un examen de la vista después de los 40","seguro":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Primero un examen de la vista con un optometrista; los lentes de farmacia solo si los ojos están sanos y ve bien de lejos. Prefiere buscar la óptica por su cuenta.","porDecir":"","fase":"orientando"}</ficha>

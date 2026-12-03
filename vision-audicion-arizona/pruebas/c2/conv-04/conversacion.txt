@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Oye y Mira. Cuénteme qué le pasa con la vista o con el oído, o qué necesita, y le explico lo más probable, más o menos cuánto cuesta y qué preguntar a su seguro.
+
+CLIENTE: Tengo diabetes y el doctor me dijo que me revise los ojos. Tengo AHCCCS, ¿me lo cubre?
+
+ANDRÉS: Con AHCCCS, a los adultos, en general, no les cubren el examen de rutina ni los lentes, pero sí las enfermedades del ojo; el centro confirma si el examen por diabetes entra. Le puedo apartar la cita. ¿Nota algún cambio en la vista?
+<ficha>{"servicio":"Revisión de la vista por diabetes","paraquien":"Para mí","detalle":"Tiene diabetes y el doctor le pidió revisarse los ojos","seguro":"AHCCCS","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.","porDecir":"La diabetes puede dañar la vista sin avisar, por eso conviene el examen cada año aunque vea bien · AHCCCS sí cubre las enfermedades y urgencias del ojo a adultos","fase":"orientando"}</ficha>
+
+CLIENTE: No, veo bien, no he notado cambios. Nada más me lo mandó el doctor porque nunca me he revisado los ojos. Pero entonces, ¿me van a cobrar o no?
+
+ANDRÉS: Sin seguro, en cadenas suele costar de 50 a 110 dólares de mercado; con AHCCCS, eso lo confirma el centro. Aunque vea bien, la diabetes puede dañar la vista sin avisar, por eso conviene cada año. ¿Le reservo la cita?
+<ficha>{"servicio":"Revisión de la vista por diabetes","paraquien":"Para mí","detalle":"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista","seguro":"AHCCCS","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.","porDecir":"AHCCCS sí cubre las enfermedades y urgencias del ojo a adultos","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Bueno, si el centro me confirma antes si me cobran, sí, resérveme la cita. Pero a mí me escriben por mensaje de texto, no me llamen.
+
+ANDRÉS: Perfecto, le apunto la cita y le escribimos por mensaje de texto, solo para organizarla. ¿Me dice su nombre y el teléfono donde le escribimos?
+<ficha>{"servicio":"Revisión de la vista por diabetes","paraquien":"Para mí","detalle":"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista","seguro":"AHCCCS","nombre":"","telefono":"","municipio":"","idioma":"","franja":"Mensaje de texto","inicio":"","orientacion":"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Arturo Benítez, 623 555 0188. Pero me avisan primero si me van a cobrar, ¿eh?
+
+ANDRÉS: Arturo, anoto su teléfono y que prefiere mensajes de texto. Sobre el precio, el centro le da el suyo antes de la cita. ¿En qué ciudad o código postal vive, y prefiere mañanas o tardes?
+<ficha>{"servicio":"Revisión de la vista por diabetes","paraquien":"Para mí","detalle":"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista","seguro":"AHCCCS","nombre":"Arturo Benítez","telefono":"623 555 0188","municipio":"","idioma":"","franja":"Mensaje de texto","inicio":"","orientacion":"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: En Glendale, 85301. Mejor por la mañana.
+
+ANDRÉS: Arturo, anoto: teléfono seis dos tres, cinco cinco cinco, cero uno ocho ocho, Glendale, por mensaje de texto y por la mañana. ¿Está todo bien? ¿Y le parece bien que pasemos sus datos a una óptica de su zona en Arizona para que le escriba?
+<ficha>{"servicio":"Revisión de la vista por diabetes","paraquien":"Para mí","detalle":"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista","seguro":"AHCCCS","nombre":"Arturo Benítez","telefono":"623 555 0188","municipio":"Glendale, 85301","idioma":"","franja":"Mensaje de texto por la mañana","inicio":"","orientacion":"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está bien. Pásenle los datos, pero que me avisen primero lo del cobro, ¿eh?
+
+ANDRÉS: Gracias, Arturo. Queda enviada su solicitud de revisión de la vista en Glendale, y el centro le da el precio antes de la cita. Apunto que prefiere mensaje de texto por la mañana, para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"servicio":"Revisión de la vista por diabetes","paraquien":"Para mí","detalle":"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista","seguro":"AHCCCS","nombre":"Arturo Benítez","telefono":"623 555 0188","municipio":"Glendale, 85301","idioma":"","franja":"Mensaje de texto por la mañana","inicio":"","orientacion":"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso y le da el precio antes de la cita.","porDecir":"AHCCCS sí cubre las enfermedades y urgencias del ojo a adultos","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","servicio":"Revisión de la vista por diabetes","paraquien":"Para mí","detalle":"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista","seguro":"AHCCCS","nombre":"Arturo Benítez","telefono":"623 555 0188","municipio":"Glendale, 85301","idioma":"","franja":"Mensaje de texto por la mañana","inicio":"","urgente":false,"notas":"Revisión de la vista por diabetes; el doctor le pidió revisarse los ojos y tiene diabetes. Ve bien, no ha notado cambios y nunca se ha hecho un examen de la vista. Seguro: AHCCCS. Preguntó si le cobran: se le dio el rango de mercado sin seguro (50 a 110 dólares en cadenas) y que el centro confirma lo que cubre AHCCCS. Pide que le avisen del precio y del cobro antes de cualquier cobro. Prefiere mensaje de texto, no llamada, por la mañana. Código postal 85301. Idioma no indicado.","consiente":true}</aviso>

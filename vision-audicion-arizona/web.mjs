@@ -75,7 +75,7 @@ export default function web(N) {
       precios: {
         antetitulo: "Sin sorpresas", titulo: "Sepa lo que paga <em>antes</em> de decidir.",
         cifra: "$0",
-        tarifa: "Usar esta web y hablar con Andrés", detalle: "Es gratis para usted. El precio del examen, la prueba, los lentes o los audífonos se lo da el centro antes de la cita.",
+        tarifa: "Usar esta web y hablar con Andrés", detalle: "Es gratis para usted. El precio del examen, la prueba, los lentes o los audífonos pregúntelo al centro antes de la cita.",
         descuento: "Sin número de Seguro Social ni papeles",
         lista: [
           "<b>Precio por par</b>: muchos anuncios ponen el precio de un solo audífono. Pregunte siempre cuánto cuestan los dos.",
@@ -177,7 +177,7 @@ export default function web(N) {
     },
 
     destinos: {
-      precios: { sel: "#precios-orientativos .envol", titulo: "Lo que cuesta, más o menos", bloque: true, texto: "Precios de mercado orientativos en Arizona. El precio exacto se lo da el centro antes de la cita." },
+      precios: { sel: "#precios-orientativos .envol", titulo: "Lo que cuesta, más o menos", bloque: true, texto: "Precios de mercado orientativos en Arizona. El precio exacto pregúntelo al centro antes de la cita." },
       orientativos: "precios", cuanto: "precios", audifonos: "precios", examen: "precios",
       seguro: { sel: "#seguroCaja", titulo: "¿Lo paga mi seguro?", texto: "Medicare Original no cubre lo de rutina; muchos planes Medicare Advantage sí, en parte. AHCCCS cubre a menores de 21. Lo exacto se lo dice su plan." },
       medicare: "seguro", ahcccs: "seguro",
@@ -185,7 +185,7 @@ export default function web(N) {
       familiar: "familia",
       como: { sel: ".pasos", titulo: "Cómo funciona", texto: `Platica con ${N.tecnico}, usted autoriza y un solo centro le llama para darle la cita.` },
       permiso: { sel: ".pasos", titulo: "Un solo centro", texto: "Sus datos van a una sola óptica o centro auditivo, y solo si usted dice que sí." },
-      gratis: { sel: ".tarifa", titulo: "Usar la web es gratis", texto: "Hablar con Andrés no cuesta nada. El precio del examen o de la prueba se lo da el centro antes de la cita." },
+      gratis: { sel: ".tarifa", titulo: "Usar la web es gratis", texto: "Hablar con Andrés no cuesta nada. El precio del examen o de la prueba pregúntelo al centro antes de la cita." },
       zona: { sel: "#zonaCaja", titulo: "Dónde le ayudamos", texto: "En " + N.zona + "." },
       situaciones: { sel: "#listaAparatos", titulo: "Le ayudamos con", texto: may(lista(N.servicios.slice(0, 5))) + "." },
       contacto: { solicitud: true }, llamada: { solicitud: true }, formulario: { solicitud: true }, preparar: { solicitud: true }
