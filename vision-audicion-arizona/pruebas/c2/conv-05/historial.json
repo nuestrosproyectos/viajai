@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, un oído peor que el otro, y poco a poco, ya desde hace años. Sobre todo en reuniones. ¿La prueba de audición es gratis?"
+ },
+ {
+  "role": "assistant",
+  "content": "No le puedo decir que sea gratis: muchos centros no la cobran, pero eso lo confirma el centro. Como un oído está peor, primero conviene la prueba; los de venta libre son para pérdida leve o moderada. ¿Le reservo la cita para la prueba?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».\",\"porDecir\":\"Precio de mercado del par de venta libre: unos 500 dólares de media · Pregunte qué incluye el precio: ajustes, garantía y días de prueba, y que lo pongan por escrito\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>gratis</mostrar>",
+  "original": "No le puedo decir que sea gratis: muchos centros no la cobran, pero eso lo confirma el centro. Como un oído está peor, primero conviene la prueba; los de venta libre son para pérdida leve o moderada. ¿Le reservo la cita para la prueba?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"\",\"detalle\":\"Vio en la tele audífonos de 99 dólares y pregunta si sirven; un oído peor que el otro, poco a poco desde hace años, sobre todo en reuniones\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero una prueba de audición con un especialista, que dice si hace falta audífono y cuál; revisar que el producto diga «audífono de venta libre».\",\"porDecir\":\"Precio de mercado del par de venta libre: unos 500 dólares de media · Pregunte qué incluye el precio: ajustes, garantía y días de prueba, y que lo pongan por escrito\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>gratis</mostrar>"
  }
 ]

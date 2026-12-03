@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "No, veo bien, no he notado cambios. Nada más me lo mandó el doctor porque nunca me he revisado los ojos. Pero entonces, ¿me van a cobrar o no?"
+ },
+ {
+  "role": "assistant",
+  "content": "Sin seguro, en cadenas suele costar de 50 a 110 dólares de mercado; con AHCCCS, eso lo confirma el centro. Aunque vea bien, la diabetes puede dañar la vista sin avisar, por eso conviene cada año. ¿Le reservo la cita?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista\",\"seguro\":\"AHCCCS\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"AHCCCS sí cubre las enfermedades y urgencias del ojo a adultos\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>",
+  "original": "Sin seguro, en cadenas suele costar de 50 a 110 dólares de mercado; con AHCCCS, eso lo confirma el centro. Aunque vea bien, la diabetes puede dañar la vista sin avisar, por eso conviene cada año. ¿Le reservo la cita?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le pidió revisarse los ojos; ve bien y no ha notado cambios, y nunca se ha hecho un examen de la vista\",\"seguro\":\"AHCCCS\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Revisión de la vista por diabetes con un optometrista; el centro confirma qué cubre AHCCCS en su caso.\",\"porDecir\":\"AHCCCS sí cubre las enfermedades y urgencias del ojo a adultos\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>"
  }
 ]

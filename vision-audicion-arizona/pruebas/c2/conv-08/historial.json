@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "No, desde los 40 no me he hecho ninguno. Hace como un año que me cuesta leer de cerca, de lejos veo perfecto y no me duele nada."
+ },
+ {
+  "role": "assistant",
+  "content": "Es muy habitual leer de cerca a partir de los 40, pero como nunca se ha hecho un examen, primero conviene el examen. Sin seguro suele costar de 50 a 110 dólares en cadenas, de mercado. ¿Le reservo la cita?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Desde hace como un año le cuesta leer de cerca; de lejos ve bien y no le duele nada. Nunca se ha hecho un examen de la vista después de los 40\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero un examen de la vista con un optometrista; los lentes de farmacia solo si los ojos están sanos y ve bien de lejos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>",
+  "original": "Es muy habitual leer de cerca a partir de los 40, pero como nunca se ha hecho un examen, primero conviene el examen. Sin seguro suele costar de 50 a 110 dólares en cadenas, de mercado. ¿Le reservo la cita?\n<ficha>{\"servicio\":\"\",\"paraquien\":\"Para mí\",\"detalle\":\"Desde hace como un año le cuesta leer de cerca; de lejos ve bien y no le duele nada. Nunca se ha hecho un examen de la vista después de los 40\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Primero un examen de la vista con un optometrista; los lentes de farmacia solo si los ojos están sanos y ve bien de lejos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>"
  }
 ]

@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Yeah, I have EyeMed through work. Quick question, how long does a prescription last? Mine expired like 3 months ago. Can't I just order lenses online?"
+ },
+ {
+  "role": "assistant",
+  "content": "A contact lens prescription lasts at least one year, but yours expired three months ago, so you need a new exam first. Your EyeMed plan usually covers one exam a year, depending on the plan; bring your card. Shall I book it for you?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Se le acabaron los lentes de contacto; la receta venció hace unos 3 meses. Sus ojos están bien. Tiene EyeMed por el trabajo\",\"seguro\":\"Plan de visión EyeMed\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.\",\"porDecir\":\"Que no duerma con los lentes de contacto si no se lo han indicado\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>seguro</mostrar>",
+  "original": "A contact lens prescription lasts at least one year, but yours expired three months ago, so you need a new exam first. Your EyeMed plan usually covers one exam a year, depending on the plan; bring your card. Shall I book it for you?\n<ficha>{\"servicio\":\"Lentes de contacto\",\"paraquien\":\"Para mí\",\"detalle\":\"Se le acabaron los lentes de contacto; la receta venció hace unos 3 meses. Sus ojos están bien. Tiene EyeMed por el trabajo\",\"seguro\":\"Plan de visión EyeMed\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Examen de la vista para una receta nueva; el centro confirma si el plan EyeMed cubre el examen y si puede pedir los lentes en línea.\",\"porDecir\":\"Que no duerma con los lentes de contacto si no se lo han indicado\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>seguro</mostrar>"
  }
 ]

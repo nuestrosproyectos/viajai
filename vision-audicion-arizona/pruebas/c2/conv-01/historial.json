@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Poco a poco, ya como hace un año. No veo bien la letra del celular y de noche los letreros de lejos. Y dígame, ¿mi plan de Humana lo paga o tengo que pagar yo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Con Humana depende de su plan; si es Medicare Advantage, casi todos traen algo de vista, con tope. Lleve la tarjeta y el centro lo comprueba. Al terminar, la receta es suya y se la dan gratis. ¿Le reservo la cita?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos\",\"seguro\":\"Plan de Humana\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.\",\"porDecir\":\"Los lentes rondan 350 dólares de media sin seguro, mucho menos en cadenas y clubes\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>seguro</mostrar>",
+  "original": "Con Humana depende de su plan; si es Medicare Advantage, casi todos traen algo de vista, con tope. Lleve la tarjeta y el centro lo comprueba. Al terminar, la receta es suya y se la dan gratis. ¿Le reservo la cita?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"Para mí\",\"detalle\":\"Ya no ve bien con sus lentes; poco a poco, desde hace un año. No ve bien la letra del celular y de noche los letreros de lejos\",\"seguro\":\"Plan de Humana\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Examen completo de la vista con un optometrista; no es urgente. Lleve la tarjeta de su plan.\",\"porDecir\":\"Los lentes rondan 350 dólares de media sin seguro, mucho menos en cadenas y clubes\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>seguro</mostrar>"
  }
 ]
