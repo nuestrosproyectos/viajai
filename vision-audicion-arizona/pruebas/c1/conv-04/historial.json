@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Arturo. Anoto que le escriban por mensaje de texto, solo para organizar su cita. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le dijo que se revise los ojos; nunca le han revisado el fondo del ojo y no ve sombras\",\"seguro\":\"AHCCCS\",\"nombre\":\"Arturo Benítez\",\"telefono\":\"623 555 0188\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Un examen de fondo de ojo una vez al año, aunque vea bien; el centro confirma si AHCCCS lo cubre.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Arturo. Anoto que le escriban por mensaje de texto, solo para organizar su cita. ¿En qué ciudad o código postal vive?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le dijo que se revise los ojos; nunca le han revisado el fondo del ojo y no ve sombras\",\"seguro\":\"AHCCCS\",\"nombre\":\"Arturo Benítez\",\"telefono\":\"623 555 0188\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Un examen de fondo de ojo una vez al año, aunque vea bien; el centro confirma si AHCCCS lo cubre.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Glendale, 85301."
  }
 ]

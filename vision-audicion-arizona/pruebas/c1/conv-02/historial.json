@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias. Anoto que le llamen por la tarde. Y cuando hablen de aparatos, pregunte qué incluye el precio: ajustes, limpiezas, garantía y devolución, y que lo pongan por escrito. ¿En qué ciudad o código postal vive su papá?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"Su papá no oye bien la tele y hay que repetirle todo; poco a poco, desde hace unos dos años, en los dos oídos\",\"seguro\":\"Medicare Original\",\"nombre\":\"Ramón Ortiz\",\"telefono\":\"520 555 0193\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Una prueba de audición con un especialista, para ver si hace falta audífono y cuál.\",\"porDecir\":\"Desde octubre de 2022 hay audífonos sin receta para adultos con pérdida leve o moderada; si la pérdida es grave o de un solo oído, primero la prueba\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias. Anoto que le llamen por la tarde. Y cuando hablen de aparatos, pregunte qué incluye el precio: ajustes, limpiezas, garantía y devolución, y que lo pongan por escrito. ¿En qué ciudad o código postal vive su papá?\n<ficha>{\"servicio\":\"Prueba de audición\",\"paraquien\":\"Para un familiar\",\"detalle\":\"Su papá no oye bien la tele y hay que repetirle todo; poco a poco, desde hace unos dos años, en los dos oídos\",\"seguro\":\"Medicare Original\",\"nombre\":\"Ramón Ortiz\",\"telefono\":\"520 555 0193\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Llamada por la tarde\",\"inicio\":\"\",\"orientacion\":\"Una prueba de audición con un especialista, para ver si hace falta audífono y cuál.\",\"porDecir\":\"Desde octubre de 2022 hay audífonos sin receta para adultos con pérdida leve o moderada; si la pérdida es grave o de un solo oído, primero la prueba\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "En Tucson, el 85706. Vive conmigo."
  }
 ]
