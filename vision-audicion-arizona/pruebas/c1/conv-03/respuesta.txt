@@ -1,0 +1,2 @@
+Qué bueno que vaya hoy, y no maneje. Si la cortina crece o le llega dolor, urgencias ya, sin esperar. ¿Hay algo más en lo que le pueda ayudar?
+<ficha>{"servicio":"","paraquien":"","detalle":"Desde esta mañana ve una cortina negra en el ojo derecho y unas lucecitas","seguro":"Sin seguro","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"Desde esta mañana","orientacion":"Atención de ojos hoy mismo, o urgencias si no la consigue; no es para cita.","porDecir":"","fase":"orientando"}</ficha>
