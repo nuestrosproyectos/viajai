@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Sin seguro, en cadenas suele costar 50 a 110 dólares. Eso depende de su plan: lleve la tarjeta. El examen, de 65 en adelante, suele ser cada uno o dos años. Le reservo la cita. ¿Tiene Medicare, AHCCCS, plan de visión o ninguno?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"\",\"detalle\":\"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.\",\"porDecir\":\"Los lentes rondan los 350 dólares sin seguro, mucho menos en cadenas y clubes · La receta es suya: se la tienen que dar al terminar y puede comprar los lentes donde quiera\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>",
   "original": "Sin seguro, en cadenas suele costar 50 a 110 dólares. Eso depende de su plan: lleve la tarjeta. El examen, de 65 en adelante, suele ser cada uno o dos años. Le reservo la cita. ¿Tiene Medicare, AHCCCS, plan de visión o ninguno?\n<ficha>{\"servicio\":\"Examen de la vista\",\"paraquien\":\"\",\"detalle\":\"Ya no ve bien con sus lentes, poco a poco; esos lentes tienen unos cuatro años\",\"seguro\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un examen completo con un optometrista para revisar sus lentes y darle la receta nueva.\",\"porDecir\":\"Los lentes rondan los 350 dólares sin seguro, mucho menos en cadenas y clubes · La receta es suya: se la tienen que dar al terminar y puede comprar los lentes donde quiera\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>"
+ },
+ {
+  "role": "user",
+  "content": "Tengo Medicare Advantage, de Humana. No sé más, la verdad. ¿Entonces sí me lo cubre o no?"
  }
 ]
