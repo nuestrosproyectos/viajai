@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Bueno, si el centro me confirma antes lo que cubre, está bien. Resérveme la cita. Prefiero que me escriban por mensaje de texto."
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, le apunto la cita y que le escriban por mensaje de texto. Lleve la tarjeta de AHCCCS y la lista de medicamentos. Es solo para llamarle y organizar la cita: ¿me dice su nombre y el teléfono donde le escriban?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le dijo que se revise los ojos; nunca le han revisado el fondo del ojo y no ve sombras\",\"seguro\":\"AHCCCS\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Un examen de fondo de ojo una vez al año, aunque vea bien; el centro confirma si AHCCCS lo cubre.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, le apunto la cita y que le escriban por mensaje de texto. Lleve la tarjeta de AHCCCS y la lista de medicamentos. Es solo para llamarle y organizar la cita: ¿me dice su nombre y el teléfono donde le escriban?\n<ficha>{\"servicio\":\"Revisión de la vista por diabetes\",\"paraquien\":\"Para mí\",\"detalle\":\"Tiene diabetes y el doctor le dijo que se revise los ojos; nunca le han revisado el fondo del ojo y no ve sombras\",\"seguro\":\"AHCCCS\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Un examen de fondo de ojo una vez al año, aunque vea bien; el centro confirma si AHCCCS lo cubre.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

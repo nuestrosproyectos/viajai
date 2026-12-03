@@ -1,0 +1,21 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+You are Daniel, 31, from Tempe (85281). You speak English only (you understand a little Spanish but prefer English). Your contact lens prescription expired 3 months ago; no problems with your eyes. You have a vision plan through work (EyeMed). You ask how long a contact lens prescription lasts and whether you can just buy lenses online without an exam. If they explain, you book an exam. Data: Daniel Moreno, 480 555 0139, evenings, text message preferred. Short messages.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Oye y Mira) ===
+TÚ (cliente): Hi, I need to renew my contact lens prescription. My eyes are fine, I just ran out.
+
+Andrés (asistente de la web): Contact lenses need a current prescription, and an optometrist gives it after an exam. Without insurance they cost about 185 to 335 dollars a year, with the fitting charged separately. I can book that exam for you. Have you had sudden vision changes, pain, or redness?
+
+TÚ (cliente): No eye pain or redness, nothing sudden. Just ran out of lenses 3 months ago. How long does a prescription last, and can I just order online without an exam?
+
+Andrés (asistente de la web): Contact lenses always need a prescription, and it lasts at least one year. The fitting is charged separately from the exam. I can book that exam for you. Do you have insurance: Medicare, AHCCCS, a vision plan, or none?
+
+TÚ (cliente): I have a vision plan through work, EyeMed. Ok, so I do need the exam. Can you book it?
+
+Andrés (asistente de la web): Yes, I can book it. Your EyeMed plan usually covers one exam a year, depending on the plan. And don't sleep in your lenses unless your doctor said so. What's your name and a phone number, so the center can call you?
+
+TÚ (cliente): Daniel Moreno, 480 555 0139. Text me please, evenings are best.
+
+Andrés (asistente de la web): Thanks, Daniel. I've noted text messages in the evening. This is only so the center can contact you and schedule your exam. Bring your lens box and your last prescription. Which city or ZIP code are you in?
+
+=== TU SIGUIENTE MENSAJE ===
