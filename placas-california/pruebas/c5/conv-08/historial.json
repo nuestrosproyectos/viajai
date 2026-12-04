@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Va, ok, entonces resérvales el estudio. Mejor un sábado, cuando estemos todos."
+ },
+ {
+  "role": "assistant",
+  "content": "Buena idea que estén todos el sábado. Si firman en casa, tienen 3 días hábiles para cancelar por escrito, o 5 si tienen 65 o más. Es solo para que le llame un instalador y organice la cita: ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, cuando estén todos\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Buena idea que estén todos el sábado. Si firman en casa, tienen 3 días hábiles para cancelar por escrito, o 5 si tienen 65 o más. Es solo para que le llame un instalador y organice la cita: ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, cuando estén todos\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

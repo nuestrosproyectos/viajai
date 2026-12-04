@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Es bastante rango. ¿Y la batería me conviene a mí o sale sobrando? En invierno pago como 150."
+ },
+ {
+  "role": "assistant",
+  "content": "Con Edison, lo más habitual es que la batería ayude, porque guarda lo que sobra de día para la tarde y la noche. Si le conviene o sale sobrando, lo calcula el instalador con sus recibos, incluido el de invierno. ¿Le reservo el estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares este verano y unos 150 en invierno\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Con Edison, lo más habitual es que la batería ayude, porque guarda lo que sobra de día para la tarde y la noche. Si le conviene o sale sobrando, lo calcula el instalador con sus recibos, incluido el de invierno. ¿Le reservo el estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares este verano y unos 150 en invierno\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

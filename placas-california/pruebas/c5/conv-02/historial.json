@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Sí, por favor, explíqueme qué le tengo que pedir por escrito. Es que no sé ni el nombre de la empresa, solo el del muchacho."
+ },
+ {
+  "role": "assistant",
+  "content": "Pida al muchacho por escrito el nombre y la dirección de la empresa, y guarde lo que firmó. Firmar en tableta sin leer es señal de estafa, así que no firme nada más. ¿Le digo qué poner en la carta?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Tiene 5 días hábiles para cancelar por escrito; conviene pedir por escrito el nombre y la dirección de la empresa que le vendió.\",\"porDecir\":\"El anticipo no puede pasar de 1,000 dólares o del 10 % · Pida la Guía de Protección al Consumidor de la CPUC y compare el contrato con el costo total\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Pida al muchacho por escrito el nombre y la dirección de la empresa, y guarde lo que firmó. Firmar en tableta sin leer es señal de estafa, así que no firme nada más. ¿Le digo qué poner en la carta?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Tiene 5 días hábiles para cancelar por escrito; conviene pedir por escrito el nombre y la dirección de la empresa que le vendió.\",\"porDecir\":\"El anticipo no puede pasar de 1,000 dólares o del 10 % · Pida la Guía de Protección al Consumidor de la CPUC y compare el contrato con el costo total\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

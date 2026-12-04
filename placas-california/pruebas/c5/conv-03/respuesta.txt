@@ -1,2 +1,0 @@
-Con gusto, que le vaya bien con el dueño. Si el dueño decide poner paneles, el instalador hace los números con los recibos de luz. ¿Necesita algo más antes de despedirse?
-<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como rento, los paneles los decide el dueño; conviene preguntarle si el sistema será de contado o de arrendamiento y si la cuota sube cada año.","porDecir":"","fase":"orientando"}</ficha>
