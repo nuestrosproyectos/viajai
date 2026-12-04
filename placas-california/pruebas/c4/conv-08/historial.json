@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Lo estoy viendo para mis papás en Bakersfield. ¿Cuánto van a ahorrar exactamente? Ya les llamaron como diez empresas."
+ },
+ {
+  "role": "assistant",
+  "content": "No le puedo decir un ahorro exacto: lo calcula el instalador con sus recibos. Como ya les llamaron unas diez empresas, le puedo reservar una cita de estudio con un solo instalador con licencia, si ellos quieren. ¿La casa es de ellos?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos; no hay cifra sin verlos.\",\"porDecir\":\"que compruebe la licencia y no firme en la primera visita · conviene que en la cita estén quienes deciden\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "No le puedo decir un ahorro exacto: lo calcula el instalador con sus recibos. Como ya les llamaron unas diez empresas, le puedo reservar una cita de estudio con un solo instalador con licencia, si ellos quieren. ¿La casa es de ellos?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos; no hay cifra sin verlos.\",\"porDecir\":\"que compruebe la licencia y no firme en la primera visita · conviene que en la cita estén quienes deciden\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

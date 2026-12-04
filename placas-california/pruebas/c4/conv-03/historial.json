@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Quiero poner paneles porque pago mucho de luz, pero rento la casa. ¿Se puede?"
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo que pagar tanta luz pesa. Como usted renta, los paneles los decide el dueño de la casa. Si quiere, puede pasarle la web al dueño. ¿Ya habló del tema con el dueño?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta la casa, los paneles los decide el dueño; puede pasarle la web al dueño.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Entiendo que pagar tanta luz pesa. Como usted renta, los paneles los decide el dueño de la casa. Si quiere, puede pasarle la web al dueño. ¿Ya habló del tema con el dueño?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta la casa, los paneles los decide el dueño; puede pasarle la web al dueño.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
