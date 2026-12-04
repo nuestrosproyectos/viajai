@@ -1388,8 +1388,20 @@ async function pensar(onText, signal, imagen) {
     const conversacion = [{ role: "user", content: instrucciones(N) }, { role: "assistant", content: saludo(N) }, ...ultimos];
     const opciones = { modelTier: "quick", cache: false, onText, signal };
     if (imagen) opciones.images = imagen.blob;
-    const r = await sample(conversacion, opciones);
-    return r.text;
+    // Un corte suelto (la plataforma a veces falla una llamada) no debe llegar al cliente: se reintenta hasta
+    // 2 veces si aún no ha salido texto. Los «no» definitivos (permiso, límite, cancelado) no se reintentan.
+    const definitivos = ["cancelled", "not_granted", "sampling_disabled", "not_declared", "capability_disabled", "rate_limited"];
+    for (let intento = 0; ; intento++) {
+      let salio = false;
+      try {
+        const r = await sample(conversacion, { ...opciones, onText: x => { salio = true; onText(x); } });
+        return r.text;
+      } catch (e) {
+        console.warn("Andrés: fallo al responder", e?.code, e?.message);
+        if (salio || intento >= 2 || definitivos.includes(e?.code) || signal?.aborted) throw e;
+        await new Promise(ok => setTimeout(ok, 1200 * (intento + 1)));
+      }
+    }
   }
   if (SERVIDOR) {
     const res = await fetch(SERVIDOR + "/tecnico", {
