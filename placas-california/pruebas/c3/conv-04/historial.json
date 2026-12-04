@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Confirmo: Patricia Ruiz, seis uno nueve, cinco cinco cinco, cero uno siete siete, en Chula Vista, entre semana por la tarde por mensaje de texto. ¿Está todo bien, y le parece bien que pasemos sus datos a un solo instalador con licencia de California de su zona? La web recibe un pago de ese instalador por el contacto.\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista (91910)\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Revise el precio de contado frente al del préstamo y si la cuota sube cada año; el instalador le da la cotización por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Confirmo: Patricia Ruiz, seis uno nueve, cinco cinco cinco, cero uno siete siete, en Chula Vista, entre semana por la tarde por mensaje de texto. ¿Está todo bien, y le parece bien que pasemos sus datos a un solo instalador con licencia de California de su zona? La web recibe un pago de ese instalador por el contacto.\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista (91910)\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Revise el precio de contado frente al del préstamo y si la cuota sube cada año; el instalador le da la cotización por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, está todo bien, puede pasar mis datos al instalador."
  }
 ]
