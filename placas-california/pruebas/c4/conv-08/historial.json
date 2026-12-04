@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Los datos son de mi papá: Jesús Romero. Mi teléfono es 661 555 0153."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias. Apunto el sábado, con su papá presente. ¿Me dice el código postal de la casa y a qué hora le viene bien el sábado?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos; conviene comprobar la licencia y no firmar en la primera visita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias. Apunto el sábado, con su papá presente. ¿Me dice el código postal de la casa y a qué hora le viene bien el sábado?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos; conviene comprobar la licencia y no firmar en la primera visita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
