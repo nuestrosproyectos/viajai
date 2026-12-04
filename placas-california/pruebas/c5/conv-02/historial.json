@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Tiene tiempo: escriba una carta que cancele el contrato firmado, con la fecha de la firma, su nombre y su dirección; guarde una copia. El anticipo no puede pasar de 1,000 dólares o del 10 %. ¿Le dejó el muchacho algún papel con el nombre de la empresa?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Tiene 5 días hábiles para cancelar por escrito; la carta va a la empresa que le vendió, con la fecha de la firma y su nombre.\",\"porDecir\":\"Pida la Guía de Protección al Consumidor de la CPUC y compare el contrato con el costo total\",\"fase\":\"orientando\"}</ficha>",
   "original": "Tiene tiempo: escriba una carta que cancele el contrato firmado, con la fecha de la firma, su nombre y su dirección; guarde una copia. El anticipo no puede pasar de 1,000 dólares o del 10 %. ¿Le dejó el muchacho algún papel con el nombre de la empresa?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Tiene 5 días hábiles para cancelar por escrito; la carta va a la empresa que le vendió, con la fecha de la firma y su nombre.\",\"porDecir\":\"Pida la Guía de Protección al Consumidor de la CPUC y compare el contrato con el costo total\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "No, joven, no me dejó ningún papel, ni siquiera una tarjeta. Solo me acuerdo del nombre del muchacho. Muchas gracias por explicarme, ya me siento más tranquila."
  }
 ]
