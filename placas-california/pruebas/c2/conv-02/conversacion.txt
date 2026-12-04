@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Ayer vino un muchacho a mi casa y me dijo que hay un programa del gobierno para poner paneles gratis. Firmé en su tableta. ¿Es verdad?
+
+ANDRÉS: No es verdad: no existe un programa del gobierno que regale paneles, y firmar en una tableta es señal de estafa. Como firmó en su casa, tiene al menos tres días hábiles para cancelar por escrito. ¿Le dieron una copia de lo que firmó?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Firmó en su casa tras la visita de un vendedor que prometió paneles gratis del gobierno: es señal de estafa. Tiene al menos tres días hábiles para cancelar por escrito.","porDecir":"compruebe la licencia en la CSLB, al 800-321-2752 · pida el registro del vendedor, llamado HIS · pida la Guía de Protección al Consumidor de la CPUC","fase":"orientando"}</ficha>
+
+CLIENTE: No, no me dieron ningún papel, nada. Solo firmé en la tableta. ¿Cómo hago para cancelar?
+
+ANDRÉS: Puede cancelar por escrito dentro de tres días hábiles desde la firma; si tiene sesenta y cinco años o más, son cinco. Mientras tanto, compruebe la licencia de la empresa en la CSLB. ¿Tiene sesenta y cinco años o más?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Firmó en su casa sin recibir copia: puede cancelar por escrito dentro de tres días hábiles desde la firma (cinco si tiene 65 años o más).","porDecir":"pida el registro del vendedor, llamado HIS · pida la Guía de Protección al Consumidor de la CPUC","fase":"orientando"}</ficha>
+<mostrar>estafa</mostrar>
+
+CLIENTE: Sí, tengo setenta y uno. Estoy muy nerviosa, ¿qué pongo en la carta para cancelar y a dónde la mando? No me dieron ni dirección.
+
+ANDRÉS: No se preocupe, está a tiempo. Tiene cinco días hábiles desde ayer para cancelar por escrito. La dirección exacta no la tengo segura; lo apunto para que el instalador se lo confirme. Pida el registro del vendedor, llamado HIS. ¿Sabe cómo se llama la empresa?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Firmó en su casa tras la visita de un vendedor que prometió paneles gratis del gobierno, es señal de estafa. Tiene cinco días hábiles desde la firma para cancelar por escrito.","porDecir":"pida la Guía de Protección al Consumidor de la CPUC","fase":"orientando"}</ficha>
+
+CLIENTE: No sé cómo se llama, joven, él nunca me dijo bien el nombre de la empresa y no me dejó tarjeta ni nada. ¿Entonces qué pongo en la carta?
+
+ANDRÉS: Entiendo el susto; todavía está a tiempo. En la carta ponga su nombre, la fecha de la firma y que cancela lo que firmó. Pida la Guía de Protección al Consumidor de la CPUC. ¿Me dice un teléfono para que la llamemos?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Para cancelar, escriba una carta con su nombre, la fecha de la firma y que cancela lo firmado; la dirección donde enviarla no nos consta.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Ay, muchas gracias joven, ya me quedo más tranquila. Voy a escribir la carta hoy mismo. El teléfono prefiero no darlo todavía, primero quiero cancelar eso.
+
+ANDRÉS: Gracias por contarlo. Escribir la carta hoy es un buen paso. Cuando quiera hablar de su teléfono, puede llamar al (213) 555-0100 o volver a escribirnos sin ningún compromiso. ¿Hay algo más que le preocupe antes de escribirla?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Escriba la carta de cancelación hoy: como tiene 65 años o más, son cinco días hábiles desde la firma. Mientras tanto, compruebe la licencia de la empresa en la CSLB.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: No, joven, nada más por ahora. Muchas gracias por su ayuda, voy a escribir la carta.
+
+ANDRÉS: Muy bien, escribir la carta hoy es el paso correcto. Ponga su nombre, la fecha de la firma y que cancela lo que firmó. Cuando quiera, puede volver a escribirnos sin compromiso. Que tenga un buen día.
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Va a escribir hoy la carta para cancelar lo firmado; como tiene 65 años o más, son cinco días hábiles desde la firma. Por ahora prefiere no dar su teléfono.","porDecir":"","fase":"orientando"}</ficha>

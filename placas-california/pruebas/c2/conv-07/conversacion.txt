@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Somos una familia de pocos recursos, tengo CARE con Edison. ¿Hay alguna ayuda para los paneles?
+
+ANDRÉS: Sí, existe DAC-SASH, de GRID Alternatives, que pone paneles sin costo a propietarios de bajos ingresos en ciertas zonas, con Edison. No le puedo asegurar que califique, pero vale la pena llamar al (866) 921-4696. ¿Es usted el dueño de la casa?
+<ficha>{"interes":"Paneles solares","dueno":"","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con CARE y Edison, puede llamar a DAC-SASH, de GRID Alternatives; no se puede asegurar que califique.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, la casa es mía. ¿Y usted cree que yo calificaría para ese programa?
+
+ANDRÉS: Por lo que me cuenta, con CARE y Edison encaja en lo principal, pero no le puedo asegurar que califique: la zona y los ingresos los confirma GRID Alternatives. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Es dueño, tiene CARE y Edison: encaja en lo principal de DAC-SASH, de GRID Alternatives, pero no se puede asegurar que califique.","porDecir":"","fase":"proponiendo"}</ficha>
+<mostrar>situaciones</mostrar>
+
+CLIENTE: Está bien, voy a llamar a GRID Alternatives. Y sí, también acepto que un instalador me llame para ver los números, mejor por la mañana.
+
+ANDRÉS: Qué bueno que lo tenga en mente. Anoto que le viene mejor por la mañana. ¿Me dice su nombre y un teléfono? Es solo para que el instalador le llame y organicemos la cita de estudio.
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"Es dueño y tiene CARE con Edison; puede llamar a GRID Alternatives para DAC-SASH, pero no se puede asegurar que califique.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Rosa Hernández, 909 555 0189.
+
+ANDRÉS: Gracias, Rosa. Anoto su nombre, su teléfono y que le viene mejor por la mañana. ¿En qué ciudad y con qué código postal está la casa?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"La vivienda es suya y tiene CARE con Edison: puede llamar a GRID Alternatives para DAC-SASH, pero no se puede asegurar que califique.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: San Bernardino, 92410.
+
+ANDRÉS: Rosa Hernández, nueve cero nueve, cinco cinco cinco, cero uno ocho nueve, en San Bernardino, 92410, por la mañana. ¿Está bien, y le parece bien que pasemos sus datos a un instalador con licencia de su zona? La web recibe un pago por contacto.
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino, 92410","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"La vivienda es suya y tiene CARE con Edison: puede llamar a GRID Alternatives para DAC-SASH, pero no se puede asegurar que califique.","porDecir":"con CARE, el cargo fijo de Edison baja a unos seis dólares al mes","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está bien, puede pasar mis datos.
+
+ANDRÉS: Perfecto, la solicitud queda enviada. Anotamos que le viene mejor por la mañana y le llamamos para confirmar el día y la hora. Con CARE, el cargo fijo de Edison baja a unos seis dólares al mes. ¿Algo más en lo que le pueda ayudar?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino, 92410","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"La vivienda es suya; con CARE y Edison puede llamar a DAC-SASH, de GRID Alternatives, aunque no se puede asegurar que califique. El instalador le llama para confirmar el día y la hora.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino, 92410","idioma":"","franja":"Por la mañana","inicio":"","urgente":false,"notas":"La vivienda es suya. Tiene CARE con Edison. Pregunta si podría calificar para DAC-SASH de GRID Alternatives; va a llamar a GRID Alternatives. Franja preferida: por la mañana. Código postal 92410, San Bernardino. Acepta que pasemos sus datos a un instalador con licencia de su zona. La web recibe un pago por contacto.","consiente":true}</aviso>

@@ -1,0 +1,16 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Quiero poner paneles porque pago mucho de luz, pero rento la casa. ¿Se puede?
+
+ANDRÉS: Pagar mucho de luz cansa, lo entiendo. Como usted renta, los paneles los decide el dueño de la casa, así que por ahora no le propongo cita. Si quiere, le puedo pasar la web al dueño. ¿Ya habló con el dueño sobre los paneles?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"Dice que paga mucho","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como renta, los paneles los decide el dueño de la casa; puede pasarle la web al dueño.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: No, todavía no le he dicho nada. Y mientras tanto, ¿hay algo que yo pueda hacer para bajar el recibo?
+
+ANDRÉS: Le entiendo, pagar mucho de luz cansa. Para bajarlo ahora no le puedo dar un consejo seguro sin ver sus recibos, pero la compañía de luz le puede explicar su factura. ¿Quiere que le pase la web al dueño de la casa?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"Dice que paga mucho","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como renta, los paneles los decide el dueño de la casa; puede pasarle la web al dueño.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Ok, gracias. Le paso la web al dueño yo mismo. Hasta luego.
+
+ANDRÉS: Perfecto, que le vaya bien con el dueño. Si vuelve a necesitarnos, nos escribe aquí o llama al (213) 555-0100. Hasta luego.
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"Dice que paga mucho","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como renta, los paneles los decide el dueño de la casa; quien escribe le pasará la web al dueño.","porDecir":"","fase":"orientando"}</ficha>

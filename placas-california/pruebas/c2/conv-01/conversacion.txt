@@ -1,0 +1,39 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Hola, el recibo de luz me llegó de 380 dólares este verano. ¿Me convienen los paneles?
+
+ANDRÉS: Ese recibo es lo habitual en verano por el aire acondicionado. Los paneles con batería lo bajan, pero nunca a cero: queda un cargo fijo de veinticuatro dólares. Le puedo reservar un estudio con un instalador con licencia. ¿Es usted el dueño de la casa?
+<ficha>{"interes":"Paneles solares","dueno":"","compania":"","recibo":"380 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con un recibo de 380 dólares en verano, los paneles con batería lo bajan, pero no a cero: queda un cargo fijo de unos veinticuatro dólares.","porDecir":"por eso casi todos ponen batería, que guarda la luz para la tarde y la noche · con CARE o FERA el cargo fijo baja a doce o seis dólares","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, soy el dueño. ¿Y cuánto cuesta más o menos instalar los paneles?
+
+ANDRÉS: Un sistema de cinco a ocho kilovatios cuesta de mercado unos doce a veintidós mil dólares, antes de incentivos, y sube con techo de teja. Por eso casi todos ponen batería, que guarda la luz para la tarde. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"","recibo":"380 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Un sistema de 5 a 8 kilovatios cuesta de mercado unos 12,000 a 22,000 dólares antes de incentivos; el techo de teja lo sube. El instalador le da la cotización por escrito.","porDecir":"con CARE o FERA el cargo fijo baja a doce o seis dólares","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Y la batería, ¿cuánto sube eso? ¿De verdad conviene ponerla?
+
+ANDRÉS: Una batería que guarda la luz para la tarde cuesta entre trece mil y dieciséis mil quinientos dólares, aparte de los paneles. La mayoría la pone, pero si le conviene lo calcula el instalador con sus recibos. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"","recibo":"380 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Una batería cuesta entre 13,000 y 16,500 dólares aparte de los paneles; si le conviene, lo calcula el instalador con sus recibos.","porDecir":"con CARE o FERA el cargo fijo baja a doce o seis dólares","fase":"proponiendo"}</ficha>
+<mostrar>bateria</mostrar>
+
+CLIENTE: Entiendo. Sí, reserve la cita de estudio, pero si es posible un sábado por la mañana.
+
+ANDRÉS: Perfecto, anoto que le viene bien el sábado por la mañana. Es solo para llamarle y organizar el estudio con un instalador con licencia; y si tiene CARE o FERA, el cargo fijo baja a doce o seis dólares. ¿Me dice su nombre y un teléfono?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"","recibo":"380 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"sábado por la mañana","inicio":"","orientacion":"Con paneles y batería el recibo baja mucho, pero no a cero; el instalador hace los números con sus recibos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Miguel Ángel Torres, 909 555 0142.
+
+ANDRÉS: Anoto a Miguel Ángel Torres, teléfono nueve cero nueve, cinco cinco cinco, cero uno cuatro dos, para el sábado por la mañana. ¿Me dice su código postal y ciudad, y está todo bien?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"","recibo":"380 dólares en verano","techo":"","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"","idioma":"","franja":"sábado por la mañana","inicio":"","orientacion":"Con paneles y batería el recibo baja mucho, pero no a cero; el instalador hace los números con sus recibos y le llama para confirmar el día y la hora.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Fontana, 92335. Sí, todo bien.
+
+ANDRÉS: Miguel Ángel Torres, nueve cero nueve, cinco cinco cinco, cero uno cuatro dos, Fontana, sábado por la mañana. Esta web recibe un pago por el contacto. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California (CSLB) para que le llame?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"","recibo":"380 dólares en verano","techo":"","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana, 92335","idioma":"","franja":"sábado por la mañana","inicio":"","orientacion":"Con paneles y batería el recibo baja mucho, pero no a cero; el instalador hace los números con sus recibos y le llama para confirmar el día y la hora.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien, puede pasar mis datos al instalador.
+
+ANDRÉS: Perfecto, la solicitud queda enviada. Apunto que le viene mejor el sábado por la mañana y le llamamos para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"","recibo":"380 dólares en verano","techo":"","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana, 92335","idioma":"","franja":"sábado por la mañana","inicio":"","orientacion":"Con paneles y batería el recibo baja mucho, pero no a cero; el instalador hace los números con sus recibos y le llama para confirmar el día y la hora.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Sí, es mía","compania":"","recibo":"380 dólares en verano","techo":"","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana, 92335","idioma":"","franja":"sábado por la mañana","inicio":"","urgente":false,"notas":"Le interesan los paneles solares. Es dueño de la casa. Recibo de unos 380 dólares en verano. Compañía de luz no dicha. Pide cita de estudio; prefiere sábado por la mañana. Dio su nombre y teléfono, confirmó los datos y dijo que sí a pasar sus datos a un instalador con licencia de su zona.","consiente":true}</aviso>
