@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Ya, pero aunque sea aproximado, ¿cuánto se ahorrarían al mes? Es que no quiero que les vendan humo."
+ },
+ {
+  "role": "assistant",
+  "content": "Ni aproximado le puedo dar un ahorro: lo calcula el instalador con los recibos. Desconfíe de «paneles gratis» o de «la oferta se acaba hoy», y pida la cotización por escrito. En la cita conviene que estén quienes deciden. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ni aproximado se puede dar un ahorro; el instalador lo calcula con los recibos y da la cotización por escrito.\",\"porDecir\":\"los datos son de quien es dueño de la casa, con su acuerdo\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Ni aproximado le puedo dar un ahorro: lo calcula el instalador con los recibos. Desconfíe de «paneles gratis» o de «la oferta se acaba hoy», y pida la cotización por escrito. En la cita conviene que estén quienes deciden. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ni aproximado se puede dar un ahorro; el instalador lo calcula con los recibos y da la cotización por escrito.\",\"porDecir\":\"los datos son de quien es dueño de la casa, con su acuerdo\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

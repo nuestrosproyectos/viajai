@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, la casa es mía, es pequeña. ¿Entonces yo calificaría para ese programa?"
+ },
+ {
+  "role": "assistant",
+  "content": "Ser dueño que vive en la casa, con CARE y con Edison, es lo que pide DAC-SASH; no le puedo asegurar que califique, lo confirma el instalador. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ser dueño que vive en la casa, con CARE y con Edison, es lo que pide DAC-SASH; el instalador confirma si califica.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Ser dueño que vive en la casa, con CARE y con Edison, es lo que pide DAC-SASH; no le puedo asegurar que califique, lo confirma el instalador. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ser dueño que vive en la casa, con CARE y con Edison, es lo que pide DAC-SASH; el instalador confirma si califica.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Todavía no he hablado con él. Y yo, por mi parte, ¿podría hacer algo para bajar el recibo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Lo que sí puede hacer es hablar con el dueño y llevarle los datos: la compañía de luz y lo que paga al mes. Para bajar el recibo por su cuenta no tengo un dato seguro que darle. ¿Sabe qué compañía de luz tiene la casa?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como la casa es rentada, los paneles los decide el dueño; puede llevarle la compañía de luz y lo que paga al mes.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Lo que sí puede hacer es hablar con el dueño y llevarle los datos: la compañía de luz y lo que paga al mes. Para bajar el recibo por su cuenta no tengo un dato seguro que darle. ¿Sabe qué compañía de luz tiene la casa?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como la casa es rentada, los paneles los decide el dueño; puede llevarle la compañía de luz y lo que paga al mes.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
