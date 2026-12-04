@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Con calma, lo hacemos paso a paso. Entre en cslb.ca.gov o llame al 800-321-2752 y compruebe que la empresa tenga licencia activa de C-46 (solar), C-10 (eléctrica) o B. Si no aparece o no está activa, no firme nada más. ¿Le queda claro?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Compruebe la licencia en cslb.ca.gov o al 800-321-2752; debe estar activa y ser C-46, C-10 o B.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
   "original": "Con calma, lo hacemos paso a paso. Entre en cslb.ca.gov o llame al 800-321-2752 y compruebe que la empresa tenga licencia activa de C-46 (solar), C-10 (eléctrica) o B. Si no aparece o no está activa, no firme nada más. ¿Le queda claro?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Compruebe la licencia en cslb.ca.gov o al 800-321-2752; debe estar activa y ser C-46, C-10 o B.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, hijo, me queda claro, muchas gracias. Pero no tengo el nombre de la empresa para buscarla, ¿verdad? Eso me preocupa."
  }
 ]
