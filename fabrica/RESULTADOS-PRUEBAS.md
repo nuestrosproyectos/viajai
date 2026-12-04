@@ -183,4 +183,7 @@ Cambios entre rondas: trato de usted por país (plantilla), herramienta de prueb
 |---|---|---|---|---|
 | c1 | 6,6 | 0 | — | No preguntaba si era dueño de la casa y decía «enviada» tras un NO registrado. |
 | c2 | 7,25 | 0 | 6/8 (las 2 sin cita: susto por estafa y cliente que no quería) | Nunca dice «enviada» sin enviar; pregunta el dueño en la 1.ª respuesta en 5 de 6. Quedan: suponer el sexo («¿Es usted el dueño?» a Patricia), pedir el teléfono en pleno susto por estafa, confirmar dos veces. |
+| c3 | 6,88 | 1 (mandar a la CSLB a preguntar a quién enviar la carta) | 6/8 (las 2 sin cita, correctas) | Ya no supone el sexo; nunca «enviada» sin enviar. Hunde la media la conv-08 (3): leyó mal el código postal y mandó la solicitud 4 veces. Dijo «le llamarán» a quien pidió mensaje. |
 Cambios c1→c2 (plantilla, todas las webs): comprueba los obligatorios antes de enviar y, si una solicitud no sale, lo dice y pide lo que falta. c2→c3: no suponer si es hombre o mujer (plantilla); en California «¿La casa es suya?» y, ante estafa o susto, primero protegerle (CSLB 800-321-2752) y no pedir datos en esa respuesta.
+
+c3→c4 (plantilla, todas las webs): una solicitud ya «(registrado)» no se repite; si el cliente corrige un dato, un solo aviso nuevo con «CORRIGE…»; el código postal se lee cifra a cifra; en intermediación dice que le llamará el profesional (no «le llamamos») y respeta si pidió mensaje. California: a dónde mandar la carta de cancelación.
