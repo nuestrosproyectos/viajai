@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Thank you, Jennifer. I've noted Saturday morning, and that you prefer a text message. A battery keeps extra sun for the evening and night, when power costs more. What's your ZIP code?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"Prefers Saturday morning and a text message; the installer confirms the day and time.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Thank you, Jennifer. I've noted Saturday morning, and that you prefer a text message. A battery keeps extra sun for the evening and night, when power costs more. What's your ZIP code?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"Prefers Saturday morning and a text message; the installer confirms the day and time.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "93722"
  }
 ]

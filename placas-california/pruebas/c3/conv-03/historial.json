@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Entiendo que quiera hacer algo ya. Lo grande lo decide el dueño, pero usted puede llevarle sus recibos de luz, que el instalador usa para hacer los números. Así el dueño lo ve con datos reales.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Más o menos 200 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta la casa, lo grande lo decide el dueño; puede llevarle sus recibos de luz para que lo vea con datos reales.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
   "original": "Entiendo que quiera hacer algo ya. Lo grande lo decide el dueño, pero usted puede llevarle sus recibos de luz, que el instalador usa para hacer los números. Así el dueño lo ve con datos reales.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Más o menos 200 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta la casa, lo grande lo decide el dueño; puede llevarle sus recibos de luz para que lo vea con datos reales.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ah ok, le llevo los recibos al dueño y vemos. Gracias por la ayuda, saludos."
  }
 ]

@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Lo apunto para el instalador: prefiere mensaje de texto entre semana por la tarde. Compare también las garantías, que el instalador le da por escrito en el contrato. ¿La casa es suya, y me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado para ver la comisión escondida del préstamo; revise si la cuota sube cada año y cuántos años dura el contrato.\",\"porDecir\":\"qué pasa si vende la casa\",\"fase\":\"datos\"}</ficha>",
   "original": "Lo apunto para el instalador: prefiere mensaje de texto entre semana por la tarde. Compare también las garantías, que el instalador le da por escrito en el contrato. ¿La casa es suya, y me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado para ver la comisión escondida del préstamo; revise si la cuota sube cada año y cuántos años dura el contrato.\",\"porDecir\":\"qué pasa si vende la casa\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, la casa es mía. Patricia Ruiz, 619 555 0177."
  }
 ]

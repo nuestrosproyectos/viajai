@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Anoto el sábado con sus papás presentes, y a su papá Jesús Romero con el teléfono que me da. ¿Me dice el código postal, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Un sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula un instalador con los recibos de sus papás; en el estudio deben estar quienes deciden.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Anoto el sábado con sus papás presentes, y a su papá Jesús Romero con el teléfono que me da. ¿Me dice el código postal, y le viene mejor por la mañana o por la tarde?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Un sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula un instalador con los recibos de sus papás; en el estudio deben estar quienes deciden.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "93307. Por la mañana está bien."
  }
 ]

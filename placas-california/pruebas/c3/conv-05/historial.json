@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Gracias, Roberto. Apunto que le viene bien cualquier tarde; el instalador revisa su panel eléctrico y su contrato de facturación actual. ¿Me dice su código postal y la ciudad?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles desde 2019, agregar batería es lo más común; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Roberto. Apunto que le viene bien cualquier tarde; el instalador revisa su panel eléctrico y su contrato de facturación actual. ¿Me dice su código postal y la ciudad?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles desde 2019, agregar batería es lo más común; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "90033, Boyle Heights, en Los Ángeles."
  }
 ]
