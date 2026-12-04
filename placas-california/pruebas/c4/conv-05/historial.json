@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Agregar batería a paneles que ya tiene es lo más común hoy, y guarda la luz para los apagones. Con DWP hay reglas propias que confirma el instalador. Le reservo una cita de estudio; antes, ¿la casa es suya?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común hoy; con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"una batería de unos 13 kWh cuesta de 13,000 a 16,500 dólares instalada, aparte de los paneles · una batería sola necesita licencia C-10; la C-46 la puede poner junto a paneles · el instalador revisa el panel eléctrico y su contrato de facturación actual\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Agregar batería a paneles que ya tiene es lo más común hoy, y guarda la luz para los apagones. Con DWP hay reglas propias que confirma el instalador. Le reservo una cita de estudio; antes, ¿la casa es suya?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común hoy; con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"una batería de unos 13 kWh cuesta de 13,000 a 16,500 dólares instalada, aparte de los paneles · una batería sola necesita licencia C-10; la C-46 la puede poner junto a paneles · el instalador revisa el panel eléctrico y su contrato de facturación actual\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, la casa es mía. ¿Y más o menos cuánto cuesta una batería?"
  }
 ]
