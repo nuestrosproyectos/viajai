@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Con gusto. Mientras tanto, mire si la cuota sube cada año y cuántos años dura el préstamo. ¿Me dice su nombre y un teléfono? Es solo para que le llamemos y organicemos la cita de estudio.\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado para comparar el préstamo; el instalador le da una cotización por escrito para comparar.\",\"porDecir\":\"garantías por escrito · el instalador colaborador puede dar otra cotización para comparar\",\"fase\":\"datos\"}</ficha>",
   "original": "Con gusto. Mientras tanto, mire si la cuota sube cada año y cuántos años dura el préstamo. ¿Me dice su nombre y un teléfono? Es solo para que le llamemos y organicemos la cita de estudio.\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado para comparar el préstamo; el instalador le da una cotización por escrito para comparar.\",\"porDecir\":\"garantías por escrito · el instalador colaborador puede dar otra cotización para comparar\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Patricia Ruiz, 619 555 0177. Prefiero que me escriban por mensaje de texto, y entre semana por la tarde."
  }
 ]

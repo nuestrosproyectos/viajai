@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Una batería que guarda la luz para la tarde cuesta entre trece mil y dieciséis mil quinientos dólares, aparte de los paneles. La mayoría la pone, pero si le conviene lo calcula el instalador con sus recibos. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Una batería cuesta entre 13,000 y 16,500 dólares aparte de los paneles; si le conviene, lo calcula el instalador con sus recibos.\",\"porDecir\":\"con CARE o FERA el cargo fijo baja a doce o seis dólares\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>bateria</mostrar>",
   "original": "Una batería que guarda la luz para la tarde cuesta entre trece mil y dieciséis mil quinientos dólares, aparte de los paneles. La mayoría la pone, pero si le conviene lo calcula el instalador con sus recibos. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Una batería cuesta entre 13,000 y 16,500 dólares aparte de los paneles; si le conviene, lo calcula el instalador con sus recibos.\",\"porDecir\":\"con CARE o FERA el cargo fijo baja a doce o seis dólares\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>bateria</mostrar>"
+ },
+ {
+  "role": "user",
+  "content": "Entiendo. Sí, reserve la cita de estudio, pero si es posible un sábado por la mañana."
  }
 ]

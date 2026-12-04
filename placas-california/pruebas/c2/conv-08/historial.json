@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Es normal que estén cansados. Solo un instalador con licencia de Bakersfield les llamaría, y solo si ellos dicen que sí; la web recibe un pago por ese contacto. Y antes de firmar, compruebe la licencia en la CSLB. ¿Le reservo la cita con ellos?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Solo llamaría un instalador con licencia de Bakersfield, y solo si sus papás lo autorizan; la web recibe un pago por ese contacto.\",\"porDecir\":\"no firme en la primera visita\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Es normal que estén cansados. Solo un instalador con licencia de Bakersfield les llamaría, y solo si ellos dicen que sí; la web recibe un pago por ese contacto. Y antes de firmar, compruebe la licencia en la CSLB. ¿Le reservo la cita con ellos?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Solo llamaría un instalador con licencia de Bakersfield, y solo si sus papás lo autorizan; la web recibe un pago por ese contacto.\",\"porDecir\":\"no firme en la primera visita\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ok, entonces sí, resérvala. Que sea un sábado, para que estén mis papás presentes."
  }
 ]
