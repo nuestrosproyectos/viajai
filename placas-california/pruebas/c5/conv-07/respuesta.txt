@@ -1,0 +1,2 @@
+No le puedo decir si califica; eso lo revisa el instalador en el estudio. Con CARE, el cargo fijo de Edison es unos 6 dólares al mes, y los paneles no lo quitan: la factura no llega a cero. ¿Le reservo el estudio?
+<ficha>{"interes":"","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con CARE y Edison, conviene pedir el programa DAC-SASH de GRID Alternatives; el instalador confirma si califica.","porDecir":"","fase":"proponiendo"}</ficha>
