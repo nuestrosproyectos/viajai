@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Ok, entonces sí, resérvala. Que sea un sábado, para que estén mis papás presentes."
+ },
+ {
+  "role": "assistant",
+  "content": "Anoto que quieren un sábado, con sus papás presentes. Y que no firmen en la primera visita. ¿Me dice su nombre y un teléfono? Es solo para que le llamemos y organicemos la cita.\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Un sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Solo llamaría un instalador con licencia de Bakersfield, y solo si sus papás lo autorizan; la web recibe un pago por ese contacto.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Anoto que quieren un sábado, con sus papás presentes. Y que no firmen en la primera visita. ¿Me dice su nombre y un teléfono? Es solo para que le llamemos y organicemos la cita.\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Un sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Solo llamaría un instalador con licencia de Bakersfield, y solo si sus papás lo autorizan; la web recibe un pago por ese contacto.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Entiendo. Sí, reserve la cita de estudio, pero si es posible un sábado por la mañana."
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, anoto que le viene bien el sábado por la mañana. Es solo para llamarle y organizar el estudio con un instalador con licencia; y si tiene CARE o FERA, el cargo fijo baja a doce o seis dólares. ¿Me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con paneles y batería el recibo baja mucho, pero no a cero; el instalador hace los números con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, anoto que le viene bien el sábado por la mañana. Es solo para llamarle y organizar el estudio con un instalador con licencia; y si tiene CARE o FERA, el cargo fijo baja a doce o seis dólares. ¿Me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con paneles y batería el recibo baja mucho, pero no a cero; el instalador hace los números con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

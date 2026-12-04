@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Jennifer Lopez, 559 555 0131. Text me please."
+ },
+ {
+  "role": "assistant",
+  "content": "Thank you, Jennifer. I've noted text messages and Saturday morning. Could I have the ZIP code for the home, please?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo habitual es sumar batería; el crédito federal del 30 % para el dueño terminó para sistemas instalados desde 2026.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Thank you, Jennifer. I've noted text messages and Saturday morning. Could I have the ZIP code for the home, please?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo habitual es sumar batería; el crédito federal del 30 % para el dueño terminó para sistemas instalados desde 2026.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
