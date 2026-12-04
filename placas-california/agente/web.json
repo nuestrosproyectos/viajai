@@ -1,0 +1,131 @@
+{
+  "web": "placas-california",
+  "marca": "Sol Parejo",
+  "sector": "paneles solares y baterías",
+  "asistente": {
+    "nombre": "Andrés",
+    "genero": "hombre",
+    "tono": "claro, honrado y sin presiones, de usted, como el primo que sabe de esto y le explica los números antes de que firme nada",
+    "voz": {
+      "proveedor": "elevenlabs",
+      "id": "1PMzENuZ9EgltcPvPcD7",
+      "nombre": "José de Jesús",
+      "acento": "latino neutro (mexicano)",
+      "modelo": "eleven_flash_v2_5",
+      "estabilidad": 0.45,
+      "parecido": 0.8,
+      "velocidad": 0.95
+    }
+  },
+  "campos": [
+    {
+      "id": "interes",
+      "etiqueta": "Qué le interesa",
+      "pista": "",
+      "grupo": "caso"
+    },
+    {
+      "id": "dueno",
+      "etiqueta": "¿Es dueño de la casa?",
+      "pista": "",
+      "grupo": "caso"
+    },
+    {
+      "id": "compania",
+      "etiqueta": "Compañía de luz",
+      "pista": "",
+      "grupo": "caso"
+    },
+    {
+      "id": "recibo",
+      "etiqueta": "Cuánto paga de luz al mes",
+      "pista": "",
+      "grupo": "caso"
+    },
+    {
+      "id": "techo",
+      "etiqueta": "Techo",
+      "pista": "",
+      "grupo": "caso"
+    },
+    {
+      "id": "nombre",
+      "etiqueta": "Nombre",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "telefono",
+      "etiqueta": "Teléfono",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "municipio",
+      "etiqueta": "Código postal y ciudad",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "idioma",
+      "etiqueta": "Idioma de la cita",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "franja",
+      "etiqueta": "Qué días y horas le vienen bien para el estudio",
+      "pista": "",
+      "grupo": ""
+    },
+    {
+      "id": "inicio",
+      "etiqueta": "inicio",
+      "pista": "",
+      "grupo": ""
+    }
+  ],
+  "obligatorios": [
+    "telefono",
+    "nombre",
+    "interes",
+    "municipio",
+    "dueno"
+  ],
+  "palabrasClave": [
+    "Sol Parejo"
+  ],
+  "tipos": [
+    "cita",
+    "llamada"
+  ],
+  "urgente": "",
+  "destinos": [
+    "precios",
+    "orientativos",
+    "cuanto",
+    "paneles",
+    "estafa",
+    "gratis",
+    "gobierno",
+    "cancelar",
+    "bateria",
+    "nem",
+    "como",
+    "contrato",
+    "zona",
+    "situaciones",
+    "contacto",
+    "llamada",
+    "formulario",
+    "preparar"
+  ],
+  "cesion": "un instalador de paneles solares con licencia de California (CSLB) de su zona",
+  "pais": {
+    "id": "us",
+    "idioma": "es-US",
+    "cifras": 10,
+    "prefijo": "1",
+    "leer": "como se dicen en EE. UU.: el código de área y después el número («seis cero dos, cinco cinco cinco, uno dos tres cuatro»), nunca cifra a cifra todo seguido"
+  }
+}
