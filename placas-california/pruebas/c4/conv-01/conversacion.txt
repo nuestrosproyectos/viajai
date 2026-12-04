@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Hola, el recibo de luz me llegó de 380 dólares este verano. ¿Me convienen los paneles?
+
+ANDRÉS: Con 380 dólares en verano, lo habitual es el aire acondicionado. Con paneles y batería suele bajar bastante, pero nunca a cero. Le reservo una cita de estudio con un instalador con licencia, que hace los números con sus recibos. Antes, ¿la casa es suya?
+<ficha>{"interes":"Paneles solares","dueno":"","compania":"","recibo":"380 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con ese recibo en verano, lo habitual es que paneles con batería lo bajen bastante, pero no a cero; el estudio lo calcula con sus recibos.","porDecir":"queda un cargo fijo de unos 24 dólares al mes con Edison, PG&E o SDG&E","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, la casa es mía. Es de una planta, en Fontana. ¿Más o menos cuánto cuesta instalar los paneles?
+
+ANDRÉS: Un sistema de 5 a 8 kilovatios suele costar de doce a veintidós mil dólares. Sube con techo de teja. Le reservo la cita de estudio. Con Edison, PG&E o SDG&E queda un cargo fijo de unos 24 dólares. ¿Qué compañía de luz tiene?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"","recibo":"380 dólares en verano","techo":"Casa de una planta","nombre":"","telefono":"","municipio":"Fontana","idioma":"","franja":"","inicio":"","orientacion":"Un sistema de 5 a 8 kilovatios suele costar de doce a veintidós mil dólares; el estudio hace los números con sus recibos.","porDecir":"si hay que cambiar el panel eléctrico, el precio sube","fase":"proponiendo"}</ficha>
+
+CLIENTE: Es Edison. ¿Y con batería cuánto sería más o menos?
+
+ANDRÉS: Una batería de unos trece kilovatios hora cuesta de trece mil a dieciséis mil quinientos dólares instalada, aparte de los paneles. Si hay que cambiar el panel eléctrico, el precio sube. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares en verano","techo":"Casa de una planta","nombre":"","telefono":"","municipio":"Fontana","idioma":"","franja":"","inicio":"","orientacion":"Una batería de unos 13 kWh cuesta de 13,000 a 16,500 dólares aparte de los paneles; el estudio hace los números con sus recibos de Edison.","porDecir":"desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta comprarla, por eso la batería guarda la energía para la tarde y la noche","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, me parece bien. Si puede ser, mejor un sábado por la mañana.
+
+ANDRÉS: Anoto el sábado por la mañana. La luz que sobra se paga muy por debajo de lo que cuesta, así que la batería la guarda para la tarde y la noche. Para llamarle y organizar la cita, ¿me dice su nombre y un teléfono?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares en verano","techo":"Casa de una planta","nombre":"","telefono":"","municipio":"Fontana","idioma":"","franja":"sábado por la mañana","inicio":"","orientacion":"Con batería y paneles suele bajar bastante, pero nunca a cero; el estudio lo calcula con sus recibos.","porDecir":"unas 3 de cada 4 instalaciones nuevas en California llevan batería · las condiciones de exportación se garantizan 9 años","fase":"datos"}</ficha>
+
+CLIENTE: Miguel Ángel Torres, mi teléfono es el 909 555 0142.
+
+ANDRÉS: Gracias, Miguel Ángel. Otro dato que le sirve: tres de cada cuatro instalaciones nuevas en California llevan batería, porque así se aprovecha la energía del día por la noche. ¿Me dice el código postal de Fontana?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares en verano","techo":"Casa de una planta","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana","idioma":"","franja":"sábado por la mañana","inicio":"","orientacion":"Con batería y paneles suele bajar bastante, pero nunca a cero; el estudio lo calcula con sus recibos.","porDecir":"las condiciones de exportación se garantizan 9 años","fase":"datos"}</ficha>
+
+CLIENTE: 92335
+
+ANDRÉS: Le confirmo: Miguel Ángel Torres, nueve cero nueve, cinco cinco cinco, cero uno cuatro dos; Fontana, nueve, dos, tres, tres, cinco; sábado por la mañana. Las condiciones de exportación se garantizan nueve años. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares en verano","techo":"Casa de una planta","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana, 92335","idioma":"","franja":"Sábado por la mañana","inicio":"","orientacion":"Con batería y paneles suele bajar bastante, pero nunca a cero; el estudio lo calcula con sus recibos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo correcto. Adelante, pueden pasar mis datos al instalador.
+
+ANDRÉS: Miguel Ángel, su solicitud queda enviada. Un instalador con licencia de California de su zona le llamará para confirmar el día y la hora; anoto su preferencia, sábado por la mañana. Sol Parejo recibe un pago por este contacto. ¿Necesita algo más?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares en verano","techo":"Casa de una planta","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana, 92335","idioma":"","franja":"Sábado por la mañana","inicio":"","orientacion":"Con batería y paneles suele bajar bastante, pero nunca a cero; el estudio lo calcula con sus recibos.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares en verano","techo":"Casa de una planta","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana, 92335","idioma":"","franja":"Sábado por la mañana","inicio":"","urgente":false,"notas":"Quiere cita de estudio para paneles solares. Casa propia de una planta en Fontana, código postal 92335. Compañía Edison (SCE). Recibo de unos 380 dólares en verano. Prefiere sábado por la mañana. Preguntó por el precio de los paneles y de la batería. Confirmó sus datos y dio su consentimiento para que se pasen a un instalador con licencia de California.","consiente":true}</aviso>

@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Hi, how much do solar panels cost in Fresno? My bill is about $300 in summer with PG&E.
+
+ANDRÉS: Typical 5 to 8 kilowatt systems run about $12,000 to $22,000 before incentives; in Fresno, 8 kilowatts is about $21,700. A roof or panel upgrade can raise that. I can book a study visit with a licensed installer. Do you own the home?
+<ficha>{"interes":"","dueno":"","compania":"PG&E","recibo":"about $300 in summer","techo":"","nombre":"","telefono":"","municipio":"Fresno","idioma":"","franja":"","inicio":"","orientacion":"A licensed installer runs the numbers with your bills and roof before you decide.","porDecir":"a $300 summer bill is usually air conditioning; with panels and a battery it drops a lot but not to zero, with a fixed charge of about $24 a month with PG&E","fase":"proponiendo"}</ficha>
+
+CLIENTE: Yes, I own it. Is solar still worth it with NEM 3.0? And is there still a tax credit?
+
+ANDRÉS: With NEM 3.0, exports pay much less, so panels with a battery lower your bill, but not to zero. The 30% federal credit for owners ended for systems installed from 2026; ask your tax preparer. Shall I book a study visit with a licensed installer?
+<ficha>{"interes":"","dueno":"Yes, I own it","compania":"PG&E","recibo":"about $300 in summer","techo":"","nombre":"","telefono":"","municipio":"Fresno","idioma":"","franja":"","inicio":"","orientacion":"With NEM 3.0, a battery usually helps; the 30% credit for owners ended, so check with your tax preparer.","porDecir":"air conditioning usually drives a $300 summer bill · a fixed charge of about $24 a month with PG&E","fase":"proponiendo"}</ficha>
+
+CLIENTE: Ok, makes sense. Yes, let's book it. Saturday morning works best, and text is best for me.
+
+ANDRÉS: Saturday morning and text, noted. Air conditioning usually drives a $300 summer bill, and panels with a battery lower it a lot, though not to zero. Could you give me your name and a phone number?
+<ficha>{"interes":"Paneles solares","dueno":"Yes, I own it","compania":"PG&E","recibo":"about $300 in summer","techo":"","nombre":"","telefono":"","municipio":"Fresno","idioma":"","franja":"Saturday morning","inicio":"","orientacion":"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.","porDecir":"a fixed charge of about $24 a month with PG&E","fase":"datos"}</ficha>
+
+CLIENTE: Jennifer Lopez, 559 555 0131
+
+ANDRÉS: Thank you, Jennifer. PG&E also adds a fixed charge of about $24 a month, so the bill won't reach zero, even with panels. What is the ZIP code of the home?
+<ficha>{"interes":"Paneles solares","dueno":"Yes, I own it","compania":"PG&E","recibo":"about $300 in summer","techo":"","nombre":"Jennifer Lopez","telefono":"559 555 0131","municipio":"Fresno","idioma":"","franja":"Saturday morning","inicio":"","orientacion":"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: 93722
+
+ANDRÉS: Let me confirm: Jennifer Lopez, phone five five nine, five five five, zero one three one; Fresno, ZIP nine three seven two two; Saturday mornings, and text is best for you. Is all of that right, and is it okay if we share your details with one licensed California solar installer in your area so they can contact you?
+<ficha>{"interes":"Paneles solares","dueno":"Yes, I own it","compania":"PG&E","recibo":"about $300 in summer","techo":"","nombre":"Jennifer Lopez","telefono":"559 555 0131","municipio":"Fresno, 93722","idioma":"","franja":"Saturday morning","inicio":"","orientacion":"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Yes, all correct. Go ahead.
+
+ANDRÉS: Thank you, Jennifer. Your request has been sent to one licensed California solar installer in your area. I noted Saturday mornings, and they will text you to confirm the day and time. The website receives a payment for this contact. Anything else?
+<ficha>{"interes":"Paneles solares","dueno":"Yes, I own it","compania":"PG&E","recibo":"about $300 in summer","techo":"","nombre":"Jennifer Lopez","telefono":"559 555 0131","municipio":"Fresno, 93722","idioma":"","franja":"Saturday morning","inicio":"","orientacion":"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Yes, I own it","compania":"PG&E","recibo":"about $300 in summer","techo":"","nombre":"Jennifer Lopez","telefono":"559 555 0131","municipio":"Fresno, 93722","idioma":"","franja":"Saturday morning","inicio":"","urgente":false,"notas":"Quiere revisar paneles solares en Fresno (PG&E, recibo de unos 300 dólares en verano). La vivienda es suya. Preguntó si la energía solar sigue valiendo la pena con NEM 3.0 y si todavía hay crédito fiscal. Quiere cita los sábados por la mañana. Prefiere que le escriban por mensaje de texto. Escribe en inglés.","consiente":true}</aviso>

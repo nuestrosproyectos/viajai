@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Me dieron una cotización de 32,000 dólares por 7 kilovatios con batería, y me dicen que con el crédito del 30 % me sale mucho más barato. ¿Está bien?
+
+ANDRÉS: El crédito del 30 % para el dueño se acabó en sistemas instalados desde 2026. Compare el precio de contado, el precio por vatio y si la cuota sube cada año. ¿Le reservo una cita de estudio para comparar con otra cotización?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"El crédito del 30 % para el dueño ya no existe para sistemas desde 2026; hay que comparar precio de contado, precio por vatio y cuota.","porDecir":"unos 2.50 dólares por vatio de media, antes de incentivos · años del contrato · garantías por escrito","fase":"proponiendo"}</ficha>
+
+CLIENTE: Ay, no sé, a mí solo me dieron el préstamo a 25 años, no me dijeron ningún precio de contado. ¿Eso es normal? ¿Cómo sé si es buen precio?
+
+ANDRÉS: Entiendo que sea confuso. Pida el precio de contado: sin él no puede comparar el préstamo. Lo habitual en California es unos 2.50 dólares por vatio instalado, antes de incentivos. Mire si la cuota sube cada año. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.","porDecir":"años del contrato · garantías por escrito","fase":"proponiendo"}</ficha>
+
+CLIENTE: Entiendo, gracias. Sí, resérveme la cita para comparar con otro instalador. Prefiero que me avisen por mensaje de texto, entre semana por la tarde.
+
+ANDRÉS: Con gusto. Mientras, mire cuántos años dura el contrato antes de comparar. ¿La casa es suya, y me dice su nombre y un teléfono?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"Entre semana por la tarde, por mensaje","inicio":"","orientacion":"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.","porDecir":"garantías por escrito","fase":"datos"}</ficha>
+
+CLIENTE: Sí, la casa es mía. Patricia Ruiz, 619 555 0177.
+
+ANDRÉS: Gracias, Patricia. Pida también las garantías por escrito, en su contrato. ¿En qué ciudad está la casa y cuál es su código postal?
+<ficha>{"interes":"Revisar una cotización","dueno":"Sí, es mía","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"","idioma":"","franja":"Entre semana por la tarde, por mensaje","inicio":"","orientacion":"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Chula Vista, 91910.
+
+ANDRÉS: Le confirmo: Patricia Ruiz, teléfono seis uno nueve, cinco cinco cinco, cero uno siete siete, Chula Vista, código postal nueve uno nueve uno cero, por mensaje entre semana por la tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona?
+<ficha>{"interes":"Revisar una cotización","dueno":"Sí, es mía","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"Chula Vista, 91910","idioma":"","franja":"Entre semana por la tarde, por mensaje","inicio":"","orientacion":"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien. Pueden pasar mis datos.
+
+ANDRÉS: Listo, Patricia, la solicitud queda enviada a un instalador con licencia de su zona. Apunto que le viene mejor entre semana por la tarde, y le escribirán para confirmar el día y la hora. La web recibe un pago por el contacto. ¿Necesita algo más?
+<ficha>{"interes":"Revisar una cotización","dueno":"Sí, es mía","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"Chula Vista, 91910","idioma":"","franja":"Entre semana por la tarde, por mensaje","inicio":"","orientacion":"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Revisar una cotización","dueno":"Sí, es mía","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"Chula Vista, 91910","idioma":"","franja":"Entre semana por la tarde, por mensaje","inicio":"","urgente":false,"notas":"Revisar una cotización: le dieron una cotización de 32,000 dólares por 7 kilovatios con batería, y le dijeron que con el crédito del 30 % sale más barato. Preguntó si está bien. Solo le dieron un préstamo a 25 años, sin precio de contado. La casa es suya, en Chula Vista, código postal 91910. Quiere la cita para comparar con otro instalador. Pidió que le escriban por mensaje de texto, no que le llamen, entre semana por la tarde.","consiente":true}</aviso>

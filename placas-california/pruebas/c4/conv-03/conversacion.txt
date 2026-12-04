@@ -1,0 +1,11 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Quiero poner paneles porque pago mucho de luz, pero rento la casa. ¿Se puede?
+
+ANDRÉS: Entiendo que pagar tanta luz pesa. Como usted renta, los paneles los decide el dueño de la casa. Si quiere, puede pasarle la web al dueño. ¿Ya habló del tema con el dueño?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como renta la casa, los paneles los decide el dueño; puede pasarle la web al dueño.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: No, todavía no le he dicho nada. Y si no se puede con paneles, ¿yo puedo hacer algo para bajar el recibo?
+
+ANDRÉS: No tengo datos seguros para otras formas de bajar el recibo, y prefiero no adivinarle. Lo que sí puede hacer es hablarlo con el dueño de la casa. Si quiere, vuelva cuando ya lo haya hablado.
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como renta la casa, los paneles los decide el dueño. Para bajar el recibo no tengo datos seguros que darle.","porDecir":"","fase":"orientando"}</ficha>

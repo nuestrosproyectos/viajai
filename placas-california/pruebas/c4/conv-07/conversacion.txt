@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Somos una familia de pocos recursos, tengo CARE con Edison. ¿Hay alguna ayuda para los paneles?
+
+ANDRÉS: Sí, existe DAC-SASH, de GRID Alternatives, para dueños de bajos ingresos con Edison en ciertas zonas, aunque no le puedo asegurar que califique. Su teléfono es (866) 921-4696. Después le reservo una cita de estudio. ¿La casa es suya?
+<ficha>{"interes":"","dueno":"","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con CARE y Edison, conviene consultar DAC-SASH de GRID Alternatives; no se asegura que califique.","porDecir":"SGIP para baterías, solo para bajos ingresos y con lista de espera · cargo fijo de unos 6 dólares al mes con CARE, y la factura no llega a cero","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, la casa es mía, es pequeña, en San Bernardino. ¿Y yo calificaría para ese programa DAC-SASH?
+
+ANDRÉS: Por lo que me cuenta, podría calificar, pero no se lo puedo asegurar; eso lo confirma el instalador. Si quiere una batería, el programa SGIP solo queda para bajos ingresos y con lista de espera. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"Casa pequeña","nombre":"","telefono":"","municipio":"San Bernardino","idioma":"","franja":"","inicio":"","orientacion":"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.","porDecir":"cargo fijo de unos 6 dólares al mes con CARE, y la factura no llega a cero","fase":"proponiendo"}</ficha>
+
+CLIENTE: Está bien, gracias. Sí, resérveme la cita para que un instalador me llame y vea los números. Mejor por la mañana.
+
+ANDRÉS: Con gusto. Con CARE, el cargo fijo ronda los 6 dólares al mes, y los paneles no lo quitan, así que la factura no llega a cero. Para la cita, ¿me dice su nombre y un teléfono?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"Casa pequeña","nombre":"","telefono":"","municipio":"San Bernardino","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Rosa Hernández, 909 555 0189.
+
+ANDRÉS: Gracias, Rosa. El instalador le llama para confirmar el día y la hora. ¿Me dice el código postal de la casa y qué días le vienen bien por la mañana?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"Casa pequeña","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: 92410. Cualquier día por la mañana me viene bien.
+
+ANDRÉS: Le confirmo: Rosa Hernández, teléfono nueve cero nueve, cinco cinco cinco, cero uno ocho nueve; San Bernardino, código postal nueve, dos, cuatro, uno, cero; cualquier día por la mañana. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"Casa pequeña","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino, 92410","idioma":"","franja":"Cualquier día por la mañana","inicio":"","orientacion":"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está todo bien. Pueden pasar mis datos.
+
+ANDRÉS: Listo, Rosa, la solicitud queda enviada a un instalador con licencia de su zona. Le llamará para confirmar el día y la hora, cualquier día por la mañana. La web recibe un pago por el contacto. ¿Necesita algo más?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino, 92410","idioma":"","franja":"Cualquier día por la mañana","inicio":"","orientacion":"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino, 92410","idioma":"","franja":"Cualquier día por la mañana","inicio":"","urgente":false,"notas":"Tiene CARE con Edison. Quiere saber si hay ayuda para los paneles y preguntó si calificaría para DAC-SASH. La casa es suya, es pequeña, en San Bernardino, código postal 92410. Quiere que un instalador le llame y vea los números. Prefiere la mañana, cualquier día.","consiente":true}</aviso>

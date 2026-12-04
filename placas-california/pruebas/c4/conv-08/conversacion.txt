@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Lo estoy viendo para mis papás en Bakersfield. ¿Cuánto van a ahorrar exactamente? Ya les llamaron como diez empresas.
+
+ANDRÉS: No le puedo decir un ahorro exacto: lo calcula el instalador con sus recibos. Como ya les llamaron unas diez empresas, le puedo reservar una cita de estudio con un solo instalador con licencia, si ellos quieren. ¿La casa es de ellos?
+<ficha>{"interes":"Paneles solares","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"","inicio":"","orientacion":"El ahorro exacto lo calcula el instalador con los recibos; no hay cifra sin verlos.","porDecir":"que compruebe la licencia y no firme en la primera visita · conviene que en la cita estén quienes deciden","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, la casa es de ellos. Pero en serio, ¿no me puedes dar aunque sea un número aproximado de cuánto ahorrarían al año? Pagan como 280 en verano.
+
+ANDRÉS: Entiendo que quiera una cifra. No puedo darle un ahorro aproximado: depende de sus recibos, el instalador lo calcula. Lo que sí puede hacer es comprobar la licencia en la CSLB y no firmar en la primera visita. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"unos 280 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"","inicio":"","orientacion":"El ahorro exacto lo calcula el instalador con los recibos; no hay cifra sin verlos. Conviene comprobar la licencia y no firmar en la primera visita.","porDecir":"conviene que en la cita estén quienes deciden","fase":"proponiendo"}</ficha>
+
+CLIENTE: Vale, entiendo. Entonces sí, resérvala, pero que sea un sábado y con mis papás presentes. ¿Seguro que llama solo un instalador?
+
+ANDRÉS: Sí, solo un instalador con licencia de su zona, y solo si ustedes dicen que sí. La web recibe un pago por el contacto. Conviene que en la cita estén sus papás, que son quienes deciden. ¿Me dice su nombre y un teléfono?
+<ficha>{"interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"unos 280 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"Sábado","inicio":"","orientacion":"El ahorro exacto lo calcula el instalador con los recibos; conviene comprobar la licencia y no firmar en la primera visita.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Los datos son de mi papá: Jesús Romero. Mi teléfono es 661 555 0153.
+
+ANDRÉS: Gracias. Apunto el sábado, con su papá presente. ¿Me dice el código postal de la casa y a qué hora le viene bien el sábado?
+<ficha>{"interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"unos 280 dólares en verano","techo":"","nombre":"Jesús Romero","telefono":"661 555 0153","municipio":"Bakersfield","idioma":"","franja":"Sábado","inicio":"","orientacion":"El ahorro exacto lo calcula el instalador con los recibos; conviene comprobar la licencia y no firmar en la primera visita.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: 93307. La hora me da igual, la que mejor le venga al instalador, mientras estén mis papás.
+
+ANDRÉS: Le confirmo: Jesús Romero, teléfono seis seis uno, cinco cinco cinco, cero uno cinco tres; Bakersfield, código postal nueve, tres, tres, cero, siete; sábado, a cualquier hora. ¿Está todo bien, y su papá está de acuerdo en que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?
+<ficha>{"interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"unos 280 dólares en verano","techo":"","nombre":"Jesús Romero","telefono":"661 555 0153","municipio":"Bakersfield, 93307","idioma":"","franja":"Sábado, cualquier hora","inicio":"","orientacion":"El ahorro exacto lo calcula el instalador con los recibos; conviene comprobar la licencia y no firmar en la primera visita.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien. Mi papá está de acuerdo, pueden pasar los datos.
+
+ANDRÉS: Listo, la solicitud queda enviada a un instalador con licencia de su zona. Apunto un sábado, a cualquier hora, con sus papás presentes, y le llamará para confirmar el día y la hora. La web recibe un pago por el contacto. ¿Necesita algo más?
+<ficha>{"interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"unos 280 dólares en verano","techo":"","nombre":"Jesús Romero","telefono":"661 555 0153","municipio":"Bakersfield, 93307","idioma":"","franja":"Sábado, cualquier hora","inicio":"","orientacion":"El ahorro exacto lo calcula el instalador con los recibos; conviene comprobar la licencia y no firmar en la primera visita.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"unos 280 dólares en verano","techo":"","nombre":"Jesús Romero","telefono":"661 555 0153","municipio":"Bakersfield, 93307","idioma":"","franja":"Sábado, cualquier hora","inicio":"","urgente":false,"notas":"La casa es de sus papás; los datos son del papá, Jesús Romero, que está de acuerdo. El teléfono es del hijo que escribe. Pagan unos 280 dólares en verano. Ya les llamaron unas diez empresas; pidió una sola cita con un instalador. Quiere la cita un sábado, a cualquier hora, con sus papás presentes. Preguntó cuánto ahorrarían al año. Código postal 93307.","consiente":true}</aviso>
