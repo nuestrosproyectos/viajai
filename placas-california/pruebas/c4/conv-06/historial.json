@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Saturday morning and text, noted. Air conditioning usually drives a $300 summer bill, and panels with a battery lower it a lot, though not to zero. Could you give me your name and a phone number?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Yes, I own it\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.\",\"porDecir\":\"a fixed charge of about $24 a month with PG&E\",\"fase\":\"datos\"}</ficha>",
   "original": "Saturday morning and text, noted. Air conditioning usually drives a $300 summer bill, and panels with a battery lower it a lot, though not to zero. Could you give me your name and a phone number?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Yes, I own it\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.\",\"porDecir\":\"a fixed charge of about $24 a month with PG&E\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Jennifer Lopez, 559 555 0131"
  }
 ]

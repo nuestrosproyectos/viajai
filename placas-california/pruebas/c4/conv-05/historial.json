@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Con gusto. El instalador revisa su panel eléctrico y su contrato de facturación actual. Para llamarle y organizar la cita, ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común hoy; con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Con gusto. El instalador revisa su panel eléctrico y su contrato de facturación actual. Para llamarle y organizar la cita, ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común hoy; con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Roberto Mendoza, 323 555 0168."
  }
 ]
