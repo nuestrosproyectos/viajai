@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Anoto el sábado por la mañana. La luz que sobra se paga muy por debajo de lo que cuesta, así que la batería la guarda para la tarde y la noche. Para llamarle y organizar la cita, ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con batería y paneles suele bajar bastante, pero nunca a cero; el estudio lo calcula con sus recibos.\",\"porDecir\":\"unas 3 de cada 4 instalaciones nuevas en California llevan batería · las condiciones de exportación se garantizan 9 años\",\"fase\":\"datos\"}</ficha>",
   "original": "Anoto el sábado por la mañana. La luz que sobra se paga muy por debajo de lo que cuesta, así que la batería la guarda para la tarde y la noche. Para llamarle y organizar la cita, ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con batería y paneles suele bajar bastante, pero nunca a cero; el estudio lo calcula con sus recibos.\",\"porDecir\":\"unas 3 de cada 4 instalaciones nuevas en California llevan batería · las condiciones de exportación se garantizan 9 años\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Miguel Ángel Torres, mi teléfono es el 909 555 0142."
  }
 ]

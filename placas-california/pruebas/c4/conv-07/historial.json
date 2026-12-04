@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Rosa. El instalador le llama para confirmar el día y la hora. ¿Me dice el código postal de la casa y qué días le vienen bien por la mañana?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"Casa pequeña\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Rosa. El instalador le llama para confirmar el día y la hora. ¿Me dice el código postal de la casa y qué días le vienen bien por la mañana?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"Casa pequeña\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "92410. Cualquier día por la mañana me viene bien."
  }
 ]

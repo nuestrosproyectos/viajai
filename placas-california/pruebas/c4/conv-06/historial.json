@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Thank you, Jennifer. PG&E also adds a fixed charge of about $24 a month, so the bill won't reach zero, even with panels. What is the ZIP code of the home?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Yes, I own it\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Thank you, Jennifer. PG&E also adds a fixed charge of about $24 a month, so the bill won't reach zero, even with panels. What is the ZIP code of the home?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Yes, I own it\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "93722"
  }
 ]

@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, Patricia. Pida también las garantías por escrito, en su contrato. ¿En qué ciudad está la casa y cuál es su código postal?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde, por mensaje\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Patricia. Pida también las garantías por escrito, en su contrato. ¿En qué ciudad está la casa y cuál es su código postal?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde, por mensaje\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Chula Vista, 91910."
  }
 ]
