@@ -86,6 +86,8 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .tarea .que{display:grid;gap:2px;min-width:0}
 .tarea .que small{color:var(--fg2);overflow-wrap:anywhere}
 .acciones{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.boton-montar{min-height:38px;padding:0 14px;font-size:.9rem}
+.boton-montar:disabled{opacity:.6;cursor:wait}
 .ico{font:700 .85rem var(--t-body);border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;min-width:38px;min-height:38px;padding:0 10px;cursor:pointer}
 .filtro-cola{display:flex;gap:6px;flex-wrap:wrap}
 .vacio{color:var(--fg2);font-size:.95rem;padding:14px;border:1px dashed var(--line);border-radius:10px;text-align:center}
@@ -454,6 +456,10 @@ pintarMontar();
 
 /* ---------------------------------------------------------------- base de datos */
 const pDb = window.claude?.use ? window.claude.use("db") : Promise.resolve(null);
+// «Montar ahora»: avisa a Claude con un comentario dirigido a él (le despierta en la sesión de la fábrica)
+const pComentarios = window.claude?.use ? window.claude.use("comments") : Promise.resolve(null);
+let puedeAvisar = "off";
+pComentarios.then(c => c?.canSendToClaude().then(v => { puedeAvisar = v; if (typeof pintarCola === "function" && cola.length) pintarCola(); }).catch(() => {}));
 let db = null;
 async function anadirACola() {
   const st = $("#estadoAnadir"), b = $("#anadir");
@@ -496,8 +502,9 @@ const ordenada = () => cola.slice().sort((a, b) => (["en marcha", "en cola", "pa
 function filaTarea(e, i, conAcciones) {
   const titulo = e.tipo === "cambiar asistente" ? `Asistente de ${e.web}: ${e.asistente} (voz ${e.vozNombre || ""})` : `${e.sector || "Web"} · ${e.region || e.ciudad || ""}`;
   const sub = e.tipo === "cambiar asistente" ? "" : `${e.paisNombre || "España"} · ${e.asistente || "Andrés"}, voz ${e.vozNombre || "Pablo"} · ${e.fotos || ""}`;
-  const acc = !conAcciones ? "" : e.estado === "en cola" ? `<button type="button" class="ico" data-subir="${e._id}" aria-label="Subir">↑</button><button type="button" class="ico" data-bajar="${e._id}" aria-label="Bajar">↓</button><button type="button" class="ico" data-pausar="${e._id}">Pausar</button><button type="button" class="ico" data-quitar="${e._id}">Quitar</button>`
-    : e.estado === "pausada" ? `<button type="button" class="ico" data-reanudar="${e._id}">Reanudar</button><button type="button" class="ico" data-quitar="${e._id}">Quitar</button>` : "";
+  const montar = `<button type="button" class="boton boton-montar" data-montar="${e._id}" title="La pone la primera de la cola y avisa a Claude para que la monte ya">▶ Montar ahora</button>`;
+  const acc = !conAcciones ? "" : e.estado === "en cola" ? montar + `<button type="button" class="ico" data-subir="${e._id}" aria-label="Subir">↑</button><button type="button" class="ico" data-bajar="${e._id}" aria-label="Bajar">↓</button><button type="button" class="ico" data-pausar="${e._id}">Pausar</button><button type="button" class="ico" data-quitar="${e._id}">Quitar</button>`
+    : e.estado === "pausada" ? montar + `<button type="button" class="ico" data-reanudar="${e._id}">Reanudar</button><button type="button" class="ico" data-quitar="${e._id}">Quitar</button>` : "";
   return `<div class="tarea" id="tarea-${e._id}"><span class="orden">${e.estado === "en cola" ? i : ""}</span>
     <div class="que"><b>${esc(titulo)}</b><small>${esc(sub)}${e.nota ? " · " + esc(e.nota) : ""}</small>
       <span class="fila">${pillEstado(e.estado)}${e.notaPruebas ? `<span class="nota ${claseNota(Number(String(e.notaPruebas).replace(",", ".")))}">${esc(e.notaPruebas)}</span>` : ""}${e.enlace && /^https:\/\//.test(e.enlace) ? `<a href="${esc(e.enlace)}" target="_blank" rel="noopener">Ver la web</a>` : ""}</span></div>
@@ -506,7 +513,7 @@ function filaTarea(e, i, conAcciones) {
 function pintarCola() {
   const ord = ordenada();
   let n = 0; const numeradas = ord.map(e => ({ e, i: e.estado === "en cola" ? ++n : 0 }));
-  const vis = numeradas.filter(({ e }) => filtro === "todas" || (filtro === "activas" ? ["en cola", "en marcha"].includes(e.estado) : e.estado === filtro));
+  const vis = numeradas.filter(({ e }) => filtro === "todas" || (filtro === "activas" ? ["en cola", "en marcha", "pausada"].includes(e.estado) : e.estado === filtro));
   $("#listaCola").innerHTML = vis.length ? vis.map(({ e, i }) => filaTarea(e, i, true)).join("")
     : `<p class="vacio">${filtro === "activas" ? "No hay nada pendiente. Añade webs desde «Montar webs»." : "No hay webs en este estado."}</p>`;
   const prox = numeradas.filter(({ e }) => ["en cola", "en marcha"].includes(e.estado)).slice(0, 5);
@@ -612,7 +619,25 @@ function pintarCobertura() {
 }
 pintarCobertura();
 async function cambiar(id, datos) { try { await db.collection("encargos").doc(id).update(datos); } catch (e) { avisoCola(e?.code === "permission_denied" ? "Solo el dueño puede cambiar la cola." : "No se pudo guardar el cambio. Prueba otra vez."); } }
-function avisoCola(t) { const p = document.createElement("p"); p.className = "aviso a-bad"; p.textContent = t; $("#listaCola").prepend(p); setTimeout(() => p.remove(), 6000); }
+function avisoCola(t, bien = false, ms = 6000) { const p = document.createElement("p"); p.className = "aviso " + (bien ? "a-ok" : "a-bad"); p.textContent = t; $("#listaCola").prepend(p); setTimeout(() => p.remove(), ms); }
+async function montarAhora(id, boton) {
+  const e = cola.find(x => x._id === id); if (!e) return;
+  const primera = Math.min(...cola.filter(x => x.estado === "en cola").map(x => x.prioridad), e.prioridad);
+  const titulo = e.tipo === "cambiar asistente" ? `cambiar el asistente de ${e.web}` : `${e.sector || "web"} · ${e.region || e.ciudad || ""} (${e.paisNombre || "España"})`;
+  boton.disabled = true; boton.textContent = "Avisando a Claude…";
+  let avisado = false;
+  try {
+    const c = await pComentarios;
+    if (c && puedeAvisar === "available") {
+      const anchor = await c.anchorFor(document.getElementById("tarea-" + id) || boton);
+      await c.sendToClaude({ anchor, text: `Monta ya esta web de la cola: ${titulo}. Encargo ${id}. Sigue con la cola empezando por esta.` });
+      avisado = true;
+    }
+  } catch (err) { avisado = false; }
+  cambiar(id, { estado: "en cola", prioridad: primera - 1, pedidaAhora: new Date().toISOString() });
+  avisoCola(avisado ? `Hecho: «${titulo}» es la primera de la cola y Claude ya está avisado. Cuando la termine, te deja aquí la vista previa.`
+    : `«${titulo}» es ahora la primera de la cola. No he podido avisar a Claude desde aquí: escríbele «sigue con la cola» en el chat y se pone con ella.`, avisado, 12000);
+}
 function enlazarAcciones() {
   const enCola = ordenada().filter(e => e.estado === "en cola");
   const mover = (id, d) => { const i = enCola.findIndex(e => e._id === id), j = i + d; if (i < 0 || j < 0 || j >= enCola.length) return;
@@ -620,6 +645,7 @@ function enlazarAcciones() {
   document.querySelectorAll("[data-subir]").forEach(b => b.addEventListener("click", () => mover(b.dataset.subir, -1)));
   document.querySelectorAll("[data-bajar]").forEach(b => b.addEventListener("click", () => mover(b.dataset.bajar, 1)));
   document.querySelectorAll("[data-pausar]").forEach(b => b.addEventListener("click", () => cambiar(b.dataset.pausar, { estado: "pausada" })));
+  document.querySelectorAll("[data-montar]").forEach(b => b.addEventListener("click", () => montarAhora(b.dataset.montar, b)));
   document.querySelectorAll("[data-reanudar]").forEach(b => b.addEventListener("click", () => cambiar(b.dataset.reanudar, { estado: "en cola" })));
   document.querySelectorAll("[data-quitar]").forEach(b => b.addEventListener("click", () => {
     if (b.dataset.seguro) { db.collection("encargos").doc(b.dataset.quitar).delete().catch(() => avisoCola("No se pudo quitar. Prueba otra vez.")); return; }
