@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "93722"
+ },
+ {
+  "role": "assistant",
+  "content": "To confirm: Jennifer Lopez, phone five five nine, five five five, zero one three one, ZIP 93722, Fresno, Saturday morning. Is that correct, and may we pass your details to one licensed California (CSLB) installer in your area? The website receives a payment for that contact.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"Prefers Saturday morning and a text message; the installer confirms the day and time.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "To confirm: Jennifer Lopez, phone five five nine, five five five, zero one three one, ZIP 93722, Fresno, Saturday morning. Is that correct, and may we pass your details to one licensed California (CSLB) installer in your area? The website receives a payment for that contact.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"Prefers Saturday morning and a text message; the installer confirms the day and time.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

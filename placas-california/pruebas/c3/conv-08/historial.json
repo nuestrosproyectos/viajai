@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "93307. Por la mañana está bien."
+ },
+ {
+  "role": "assistant",
+  "content": "Jesús Romero, seis seis uno, cinco cinco cinco, cero uno cinco tres, Bakersfield, código tres tres tres cero siete, un sábado por la mañana con sus papás. ¿Está todo bien y su papá está de acuerdo en que pasemos sus datos a un instalador con licencia de su zona? La web recibe un pago por ese contacto.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield (93307)\",\"idioma\":\"\",\"franja\":\"Un sábado por la mañana, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula un instalador con los recibos de sus papás; en el estudio deben estar quienes deciden.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Jesús Romero, seis seis uno, cinco cinco cinco, cero uno cinco tres, Bakersfield, código tres tres tres cero siete, un sábado por la mañana con sus papás. ¿Está todo bien y su papá está de acuerdo en que pasemos sus datos a un instalador con licencia de su zona? La web recibe un pago por ese contacto.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield (93307)\",\"idioma\":\"\",\"franja\":\"Un sábado por la mañana, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula un instalador con los recibos de sus papás; en el estudio deben estar quienes deciden.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

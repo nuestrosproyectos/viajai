@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Ah ok, le llevo los recibos al dueño y vemos. Gracias por la ayuda, saludos."
+ },
+ {
+  "role": "assistant",
+  "content": "Con gusto. Llevarle los recibos al dueño es un buen primer paso, y así lo ve con datos reales. Si más adelante lo necesita, aquí estamos. Que tenga buen día.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Más o menos 200 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta la casa, los paneles los decide el dueño; puede llevarle sus recibos de luz y pasarle la web.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Con gusto. Llevarle los recibos al dueño es un buen primer paso, y así lo ve con datos reales. Si más adelante lo necesita, aquí estamos. Que tenga buen día.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Más o menos 200 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta la casa, los paneles los decide el dueño; puede llevarle sus recibos de luz y pasarle la web.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
