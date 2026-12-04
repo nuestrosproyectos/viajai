@@ -65,5 +65,10 @@
  {
   "role": "user",
   "content": "Déjeme ver, hijo... no, tarjeta no me dejó ninguna, y en el celular no veo ninguna llamada de ese día. Solo me acuerdo de que era un muchacho joven con una camisa con un sol dibujado. ¿Eso sirve de algo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Sirve para anotarlo, aunque una camisa no basta para saber de qué empresa era. Guárdelo junto con la fecha de la firma y el nombre del muchacho, si lo recuerda. ¿Recuerda si alguien más de esa empresa le visitó en estos días?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Una camisa con un sol no basta para saber qué empresa era; guarde la fecha de la firma y lo que recuerde del visitante.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Sirve para anotarlo, aunque una camisa no basta para saber de qué empresa era. Guárdelo junto con la fecha de la firma y el nombre del muchacho, si lo recuerda. ¿Recuerda si alguien más de esa empresa le visitó en estos días?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Una camisa con un sol no basta para saber qué empresa era; guarde la fecha de la firma y lo que recuerde del visitante.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
