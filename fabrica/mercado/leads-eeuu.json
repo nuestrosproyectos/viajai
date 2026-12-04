@@ -441,11 +441,11 @@
     "nota": "solar compartido 40-80 $"
    },
    "precio_exclusivo": {
-    "eur": "86-136",
-    "local": "95-150 USD",
-    "fuente": "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/",
-    "estimacion": false,
-    "nota": "solar exclusivo 95-150 $"
+    "eur": "91-227",
+    "local": "100-250 USD (California: 150-350 USD)",
+    "fuente": "https://activeprospect.com/blog/how-much-do-solar-leads-cost/",
+    "estimacion": true,
+    "nota": "Consultado el 04-12-2026. Exclusivo 100-250 $ (ActiveProspect, 31-07-2026); en California 150-350 $ (tabla por estados de elevarus.com); cita ya concertada 150-500 $. Son precios publicados por vendedores de contactos: confirmar vendiendo los primeros."
    },
    "coste_captar": {
     "eur": "71-143",
@@ -459,14 +459,23 @@
    "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: consentimiento escrito (TCPA) si el profesional va a llamar o enviar SMS con marcador automático o voz grabada; revisar leyes estatales de privacidad.",
-   "nota_leads": 6.9,
+   "nota_leads": 7.4,
    "desglose": {
     "volumen_20": 4,
     "facilidad_venta_20": 9,
     "facilidad_legal_20": 5,
-    "precio_40": 8.2
+    "precio_40": 9.5
    },
-   "porque": "El profesional paga unos 111 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
+   "porque": "El instalador paga 100-250 $ por un contacto exclusivo (150-350 $ en California) y 150-500 $ por una cita ya concertada; a él conseguir un cliente le cuesta unos 5.000 $. Precios publicados por vendedores de contactos: confirmar vendiendo los primeros.",
+   "precio_cita": {
+    "local": "150-500 USD",
+    "fuente": "https://activeprospect.com/blog/how-much-do-solar-leads-cost/"
+   },
+   "coste_cliente_instalador": {
+    "local": "0,84 $/W en 2026 (≈ 5.000 $ por casa de 6 kW)",
+    "fuente": "https://woodmac.com/news/opinion/us-residential-solar-customer-acquisition-costs-set-to-spike-40-in-2026-before-gradual-decline/",
+    "nota": "Lo que le cuesta a un instalador conseguir un cliente (Wood Mackenzie, media nacional): por eso pagan tanto por un contacto."
+   }
   },
   {
    "id": 12,
