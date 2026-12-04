@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Miguel Ángel, teléfono nueve cero nueve, cinco cinco cinco, cero uno cuatro dos, Fontana, sábado por la mañana. La web recibe un pago por el contacto. ¿Está todo bien y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana (código postal 92335)\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo, el instalador revisa su techo y sus recibos antes de dar el precio por escrito; solo falta que confirme sus datos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Miguel Ángel, teléfono nueve cero nueve, cinco cinco cinco, cero uno cuatro dos, Fontana, sábado por la mañana. La web recibe un pago por el contacto. ¿Está todo bien y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana (código postal 92335)\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo, el instalador revisa su techo y sus recibos antes de dar el precio por escrito; solo falta que confirme sus datos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien. Adelante, pueden pasar mis datos al instalador."
  }
 ]
