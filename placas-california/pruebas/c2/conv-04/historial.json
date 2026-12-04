@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Anoto: Patricia Ruiz, seis uno nueve, cinco cinco cinco, cero uno siete siete, en Chula Vista, 91910, entre semana por la tarde por mensaje de texto. El instalador le puede dar otra cotización por escrito para comparar. ¿Está todo bien?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado para comparar el préstamo; el instalador le da una cotización por escrito para comparar con la suya.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Anoto: Patricia Ruiz, seis uno nueve, cinco cinco cinco, cero uno siete siete, en Chula Vista, 91910, entre semana por la tarde por mensaje de texto. El instalador le puede dar otra cotización por escrito para comparar. ¿Está todo bien?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado para comparar el préstamo; el instalador le da una cotización por escrito para comparar con la suya.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien, gracias."
  }
 ]
