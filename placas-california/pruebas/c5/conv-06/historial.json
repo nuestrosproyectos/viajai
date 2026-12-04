@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Yes, please. Saturday morning works, and text is best. Jennifer Lopez, 559 555 0131."
+ },
+ {
+  "role": "assistant",
+  "content": "Let me confirm: Jennifer Lopez, five five nine, five five five, oh one three one, Fresno, Saturday morning, and you'd like us to reach you by text. Is that right, what's your ZIP code, and may we pass your details to one licensed solar installer in your area, who pays us for the contact?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"(559) 555-0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 conviene pensar en batería; el crédito federal del 30 % ya no existe para sistemas instalados desde 2026.\",\"porDecir\":\"Unas 3 de cada 4 instalaciones nuevas en California la llevan\",\"fase\":\"datos\"}</ficha>",
+  "original": "Let me confirm: Jennifer Lopez, five five nine, five five five, oh one three one, Fresno, Saturday morning, and you'd like us to reach you by text. Is that right, what's your ZIP code, and may we pass your details to one licensed solar installer in your area, who pays us for the contact?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"(559) 555-0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 conviene pensar en batería; el crédito federal del 30 % ya no existe para sistemas instalados desde 2026.\",\"porDecir\":\"Unas 3 de cada 4 instalaciones nuevas en California la llevan\",\"fase\":\"datos\"}</ficha>"
  }
 ]

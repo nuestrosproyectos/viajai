@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Sí, la casa es mía, en Chula Vista. ¿Y qué más debo mirar en la cotización para saber si es buen precio?"
+ },
+ {
+  "role": "assistant",
+  "content": "Mire si la cuota sube cada año, cuántos años dura el contrato y qué pasa si vende la casa. Compare el precio por vatio con los dos dólares con cincuenta de media, y pida las garantías por escrito. ¿Le reservo un estudio para otra cotización?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mire si la cuota sube cada año, los años del contrato y qué pasa si vende la casa; compare el precio por vatio y pida las garantías por escrito.\",\"porDecir\":\"Si el precio de 32,000 dólares incluye la batería\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Mire si la cuota sube cada año, cuántos años dura el contrato y qué pasa si vende la casa. Compare el precio por vatio con los dos dólares con cincuenta de media, y pida las garantías por escrito. ¿Le reservo un estudio para otra cotización?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Mire si la cuota sube cada año, los años del contrato y qué pasa si vende la casa; compare el precio por vatio y pida las garantías por escrito.\",\"porDecir\":\"Si el precio de 32,000 dólares incluye la batería\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Sí, ellos están de acuerdo. Pero ¿me van a llamar diez empresas otra vez o solo uno?"
+ },
+ {
+  "role": "assistant",
+  "content": "Solo a un instalador con licencia de su zona, y únicamente si ellos dicen que sí. Antes de firmar, les tienen que dar la Guía de Protección al Consumidor de la CPUC. ¿Le reservo el estudio para sus papás?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio.\",\"porDecir\":\"Si firman en casa, tienen 3 días hábiles para cancelar por escrito (5 si tienen 65 o más)\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Solo a un instalador con licencia de su zona, y únicamente si ellos dicen que sí. Antes de firmar, les tienen que dar la Guía de Protección al Consumidor de la CPUC. ¿Le reservo el estudio para sus papás?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio.\",\"porDecir\":\"Si firman en casa, tienen 3 días hábiles para cancelar por escrito (5 si tienen 65 o más)\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
