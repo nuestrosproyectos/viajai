@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Como renta la casa, los paneles los decide el dueño, así que por ahora no le propongo cita. Puede pasarle nuestra web al dueño si quiere. ¿Quiere que le diga qué puede preguntarle al dueño sobre los paneles?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como rento la casa, los paneles los decide el dueño de la casa.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
   "original": "Como renta la casa, los paneles los decide el dueño, así que por ahora no le propongo cita. Puede pasarle nuestra web al dueño si quiere. ¿Quiere que le diga qué puede preguntarle al dueño sobre los paneles?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como rento la casa, los paneles los decide el dueño de la casa.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Va, entiendo que lo decide el dueño. Pero yo, como inquilino, ¿puedo hacer algo para bajar el recibo mientras tanto?"
  }
 ]

@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Ese crédito del 30 % se acabó para sistemas instalados desde 2026, así que no lo cuente. Los paneles de siete kilovatios salen unos diecisiete mil quinientos dólares, orientativo, y la batería va aparte. ¿Cómo le ofrecieron pagarlo: de contado, con préstamo o con arrendamiento?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El crédito del 30 % ya no existe para sistemas instalados desde 2026; compare la cotización con los precios de mercado y pida el presupuesto por escrito al estudio.\",\"porDecir\":\"Precio de contado, y si la cuota sube cada año, los años del contrato y qué pasa si vende la casa · Garantías por escrito y si el precio de 32,000 dólares incluye la batería\",\"fase\":\"orientando\"}</ficha>",
   "original": "Ese crédito del 30 % se acabó para sistemas instalados desde 2026, así que no lo cuente. Los paneles de siete kilovatios salen unos diecisiete mil quinientos dólares, orientativo, y la batería va aparte. ¿Cómo le ofrecieron pagarlo: de contado, con préstamo o con arrendamiento?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El crédito del 30 % ya no existe para sistemas instalados desde 2026; compare la cotización con los precios de mercado y pida el presupuesto por escrito al estudio.\",\"porDecir\":\"Precio de contado, y si la cuota sube cada año, los años del contrato y qué pasa si vende la casa · Garantías por escrito y si el precio de 32,000 dólares incluye la batería\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Con un préstamo a 25 años. No me dieron precio de contado."
  }
 ]

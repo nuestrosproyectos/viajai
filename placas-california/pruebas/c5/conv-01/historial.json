@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Con recibos así, los paneles con batería ayudan a bajarlo, aunque nunca a cero: queda un cargo fijo de 24 dólares con Edison, PG&E o SDG&E. El paso siguiente es un estudio con un instalador con licencia, que revisa sus recibos. ¿La casa es suya?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"380 dólares este verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con ese recibo, los paneles con batería lo pueden bajar, pero nunca a cero; el estudio lo calcula con sus recibos.\",\"porDecir\":\"Batería: desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta, y la batería la guarda para la tarde y la noche · Unas 3 de cada 4 instalaciones nuevas en California la llevan\",\"fase\":\"orientando\"}</ficha>",
   "original": "Con recibos así, los paneles con batería ayudan a bajarlo, aunque nunca a cero: queda un cargo fijo de 24 dólares con Edison, PG&E o SDG&E. El paso siguiente es un estudio con un instalador con licencia, que revisa sus recibos. ¿La casa es suya?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"380 dólares este verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con ese recibo, los paneles con batería lo pueden bajar, pero nunca a cero; el estudio lo calcula con sus recibos.\",\"porDecir\":\"Batería: desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta, y la batería la guarda para la tarde y la noche · Unas 3 de cada 4 instalaciones nuevas en California la llevan\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, es mía. Una casa de una planta en Fontana."
  }
 ]

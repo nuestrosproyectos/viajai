@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Se puede agregar batería a paneles que ya tiene, para apagones. Una de unos trece kilovatios-hora cuesta de trece mil a dieciséis mil quinientos dólares, orientativo. Con DWP tiene reglas propias: el estudio con un instalador con licencia las confirma. ¿La casa es suya?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Puede agregar una batería a sus paneles para los apagones; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"El instalador mira su panel eléctrico y su contrato de facturación actual · Una C-46, de instalador de paneles, puede poner la batería junto a sus paneles\",\"fase\":\"orientando\"}</ficha>",
   "original": "Se puede agregar batería a paneles que ya tiene, para apagones. Una de unos trece kilovatios-hora cuesta de trece mil a dieciséis mil quinientos dólares, orientativo. Con DWP tiene reglas propias: el estudio con un instalador con licencia las confirma. ¿La casa es suya?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Puede agregar una batería a sus paneles para los apagones; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"El instalador mira su panel eléctrico y su contrato de facturación actual · Una C-46, de instalador de paneles, puede poner la batería junto a sus paneles\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, la casa es mía. Está en Boyle Heights."
  }
 ]
