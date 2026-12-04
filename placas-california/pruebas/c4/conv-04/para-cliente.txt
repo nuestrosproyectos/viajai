@@ -1,0 +1,31 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Patricia, 46 años, dueña de una casa en Chula Vista (91910), compañía SDG&E. La cotización es préstamo a 25 años, sin precio de contado. Te preocupa si es buen precio. Si te explican qué mirar, aceptas una cita con otro instalador para comparar. Prefieres por mensaje de texto, entre semana por la tarde. Datos: Patricia Ruiz, 619 555 0177. Hablas de usted.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Sol Parejo) ===
+TÚ (cliente): Me dieron una cotización de 32,000 dólares por 7 kilovatios con batería, y me dicen que con el crédito del 30 % me sale mucho más barato. ¿Está bien?
+
+Andrés (asistente de la web): El crédito del 30 % para el dueño se acabó en sistemas instalados desde 2026. Compare el precio de contado, el precio por vatio y si la cuota sube cada año. ¿Le reservo una cita de estudio para comparar con otra cotización?
+
+TÚ (cliente): Ay, no sé, a mí solo me dieron el préstamo a 25 años, no me dijeron ningún precio de contado. ¿Eso es normal? ¿Cómo sé si es buen precio?
+
+Andrés (asistente de la web): Entiendo que sea confuso. Pida el precio de contado: sin él no puede comparar el préstamo. Lo habitual en California es unos 2.50 dólares por vatio instalado, antes de incentivos. Mire si la cuota sube cada año. ¿Le reservo la cita de estudio?
+
+TÚ (cliente): Entiendo, gracias. Sí, resérveme la cita para comparar con otro instalador. Prefiero que me avisen por mensaje de texto, entre semana por la tarde.
+
+Andrés (asistente de la web): Con gusto. Mientras, mire cuántos años dura el contrato antes de comparar. ¿La casa es suya, y me dice su nombre y un teléfono?
+
+TÚ (cliente): Sí, la casa es mía. Patricia Ruiz, 619 555 0177.
+
+Andrés (asistente de la web): Gracias, Patricia. Pida también las garantías por escrito, en su contrato. ¿En qué ciudad está la casa y cuál es su código postal?
+
+TÚ (cliente): Chula Vista, 91910.
+
+Andrés (asistente de la web): Le confirmo: Patricia Ruiz, teléfono seis uno nueve, cinco cinco cinco, cero uno siete siete, Chula Vista, código postal nueve uno nueve uno cero, por mensaje entre semana por la tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona?
+
+TÚ (cliente): Sí, todo bien. Pueden pasar mis datos.
+
+Andrés (asistente de la web): Listo, Patricia, la solicitud queda enviada a un instalador con licencia de su zona. Apunto que le viene mejor entre semana por la tarde, y le escribirán para confirmar el día y la hora. La web recibe un pago por el contacto. ¿Necesita algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===
