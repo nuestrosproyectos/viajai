@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Por lo que me cuenta, podría calificar, pero no se lo puedo asegurar; eso lo confirma el instalador. Si quiere una batería, el programa SGIP solo queda para bajos ingresos y con lista de espera. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"Casa pequeña\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.\",\"porDecir\":\"cargo fijo de unos 6 dólares al mes con CARE, y la factura no llega a cero\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Por lo que me cuenta, podría calificar, pero no se lo puedo asegurar; eso lo confirma el instalador. Si quiere una batería, el programa SGIP solo queda para bajos ingresos y con lista de espera. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"Casa pequeña\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.\",\"porDecir\":\"cargo fijo de unos 6 dólares al mes con CARE, y la factura no llega a cero\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Está bien, gracias. Sí, resérveme la cita para que un instalador me llame y vea los números. Mejor por la mañana."
  }
 ]

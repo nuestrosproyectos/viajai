@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Entiendo que quiera una cifra. No puedo darle un ahorro aproximado: depende de sus recibos, el instalador lo calcula. Lo que sí puede hacer es comprobar la licencia en la CSLB y no firmar en la primera visita. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos; no hay cifra sin verlos. Conviene comprobar la licencia y no firmar en la primera visita.\",\"porDecir\":\"conviene que en la cita estén quienes deciden\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Entiendo que quiera una cifra. No puedo darle un ahorro aproximado: depende de sus recibos, el instalador lo calcula. Lo que sí puede hacer es comprobar la licencia en la CSLB y no firmar en la primera visita. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos; no hay cifra sin verlos. Conviene comprobar la licencia y no firmar en la primera visita.\",\"porDecir\":\"conviene que en la cita estén quienes deciden\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Vale, entiendo. Entonces sí, resérvala, pero que sea un sábado y con mis papás presentes. ¿Seguro que llama solo un instalador?"
  }
 ]
