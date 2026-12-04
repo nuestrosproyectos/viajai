@@ -1,0 +1,2 @@
+Qué bueno que lo tenga en mente. Anoto que le viene mejor por la mañana. ¿Me dice su nombre y un teléfono? Es solo para que el instalador le llame y organicemos la cita de estudio.
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"Es dueño y tiene CARE con Edison; puede llamar a GRID Alternatives para DAC-SASH, pero no se puede asegurar que califique.","porDecir":"","fase":"datos"}</ficha>
