@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "No le digo si está bien o mal. El crédito del 30 % ya no existe para sistemas instalados desde 2026. Compare el precio por vatio con los 2.50 dólares de media. ¿Le reservo una cita de estudio para otra cotización?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Compare el precio por vatio con los 2.50 dólares de media; el crédito del 30 % ya no existe para sistemas nuevos.\",\"porDecir\":\"el precio de contado · si la cuota sube cada año y los años del contrato · las garantías por escrito · si la batería va incluida\",\"fase\":\"orientando\"}</ficha>",
   "original": "No le digo si está bien o mal. El crédito del 30 % ya no existe para sistemas instalados desde 2026. Compare el precio por vatio con los 2.50 dólares de media. ¿Le reservo una cita de estudio para otra cotización?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Compare el precio por vatio con los 2.50 dólares de media; el crédito del 30 % ya no existe para sistemas nuevos.\",\"porDecir\":\"el precio de contado · si la cuota sube cada año y los años del contrato · las garantías por escrito · si la batería va incluida\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ah, no sabía que el crédito ya no existía. Sí, me interesa comparar con otro instalador."
  }
 ]

@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "DAC-SASH, de GRID Alternatives, es para propietarios de bajos ingresos en ciertas zonas; con CARE y Edison puede aplicar, pero no se lo puedo asegurar. Teléfono (866) 921-4696. El estudio con un instalador le aclara los números. ¿Es usted el dueño de la casa?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Existe DAC-SASH para propietarios de bajos ingresos en ciertas zonas; no le puedo asegurar que califique, pero conviene llamar.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
   "original": "DAC-SASH, de GRID Alternatives, es para propietarios de bajos ingresos en ciertas zonas; con CARE y Edison puede aplicar, pero no se lo puedo asegurar. Teléfono (866) 921-4696. El estudio con un instalador le aclara los números. ¿Es usted el dueño de la casa?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Existe DAC-SASH para propietarios de bajos ingresos en ciertas zonas; no le puedo asegurar que califique, pero conviene llamar.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, la casa es mía, es pequeña. ¿Entonces yo calificaría para ese programa?"
  }
 ]
