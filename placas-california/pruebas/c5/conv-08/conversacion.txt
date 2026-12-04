@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Lo estoy viendo para mis papás en Bakersfield. ¿Cuánto van a ahorrar exactamente? Ya les llamaron como diez empresas.
+
+ANDRÉS: Ningún instalador puede prometer ahorros exactos: lo calcula con sus recibos de luz, en el estudio. Entiendo que hayan llamado muchas empresas; conviene comprobar la licencia en la CSLB antes de firmar nada. ¿La casa es de sus papás?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"","inicio":"","orientacion":"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz, y conviene comprobar la licencia en la CSLB antes de firmar.","porDecir":"Conviene que en la cita estén quienes deciden, sus papás · Antes de firmar, la Guía de Protección al Consumidor de la CPUC; si firman en casa, 3 días hábiles para cancelar por escrito (5 si tienen 65 o más)","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, es de ellos. Pero entonces, ¿no me puedes dar ni una cifra aproximada de cuánto ahorrarían?
+
+ANDRÉS: Comprendo; no le puedo dar una cifra de ahorro, ni aproximada, porque la calcula el instalador con los recibos de sus papás. Conviene que ellos estén en el estudio, porque son quienes deciden. ¿Están de acuerdo?
+<ficha>{"interes":"","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"","inicio":"","orientacion":"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio.","porDecir":"Antes de firmar, la Guía de Protección al Consumidor de la CPUC; si firman en casa, 3 días hábiles para cancelar por escrito (5 si tienen 65 o más)","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, ellos están de acuerdo. Pero ¿me van a llamar diez empresas otra vez o solo uno?
+
+ANDRÉS: Solo a un instalador con licencia de su zona, y únicamente si ellos dicen que sí. Antes de firmar, les tienen que dar la Guía de Protección al Consumidor de la CPUC. ¿Le reservo el estudio para sus papás?
+<ficha>{"interes":"","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"","inicio":"","orientacion":"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio.","porDecir":"Si firman en casa, tienen 3 días hábiles para cancelar por escrito (5 si tienen 65 o más)","fase":"proponiendo"}</ficha>
+
+CLIENTE: Va, ok, entonces resérvales el estudio. Mejor un sábado, cuando estemos todos.
+
+ANDRÉS: Buena idea que estén todos el sábado. Si firman en casa, tienen 3 días hábiles para cancelar por escrito, o 5 si tienen 65 o más. Es solo para que le llame un instalador y organice la cita: ¿me dice su nombre y un teléfono?
+<ficha>{"interes":"","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"Sábado, cuando estén todos","inicio":"","orientacion":"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Jesús Romero, el de mi papá. El teléfono es el mío: 661 555 0153.
+
+ANDRÉS: Gracias, Jesús. Apunto el estudio para un sábado, cuando estén todos. Para terminar, ¿me dice el código postal de Bakersfield?
+<ficha>{"interes":"","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"Jesús Romero","telefono":"661 555 0153","municipio":"Bakersfield","idioma":"","franja":"Sábado, cuando estén todos","inicio":"","orientacion":"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: 93307
+
+ANDRÉS: Jesús Romero, seis seis uno, cinco cinco cinco, cero uno cinco tres; código postal nueve, tres, tres, cero, siete, en Bakersfield; un sábado. ¿Está todo bien? ¿Le parece bien que pasemos sus datos a un instalador de su zona, que nos paga por el contacto, para que le llame?
+<ficha>{"interes":"","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"Jesús Romero","telefono":"661 555 0153","municipio":"Bakersfield","idioma":"","franja":"Sábado, cuando estén todos","inicio":"","orientacion":"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo bien. Pueden pasar los datos al instalador, que me llame a mí a ese número.
+
+ANDRÉS: Listo, Jesús, la solicitud queda enviada. Apunto que prefieren un sábado, y le llamará un instalador con licencia de California de su zona para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"Jesús Romero","telefono":"661 555 0153","municipio":"Bakersfield","idioma":"","franja":"Sábado, cuando estén todos","inicio":"","orientacion":"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"Jesús Romero","telefono":"661 555 0153","municipio":"Bakersfield","idioma":"","franja":"Sábado, cuando estén todos","inicio":"","urgente":false,"notas":"Quien escribe pide el estudio para la casa de sus papás, que están de acuerdo y son quienes deciden; quieren que estén todos en la cita. El teléfono 661 555 0153 es el de quien escribe. Código postal 93307, Bakersfield. Preguntó cuánto ahorrarían; no se le dio cifra. Ya les han llamado unas diez empresas y prefieren un solo instalador.","consiente":true}</aviso>

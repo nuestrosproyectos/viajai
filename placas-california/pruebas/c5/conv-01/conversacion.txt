@@ -1,0 +1,43 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Hola, el recibo de luz me llegó de 380 dólares este verano. ¿Me convienen los paneles?
+
+ANDRÉS: Con recibos así, los paneles con batería ayudan a bajarlo, aunque nunca a cero: queda un cargo fijo de 24 dólares con Edison, PG&E o SDG&E. El paso siguiente es un estudio con un instalador con licencia, que revisa sus recibos. ¿La casa es suya?
+<ficha>{"interes":"Paneles solares","dueno":"","compania":"","recibo":"380 dólares este verano","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con ese recibo, los paneles con batería lo pueden bajar, pero nunca a cero; el estudio lo calcula con sus recibos.","porDecir":"Batería: desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta, y la batería la guarda para la tarde y la noche · Unas 3 de cada 4 instalaciones nuevas en California la llevan","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, es mía. Una casa de una planta en Fontana.
+
+ANDRÉS: Qué bien, es suya. Desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta. La batería la guarda para la tarde y la noche. Le reservo el estudio; ¿qué compañía de luz tiene?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"","recibo":"380 dólares este verano","techo":"","nombre":"","telefono":"","municipio":"Fontana","idioma":"","franja":"","inicio":"","orientacion":"Con ese recibo, los paneles con batería lo pueden bajar, pero nunca a cero; el estudio lo calcula con sus recibos.","porDecir":"Unas 3 de cada 4 instalaciones nuevas en California la llevan","fase":"proponiendo"}</ficha>
+
+CLIENTE: Edison. Oiga, ¿y cuánto cuesta todo esto más o menos?
+
+ANDRÉS: Para una casa como la suya, lo habitual es entre doce mil y veintidós mil dólares antes de incentivos; el techo y el tamaño lo cambian mucho. Unas tres de cada cuatro instalaciones nuevas en California llevan batería. ¿Le reservo el estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares este verano","techo":"","nombre":"","telefono":"","municipio":"Fontana","idioma":"","franja":"","inicio":"","orientacion":"Con ese recibo, los paneles con batería lo pueden bajar, pero nunca a cero; el estudio lo calcula con sus recibos.","porDecir":"","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
+
+CLIENTE: Es bastante rango. ¿Y la batería me conviene a mí o sale sobrando? En invierno pago como 150.
+
+ANDRÉS: Con Edison, lo más habitual es que la batería ayude, porque guarda lo que sobra de día para la tarde y la noche. Si le conviene o sale sobrando, lo calcula el instalador con sus recibos, incluido el de invierno. ¿Le reservo el estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares este verano y unos 150 en invierno","techo":"","nombre":"","telefono":"","municipio":"Fontana","idioma":"","franja":"","inicio":"","orientacion":"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Está bien, entonces sí, resérvemelo. Si puede ser un sábado por la mañana, mejor.
+
+ANDRÉS: Perfecto, apunto el sábado por la mañana como su preferencia. Es solo para llamarle y organizar el estudio: ¿me dice su nombre y un teléfono?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares este verano y unos 150 en invierno","techo":"","nombre":"","telefono":"","municipio":"Fontana","idioma":"","franja":"Sábado por la mañana","inicio":"","orientacion":"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Miguel Ángel Torres, 909 555 0142.
+
+ANDRÉS: Gracias, Miguel Ángel. Ya tengo su nombre y su teléfono, y el sábado por la mañana queda apuntado. ¿Me dice el código postal de Fontana?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares este verano y unos 150 en invierno","techo":"","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana","idioma":"","franja":"Sábado por la mañana","inicio":"","orientacion":"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: 92335.
+
+ANDRÉS: Le repito: Miguel Ángel Torres, nueve cero nueve, cinco cinco cinco, cero uno cuatro dos; Fontana, código postal nueve, dos, tres, tres, cinco; el sábado por la mañana. ¿Está todo bien y le parece bien que pasemos sus datos a un instalador con licencia de su zona, que nos paga por el contacto, para que le llame?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares este verano y unos 150 en invierno","techo":"","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana (92335)","idioma":"","franja":"Sábado por la mañana","inicio":"","orientacion":"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo está bien. Puede pasar mis datos al instalador.
+
+ANDRÉS: Listo, Miguel Ángel: la solicitud queda enviada. Le llamará un instalador de paneles solares con licencia de California (CSLB) de su zona para confirmar el día y la hora; el sábado por la mañana es su preferencia. ¿Necesita algo más?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares este verano y unos 150 en invierno","techo":"","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana (92335)","idioma":"","franja":"Sábado por la mañana","inicio":"","orientacion":"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares este verano y unos 150 en invierno","techo":"","nombre":"Miguel Ángel Torres","telefono":"909 555 0142","municipio":"Fontana (92335)","idioma":"","franja":"Sábado por la mañana","urgente":false,"notas":"Interés: paneles solares. La casa es suya; es una casa de una planta en Fontana. Compañía: Edison (SCE). Paga unos 380 dólares en verano y unos 150 en invierno. Pregunta si le conviene la batería; se le dijo que lo calcula el instalador con sus recibos. Prefiere sábado por la mañana. Quiere cita de estudio para que le llamen a confirmar día y hora. Idioma de la cita: no indicado.","consiente":true}</aviso>

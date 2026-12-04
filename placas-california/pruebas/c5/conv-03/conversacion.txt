@@ -1,0 +1,21 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Quiero poner paneles porque pago mucho de luz, pero rento la casa. ¿Se puede?
+
+ANDRÉS: Como renta la casa, los paneles los decide el dueño, así que por ahora no le propongo cita. Puede pasarle nuestra web al dueño si quiere. ¿Quiere que le diga qué puede preguntarle al dueño sobre los paneles?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como rento la casa, los paneles los decide el dueño de la casa.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Va, entiendo que lo decide el dueño. Pero yo, como inquilino, ¿puedo hacer algo para bajar el recibo mientras tanto?
+
+ANDRÉS: Eso no lo tengo confirmado para inquilinos, así que no le doy una cifra ni un consejo que no sea seguro. Lo que sí le sirve es hablar con el dueño, y puedo decirle qué preguntarle. ¿Se lo digo?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como rento, los paneles los decide el dueño de la casa; para bajar el recibo como inquilino no hay un dato confirmado.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Va, dime qué le pregunto al dueño.
+
+ANDRÉS: Pregúntele al dueño si el sistema será de contado o de arrendamiento, que es pagar una cuota sin ser dueño de los paneles, y si esa cuota sube cada año. ¿Quiere que le diga qué más conviene que revise?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como rento, los paneles los decide el dueño de la casa; conviene preguntarle si el sistema será de contado o de arrendamiento y si la cuota sube cada año.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Va, con eso me alcanza por ahora. Gracias por la ayuda, le paso la web al dueño. Saludos.
+
+ANDRÉS: Con gusto, que le vaya bien con el dueño. Si el dueño decide poner paneles, el instalador hace los números con los recibos de luz. ¿Necesita algo más antes de despedirse?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como rento, los paneles los decide el dueño; conviene preguntarle si el sistema será de contado o de arrendamiento y si la cuota sube cada año.","porDecir":"","fase":"orientando"}</ficha>

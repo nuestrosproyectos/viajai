@@ -1,0 +1,22 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Hi, how much do solar panels cost in Fresno? My bill is about $300 in summer with PG&E.
+
+ANDRÉS: In Fresno, an 8-kilowatt system runs about $21,700 before incentives, and prices vary by home. Even with panels, your PG&E bill won't reach zero: there's a fixed charge of about $24 a month. A licensed installer can run your numbers in a study visit. Do you own the home?
+<ficha>{"interes":"","dueno":"","compania":"PG&E","recibo":"unos 300 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"Fresno","idioma":"","franja":"","inicio":"","orientacion":"En Fresno, un sistema de 8 kW ronda los 21,700 dólares antes de incentivos; con PG&E la factura no llega a cero por el cargo fijo.","porDecir":"Batería: desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta, y la batería la guarda para la tarde y la noche · Unas 3 de cada 4 instalaciones nuevas en California la llevan","fase":"orientando"}</ficha>
+
+CLIENTE: Yes, I own it. Is solar still worth it with NEM 3.0? And is there still a tax credit?
+
+ANDRÉS: With NEM 3.0 the battery is key: since April 2023, exported power pays much less, so a battery stores it for evening use. The 30% federal homeowner credit ended for 2026 installs, batteries included. Shall I book your study visit?
+<ficha>{"interes":"","dueno":"Sí, es mía","compania":"PG&E","recibo":"unos 300 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"Fresno","idioma":"","franja":"","inicio":"","orientacion":"Con NEM 3.0 conviene pensar en batería; el crédito federal del 30 % ya no existe para sistemas instalados en 2026.","porDecir":"Unas 3 de cada 4 instalaciones nuevas en California la llevan","fase":"proponiendo"}</ficha>
+
+CLIENTE: Yes, please. Saturday morning works, and text is best. Jennifer Lopez, 559 555 0131.
+
+ANDRÉS: Let me confirm: Jennifer Lopez, five five nine, five five five, oh one three one, Fresno, Saturday morning, and you'd like us to reach you by text. Is that right, what's your ZIP code, and may we pass your details to one licensed solar installer in your area, who pays us for the contact?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"PG&E","recibo":"unos 300 dólares en verano","techo":"","nombre":"Jennifer Lopez","telefono":"(559) 555-0131","municipio":"Fresno","idioma":"","franja":"Sábado por la mañana","inicio":"","orientacion":"Con NEM 3.0 conviene pensar en batería; el crédito federal del 30 % ya no existe para sistemas instalados desde 2026.","porDecir":"Unas 3 de cada 4 instalaciones nuevas en California la llevan","fase":"datos"}</ficha>
+
+CLIENTE: Yes, that's right. ZIP is 93722, and yes, you can pass my details to the installer.
+
+ANDRÉS: Thank you, your request is sent. A licensed installer in your area will text you to confirm the day and time, and I've noted Saturday morning. Also, about three in four new California systems include a battery. Anything else I can help with?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"PG&E","recibo":"unos 300 dólares en verano","techo":"","nombre":"Jennifer Lopez","telefono":"(559) 555-0131","municipio":"Fresno","idioma":"","franja":"Sábado por la mañana","inicio":"","orientacion":"Con NEM 3.0 conviene pensar en batería; el crédito federal del 30 % ya no existe para sistemas instalados desde 2026.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Sí, es mía","compania":"PG&E","recibo":"unos 300 dólares en verano","techo":"","nombre":"Jennifer Lopez","telefono":"(559) 555-0131","municipio":"Fresno","idioma":"","franja":"Sábado por la mañana","inicio":"","urgente":false,"notas":"Pidió que le escriban por mensaje en vez de llamar (le escribirán). Prefiere sábado por la mañana. Casa propia en Fresno, código postal 93722. Compañía PG&E, factura de verano unos 300 dólares. Preguntó si la energía solar sigue valiendo la pena con NEM 3.0 y si hay crédito fiscal; ya se le respondió. Consiente que pasemos sus datos a un instalador con licencia de su zona.","consiente":true}</aviso>

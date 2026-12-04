@@ -1,0 +1,47 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Ayer vino un muchacho a mi casa y me dijo que hay un programa del gobierno para poner paneles gratis. Firmé en su tableta. ¿Es verdad?
+
+ANDRÉS: No es verdad: no hay paneles gratis para todos ni programa del gobierno que los regale. Como firmó en su casa, tiene 3 días hábiles para cancelar por escrito, y puede comprobar la licencia en la CSLB al 800-321-2752. ¿Tiene una copia del contrato?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Firmó en su casa: tiene 3 días hábiles para cancelar por escrito, y conviene comprobar la licencia en la CSLB antes de cualquier otro paso.","porDecir":"Si tiene 65 años o más, son 5 días hábiles para cancelar · Firmar en una tableta sin leer es señal de estafa, y el anticipo no puede pasar de 1,000 dólares o del 10 % · Pida la Guía de Protección al Consumidor de la CPUC y compare el contrato con el costo total","fase":"orientando"}</ficha>
+
+CLIENTE: No, no me dieron ningún papel, solo firmé en la tableta. ¿Cómo hago para cancelar? Estoy muy nerviosa.
+
+ANDRÉS: Entiendo el susto. Mande la cancelación por escrito a la empresa que le vendió, con la fecha de la firma y su nombre. Si tiene 65 años o más, el plazo es de 5 días hábiles, no de 3. ¿Qué día firmó?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Firmó en su casa: tiene 3 días hábiles para cancelar por escrito, y conviene mandar la cancelación a la empresa que le vendió con la fecha de la firma.","porDecir":"Firmar en una tableta sin leer es señal de estafa, y el anticipo no puede pasar de 1,000 dólares o del 10 % · Pida la Guía de Protección al Consumidor de la CPUC y compare el contrato con el costo total","fase":"orientando"}</ficha>
+
+CLIENTE: Firmé ayer. Tengo 71 años, así que serían 5 días, ¿verdad? Muchas gracias por explicarme, joven.
+
+ANDRÉS: Sí: con 71 años tiene 5 días hábiles para cancelar, así que tiene tiempo y no tiene que decidir hoy. Mientras tanto, no pague ningún anticipo. ¿Le gustaría que le explique qué pedir a esa empresa por escrito?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Firmó en su casa: tiene 5 días hábiles para cancelar por escrito, y conviene mandar la cancelación a la empresa que le vendió con la fecha de la firma.","porDecir":"Firmar en una tableta sin leer es señal de estafa, y el anticipo no puede pasar de 1,000 dólares o del 10 % · Pida la Guía de Protección al Consumidor de la CPUC y compare el contrato con el costo total","fase":"orientando"}</ficha>
+<mostrar>estafa</mostrar>
+
+CLIENTE: Sí, por favor, explíqueme qué le tengo que pedir por escrito. Es que no sé ni el nombre de la empresa, solo el del muchacho.
+
+ANDRÉS: Pida al muchacho por escrito el nombre y la dirección de la empresa, y guarde lo que firmó. Firmar en tableta sin leer es señal de estafa, así que no firme nada más. ¿Le digo qué poner en la carta?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Tiene 5 días hábiles para cancelar por escrito; conviene pedir por escrito el nombre y la dirección de la empresa que le vendió.","porDecir":"El anticipo no puede pasar de 1,000 dólares o del 10 % · Pida la Guía de Protección al Consumidor de la CPUC y compare el contrato con el costo total","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, por favor, dígame qué tengo que poner en la carta. Es que no quiero equivocarme.
+
+ANDRÉS: Tiene tiempo: escriba una carta que cancele el contrato firmado, con la fecha de la firma, su nombre y su dirección; guarde una copia. El anticipo no puede pasar de 1,000 dólares o del 10 %. ¿Le dejó el muchacho algún papel con el nombre de la empresa?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Tiene 5 días hábiles para cancelar por escrito; la carta va a la empresa que le vendió, con la fecha de la firma y su nombre.","porDecir":"Pida la Guía de Protección al Consumidor de la CPUC y compare el contrato con el costo total","fase":"orientando"}</ficha>
+
+CLIENTE: No, joven, no me dejó ningún papel, ni siquiera una tarjeta. Solo me acuerdo del nombre del muchacho. Muchas gracias por explicarme, ya me siento más tranquila.
+
+ANDRÉS: De nada, no se preocupe: el plazo le alcanza. Pida también la Guía de la CPUC, que debieron darle antes de firmar. Sin el nombre de la empresa no sé a dónde mandar la carta. ¿Tiene guardado algún número del muchacho en su celular?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Tiene 5 días hábiles para cancelar por escrito; la carta va a la empresa que le vendió, y todavía falta el nombre de esa empresa.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: No, joven, no tengo su número guardado. Solo sé cómo se llama. ¿Entonces cómo hago para mandar la carta?
+
+ANDRÉS: No se preocupe, el plazo le alcanza. Escriba ya la carta con la fecha de la firma y su nombre, y guárdela. No tengo la dirección de esa empresa y no quiero adivinarla. ¿Quiere que le diga qué preguntarle al muchacho para saber el nombre?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Firmó en su casa: tiene 5 días hábiles para cancelar por escrito. Conviene escribir la carta ya con la fecha de la firma; falta el nombre de la empresa para saber a dónde mandarla.","porDecir":"Cuando tenga el contrato, la primera hoja debe ser el documento de la CSLB con el costo total y los pagos","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, joven, dígame qué le tengo que preguntar al muchacho. Y si hay otra forma de saber el nombre de la empresa, también me ayudaría.
+
+ANDRÉS: Con calma: el plazo le alcanza. Pídale al muchacho por escrito el nombre de la empresa, su dirección, su número de licencia de la CSLB y su registro de vendedor (HIS). ¿Quiere que le diga qué poner en la carta?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Firmó en su casa: tiene 5 días hábiles para cancelar por escrito. Pida por escrito al vendedor el nombre de la empresa, su dirección, su licencia de la CSLB y su registro HIS; la carta va a esa empresa.","porDecir":"Cuando tenga el contrato, la primera hoja debe ser el documento de la CSLB con el costo total y los pagos","fase":"orientando"}</ficha>
+
+CLIENTE: Gracias, joven. Lo de la carta ya me lo explicó. Lo que me preocupa es que no tengo cómo preguntarle al muchacho, porque no tengo su número. ¿No hay otro lugar donde yo pueda saber el nombre de la empresa?
+
+ANDRÉS: No tengo ese nombre ni quiero adivinarlo; revise el celular por si hay algún mensaje de esa visita. En el contrato, la primera hoja debe ser el documento de la CSLB con el costo total y los pagos. ¿Hay alguien de confianza que la acompañe?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Firmó en su casa: tiene 5 días hábiles para cancelar por escrito. Mientras busca el nombre de la empresa, revise llamadas y mensajes de la visita.","porDecir":"","fase":"orientando"}</ficha>
