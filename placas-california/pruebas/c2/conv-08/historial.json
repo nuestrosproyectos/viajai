@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "93307. Sí, me parece bien que pasen los datos."
+ },
+ {
+  "role": "assistant",
+  "content": "Anoto a nombre de Jesús Romero, seis seis uno, cinco cinco cinco, cero uno cinco tres, en Bakersfield, 93307, un sábado con sus papás presentes. ¿Está todo bien, y sigue bien que pasemos sus datos a un instalador con licencia de su zona?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield, 93307\",\"idioma\":\"\",\"franja\":\"Un sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Solo llamaría un instalador con licencia de Bakersfield, y solo si sus papás lo autorizan; la web recibe un pago por ese contacto.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Anoto a nombre de Jesús Romero, seis seis uno, cinco cinco cinco, cero uno cinco tres, en Bakersfield, 93307, un sábado con sus papás presentes. ¿Está todo bien, y sigue bien que pasemos sus datos a un instalador con licencia de su zona?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield, 93307\",\"idioma\":\"\",\"franja\":\"Un sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Solo llamaría un instalador con licencia de Bakersfield, y solo si sus papás lo autorizan; la web recibe un pago por ese contacto.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

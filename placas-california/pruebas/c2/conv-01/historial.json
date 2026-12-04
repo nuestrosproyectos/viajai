@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Fontana, 92335. Sí, todo bien."
+ },
+ {
+  "role": "assistant",
+  "content": "Miguel Ángel Torres, nueve cero nueve, cinco cinco cinco, cero uno cuatro dos, Fontana, sábado por la mañana. Esta web recibe un pago por el contacto. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California (CSLB) para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana, 92335\",\"idioma\":\"\",\"franja\":\"sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con paneles y batería el recibo baja mucho, pero no a cero; el instalador hace los números con sus recibos y le llama para confirmar el día y la hora.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Miguel Ángel Torres, nueve cero nueve, cinco cinco cinco, cero uno cuatro dos, Fontana, sábado por la mañana. Esta web recibe un pago por el contacto. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California (CSLB) para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana, 92335\",\"idioma\":\"\",\"franja\":\"sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con paneles y batería el recibo baja mucho, pero no a cero; el instalador hace los números con sus recibos y le llama para confirmar el día y la hora.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
