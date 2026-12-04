@@ -1,0 +1,27 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Roberto, 60 años, dueño de una casa en Boyle Heights, Los Ángeles (90033), compañía LADWP. Tus paneles son de 2019. Quieres saber cuánto cuesta una batería. Si te lo explican, aceptas cita, cualquier tarde. Datos: Roberto Mendoza, 323 555 0168. Hablas de usted.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Sol Parejo) ===
+TÚ (cliente): Ya tengo paneles desde 2019 y quiero una batería por los apagones. Mi luz es del DWP.
+
+Andrés (asistente de la web): Agregar batería a paneles que ya tiene es lo más común, y sirve para los apagones. Con DWP hay reglas propias que confirma el instalador. Un instalador con licencia puede hacerle el estudio de la batería. ¿La casa es suya?
+
+TÚ (cliente): Sí, la casa es mía. ¿Y cuánto cuesta más o menos una batería?
+
+Andrés (asistente de la web): Una batería de unos 13 kWh cuesta de 13,000 a 16,500 dólares instalada, aparte de los paneles que ya tiene. Lo que la sube es cambiar el panel eléctrico principal. Le reservo el estudio, con un instalador de su zona. ¿Le parece bien?
+
+TÚ (cliente): Sí, me parece bien, cualquier tarde me queda bien. Soy Roberto Mendoza, mi teléfono es el 323 555 0168.
+
+Andrés (asistente de la web): Gracias, Roberto. Apunto que le viene bien cualquier tarde; el instalador revisa su panel eléctrico y su contrato de facturación actual. ¿Me dice su código postal y la ciudad?
+
+TÚ (cliente): 90033, Boyle Heights, en Los Ángeles.
+
+Andrés (asistente de la web): Roberto Mendoza, teléfono tres dos tres, cinco cinco cinco, cero uno seis ocho, Boyle Heights, código 90033, cualquier tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California de su zona? La web recibe un pago por ese contacto.
+
+TÚ (cliente): Sí, todo bien, está correcto. Pueden pasar mis datos.
+
+Andrés (asistente de la web): Listo, Roberto, la solicitud queda enviada. Un instalador de su zona le llama cualquier tarde para confirmar el día y la hora. ¿Necesita algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===

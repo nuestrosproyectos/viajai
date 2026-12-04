@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Miguel Ángel Torres, mi teléfono es el 909 555 0142."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Miguel Ángel. Con Edison, el instalador revisa su techo y sus recibos de verano antes de darle el precio por escrito. ¿Me dice su código postal para apuntar la cita en Fontana?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo, el instalador revisa su techo y sus recibos antes de dar el precio por escrito; falta su código postal para la cita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Miguel Ángel. Con Edison, el instalador revisa su techo y sus recibos de verano antes de darle el precio por escrito. ¿Me dice su código postal para apuntar la cita en Fontana?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo, el instalador revisa su techo y sus recibos antes de dar el precio por escrito; falta su código postal para la cita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
