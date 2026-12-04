@@ -141,7 +141,7 @@ export default function web(N) {
 
     campos: [
       { id: "interes", etiqueta: "Qué le interesa", corto: "Interés", visible: true, ancho: true, grupo: "caso", lista: ["Paneles solares", "Paneles y batería", "Solo batería", "Agregar a lo que ya tengo", "Revisar una cotización"] },
-      { id: "dueno", etiqueta: "¿Es dueño de la casa?", corto: "Dueño", visible: true, grupo: "caso", lista: ["Sí, es mía", "Es de mi familia", "Rento"] },
+      { id: "dueno", etiqueta: "¿La casa es suya?", corto: "Dueño", visible: true, grupo: "caso", lista: ["Sí, es mía", "Es de mi familia", "Rento"] },
       { id: "compania", etiqueta: "Compañía de luz", corto: "Compañía", visible: true, grupo: "caso", lista: ["Edison (SCE)", "PG&E", "SDG&E", "DWP (Los Ángeles)", "Otra"] },
       { id: "recibo", etiqueta: "Cuánto paga de luz al mes", corto: "Recibo", visible: true, grupo: "caso", placeholder: "Unos $250 en verano…" },
       { id: "techo", etiqueta: "Techo", corto: "Techo", grupo: "caso", placeholder: "Teja, plano… años y si hay sombra" },

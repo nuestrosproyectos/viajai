@@ -50,7 +50,7 @@ Estudio (visita o videollamada) → propuesta y contrato → permiso de la ciuda
 - HOA: la asociación no puede prohibir los paneles; solo poner condiciones razonables, y debe responder por escrito.
 
 ## Preguntas que más descartan (en este orden)
-1. «¿Es usted el dueño de la casa?»
+1. «¿La casa es suya?»
 2. «¿Qué compañía de luz tiene: Edison (SCE), PG&E, SDG&E, LADWP u otra?»
 3. «¿Cuánto paga de luz al mes, más o menos? ¿Tiene descuento CARE o FERA?»
 4. «¿Qué edad tiene el techo y está en buen estado?»

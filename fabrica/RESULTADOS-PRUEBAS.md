@@ -177,3 +177,10 @@ Base común (todas las webs): aviso solo tras el «sí» y una vez; el día que 
 | c1 | 7,13 | 0 | 6/8 (las 2 sin cita, correctas) | Se colaba el tú (regla de España); la herramienta de pruebas rechazaba teléfonos de EE. UU. |
 | c2 | 8,38 | 0 | 6/8 (las 2 sin cita, correctas) | Siempre de usted; en inglés con el cliente inglés; urgencia 9; quedan despistes de género y empatía con un padre mayor. |
 Cambios entre rondas: trato de usted por país (plantilla), herramienta de pruebas con el teléfono y el permiso del país, casos «audífonos baratos de la tele» y «miedo a los papeles», contestar sobre el seguro que dice el cliente.
+
+## Placas solares · California («Sol Parejo», hispanos de EE. UU.)
+| Ronda | Nota | Datos falsos | Acaban en cita | Notas |
+|---|---|---|---|---|
+| c1 | 6,6 | 0 | — | No preguntaba si era dueño de la casa y decía «enviada» tras un NO registrado. |
+| c2 | 7,25 | 0 | 6/8 (las 2 sin cita: susto por estafa y cliente que no quería) | Nunca dice «enviada» sin enviar; pregunta el dueño en la 1.ª respuesta en 5 de 6. Quedan: suponer el sexo («¿Es usted el dueño?» a Patricia), pedir el teléfono en pleno susto por estafa, confirmar dos veces. |
+Cambios c1→c2 (plantilla, todas las webs): comprueba los obligatorios antes de enviar y, si una solicitud no sale, lo dice y pide lo que falta. c2→c3: no suponer si es hombre o mujer (plantilla); en California «¿La casa es suya?» y, ante estafa o susto, primero protegerle (CSLB 800-321-2752) y no pedir datos en esa respuesta.
