@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "No, todavía no le he dicho nada. Y mientras tanto, ¿yo podría hacer algo para bajar el recibo?"
+ },
+ {
+  "role": "assistant",
+  "content": "Lo habitual en verano es que el aire acondicionado sea lo que más sube el recibo. Los cambios grandes en la casa los decide el dueño, y otros consejos de ahorro no los tengo confirmados. ¿Cuánto paga de luz al mes, más o menos?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Paga mucho de luz\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lo habitual en verano es el aire acondicionado; los cambios grandes en la casa los decide el dueño.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Lo habitual en verano es que el aire acondicionado sea lo que más sube el recibo. Los cambios grandes en la casa los decide el dueño, y otros consejos de ahorro no los tengo confirmados. ¿Cuánto paga de luz al mes, más o menos?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Paga mucho de luz\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Lo habitual en verano es el aire acondicionado; los cambios grandes en la casa los decide el dueño.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

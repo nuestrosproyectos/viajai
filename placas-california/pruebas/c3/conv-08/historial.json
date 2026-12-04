@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, son dueños. Pero dame aunque sea un número: pagan unos 280 en verano, ¿cuánto se ahorrarían al mes?"
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo, no le puedo dar un número de ahorro: lo calcula el instalador con los recibos de sus papás. Como son los dueños, hace falta su acuerdo para pasar los datos, y conviene que estén en la cita. ¿Le reservo el estudio con ellos presentes?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos de sus papás; conviene que en la cita estén quienes deciden.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Entiendo, no le puedo dar un número de ahorro: lo calcula el instalador con los recibos de sus papás. Como son los dueños, hace falta su acuerdo para pasar los datos, y conviene que estén en la cita. ¿Le reservo el estudio con ellos presentes?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos de sus papás; conviene que en la cita estén quienes deciden.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

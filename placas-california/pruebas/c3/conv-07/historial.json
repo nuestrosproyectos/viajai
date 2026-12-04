@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, la casa es mía, es pequeña, en San Bernardino. ¿Y cómo sé si califico para ese programa DAC-SASH?"
+ },
+ {
+  "role": "assistant",
+  "content": "Lo confirma GRID Alternatives, al (866) 921-4696, o el instalador; yo no puedo decirle si califica. Con CARE, el cargo fijo de la luz es de unos 6 dólares al mes, y los paneles no lo quitan. Le reservo el estudio. ¿Le parece bien?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Consulte DAC-SASH con GRID Alternatives, (866) 921-4696; no le puedo confirmar si califica.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Lo confirma GRID Alternatives, al (866) 921-4696, o el instalador; yo no puedo decirle si califica. Con CARE, el cargo fijo de la luz es de unos 6 dólares al mes, y los paneles no lo quitan. Le reservo el estudio. ¿Le parece bien?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Consulte DAC-SASH con GRID Alternatives, (866) 921-4696; no le puedo confirmar si califica.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
