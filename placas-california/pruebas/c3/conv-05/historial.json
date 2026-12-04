@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Roberto Mendoza, teléfono tres dos tres, cinco cinco cinco, cero uno seis ocho, Boyle Heights, código 90033, cualquier tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California de su zona? La web recibe un pago por ese contacto.\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"Boyle Heights, Los Ángeles (90033)\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles desde 2019, agregar batería es lo más común; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Roberto Mendoza, teléfono tres dos tres, cinco cinco cinco, cero uno seis ocho, Boyle Heights, código 90033, cualquier tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California de su zona? La web recibe un pago por ese contacto.\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"Boyle Heights, Los Ángeles (90033)\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles desde 2019, agregar batería es lo más común; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien, está correcto. Pueden pasar mis datos."
  }
 ]

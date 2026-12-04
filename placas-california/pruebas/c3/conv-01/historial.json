@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Apunto que le viene mejor el sábado por la mañana; un instalador de su zona le llama para confirmar el día y la hora. Solo es para eso: ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo, el estudio hace los números con sus facturas; falta su nombre y un teléfono para llamarle.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Apunto que le viene mejor el sábado por la mañana; un instalador de su zona le llama para confirmar el día y la hora. Solo es para eso: ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo, el estudio hace los números con sus facturas; falta su nombre y un teléfono para llamarle.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Miguel Ángel Torres, mi teléfono es el 909 555 0142."
  }
 ]
