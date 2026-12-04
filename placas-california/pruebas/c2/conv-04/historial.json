@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Me dieron una cotización de 32,000 dólares por 7 kilovatios con batería, y me dicen que con el crédito del 30 % me sale mucho más barato. ¿Está bien?"
+ },
+ {
+  "role": "assistant",
+  "content": "El crédito del treinta por ciento para el dueño se acabó para sistemas instalados desde 2026, así que no cuente con ese descuento. Como orientación, 7 kilovatios de paneles salen unos 17,500 dólares, sin batería. ¿Esa oferta es de contado, préstamo o arrendamiento?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ese crédito del 30 % se acabó para sistemas instalados desde 2026, así que no debe contar con ese descuento.\",\"porDecir\":\"precio de contado y precio por vatio frente a los 2.50 de media · si la cuota sube cada año y cuántos años dura · garantías por escrito · el instalador colaborador puede dar otra cotización para comparar\",\"fase\":\"orientando\"}</ficha>",
+  "original": "El crédito del treinta por ciento para el dueño se acabó para sistemas instalados desde 2026, así que no cuente con ese descuento. Como orientación, 7 kilovatios de paneles salen unos 17,500 dólares, sin batería. ¿Esa oferta es de contado, préstamo o arrendamiento?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ese crédito del 30 % se acabó para sistemas instalados desde 2026, así que no debe contar con ese descuento.\",\"porDecir\":\"precio de contado y precio por vatio frente a los 2.50 de media · si la cuota sube cada año y cuántos años dura · garantías por escrito · el instalador colaborador puede dar otra cotización para comparar\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
