@@ -1,2 +1,0 @@
-Los paneles los decide el dueño de la casa, así que por ahora no depende de usted. Si quiere, puede pasarle esta web al dueño para que vea los números. ¿Ya habló con el dueño?
-<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con la casa rentada, los paneles los decide el dueño; por ahora no hace falta cita y puede pasarle la web.","porDecir":"","fase":"orientando"}</ficha>
