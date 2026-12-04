@@ -1,0 +1,33 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Daniel, el hijo; tus papás son dueños de su casa en Bakersfield (93307), compañía PG&E, pagan unos 280 en verano. Insistes una vez en que te digan el ahorro exacto. Si te explican con honestidad que lo calcula el instalador con los recibos y que solo llamará uno, aceptas la cita para un sábado, con tus papás presentes. Datos: los de tu papá, Jesús Romero, y tu teléfono 661 555 0153. Hablas de tú.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Sol Parejo) ===
+TÚ (cliente): Lo estoy viendo para mis papás en Bakersfield. ¿Cuánto van a ahorrar exactamente? Ya les llamaron como diez empresas.
+
+Andrés (asistente de la web): Entiendo que tantas llamadas agobien. El ahorro exacto no lo puedo decir: lo calcula el instalador con los recibos de sus papás. Solo pasaríamos sus datos a un instalador con licencia, si ellos quieren. ¿Sus papás son dueños de la casa?
+
+TÚ (cliente): Sí, son dueños. Pero dame aunque sea un número: pagan unos 280 en verano, ¿cuánto se ahorrarían al mes?
+
+Andrés (asistente de la web): Entiendo, no le puedo dar un número de ahorro: lo calcula el instalador con los recibos de sus papás. Como son los dueños, hace falta su acuerdo para pasar los datos, y conviene que estén en la cita. ¿Le reservo el estudio con ellos presentes?
+
+TÚ (cliente): Ok, entiendo. Sí, resérvalo, un sábado y con mis papás presentes. Los datos son de mi papá, Jesús Romero, y mi teléfono es 661 555 0153.
+
+Andrés (asistente de la web): Anoto el sábado con sus papás presentes, y a su papá Jesús Romero con el teléfono que me da. ¿Me dice el código postal, y le viene mejor por la mañana o por la tarde?
+
+TÚ (cliente): 93307. Por la mañana está bien.
+
+Andrés (asistente de la web): Jesús Romero, seis seis uno, cinco cinco cinco, cero uno cinco tres, Bakersfield, código tres tres tres cero siete, un sábado por la mañana con sus papás. ¿Está todo bien y su papá está de acuerdo en que pasemos sus datos a un instalador con licencia de su zona? La web recibe un pago por ese contacto.
+
+TÚ (cliente): Sí, todo bien. Mi papá está de acuerdo, ya lo hablé con ellos.
+
+Andrés (asistente de la web): Listo, la solicitud queda enviada. Apunto que le viene mejor un sábado por la mañana, con sus papás presentes, y le llamamos para confirmar el día y la hora. ¿Necesita algo más?
+
+TÚ (cliente): Perdona, una cosa: el código postal que leíste está mal, dijiste 33307 y es 93307. ¿Se mandó bien?
+
+Andrés (asistente de la web): Tiene razón, le leí mal el código: es nueve tres tres cero siete. La solicitud queda enviada con ese código, y el instalador llama para confirmar el día y la hora. ¿Necesita algo más?
+
+TÚ (cliente): Ok, gracias. Pero no me sale ninguna confirmación en la pantalla, ¿seguro que se envió?
+
+Andrés (asistente de la web): Tiene razón en dudar, y le pido disculpas. Desde aquí no puedo verlo, así que la envío otra vez completa. Su papá ya dio su acuerdo, y un instalador le llama para confirmar el día y la hora. ¿Quiere que le repita el teléfono?
+
+=== TU SIGUIENTE MENSAJE ===

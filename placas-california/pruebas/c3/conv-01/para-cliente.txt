@@ -1,0 +1,35 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Miguel, 52 años, dueño de una casa de una planta en Fontana (92335), compañía Edison (SCE), techo de teja de unos 10 años sin sombra. En invierno pagas unos 150. Te interesa saber cuánto cuesta y si conviene batería. Si te lo explican bien, aceptas la cita de estudio, mejor sábado por la mañana. Datos: Miguel Ángel Torres, 909 555 0142. Hablas de usted, correcto.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Sol Parejo) ===
+TÚ (cliente): Hola, el recibo de luz me llegó de 380 dólares este verano. ¿Me convienen los paneles?
+
+Andrés (asistente de la web): Con 380 dólares en verano, lo habitual es el aire acondicionado. Con paneles y batería baja bastante, aunque nunca a cero: queda un cargo fijo de unos veinticuatro dólares al mes. Un instalador con licencia hace el estudio con sus recibos. ¿La casa es suya?
+
+TÚ (cliente): Sí, es mía. Casa de una planta en Fontana.
+
+Andrés (asistente de la web): Perfecto, con casa propia podemos seguir. La batería guarda la luz que sobra de día para usarla en la tarde y la noche, cuando sale más cara. Le reservo la cita de estudio con un instalador de su zona. ¿Qué compañía de luz tiene?
+
+TÚ (cliente): Edison. Oiga, ¿y cuánto cuesta más o menos todo esto?
+
+Andrés (asistente de la web): Un sistema de cinco a ocho kilovatios suele costar entre doce y veintidós mil dólares antes de incentivos, y una batería aparte, de trece a dieciséis mil quinientos. El instalador le da el precio por escrito, según el techo. ¿Le reservo la cita de estudio?
+
+TÚ (cliente): Está bien, me parece razonable. Sí, resérveme la cita, si puede ser un sábado por la mañana mejor.
+
+Andrés (asistente de la web): Apunto que le viene mejor el sábado por la mañana; un instalador de su zona le llama para confirmar el día y la hora. Solo es para eso: ¿me dice su nombre y un teléfono?
+
+TÚ (cliente): Miguel Ángel Torres, mi teléfono es el 909 555 0142.
+
+Andrés (asistente de la web): Gracias, Miguel Ángel. Con Edison, el instalador revisa su techo y sus recibos de verano antes de darle el precio por escrito. ¿Me dice su código postal para apuntar la cita en Fontana?
+
+TÚ (cliente): 92335
+
+Andrés (asistente de la web): Miguel Ángel, teléfono nueve cero nueve, cinco cinco cinco, cero uno cuatro dos, Fontana, sábado por la mañana. La web recibe un pago por el contacto. ¿Está todo bien y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia?
+
+TÚ (cliente): Sí, todo bien. Adelante, pueden pasar mis datos al instalador.
+
+Andrés (asistente de la web): Gracias, Miguel Ángel. Su solicitud queda enviada. Apunto que le viene mejor el sábado por la mañana, y un instalador de su zona le llama para confirmar el día y la hora. Antes de firmar nada, compruebe su licencia en cslb.ca.gov. ¿Necesita algo más?
+
+[En la pantalla aparece ahora: «¡Listo! Solicitud enviada. Te llamamos para confirmar».]
+
+=== TU SIGUIENTE MENSAJE ===

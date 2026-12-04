@@ -56,5 +56,10 @@
  {
   "role": "user",
   "content": "Ya miré el celular, joven, y no veo ninguna llamada ni mensaje de ayer. ¿Qué hago si no aparece el nombre de la empresa?"
+ },
+ {
+  "role": "assistant",
+  "content": "Tiene tiempo, no se preocupe. Sin el nombre no le puedo confirmar quién la visitó. Lo que sí le sirve es escribir la carta con fecha y firma, dentro de sus cinco días hábiles, y guardar una copia. ¿Le ayudo a repasar la carta?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó en su casa, puede cancelar por escrito dentro de 5 días hábiles, con fecha y firma; sin el nombre de la empresa no se puede confirmar quién la visitó.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Tiene tiempo, no se preocupe. Sin el nombre no le puedo confirmar quién la visitó. Lo que sí le sirve es escribir la carta con fecha y firma, dentro de sus cinco días hábiles, y guardar una copia. ¿Le ayudo a repasar la carta?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó en su casa, puede cancelar por escrito dentro de 5 días hábiles, con fecha y firma; sin el nombre de la empresa no se puede confirmar quién la visitó.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
