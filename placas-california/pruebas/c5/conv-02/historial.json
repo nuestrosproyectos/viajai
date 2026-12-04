@@ -56,5 +56,10 @@
  {
   "role": "user",
   "content": "No, joven, no tengo su número guardado. Solo sé cómo se llama. ¿Entonces cómo hago para mandar la carta?"
+ },
+ {
+  "role": "assistant",
+  "content": "No se preocupe, el plazo le alcanza. Escriba ya la carta con la fecha de la firma y su nombre, y guárdela. No tengo la dirección de esa empresa y no quiero adivinarla. ¿Quiere que le diga qué preguntarle al muchacho para saber el nombre?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Firmó en su casa: tiene 5 días hábiles para cancelar por escrito. Conviene escribir la carta ya con la fecha de la firma; falta el nombre de la empresa para saber a dónde mandarla.\",\"porDecir\":\"Cuando tenga el contrato, la primera hoja debe ser el documento de la CSLB con el costo total y los pagos\",\"fase\":\"orientando\"}</ficha>",
+  "original": "No se preocupe, el plazo le alcanza. Escriba ya la carta con la fecha de la firma y su nombre, y guárdela. No tengo la dirección de esa empresa y no quiero adivinarla. ¿Quiere que le diga qué preguntarle al muchacho para saber el nombre?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Firmó en su casa: tiene 5 días hábiles para cancelar por escrito. Conviene escribir la carta ya con la fecha de la firma; falta el nombre de la empresa para saber a dónde mandarla.\",\"porDecir\":\"Cuando tenga el contrato, la primera hoja debe ser el documento de la CSLB con el costo total y los pagos\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
