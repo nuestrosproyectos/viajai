@@ -212,6 +212,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
       </div>
       <p id="rTexto" class="ayuda">Elige al menos una provincia y un tipo de web.</p>
       <label for="fAnuncios" style="max-width:280px">Anuncios al mes por web (€)<input type="text" id="fAnuncios" inputmode="numeric" value="300"></label>
+      <label for="fCoste" style="max-width:280px">Lo que te cuesta a ti cada contacto (€)<input type="text" id="fCoste" inputmode="numeric" value="20"></label>
       <div class="dinero" id="rDinero"></div>
       <div id="rAvisos" class="pasos"></div>
       <details id="rDetalle"><summary>Ver la lista</summary><div class="lista-combos" id="rLista"></div></details>
@@ -419,14 +420,16 @@ function pintarResumen() {
     : `${S.sectores.size} ${S.sectores.size === 1 ? "tipo" : "tipos"} × ${S.regiones.size} ${S.regiones.size === 1 ? p.region.toLowerCase().replace(/s$/, "") : p.region.toLowerCase()} en ${p.nombre}${ya ? `. ${ya} ya ${ya === 1 ? "está hecha o en la cola" : "están hechas o en la cola"} y no se repite${ya === 1 ? "" : "n"}` : ""}.`;
   const eur = n => (n < 0 ? "−" : "") + String(Math.round(Math.abs(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €";
   const anuncios = Math.max(0, Number(String($("#fAnuncios").value).replace(/\D/g, "")) || 0);
-  const calc = nuevas.map(x => { const l = leadDe(S.pais, x.sector); const coste = l && central(l.coste_captar), precio = l && (central(l.precio_exclusivo) ?? central(l.precio_lead));
+  // el coste de captar de los analistas no es fiable (inventado o de blogs): se usa el tuyo, salvo dato real
+  const tuCoste = Math.max(1, Number(String($("#fCoste").value).replace(/\D/g, "")) || 20);
+  const calc = nuevas.map(x => { const l = leadDe(S.pais, x.sector); const coste = l && (l.coste_captar?.fiable === false ? tuCoste : central(l.coste_captar)), precio = l && (central(l.precio_exclusivo) ?? central(l.precio_lead));
     if (!coste || !precio) return null; const contactos = anuncios / coste; return { contactos, beneficio: contactos * precio - anuncios, x }; }).filter(Boolean);
   const totC = calc.reduce((a, c) => a + c.contactos, 0), totB = calc.reduce((a, c) => a + c.beneficio, 0), perd = calc.filter(c => c.beneficio < 0).length;
   $("#rDinero").innerHTML = calc.length ? `
     <div><b>${eur(anuncios * calc.length)}/mes</b><span>de anuncios en ${calc.length} ${calc.length === 1 ? "web" : "webs"}</span></div>
     <div><b>${Math.round(totC)}</b><span>contactos al mes para vender</span></div>
     <div><b style="color:var(${totB >= 0 ? "--ok" : "--bad"})">${eur(totB)}/mes</b><span>${totB >= 0 ? "de ganancia" : "de pérdida"} vendiéndolos todos</span></div>
-    <p class="ayuda" style="grid-column:1/-1">Estimación con los precios de los analistas: lo que paga un profesional por un contacto exclusivo menos lo que cuesta conseguirlo en Google. ${perd ? `${perd} de ${calc.length} saldrían en pérdidas <b>según las estimaciones</b>, que no están comprobadas: en electrodomésticos decían lo mismo y el dato real de Juan es +15 € por contacto. ` : ""}Las cifras con * son estimadas: antes de gastar en anuncios, compruébalas con datos reales o vendiendo los primeros 20-30 contactos.</p>` : (nuevas.length ? `<p class="ayuda" style="grid-column:1/-1">Todavía no hay precios de contactos para estos negocios en ${esc(p.nombre)}.</p>` : "");
+    <p class="ayuda" style="grid-column:1/-1">Cuenta: lo que paga un profesional por un contacto exclusivo (estimado por los analistas, a confirmar vendiendo los primeros) menos lo que te cuesta a ti conseguirlo (${eur(tuCoste)}, el dato que pones arriba; en electrodomésticos tu dato real es 20 €). ${perd ? `${perd} de ${calc.length} saldrían en pérdidas con ese coste. ` : ""}Antes de gastar en anuncios, vende los primeros 20-30 contactos para comprobar el precio.</p>` : (nuevas.length ? `<p class="ayuda" style="grid-column:1/-1">Todavía no hay precios de contactos para estos negocios en ${esc(p.nombre)}.</p>` : "");
   const avisos = [];
   const noConv = [...S.sectores].filter(id => motivoNo(S.pais, id));
   if (noConv.length) avisos.push(["a-bad", `No conviene: ${noConv.map(id => `${nombreSector(id)} (${motivoNo(S.pais, id).toLowerCase()})`).join("; ")}. Puedes pedirlas igual.`]);
@@ -441,6 +444,7 @@ function pintarResumen() {
 }
 ["#fFotos"].forEach(s => $(s).addEventListener("change", pintarResumen));
 $("#fAnuncios").addEventListener("input", pintarResumen);
+$("#fCoste").addEventListener("input", pintarResumen);
 const MEJORES = () => MEJORES_DE(S.pais);
 const ATAJOS = [
   ["Andalucía · los mejores", () => { S.pais = "espana"; S.regiones = new Set(PAISES.espana.grupos["Andalucía"]); S.sectores = MEJORES(); }],

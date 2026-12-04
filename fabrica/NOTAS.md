@@ -106,3 +106,8 @@ Una herramienta para crear, para cualquier negocio, una web como Reparo y Herenc
   - Foto de audición y versión en inglés de las páginas legales.
 - Vista previa privada de Arizona (03-12-2026): https://claude.ai/artifact/VUf3kx3upWme4jwxgtvvts · pruebas: c1 7,13 → c2 8,38, sin datos falsos. Encargo del panel marcado «hecha».
 - Panel (04-12-2026): botón «▶ Montar ahora» en las webs en cola y en las pausadas (las pausadas salen también en «Pendientes"). Pone la web la primera y manda un comentario a Claude (capacidad `comments`, sendToClaude) que despierta esta sesión. Si no puede avisar, dice que se escriba «sigue con la cola» en el chat. Al recibir ese comentario: hacer esa web siguiendo «CÓMO TRABAJAR LA COLA».
+- 04-12-2026: ranking de contactos sin costes inventados. Juan detectó otro dato imposible (placas en California: «4 $» de margen). Causa: el coste de captar de los analistas era inventado (109 de 220 sectores sin fuente) o de blogs genéricos (en electrodomésticos resultó falso). Arreglo general:
+  - La nota de contactos pesa lo que paga el profesional por contacto exclusivo (40 %) más volumen, venta y ley.
+  - No hay margen salvo con datos reales.
+  - El panel calcula con «lo que te cuesta a ti cada contacto» (por defecto 20 €, el dato real de Juan).
+  - Placas en EE. UU.: el profesional paga unos 95-150 $ por contacto exclusivo (fuente: leadgen-economy; a confirmar). Nota 6,9.

@@ -53,24 +53,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -10,
-    "max": 65
-   },
-   "margen_central_eur": 27.5,
-   "conversion_equilibrio_pct": 2.4,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Pacientes estadounidenses: además de la LFPDPPP, las llamadas a teléfonos de EE. UU. quedan sujetas a la TCPA.",
-   "nota_leads": 5.9,
+   "nota_leads": 5.6,
    "desglose": {
-    "margen_40": 7.2,
     "volumen_20": 5,
     "facilidad_venta_20": 5,
-    "facilidad_legal_20": 5
+    "facilidad_legal_20": 5,
+    "precio_40": 6.4
    },
-   "porque": "Margen central positivo de 28 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥2 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 5/10."
+   "porque": "El profesional paga unos 48 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 18,
@@ -93,24 +91,22 @@
     "eur": "5,9-15,7",
     "estimacion": false,
     "fuente": "https://agenciamarketboost.com/agencia-marketing-digital-mexico",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -4,
-    "max": 24
-   },
-   "margen_central_eur": 10.2,
-   "conversion_equilibrio_pct": 3.9,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 5.6,
+   "nota_leads": 5.2,
    "desglose": {
-    "margen_40": 5.5,
     "volumen_20": 5,
     "facilidad_venta_20": 6,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 4.6
    },
-   "porque": "Margen central positivo de 10 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥4 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+   "porque": "El profesional paga unos 21 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 11,
@@ -133,24 +129,22 @@
     "eur": "4,4-10,8",
     "estimacion": false,
     "fuente": "https://agenciamarketboost.com/agencia-marketing-digital-mexico",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -2,
-    "max": 20
-   },
-   "margen_central_eur": 8.9,
-   "conversion_equilibrio_pct": 8.9,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Datos de salud = datos sensibles: la LFPDPPP 2025 exige consentimiento expreso y por escrito; Cofepris regula la publicidad de servicios de salud.",
-   "nota_leads": 5.5,
+   "nota_leads": 5.0,
    "desglose": {
-    "margen_40": 5.3,
     "volumen_20": 8,
     "facilidad_venta_20": 5,
-    "facilidad_legal_20": 4
+    "facilidad_legal_20": 4,
+    "precio_40": 4.1
    },
-   "porque": "Margen central positivo de 9 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥9 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 4/10."
+   "porque": "El profesional paga unos 16 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 16,
@@ -173,24 +167,22 @@
     "eur": "6,9-17,2",
     "estimacion": false,
     "fuente": "https://agenciamarketboost.com/agencia-marketing-digital-mexico",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -8,
-    "max": 29
-   },
-   "margen_central_eur": 10.4,
-   "conversion_equilibrio_pct": 13.1,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "No hay prohibición federal de pagar por prospectos de abogados, pero sí deber de secreto y códigos de ética de barras/colegios; vender como publicidad.",
-   "nota_leads": 5.4,
+   "nota_leads": 5.1,
    "desglose": {
-    "margen_40": 5.5,
     "volumen_20": 7,
     "facilidad_venta_20": 5,
-    "facilidad_legal_20": 4
+    "facilidad_legal_20": 4,
+    "precio_40": 4.8
    },
-   "porque": "Margen central positivo de 10 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 4/10."
+   "porque": "El profesional paga unos 22 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 2,
@@ -213,24 +205,22 @@
     "eur": "5,9-34,4",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -28,
-    "max": 6
-   },
-   "margen_central_eur": -11.2,
-   "conversion_equilibrio_pct": 12.8,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 5.3,
+   "nota_leads": 5.1,
    "desglose": {
-    "margen_40": 3.2,
     "volumen_20": 8,
     "facilidad_venta_20": 6,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 2.8
    },
-   "porque": "Margen central negativo de -11 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+   "porque": "El profesional paga unos 9 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 5,
@@ -253,24 +243,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -26,
-    "max": 13
-   },
-   "margen_central_eur": -6.5,
-   "conversion_equilibrio_pct": 8.3,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
    "nota_leads": 5.2,
    "desglose": {
-    "margen_40": 3.5,
     "volumen_20": 7,
     "facilidad_venta_20": 6,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 3.6
    },
-   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+   "porque": "El profesional paga unos 14 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 4,
@@ -293,24 +281,22 @@
     "eur": "3,9-29,5",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -25,
-    "max": 7
-   },
-   "margen_central_eur": -9.2,
-   "conversion_equilibrio_pct": 12.5,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 5.1,
+   "nota_leads": 4.8,
    "desglose": {
-    "margen_40": 3.3,
     "volumen_20": 7,
     "facilidad_venta_20": 6,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 2.4
    },
-   "porque": "Margen central negativo de -9 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+   "porque": "El profesional paga unos 8 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 6,
@@ -333,24 +319,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -23,
-    "max": 22
-   },
-   "margen_central_eur": -0.5,
-   "conversion_equilibrio_pct": 5.7,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 5.0,
+   "nota_leads": 5.2,
    "desglose": {
-    "margen_40": 4.0,
     "volumen_20": 5,
     "facilidad_venta_20": 6,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 4.4
    },
-   "porque": "Margen central negativo de -0 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥6 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+   "porque": "El profesional paga unos 20 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 3,
@@ -373,24 +357,22 @@
     "eur": "5,9-34,4",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -28,
-    "max": 6
-   },
-   "margen_central_eur": -11.2,
-   "conversion_equilibrio_pct": 12.8,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 4.9,
+   "nota_leads": 4.7,
    "desglose": {
-    "margen_40": 3.2,
     "volumen_20": 7,
     "facilidad_venta_20": 5,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 2.8
    },
-   "porque": "Margen central negativo de -11 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥13 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+   "porque": "El profesional paga unos 9 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 9,
@@ -413,24 +395,22 @@
     "eur": "5,4-10,7",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -9,
-    "max": -1
-   },
-   "margen_central_eur": -5.0,
-   "conversion_equilibrio_pct": 18.0,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 4.7,
+   "nota_leads": 3.8,
    "desglose": {
-    "margen_40": 3.6,
     "volumen_20": 8,
     "facilidad_venta_20": 2,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.5
    },
-   "porque": "Margen central negativo de -5 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 6/10."
+   "porque": "El profesional paga unos 3 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 7,
@@ -453,24 +433,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -26,
-    "max": 19
-   },
-   "margen_central_eur": -3.5,
-   "conversion_equilibrio_pct": 6.8,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 4.7,
+   "nota_leads": 4.8,
    "desglose": {
-    "margen_40": 3.7,
     "volumen_20": 4,
     "facilidad_venta_20": 6,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 4.1
    },
-   "porque": "Margen central negativo de -4 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+   "porque": "El profesional paga unos 16 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 25,
@@ -493,24 +471,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -31,
-    "max": 6
-   },
-   "margen_central_eur": -12.5,
-   "conversion_equilibrio_pct": 14.9,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 4.6,
+   "nota_leads": 4.4,
    "desglose": {
-    "margen_40": 3.1,
     "volumen_20": 5,
     "facilidad_venta_20": 6,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 2.4
    },
-   "porque": "Margen central negativo de -12 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥15 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+   "porque": "El profesional paga unos 8 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 1,
@@ -533,24 +509,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -31,
-    "max": 4
-   },
-   "margen_central_eur": -13.2,
-   "conversion_equilibrio_pct": 16.6,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 4.6,
+   "nota_leads": 4.2,
    "desglose": {
-    "margen_40": 3.0,
     "volumen_20": 5,
     "facilidad_venta_20": 6,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 2.1
    },
-   "porque": "Margen central negativo de -13 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥17 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+   "porque": "El profesional paga unos 7 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 29,
@@ -573,24 +547,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -26,
-    "max": 13
-   },
-   "margen_central_eur": -6.5,
-   "conversion_equilibrio_pct": 8.3,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
    "nota_leads": 4.6,
    "desglose": {
-    "margen_40": 3.5,
     "volumen_20": 4,
     "facilidad_venta_20": 6,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 3.6
    },
-   "porque": "Margen central negativo de -6 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥8 % de las visitas en contacto para no perder, y la facilidad de venta es 6/10 y la legal 6/10."
+   "porque": "El profesional paga unos 14 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 8,
@@ -613,24 +585,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -31,
-    "max": 4
-   },
-   "margen_central_eur": -13.2,
-   "conversion_equilibrio_pct": 16.6,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 4.4,
+   "nota_leads": 4.0,
    "desglose": {
-    "margen_40": 3.0,
     "volumen_20": 5,
     "facilidad_venta_20": 5,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 2.1
    },
-   "porque": "Margen central negativo de -13 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥17 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+   "porque": "El profesional paga unos 7 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 22,
@@ -653,24 +623,22 @@
     "eur": "3-7,4",
     "estimacion": false,
     "fuente": "https://agenciamarketboost.com/agencia-marketing-digital-mexico",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -4,
-    "max": 6
-   },
-   "margen_central_eur": 0.8,
-   "conversion_equilibrio_pct": 24.5,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 4.4,
+   "nota_leads": 3.6,
    "desglose": {
-    "margen_40": 4.1,
     "volumen_20": 5,
     "facilidad_venta_20": 3,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.9
    },
-   "porque": "Margen central positivo de 1 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥24 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+   "porque": "El profesional paga unos 6 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 10,
@@ -693,24 +661,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -32,
-    "max": 3
-   },
-   "margen_central_eur": -14.8,
-   "conversion_equilibrio_pct": 21.3,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 4.2,
+   "nota_leads": 3.6,
    "desglose": {
-    "margen_40": 2.9,
     "volumen_20": 6,
     "facilidad_venta_20": 3,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.6
    },
-   "porque": "Margen central negativo de -15 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥21 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+   "porque": "El profesional paga unos 5 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 26,
@@ -733,24 +699,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -32,
-    "max": 3
-   },
-   "margen_central_eur": -14.8,
-   "conversion_equilibrio_pct": 21.3,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 4.2,
+   "nota_leads": 3.6,
    "desglose": {
-    "margen_40": 2.9,
     "volumen_20": 5,
     "facilidad_venta_20": 4,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.6
    },
-   "porque": "Margen central negativo de -15 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥21 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 6/10."
+   "porque": "El profesional paga unos 5 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 12,
@@ -773,24 +737,22 @@
     "eur": "3,5-23,6",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -18,
-    "max": 12
-   },
-   "margen_central_eur": -3.0,
-   "conversion_equilibrio_pct": 7.3,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Datos de salud = datos sensibles: la LFPDPPP 2025 exige consentimiento expreso y por escrito; Cofepris regula la publicidad de servicios de salud.",
-   "nota_leads": 4.1,
+   "nota_leads": 3.8,
    "desglose": {
-    "margen_40": 3.8,
     "volumen_20": 5,
     "facilidad_venta_20": 4,
-    "facilidad_legal_20": 4
+    "facilidad_legal_20": 4,
+    "precio_40": 3.1
    },
-   "porque": "Margen central negativo de -3 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥7 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 4/10."
+   "porque": "El profesional paga unos 10 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 27,
@@ -813,24 +775,22 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -39,
-    "max": 8
-   },
-   "margen_central_eur": -15.4,
-   "conversion_equilibrio_pct": 14.0,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Posibles datos sensibles de un tercero: recoger lo mínimo.",
-   "nota_leads": 3.9,
+   "nota_leads": 4.0,
    "desglose": {
-    "margen_40": 2.8,
     "volumen_20": 5,
     "facilidad_venta_20": 4,
-    "facilidad_legal_20": 5
+    "facilidad_legal_20": 5,
+    "precio_40": 3.1
    },
-   "porque": "Margen central negativo de -15 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥14 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 5/10."
+   "porque": "El profesional paga unos 10 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 17,
@@ -853,24 +813,22 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -40,
-    "max": 5
-   },
-   "margen_central_eur": -17.6,
-   "conversion_equilibrio_pct": 17.8,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.9,
+   "nota_leads": 3.8,
    "desglose": {
-    "margen_40": 2.7,
     "volumen_20": 5,
     "facilidad_venta_20": 3,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 2.6
    },
-   "porque": "Margen central negativo de -18 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥18 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+   "porque": "El profesional paga unos 8 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 30,
@@ -893,24 +851,22 @@
     "eur": "4,8-35,2",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -29,
-    "max": 10
-   },
-   "margen_central_eur": -9.5,
-   "conversion_equilibrio_pct": 10.7,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.9,
+   "nota_leads": 3.8,
    "desglose": {
-    "margen_40": 3.3,
     "volumen_20": 2,
     "facilidad_venta_20": 5,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 3.1
    },
-   "porque": "Margen central negativo de -10 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥11 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 6/10."
+   "porque": "El profesional paga unos 10 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 14,
@@ -933,24 +889,22 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -43,
-    "max": -2
-   },
-   "margen_central_eur": -22.9,
-   "conversion_equilibrio_pct": 49.0,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.8,
+   "nota_leads": 3.4,
    "desglose": {
-    "margen_40": 2.4,
     "volumen_20": 7,
     "facilidad_venta_20": 1,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.5
    },
-   "porque": "Margen central negativo de -23 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥49 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 6/10."
+   "porque": "El profesional paga unos 3 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 20,
@@ -973,21 +927,22 @@
     "eur": "5,9-17,2",
     "estimacion": false,
     "fuente": "https://www.focusmedia-agency.com/post/qu%C3%A9-es-un-buen-costo-por-lead-cpl-en-m%C3%A9xico-benchmarks-por-industria-2026",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
    "margen_lead_eur": null,
    "margen_central_eur": null,
    "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.6,
+   "nota_leads": null,
    "desglose": {
     "margen_40": 1,
     "volumen_20": 9,
     "facilidad_venta_20": 1,
     "facilidad_legal_20": 6
    },
-   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+   "porque": "No hay precio de contacto publicado para este sector."
   },
   {
    "id": 34,
@@ -1010,24 +965,22 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -42,
-    "max": 2
-   },
-   "margen_central_eur": -19.9,
-   "conversion_equilibrio_pct": 24.5,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.6,
+   "nota_leads": 3.4,
    "desglose": {
-    "margen_40": 2.5,
     "volumen_20": 4,
     "facilidad_venta_20": 3,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.9
    },
-   "porque": "Margen central negativo de -20 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥24 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+   "porque": "El profesional paga unos 6 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 33,
@@ -1050,21 +1003,22 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
    "margen_lead_eur": null,
    "margen_central_eur": null,
    "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.6,
+   "nota_leads": null,
    "desglose": {
     "margen_40": 1,
     "volumen_20": 9,
     "facilidad_venta_20": 1,
     "facilidad_legal_20": 6
    },
-   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+   "porque": "No hay precio de contacto publicado para este sector."
   },
   {
    "id": 31,
@@ -1087,24 +1041,22 @@
     "eur": "29-58",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -55,
-    "max": -20
-   },
-   "margen_central_eur": -37.4,
-   "conversion_equilibrio_pct": 48.2,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.5,
+   "nota_leads": 3.6,
    "desglose": {
-    "margen_40": 1.8,
     "volumen_20": 5,
     "facilidad_venta_20": 3,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.9
    },
-   "porque": "Margen central negativo de -37 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥48 % de las visitas en contacto para no perder, y la facilidad de venta es 3/10 y la legal 6/10."
+   "porque": "El profesional paga unos 6 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 28,
@@ -1127,24 +1079,22 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -44,
-    "max": -5
-   },
-   "margen_central_eur": -24.2,
-   "conversion_equilibrio_pct": 89.1,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.5,
+   "nota_leads": 3.2,
    "desglose": {
-    "margen_40": 2.3,
     "volumen_20": 6,
     "facilidad_venta_20": 1,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.5
    },
-   "porque": "Margen central negativo de -24 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥89 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 6/10."
+   "porque": "El profesional paga unos 2 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 24,
@@ -1167,24 +1117,22 @@
     "eur": "43-85",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -82,
-    "max": -31
-   },
-   "margen_central_eur": -56.4,
-   "conversion_equilibrio_pct": 56.8,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Los agentes de seguros necesitan cédula de la CNSF: el generador de leads no debe asesorar ni cotizar.",
-   "nota_leads": 3.3,
+   "nota_leads": 3.8,
    "desglose": {
-    "margen_40": 1.1,
     "volumen_20": 5,
     "facilidad_venta_20": 5,
-    "facilidad_legal_20": 4
+    "facilidad_legal_20": 4,
+    "precio_40": 2.4
    },
-   "porque": "Margen central negativo de -56 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥57 % de las visitas en contacto para no perder, y la facilidad de venta es 5/10 y la legal 4/10."
+   "porque": "El profesional paga unos 8 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 15,
@@ -1207,24 +1155,22 @@
     "eur": "14,8-44,3",
     "estimacion": true,
     "fuente": "https://www.focusmedia-agency.com/post/qu%C3%A9-es-un-buen-costo-por-lead-cpl-en-m%C3%A9xico-benchmarks-por-industria-2026",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -41,
-    "max": -7
-   },
-   "margen_central_eur": -24.3,
-   "conversion_equilibrio_pct": 63.2,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Datos de salud = datos sensibles: la LFPDPPP 2025 exige consentimiento expreso y por escrito; Cofepris regula la publicidad de servicios de salud.",
-   "nota_leads": 3.3,
+   "nota_leads": 3.0,
    "desglose": {
-    "margen_40": 2.3,
     "volumen_20": 6,
     "facilidad_venta_20": 2,
-    "facilidad_legal_20": 4
+    "facilidad_legal_20": 4,
+    "precio_40": 1.6
    },
-   "porque": "Margen central negativo de -24 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥63 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 4/10."
+   "porque": "El profesional paga unos 5 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 19,
@@ -1247,21 +1193,22 @@
     "eur": "9,8-49,2",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
    "margen_lead_eur": null,
    "margen_central_eur": null,
    "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.2,
+   "nota_leads": null,
    "desglose": {
     "margen_40": 1,
     "volumen_20": 7,
     "facilidad_venta_20": 1,
     "facilidad_legal_20": 6
    },
-   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+   "porque": "No hay precio de contacto publicado para este sector."
   },
   {
    "id": 32,
@@ -1284,24 +1231,22 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -39,
-    "max": 11
-   },
-   "margen_central_eur": -13.9,
-   "conversion_equilibrio_pct": 12.3,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Datos de salud = datos sensibles: la LFPDPPP 2025 exige consentimiento expreso y por escrito; Cofepris regula la publicidad de servicios de salud.",
-   "nota_leads": 3.2,
+   "nota_leads": 3.4,
    "desglose": {
-    "margen_40": 3.0,
     "volumen_20": 4,
     "facilidad_venta_20": 2,
-    "facilidad_legal_20": 4
+    "facilidad_legal_20": 4,
+    "precio_40": 3.4
    },
-   "porque": "Margen central negativo de -14 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥12 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 4/10."
+   "porque": "El profesional paga unos 12 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 23,
@@ -1324,24 +1269,22 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -43,
-    "max": -4
-   },
-   "margen_central_eur": -23.6,
-   "conversion_equilibrio_pct": 65.3,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.1,
+   "nota_leads": 2.8,
    "desglose": {
-    "margen_40": 2.4,
     "volumen_20": 4,
     "facilidad_venta_20": 1,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.5
    },
-   "porque": "Margen central negativo de -24 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥65 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 6/10."
+   "porque": "El profesional paga unos 2 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 21,
@@ -1364,24 +1307,22 @@
     "eur": "7-44,9",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -43,
-    "max": -2
-   },
-   "margen_central_eur": -22.9,
-   "conversion_equilibrio_pct": 49.0,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Régimen general: aviso de privacidad con la transferencia y consentimiento del titular (LFPDPPP 2025, art. 35-36).",
-   "nota_leads": 3.0,
+   "nota_leads": 2.6,
    "desglose": {
-    "margen_40": 2.4,
     "volumen_20": 3,
     "facilidad_venta_20": 1,
-    "facilidad_legal_20": 6
+    "facilidad_legal_20": 6,
+    "precio_40": 1.5
    },
-   "porque": "Margen central negativo de -23 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥49 % de las visitas en contacto para no perder, y la facilidad de venta es 1/10 y la legal 6/10."
+   "porque": "El profesional paga unos 3 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 36,
@@ -1404,24 +1345,22 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -42,
-    "max": 2
-   },
-   "margen_central_eur": -19.9,
-   "conversion_equilibrio_pct": 24.5,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Registro Público para Evitar Publicidad (REPEP) de Profeco: no llamar a números inscritos sin consentimiento.",
-   "nota_leads": 3.0,
+   "nota_leads": 2.8,
    "desglose": {
-    "margen_40": 2.5,
     "volumen_20": 2,
     "facilidad_venta_20": 4,
-    "facilidad_legal_20": 4
+    "facilidad_legal_20": 4,
+    "precio_40": 1.9
    },
-   "porque": "Margen central negativo de -20 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥24 % de las visitas en contacto para no perder, y la facilidad de venta es 4/10 y la legal 4/10."
+   "porque": "El profesional paga unos 6 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 13,
@@ -1444,24 +1383,22 @@
     "eur": "22-89",
     "estimacion": true,
     "fuente": "derivado del cpc de este sector",
-    "nota": "coste_contacto del archivo de mercado"
+    "nota": "Genérico de blogs de anuncios; en electrodomésticos resultó falso (real: 20 €). coste_contacto del archivo de mercado",
+    "fiable": false
    },
-   "margen_lead_eur": {
-    "min": -86,
-    "max": -16
-   },
-   "margen_central_eur": -51.1,
-   "conversion_equilibrio_pct": 79.0,
+   "margen_lead_eur": null,
+   "margen_central_eur": null,
+   "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "Datos de salud = datos sensibles: la LFPDPPP 2025 exige consentimiento expreso y por escrito; Cofepris regula la publicidad de servicios de salud.",
-   "nota_leads": 2.9,
+   "nota_leads": 3.0,
    "desglose": {
-    "margen_40": 1.3,
     "volumen_20": 6,
     "facilidad_venta_20": 2,
-    "facilidad_legal_20": 4
+    "facilidad_legal_20": 4,
+    "precio_40": 1.5
    },
-   "porque": "Margen central negativo de -51 € por contacto (precio exclusivo estimado); con anuncios hace falta convertir ≥79 % de las visitas en contacto para no perder, y la facilidad de venta es 2/10 y la legal 4/10."
+   "porque": "El profesional paga unos 4 € por un contacto exclusivo (estimado, a confirmar vendiendo los primeros). El margen depende de lo que te cueste conseguirlo a ti: no se calcula con costes inventados."
   },
   {
    "id": 35,
@@ -1484,24 +1421,25 @@
     "eur": "7-44,8",
     "estimacion": true,
     "fuente": null,
-    "nota": "estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %"
+    "nota": "SIN FUENTE: inventado por el analista. estimación: sin CPC propio; CPC de un sector análogo del país ÷ conversión del 5-10 %",
+    "fiable": false
    },
    "margen_lead_eur": null,
    "margen_central_eur": null,
    "conversion_equilibrio_pct": null,
    "tasa_venta": null,
    "legal": "No aplica.",
-   "nota_leads": 1.4,
+   "nota_leads": null,
    "desglose": {
     "margen_40": 1,
     "volumen_20": 3,
     "facilidad_venta_20": 1,
     "facilidad_legal_20": 1
    },
-   "porque": "No hay profesionales que compren contactos en este sector (pagan comisión por reserva o no compran), así que no hay margen que medir."
+   "porque": "No hay precio de contacto publicado para este sector."
   }
  ],
- "top5": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña. Top 5: turismo dental fronterizo, inmobiliarias (vendedores), clínicas dentales, abogados y fontanería. Habitissimo y Cronoshare México cobran por contacto pero no publican tarifas, así que los precios son estimaciones (≈0,3× España); con CPL de agencia de 4-17 € en dentistas, abogados e inmobiliarias el margen central es de 9-28 €, y en urgencias del hogar es negativo. El turismo dental (pacientes de EE. UU.) es el que mejor paga el contacto, pero las llamadas a teléfonos de EE. UU. quedan sujetas a la TCPA.",
+ "top5": "Ordenado por lo que paga el profesional por contacto (el margen depende de lo que te cueste a ti conseguirlo; solo hay dato real en electrodomésticos de España): Turismo dental fronterizo (Tijuana, Los Algodones) 5.6; Inmobiliarias (captar vendedores) 5.2; Aire acondicionado y calderas 5.2; Reformas 5.2; Abogados 5.1; Fontanería y desatascos 5.1.",
  "fuentes": [
   "https://www.habitissimo.com.mx/premium",
   "https://www.cronoshare.com.mx/cronos",
@@ -1511,5 +1449,6 @@
   "https://uk.trustpilot.com/review/www.bark.com",
   "https://www.leadgen-economy.com/blog/exclusive-vs-shared-leads-comparison/"
  ],
- "aviso": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña."
+ "aviso": "AVISO (30-11-2026): los precios y costes de este análisis son ESTIMACIONES sacadas de blogs y extractos del buscador, no datos comprobados. El único dato real que tenemos (electrodomésticos en España, de Juan: se vende a 35 € y cuesta unos 20 €) desmiente la estimación de coste (20-120 €). No te fíes de los márgenes negativos: hay que validarlos con datos reales o con una prueba pequeña.",
+ "metodo_notas": "03-12-2026: la nota de contactos ya no resta el coste de captar (inventado o de blogs genéricos). Pesa 40 % lo que paga el profesional por contacto exclusivo, 20 % volumen, 20 % facilidad de venta y 20 % facilidad legal. El margen solo se da con datos reales (electrodomésticos en España)."
 }
