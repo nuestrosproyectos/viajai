@@ -56,5 +56,10 @@
  {
   "role": "user",
   "content": "Sí, todo está bien. Está bien que pasen mis datos al instalador."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Miguel Ángel. Solo me falta el código postal de la casa para dejar la solicitud lista; el instalador le llama para confirmar el día y la hora del sábado por la mañana. ¿Me lo dice?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo de verano, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Miguel Ángel. Solo me falta el código postal de la casa para dejar la solicitud lista; el instalador le llama para confirmar el día y la hora del sábado por la mañana. ¿Me lo dice?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo de verano, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
