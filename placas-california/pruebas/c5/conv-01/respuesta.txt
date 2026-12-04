@@ -1,0 +1,3 @@
+Para una casa como la suya, lo habitual es entre doce mil y veintidós mil dólares antes de incentivos; el techo y el tamaño lo cambian mucho. Unas tres de cada cuatro instalaciones nuevas en California llevan batería. ¿Le reservo el estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"380 dólares este verano","techo":"","nombre":"","telefono":"","municipio":"Fontana","idioma":"","franja":"","inicio":"","orientacion":"Con ese recibo, los paneles con batería lo pueden bajar, pero nunca a cero; el estudio lo calcula con sus recibos.","porDecir":"","fase":"proponiendo"}</ficha>
+<mostrar>precios</mostrar>
