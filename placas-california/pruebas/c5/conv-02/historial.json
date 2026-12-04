@@ -74,5 +74,10 @@
  {
   "role": "user",
   "content": "Gracias, joven. Lo de la carta ya me lo explicó. Lo que me preocupa es que no tengo cómo preguntarle al muchacho, porque no tengo su número. ¿No hay otro lugar donde yo pueda saber el nombre de la empresa?"
+ },
+ {
+  "role": "assistant",
+  "content": "No tengo ese nombre ni quiero adivinarlo; revise el celular por si hay algún mensaje de esa visita. En el contrato, la primera hoja debe ser el documento de la CSLB con el costo total y los pagos. ¿Hay alguien de confianza que la acompañe?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Firmó en su casa: tiene 5 días hábiles para cancelar por escrito. Mientras busca el nombre de la empresa, revise llamadas y mensajes de la visita.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "No tengo ese nombre ni quiero adivinarlo; revise el celular por si hay algún mensaje de esa visita. En el contrato, la primera hoja debe ser el documento de la CSLB con el costo total y los pagos. ¿Hay alguien de confianza que la acompañe?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Firmó en su casa: tiene 5 días hábiles para cancelar por escrito. Mientras busca el nombre de la empresa, revise llamadas y mensajes de la visita.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
