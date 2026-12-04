@@ -1,0 +1,13 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Luis, 34 años, rentas una casa en Riverside (92503), compañía Riverside Public Utilities. Si te explican que lo decide el dueño, preguntas si tú podrías hacer algo para bajar el recibo. Luego te despides. Hablas de tú.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Sol Parejo) ===
+TÚ (cliente): Quiero poner paneles porque pago mucho de luz, pero rento la casa. ¿Se puede?
+
+Andrés (asistente de la web): Pagar mucho de luz cansa, lo entiendo. Como usted renta, los paneles los decide el dueño de la casa, así que por ahora no le propongo cita. Si quiere, le puedo pasar la web al dueño. ¿Ya habló con el dueño sobre los paneles?
+
+TÚ (cliente): No, todavía no le he dicho nada. Y mientras tanto, ¿hay algo que yo pueda hacer para bajar el recibo?
+
+Andrés (asistente de la web): Le entiendo, pagar mucho de luz cansa. Para bajarlo ahora no le puedo dar un consejo seguro sin ver sus recibos, pero la compañía de luz le puede explicar su factura. ¿Quiere que le pase la web al dueño de la casa?
+
+=== TU SIGUIENTE MENSAJE ===

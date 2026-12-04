@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Yes, I own it. Is solar still worth it with NEM 3.0? And is there still a tax credit?"
+ },
+ {
+  "role": "assistant",
+  "content": "NEM 3.0 pays little for power sent to the grid, so most people add a battery. PG&E still keeps a fixed charge of about 24 dollars. The 30% federal owner credit ended for 2026 installs. Shall I book your site visit?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo habitual es sumar batería; el crédito federal del 30 % para el dueño terminó para sistemas instalados desde 2026. Para sus impuestos, consulte a su preparador.\",\"porDecir\":\"la batería guarda la luz para la tarde y la noche, cuando la luz es más cara\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>bateria</mostrar>",
+  "original": "NEM 3.0 pays little for power sent to the grid, so most people add a battery. PG&E still keeps a fixed charge of about 24 dollars. The 30% federal owner credit ended for 2026 installs. Shall I book your site visit?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo habitual es sumar batería; el crédito federal del 30 % para el dueño terminó para sistemas instalados desde 2026. Para sus impuestos, consulte a su preparador.\",\"porDecir\":\"la batería guarda la luz para la tarde y la noche, cuando la luz es más cara\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>bateria</mostrar>"
  }
 ]

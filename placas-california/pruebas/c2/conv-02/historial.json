@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "No, no me dieron ningún papel, nada. Solo firmé en la tableta. ¿Cómo hago para cancelar?"
+ },
+ {
+  "role": "assistant",
+  "content": "Puede cancelar por escrito dentro de tres días hábiles desde la firma; si tiene sesenta y cinco años o más, son cinco. Mientras tanto, compruebe la licencia de la empresa en la CSLB. ¿Tiene sesenta y cinco años o más?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Firmó en su casa sin recibir copia: puede cancelar por escrito dentro de tres días hábiles desde la firma (cinco si tiene 65 años o más).\",\"porDecir\":\"pida el registro del vendedor, llamado HIS · pida la Guía de Protección al Consumidor de la CPUC\",\"fase\":\"orientando\"}</ficha>\n<mostrar>estafa</mostrar>",
+  "original": "Puede cancelar por escrito dentro de tres días hábiles desde la firma; si tiene sesenta y cinco años o más, son cinco. Mientras tanto, compruebe la licencia de la empresa en la CSLB. ¿Tiene sesenta y cinco años o más?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Firmó en su casa sin recibir copia: puede cancelar por escrito dentro de tres días hábiles desde la firma (cinco si tiene 65 años o más).\",\"porDecir\":\"pida el registro del vendedor, llamado HIS · pida la Guía de Protección al Consumidor de la CPUC\",\"fase\":\"orientando\"}</ficha>\n<mostrar>estafa</mostrar>"
  }
 ]

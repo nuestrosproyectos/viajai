@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Es un préstamo a 25 años. No me dieron precio de contado. ¿Entonces el precio que me dieron es muy alto?"
+ },
+ {
+  "role": "assistant",
+  "content": "Como orientación, 7 kilovatios de paneles a 2.50 dólares por vatio salen unos 17,500 dólares, y una batería típica de unos 13 kWh, de 13,000 a 16,500. Sin precio de contado no se puede comparar el préstamo: pídalo. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin precio de contado no se puede comparar el préstamo; como orientación, 7 kilovatios de paneles salen unos 17,500 dólares y una batería típica de unos 13 kWh, de 13,000 a 16,500.\",\"porDecir\":\"si la cuota sube cada año y cuántos años dura · garantías por escrito · el instalador colaborador puede dar otra cotización para comparar\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>",
+  "original": "Como orientación, 7 kilovatios de paneles a 2.50 dólares por vatio salen unos 17,500 dólares, y una batería típica de unos 13 kWh, de 13,000 a 16,500. Sin precio de contado no se puede comparar el préstamo: pídalo. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin precio de contado no se puede comparar el préstamo; como orientación, 7 kilovatios de paneles salen unos 17,500 dólares y una batería típica de unos 13 kWh, de 13,000 a 16,500.\",\"porDecir\":\"si la cuota sube cada año y cuántos años dura · garantías por escrito · el instalador colaborador puede dar otra cotización para comparar\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>"
  }
 ]

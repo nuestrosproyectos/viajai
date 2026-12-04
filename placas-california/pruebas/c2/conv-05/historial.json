@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, soy el dueño. ¿Cuánto cuesta más o menos una batería?"
+ },
+ {
+  "role": "assistant",
+  "content": "Como orientación, una batería de unos 13 kWh cuesta de 13,000 a 16,500 dólares instalada. Una batería sola necesita un instalador con licencia C-10 de electricidad, pero uno C-46 la puede poner junto a paneles. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común; una de unos 13 kWh cuesta de 13,000 a 16,500 dólares instalada, orientativo. Con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"el instalador revisa su panel eléctrico y su contrato de facturación actual\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>bateria</mostrar>",
+  "original": "Como orientación, una batería de unos 13 kWh cuesta de 13,000 a 16,500 dólares instalada. Una batería sola necesita un instalador con licencia C-10 de electricidad, pero uno C-46 la puede poner junto a paneles. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común; una de unos 13 kWh cuesta de 13,000 a 16,500 dólares instalada, orientativo. Con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"el instalador revisa su panel eléctrico y su contrato de facturación actual\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>bateria</mostrar>"
  }
 ]
