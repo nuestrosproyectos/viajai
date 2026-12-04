@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Por lo que me cuenta, con CARE y Edison encaja en lo principal, pero no le puedo asegurar que califique: la zona y los ingresos los confirma GRID Alternatives. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Es dueño, tiene CARE y Edison: encaja en lo principal de DAC-SASH, de GRID Alternatives, pero no se puede asegurar que califique.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>situaciones</mostrar>",
   "original": "Por lo que me cuenta, con CARE y Edison encaja en lo principal, pero no le puedo asegurar que califique: la zona y los ingresos los confirma GRID Alternatives. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Es dueño, tiene CARE y Edison: encaja en lo principal de DAC-SASH, de GRID Alternatives, pero no se puede asegurar que califique.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>situaciones</mostrar>"
+ },
+ {
+  "role": "user",
+  "content": "Está bien, voy a llamar a GRID Alternatives. Y sí, también acepto que un instalador me llame para ver los números, mejor por la mañana."
  }
 ]

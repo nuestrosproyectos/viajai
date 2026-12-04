@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Un sistema de cinco a ocho kilovatios cuesta de mercado unos doce a veintidós mil dólares, antes de incentivos, y sube con techo de teja. Por eso casi todos ponen batería, que guarda la luz para la tarde. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un sistema de 5 a 8 kilovatios cuesta de mercado unos 12,000 a 22,000 dólares antes de incentivos; el techo de teja lo sube. El instalador le da la cotización por escrito.\",\"porDecir\":\"con CARE o FERA el cargo fijo baja a doce o seis dólares\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>",
   "original": "Un sistema de cinco a ocho kilovatios cuesta de mercado unos doce a veintidós mil dólares, antes de incentivos, y sube con techo de teja. Por eso casi todos ponen batería, que guarda la luz para la tarde. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un sistema de 5 a 8 kilovatios cuesta de mercado unos 12,000 a 22,000 dólares antes de incentivos; el techo de teja lo sube. El instalador le da la cotización por escrito.\",\"porDecir\":\"con CARE o FERA el cargo fijo baja a doce o seis dólares\",\"fase\":\"proponiendo\"}</ficha>\n<mostrar>precios</mostrar>"
+ },
+ {
+  "role": "user",
+  "content": "Y la batería, ¿cuánto sube eso? ¿De verdad conviene ponerla?"
  }
 ]

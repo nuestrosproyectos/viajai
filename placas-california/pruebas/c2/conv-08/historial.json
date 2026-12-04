@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "No puedo darle un número de ahorro, ni aproximado, porque depende de sus recibos y de su casa. Como son los dueños, conviene que sus papás estén en el estudio, donde el instalador hace los números. ¿Le reservo la cita con ellos?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No se puede decir cuánto ahorrarán: lo calcula el instalador con los recibos de sus papás, y conviene que ellos estén en la cita.\",\"porDecir\":\"que compruebe la licencia en la CSLB y no firme en la primera visita\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "No puedo darle un número de ahorro, ni aproximado, porque depende de sus recibos y de su casa. Como son los dueños, conviene que sus papás estén en el estudio, donde el instalador hace los números. ¿Le reservo la cita con ellos?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No se puede decir cuánto ahorrarán: lo calcula el instalador con los recibos de sus papás, y conviene que ellos estén en la cita.\",\"porDecir\":\"que compruebe la licencia en la CSLB y no firme en la primera visita\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ya, entiendo. Pero oye, mis papás ya están hartos de llamadas. Si reservo la cita, ¿les va a llamar solo un instalador o van a ser varios?"
  }
 ]

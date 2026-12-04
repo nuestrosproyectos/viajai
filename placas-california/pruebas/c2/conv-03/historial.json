@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Le entiendo, pagar mucho de luz cansa. Para bajarlo ahora no le puedo dar un consejo seguro sin ver sus recibos, pero la compañía de luz le puede explicar su factura. ¿Quiere que le pase la web al dueño de la casa?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Dice que paga mucho\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta, los paneles los decide el dueño de la casa; puede pasarle la web al dueño.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
   "original": "Le entiendo, pagar mucho de luz cansa. Para bajarlo ahora no le puedo dar un consejo seguro sin ver sus recibos, pero la compañía de luz le puede explicar su factura. ¿Quiere que le pase la web al dueño de la casa?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Dice que paga mucho\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta, los paneles los decide el dueño de la casa; puede pasarle la web al dueño.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ok, gracias. Le paso la web al dueño yo mismo. Hasta luego."
  }
 ]
