@@ -1,0 +1,2 @@
+Con gusto. Cuando hable con el dueño, llévele el nombre de la compañía y lo que paga, unos 170 dólares al mes; es él quien decide si pone paneles. Que le vaya bien.
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"Otra (Riverside Public Utilities)","recibo":"Unos 170 dólares al mes","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como la casa es rentada, el dueño decide; llévele la compañía municipal y lo que paga al mes.","porDecir":"","fase":"orientando"}</ficha>
