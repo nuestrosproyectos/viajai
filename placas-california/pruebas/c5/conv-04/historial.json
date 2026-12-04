@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Con préstamo el sistema es suyo, pero pida el precio de contado y el interés por escrito. Así ve la comisión escondida y compara con los 32,000. ¿La casa es suya?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con préstamo el sistema es suyo; pida el precio de contado y el interés por escrito para ver la comisión escondida.\",\"porDecir\":\"Si la cuota sube cada año, los años del contrato y qué pasa si vende la casa · Garantías por escrito y si el precio de 32,000 dólares incluye la batería\",\"fase\":\"orientando\"}</ficha>",
   "original": "Con préstamo el sistema es suyo, pero pida el precio de contado y el interés por escrito. Así ve la comisión escondida y compara con los 32,000. ¿La casa es suya?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con préstamo el sistema es suyo; pida el precio de contado y el interés por escrito para ver la comisión escondida.\",\"porDecir\":\"Si la cuota sube cada año, los años del contrato y qué pasa si vende la casa · Garantías por escrito y si el precio de 32,000 dólares incluye la batería\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, la casa es mía, en Chula Vista. ¿Y qué más debo mirar en la cotización para saber si es buen precio?"
  }
 ]
