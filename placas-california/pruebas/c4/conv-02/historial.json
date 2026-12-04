@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Ay, muchas gracias. Pero es que no me dieron ningún papel, no sé ni cómo se llama la empresa. ¿Qué hago entonces?"
+ },
+ {
+  "role": "assistant",
+  "content": "No se preocupe. Sin papeles, anote lo que recuerde: el nombre que le dijo el vendedor y cualquier teléfono que tenga. Si le pidieron dinero, el anticipo no puede pasar de mil dólares o del diez por ciento. ¿Le pidieron algún pago?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anote el nombre que le dijo el vendedor y cualquier teléfono; si le pidieron dinero, el anticipo no puede pasar de 1,000 dólares o del 10 %.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "No se preocupe. Sin papeles, anote lo que recuerde: el nombre que le dijo el vendedor y cualquier teléfono que tenga. Si le pidieron dinero, el anticipo no puede pasar de mil dólares o del diez por ciento. ¿Le pidieron algún pago?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Anote el nombre que le dijo el vendedor y cualquier teléfono; si le pidieron dinero, el anticipo no puede pasar de 1,000 dólares o del 10 %.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

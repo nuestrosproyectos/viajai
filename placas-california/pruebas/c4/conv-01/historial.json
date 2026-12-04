@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Es Edison. ¿Y con batería cuánto sería más o menos?"
+ },
+ {
+  "role": "assistant",
+  "content": "Una batería de unos trece kilovatios hora cuesta de trece mil a dieciséis mil quinientos dólares instalada, aparte de los paneles. Si hay que cambiar el panel eléctrico, el precio sube. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Una batería de unos 13 kWh cuesta de 13,000 a 16,500 dólares aparte de los paneles; el estudio hace los números con sus recibos de Edison.\",\"porDecir\":\"desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta comprarla, por eso la batería guarda la energía para la tarde y la noche\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Una batería de unos trece kilovatios hora cuesta de trece mil a dieciséis mil quinientos dólares instalada, aparte de los paneles. Si hay que cambiar el panel eléctrico, el precio sube. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Una batería de unos 13 kWh cuesta de 13,000 a 16,500 dólares aparte de los paneles; el estudio hace los números con sus recibos de Edison.\",\"porDecir\":\"desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta comprarla, por eso la batería guarda la energía para la tarde y la noche\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

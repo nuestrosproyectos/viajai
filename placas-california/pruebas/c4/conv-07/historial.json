@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Está bien, gracias. Sí, resérveme la cita para que un instalador me llame y vea los números. Mejor por la mañana."
+ },
+ {
+  "role": "assistant",
+  "content": "Con gusto. Con CARE, el cargo fijo ronda los 6 dólares al mes, y los paneles no lo quitan, así que la factura no llega a cero. Para la cita, ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"Casa pequeña\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Con gusto. Con CARE, el cargo fijo ronda los 6 dólares al mes, y los paneles no lo quitan, así que la factura no llega a cero. Para la cita, ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"Casa pequeña\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
