@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Riverside Public Utilities es una compañía municipal, así que tiene reglas propias que confirma el instalador. Eso se lo puede llevar al dueño junto con lo que paga. ¿Cuánto paga de luz al mes, más o menos?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"Otra (Riverside Public Utilities)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como la casa es rentada, los paneles los decide el dueño; Riverside Public Utilities tiene reglas propias que confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
   "original": "Riverside Public Utilities es una compañía municipal, así que tiene reglas propias que confirma el instalador. Eso se lo puede llevar al dueño junto con lo que paga. ¿Cuánto paga de luz al mes, más o menos?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"Otra (Riverside Public Utilities)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como la casa es rentada, los paneles los decide el dueño; Riverside Public Utilities tiene reglas propias que confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Como unos 170 al mes. Ok, entonces le hablo al dueño y le paso la página. Gracias por la ayuda, saludos."
  }
 ]

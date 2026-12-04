@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Sí, solo un instalador con licencia de su zona, y solo si usted dice que sí. Esta web recibe un pago por ese contacto. Los datos son de quien es dueño de la casa, con su acuerdo. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Solo un instalador con licencia de su zona le llamaría, y solo si usted acepta; el ahorro lo calcula el instalador con los recibos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Sí, solo un instalador con licencia de su zona, y solo si usted dice que sí. Esta web recibe un pago por ese contacto. Los datos son de quien es dueño de la casa, con su acuerdo. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Solo un instalador con licencia de su zona le llamaría, y solo si usted acepta; el ahorro lo calcula el instalador con los recibos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ok, eso me deja más tranquilo. Sí, resérvala, que sea un sábado y con mis papás presentes."
  }
 ]
