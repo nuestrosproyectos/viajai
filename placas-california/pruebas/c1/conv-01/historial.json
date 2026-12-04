@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Anotado: le viene mejor un sábado por la mañana, y el instalador le llama para confirmar el día y la hora. Solo usamos su nombre y teléfono para llamarle y organizar la cita de estudio. ¿Me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo de verano, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Anotado: le viene mejor un sábado por la mañana, y el instalador le llama para confirmar el día y la hora. Solo usamos su nombre y teléfono para llamarle y organizar la cita de estudio. ¿Me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo de verano, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Miguel Ángel Torres, mi teléfono es 909 555 0142."
  }
 ]

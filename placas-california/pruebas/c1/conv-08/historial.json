@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, anoto su teléfono y que el sábado estén sus papás presentes. ¿Y cuál es su nombre, para que el instalador sepa con quién hablar?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Conviene que en la cita de estudio estén sus papás, quienes deciden; el instalador calcula el ahorro con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, anoto su teléfono y que el sábado estén sus papás presentes. ¿Y cuál es su nombre, para que el instalador sepa con quién hablar?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Conviene que en la cita de estudio estén sus papás, quienes deciden; el instalador calcula el ahorro con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Daniel, soy el hijo de Jesús. La casa es de mis papás, en Bakersfield, 93307."
  }
 ]
