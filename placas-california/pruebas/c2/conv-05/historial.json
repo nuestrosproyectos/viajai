@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Gracias, anoto su nombre y teléfono. Tenga a mano las facturas de luz de los últimos doce meses, que le sirven al instalador para revisar la batería con sus recibos. ¿Me dice el código postal y la ciudad de la casa?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles desde 2019, agregar una batería es lo más común para los apagones; las reglas propias de DWP las confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, anoto su nombre y teléfono. Tenga a mano las facturas de luz de los últimos doce meses, que le sirven al instalador para revisar la batería con sus recibos. ¿Me dice el código postal y la ciudad de la casa?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles desde 2019, agregar una batería es lo más común para los apagones; las reglas propias de DWP las confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "90033, Boyle Heights, Los Ángeles."
  }
 ]
