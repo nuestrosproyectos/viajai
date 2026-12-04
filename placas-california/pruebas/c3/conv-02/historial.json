@@ -74,5 +74,10 @@
  {
   "role": "user",
   "content": "Sí, joven, ayúdeme a redactar la carta, por favor. Y llamo a la CSLB mañana a ver si me dicen cómo se llamaba la empresa. Gracias por su paciencia conmigo."
+ },
+ {
+  "role": "assistant",
+  "content": "Claro, le ayudo. Escriba: «Cancelo el contrato que firmé ayer en su tableta.» Ponga su nombre, la fecha y su firma, y guarde una copia. ¿Quiere que le diga qué más poner, o ya le basta con esto?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Para cancelar: una carta con su nombre, la fecha y su firma, diciendo que cancela el contrato firmado en la tableta, y una copia guardada.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Claro, le ayudo. Escriba: «Cancelo el contrato que firmé ayer en su tableta.» Ponga su nombre, la fecha y su firma, y guarde una copia. ¿Quiere que le diga qué más poner, o ya le basta con esto?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Para cancelar: una carta con su nombre, la fecha y su firma, diciendo que cancela el contrato firmado en la tableta, y una copia guardada.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
