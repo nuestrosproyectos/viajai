@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Entiendo el susto, tiene tiempo. Escriba que cancela el contrato, con fecha y su firma, dentro de 3 días hábiles, y guarde una copia. Si tiene 65 años o más, son 5 días hábiles.\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó en su casa, puede cancelar por escrito dentro de 3 días hábiles, o 5 si tiene 65 años o más.\",\"porDecir\":\"pida la Guía de Protección al Consumidor de la CPUC · el anticipo no puede pasar de 1,000 dólares o del 10 %\",\"fase\":\"orientando\"}</ficha>",
   "original": "Entiendo el susto, tiene tiempo. Escriba que cancela el contrato, con fecha y su firma, dentro de 3 días hábiles, y guarde una copia. Si tiene 65 años o más, son 5 días hábiles.\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó en su casa, puede cancelar por escrito dentro de 3 días hábiles, o 5 si tiene 65 años o más.\",\"porDecir\":\"pida la Guía de Protección al Consumidor de la CPUC · el anticipo no puede pasar de 1,000 dólares o del 10 %\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Muchas gracias, joven, me deja usted más tranquila. Tengo 71 años, así que entonces son 5 días, ¿verdad?"
  }
 ]

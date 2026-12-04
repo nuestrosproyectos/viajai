@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Es normal no saberlo: pida primero el precio de contado, para ver la comisión escondida del préstamo. Mire si la cuota sube cada año y cuántos años dura el contrato. Le reservo el estudio: el instalador le da la cotización por escrito. ¿Le parece bien?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado para ver la comisión escondida del préstamo; revise si la cuota sube cada año y cuántos años dura el contrato.\",\"porDecir\":\"las garantías por escrito · qué pasa si vende la casa\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Es normal no saberlo: pida primero el precio de contado, para ver la comisión escondida del préstamo. Mire si la cuota sube cada año y cuántos años dura el contrato. Le reservo el estudio: el instalador le da la cotización por escrito. ¿Le parece bien?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado para ver la comisión escondida del préstamo; revise si la cuota sube cada año y cuántos años dura el contrato.\",\"porDecir\":\"las garantías por escrito · qué pasa si vende la casa\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, me parece bien, gracias. Así comparo con otro instalador. Prefiero que me avisen por mensaje de texto, entre semana por la tarde."
  }
 ]
