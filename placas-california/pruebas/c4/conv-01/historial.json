@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Gracias, Miguel Ángel. Otro dato que le sirve: tres de cada cuatro instalaciones nuevas en California llevan batería, porque así se aprovecha la energía del día por la noche. ¿Me dice el código postal de Fontana?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con batería y paneles suele bajar bastante, pero nunca a cero; el estudio lo calcula con sus recibos.\",\"porDecir\":\"las condiciones de exportación se garantizan 9 años\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Miguel Ángel. Otro dato que le sirve: tres de cada cuatro instalaciones nuevas en California llevan batería, porque así se aprovecha la energía del día por la noche. ¿Me dice el código postal de Fontana?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con batería y paneles suele bajar bastante, pero nunca a cero; el estudio lo calcula con sus recibos.\",\"porDecir\":\"las condiciones de exportación se garantizan 9 años\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "92335"
  }
 ]

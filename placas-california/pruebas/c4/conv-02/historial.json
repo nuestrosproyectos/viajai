@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Entiendo el susto. Hoy anote la fecha en que firmó y lo que recuerde de la visita: le servirá si decide cancelar. ¿Quiere que le explique cómo buscar la licencia de una empresa en la CSLB?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó en su casa, puede cancelar por escrito en 3 días hábiles (5 si tiene 65 años o más); sin el nombre de la empresa, anote la fecha de la firma y lo que recuerde.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
   "original": "Entiendo el susto. Hoy anote la fecha en que firmó y lo que recuerde de la visita: le servirá si decide cancelar. ¿Quiere que le explique cómo buscar la licencia de una empresa en la CSLB?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó en su casa, puede cancelar por escrito en 3 días hábiles (5 si tiene 65 años o más); sin el nombre de la empresa, anote la fecha de la firma y lo que recuerde.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, hijo, por favor explíqueme cómo se busca."
  }
 ]

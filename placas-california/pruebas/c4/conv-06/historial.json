@@ -43,5 +43,9 @@
   "role": "assistant",
   "content": "Let me confirm: Jennifer Lopez, phone five five nine, five five five, zero one three one; Fresno, ZIP nine three seven two two; Saturday mornings, and text is best for you. Is all of that right, and is it okay if we share your details with one licensed California solar installer in your area so they can contact you?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Yes, I own it\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno, 93722\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Let me confirm: Jennifer Lopez, phone five five nine, five five five, zero one three one; Fresno, ZIP nine three seven two two; Saturday mornings, and text is best for you. Is all of that right, and is it okay if we share your details with one licensed California solar installer in your area so they can contact you?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Yes, I own it\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno, 93722\",\"idioma\":\"\",\"franja\":\"Saturday morning\",\"inicio\":\"\",\"orientacion\":\"With PG&E, a battery usually helps, and the 30% credit for owners ended, so check with your tax preparer.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Yes, all correct. Go ahead."
  }
 ]
