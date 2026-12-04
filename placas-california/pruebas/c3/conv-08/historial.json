@@ -70,5 +70,9 @@
   "role": "assistant",
   "content": "Perdone, le dije que la volvía a enviar, pero no hace falta: la solicitud ya quedó enviada con su papá Jesús Romero. Repito el teléfono: seis seis uno, cinco cinco cinco, cero uno cinco tres. ¿Necesita algo más?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield (93307)\",\"idioma\":\"\",\"franja\":\"Un sábado por la mañana, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"La solicitud ya quedó enviada; el instalador le llama para confirmar el día y la hora, con sus papás presentes.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perdone, le dije que la volvía a enviar, pero no hace falta: la solicitud ya quedó enviada con su papá Jesús Romero. Repito el teléfono: seis seis uno, cinco cinco cinco, cero uno cinco tres. ¿Necesita algo más?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield (93307)\",\"idioma\":\"\",\"franja\":\"Un sábado por la mañana, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"La solicitud ya quedó enviada; el instalador le llama para confirmar el día y la hora, con sus papás presentes.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ok, el teléfono está bien. Pero en la pantalla sigue sin salir ningún aviso de que se envió, eso me preocupa. ¿Cómo sé que de verdad les llegó?"
  }
 ]
