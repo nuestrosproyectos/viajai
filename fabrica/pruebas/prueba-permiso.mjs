@@ -51,13 +51,14 @@ async function abrir(guion) {
 for (const web of webs) {
   carpeta = join(RAIZ, web);
   const W = JSON.parse(readFileSync(join(carpeta, "agente/web.json"), "utf8"));
+  const TEL = W.pais?.cifras === 10 ? "6025551234" : "612345678";  // número válido del país de la web
   const mal = t => fallos.push(`${web}: ${t}`);
   // 1 y 2: formulario «Que me llamen»
   {
     const { pag, ctx, errores } = await abrir([]);
     if (!(await pag.$("#r-permiso"))) mal("no hay casilla de permiso en «Que me llamen»");
     else {
-      await pag.fill("#r-telefono", "612345678");
+      await pag.fill("#r-telefono", TEL);
       await pag.evaluate(() => document.querySelector("#formRapido").requestSubmit());
       await pag.waitForTimeout(400);
       if (await pag.evaluate(() => window.__guardado.length)) mal("«Que me llamen» se envió SIN marcar la casilla");
@@ -73,7 +74,7 @@ for (const web of webs) {
     await ctx.close();
   }
   // 3: aviso de Andrés sin y con permiso
-  const campos = Object.fromEntries(W.obligatorios.map(c => [c, c === "telefono" ? "612345678" : c === "franja" ? "por la mañana" : "Prueba"]));
+  const campos = Object.fromEntries(W.obligatorios.map(c => [c, c === "telefono" ? TEL : c === "franja" ? "por la mañana" : "Prueba"]));
   const aviso = extra => `Listo.\n<aviso>${JSON.stringify({ tipo: W.tipos[0], ...campos, urgente: false, notas: "", ...extra })}</aviso>`;
   for (const [extra, debe] of [[{}, 0], [{ consiente: false }, 0], [{ consiente: true }, 1]]) {
     const { pag, ctx } = await abrir([aviso(extra)]);
