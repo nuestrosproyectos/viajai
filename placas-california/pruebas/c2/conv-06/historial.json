@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "93722"
+ },
+ {
+  "role": "assistant",
+  "content": "Jennifer Lopez, five five nine, five five five, zero one three one, Fresno, ZIP 93722, Saturday morning, by text. Is that correct, and may we pass your details to one licensed California solar installer in your area? Our site receives a payment for each contact.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno, 93722\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo habitual es sumar batería; el crédito federal del 30 % terminó para sistemas instalados desde 2026. Un instalador con licencia de su zona le da la cotización por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Jennifer Lopez, five five nine, five five five, zero one three one, Fresno, ZIP 93722, Saturday morning, by text. Is that correct, and may we pass your details to one licensed California solar installer in your area? Our site receives a payment for each contact.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno, 93722\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo habitual es sumar batería; el crédito federal del 30 % terminó para sistemas instalados desde 2026. Un instalador con licencia de su zona le da la cotización por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

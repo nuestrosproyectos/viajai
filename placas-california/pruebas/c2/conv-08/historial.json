@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Pon a nombre de mi papá, Jesús Romero. Mi teléfono es 661 555 0153."
+ },
+ {
+  "role": "assistant",
+  "content": "A nombre de Jesús Romero, teléfono seis seis uno, cinco cinco cinco, cero uno cinco tres, en Bakersfield, un sábado con sus papás presentes. ¿Me dice el código postal, y le parece bien que pasemos los datos a un instalador con licencia de su zona?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Un sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Solo llamaría un instalador con licencia de Bakersfield, y solo si sus papás lo autorizan; la web recibe un pago por ese contacto.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "A nombre de Jesús Romero, teléfono seis seis uno, cinco cinco cinco, cero uno cinco tres, en Bakersfield, un sábado con sus papás presentes. ¿Me dice el código postal, y le parece bien que pasemos los datos a un instalador con licencia de su zona?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Un sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Solo llamaría un instalador con licencia de Bakersfield, y solo si sus papás lo autorizan; la web recibe un pago por ese contacto.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
