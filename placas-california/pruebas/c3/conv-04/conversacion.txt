@@ -1,0 +1,33 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Me dieron una cotización de 32,000 dólares por 7 kilovatios con batería, y me dicen que con el crédito del 30 % me sale mucho más barato. ¿Está bien?
+
+ANDRÉS: El crédito del 30 % terminó para sistemas instalados desde 2026; no cuente con él. Pida el precio de paneles y de batería por separado, y compárelo con los 2.50 dólares por vatio de media. ¿Le reservo un estudio con un instalador con licencia?
+<mostrar>precios</mostrar>
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Pida el precio de paneles y de batería por separado; el crédito del 30 % ya no aplica a sistemas instalados desde 2026.","porDecir":"si la cuota sube cada año y cuántos años dura el contrato · las garantías por escrito · qué pasa si vende la casa","fase":"orientando"}</ficha>
+
+CLIENTE: Ay, no sabía que el crédito ya terminó. Lo que me dieron es un préstamo a 25 años y no me dijeron el precio de contado. ¿Qué debo revisar para saber si es buen precio?
+
+ANDRÉS: Es normal no saberlo: pida primero el precio de contado, para ver la comisión escondida del préstamo. Mire si la cuota sube cada año y cuántos años dura el contrato. Le reservo el estudio: el instalador le da la cotización por escrito. ¿Le parece bien?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Pida el precio de contado para ver la comisión escondida del préstamo; revise si la cuota sube cada año y cuántos años dura el contrato.","porDecir":"las garantías por escrito · qué pasa si vende la casa","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, me parece bien, gracias. Así comparo con otro instalador. Prefiero que me avisen por mensaje de texto, entre semana por la tarde.
+
+ANDRÉS: Lo apunto para el instalador: prefiere mensaje de texto entre semana por la tarde. Compare también las garantías, que el instalador le da por escrito en el contrato. ¿La casa es suya, y me dice su nombre y un teléfono?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"Entre semana por la tarde","inicio":"","orientacion":"Pida el precio de contado para ver la comisión escondida del préstamo; revise si la cuota sube cada año y cuántos años dura el contrato.","porDecir":"qué pasa si vende la casa","fase":"datos"}</ficha>
+
+CLIENTE: Sí, la casa es mía. Patricia Ruiz, 619 555 0177.
+
+ANDRÉS: Gracias, Patricia. Y si piensa vender la casa, con préstamo hay que liquidarlo al vender. ¿Me dice su código postal y ciudad, y si entre semana por la tarde le sirve para el estudio?
+<ficha>{"interes":"Revisar una cotización","dueno":"Sí, es mía","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"","idioma":"","franja":"Entre semana por la tarde","inicio":"","orientacion":"Pida el precio de contado para ver la comisión escondida del préstamo; con préstamo, si vende la casa hay que liquidarlo al vender.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Chula Vista, 91910. Sí, entre semana por la tarde me sirve bien.
+
+ANDRÉS: Confirmo: Patricia Ruiz, seis uno nueve, cinco cinco cinco, cero uno siete siete, en Chula Vista, entre semana por la tarde por mensaje de texto. ¿Está todo bien, y le parece bien que pasemos sus datos a un solo instalador con licencia de California de su zona? La web recibe un pago de ese instalador por el contacto.
+<ficha>{"interes":"Revisar una cotización","dueno":"Sí, es mía","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"Chula Vista (91910)","idioma":"","franja":"Entre semana por la tarde","inicio":"","orientacion":"Revise el precio de contado frente al del préstamo y si la cuota sube cada año; el instalador le da la cotización por escrito.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está todo bien, puede pasar mis datos al instalador.
+
+ANDRÉS: Perfecto, Patricia. La solicitud queda enviada: entre semana por la tarde, por mensaje de texto, y el instalador le contacta para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"interes":"Revisar una cotización","dueno":"Sí, es mía","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"Chula Vista (91910)","idioma":"","franja":"Entre semana por la tarde","inicio":"","orientacion":"Pida el precio de contado del préstamo para comparar; el instalador le contacta para confirmar el día y la hora.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Revisar una cotización","dueno":"Sí, es mía","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"Chula Vista (91910)","idioma":"","franja":"Entre semana por la tarde","inicio":"","urgente":false,"notas":"Le ofrecieron una cotización de 32,000 dólares por 7 kW con batería, como préstamo a 25 años, sin precio de contado. Le dijeron que con el crédito del 30 % sale mucho más barato; se le explicó que ese crédito terminó para sistemas instalados desde 2026. La vivienda es suya, en Chula Vista (91910). Prefiere mensaje de texto entre semana por la tarde. Quiere el estudio para comparar con otro instalador.","consiente":true}</aviso>

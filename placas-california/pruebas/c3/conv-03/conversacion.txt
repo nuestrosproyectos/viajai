@@ -1,0 +1,21 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Quiero poner paneles porque pago mucho de luz, pero rento la casa. ¿Se puede?
+
+ANDRÉS: Entiendo, pero los paneles los decide el dueño de la casa, así que aquí no le agendamos cita. Si quiere, puede pasarle la web al dueño para que lo vea con calma. ¿Su dueño ya sabe que quiere paneles?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"Paga mucho de luz","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como renta la casa, los paneles los decide el dueño; puede pasarle la web para que lo vea.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: No, todavía no le he dicho nada. Y mientras tanto, ¿yo podría hacer algo para bajar el recibo?
+
+ANDRÉS: Lo habitual en verano es que el aire acondicionado sea lo que más sube el recibo. Los cambios grandes en la casa los decide el dueño, y otros consejos de ahorro no los tengo confirmados. ¿Cuánto paga de luz al mes, más o menos?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"Paga mucho de luz","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Lo habitual en verano es el aire acondicionado; los cambios grandes en la casa los decide el dueño.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Más o menos 200 en verano. Pero bueno, entonces con lo que me dices no puedo hacer mucho yo, ¿no?
+
+ANDRÉS: Entiendo que quiera hacer algo ya. Lo grande lo decide el dueño, pero usted puede llevarle sus recibos de luz, que el instalador usa para hacer los números. Así el dueño lo ve con datos reales.
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"Más o menos 200 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como renta la casa, lo grande lo decide el dueño; puede llevarle sus recibos de luz para que lo vea con datos reales.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Ah ok, le llevo los recibos al dueño y vemos. Gracias por la ayuda, saludos.
+
+ANDRÉS: Con gusto. Llevarle los recibos al dueño es un buen primer paso, y así lo ve con datos reales. Si más adelante lo necesita, aquí estamos. Que tenga buen día.
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"Más o menos 200 dólares en verano","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como renta la casa, los paneles los decide el dueño; puede llevarle sus recibos de luz y pasarle la web.","porDecir":"","fase":"orientando"}</ficha>
