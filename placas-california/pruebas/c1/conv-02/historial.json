@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Tengo 71 años, mijo."
+ },
+ {
+  "role": "assistant",
+  "content": "Con 71 años, tiene cinco días hábiles para cancelar por escrito. Antes de nada, compruebe la licencia de quien vino en cslb.ca.gov o al 800-321-2752: debe estar activa. ¿Le dijo el nombre de la empresa que vino?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó ayer en la tableta y tiene 71 años, tiene cinco días hábiles para cancelar por escrito; antes, compruebe la licencia.\",\"porDecir\":\"el anticipo no puede pasar de 1,000 dólares ni del 10 %\",\"fase\":\"orientando\"}</ficha>\n<mostrar>estafa</mostrar>",
+  "original": "Con 71 años, tiene cinco días hábiles para cancelar por escrito. Antes de nada, compruebe la licencia de quien vino en cslb.ca.gov o al 800-321-2752: debe estar activa. ¿Le dijo el nombre de la empresa que vino?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó ayer en la tableta y tiene 71 años, tiene cinco días hábiles para cancelar por escrito; antes, compruebe la licencia.\",\"porDecir\":\"el anticipo no puede pasar de 1,000 dólares ni del 10 %\",\"fase\":\"orientando\"}</ficha>\n<mostrar>estafa</mostrar>"
  }
 ]

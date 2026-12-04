@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Edison, creo que es SCE. El techo es de teja, de unos 10 años, y no le da sombra."
+ },
+ {
+  "role": "assistant",
+  "content": "El precio de mercado ronda los 2.50 dólares por vatio: un sistema de 5 a 8 kilovatios suele costar de 12,000 a 22,000 dólares antes de incentivos, y el techo de teja puede subirlo. ¿Le reservo la cita de estudio con un instalador de su zona?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo de verano, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"la batería guarda la luz para la tarde y la noche\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "El precio de mercado ronda los 2.50 dólares por vatio: un sistema de 5 a 8 kilovatios suele costar de 12,000 a 22,000 dólares antes de incentivos, y el techo de teja puede subirlo. ¿Le reservo la cita de estudio con un instalador de su zona?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo de verano, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"la batería guarda la luz para la tarde y la noche\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

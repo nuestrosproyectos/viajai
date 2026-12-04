@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Roberto Mendoza, 323 555 0168."
+ },
+ {
+  "role": "assistant",
+  "content": "El instalador también revisa su panel eléctrico y su contrato de facturación actual. ¿En qué ciudad está la casa y cuál es su código postal?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles ya instalados desde 2019, lo habitual es agregar batería para los apagones; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "El instalador también revisa su panel eléctrico y su contrato de facturación actual. ¿En qué ciudad está la casa y cuál es su código postal?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles ya instalados desde 2019, lo habitual es agregar batería para los apagones; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

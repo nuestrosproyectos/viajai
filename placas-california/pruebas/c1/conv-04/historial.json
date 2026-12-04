@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Patricia Ruiz, 619 555 0177. Mi cotización es solo con préstamo a 25 años, no me dieron precio de contado."
+ },
+ {
+  "role": "assistant",
+  "content": "Con préstamo, pida el precio de contado por escrito. Y mire si la cuota sube cada año y cuántos años dura el contrato. ¿En qué ciudad está la casa, con su código postal, y qué días y horas le vienen bien?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con préstamo a 25 años y sin precio de contado, pida el precio de contado por escrito antes de decidir.\",\"porDecir\":\"las garantías por escrito · si la batería va incluida\",\"fase\":\"datos\"}</ficha>",
+  "original": "Con préstamo, pida el precio de contado por escrito. Y mire si la cuota sube cada año y cuántos años dura el contrato. ¿En qué ciudad está la casa, con su código postal, y qué días y horas le vienen bien?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con préstamo a 25 años y sin precio de contado, pida el precio de contado por escrito antes de decidir.\",\"porDecir\":\"las garantías por escrito · si la batería va incluida\",\"fase\":\"datos\"}</ficha>"
  }
 ]
