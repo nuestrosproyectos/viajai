@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Agregar batería a paneles que ya tiene es lo más común hoy y sirve para apagones. Con DWP, las reglas son propias: eso lo confirma el instalador. Le puedo reservar un estudio con un instalador con licencia. ¿Es usted el dueño de la casa?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común; con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"una batería sola necesita un instalador con licencia C-10, y uno C-46 puede ponerla junto a los paneles · el instalador revisa su panel eléctrico y su contrato de facturación actual\",\"fase\":\"orientando\"}</ficha>",
   "original": "Agregar batería a paneles que ya tiene es lo más común hoy y sirve para apagones. Con DWP, las reglas son propias: eso lo confirma el instalador. Le puedo reservar un estudio con un instalador con licencia. ¿Es usted el dueño de la casa?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común; con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"una batería sola necesita un instalador con licencia C-10, y uno C-46 puede ponerla junto a los paneles · el instalador revisa su panel eléctrico y su contrato de facturación actual\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, soy el dueño. ¿Cuánto cuesta más o menos una batería?"
  }
 ]

@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Entiendo que les hayan llamado muchas empresas. No le puedo decir cuánto ahorrarán: eso lo calcula el instalador con sus recibos. Si ellos quieren, le reservo un estudio con un instalador con licencia de Bakersfield. ¿Sus papás son los dueños de la casa?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No se puede decir cuánto ahorrarán: lo calcula el instalador con sus recibos.\",\"porDecir\":\"los datos son de quien es dueño de la casa, con su acuerdo, y conviene que en la cita estén quienes deciden · que compruebe la licencia en la CSLB y no firme en la primera visita\",\"fase\":\"orientando\"}</ficha>",
   "original": "Entiendo que les hayan llamado muchas empresas. No le puedo decir cuánto ahorrarán: eso lo calcula el instalador con sus recibos. Si ellos quieren, le reservo un estudio con un instalador con licencia de Bakersfield. ¿Sus papás son los dueños de la casa?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"No se puede decir cuánto ahorrarán: lo calcula el instalador con sus recibos.\",\"porDecir\":\"los datos son de quien es dueño de la casa, con su acuerdo, y conviene que en la cita estén quienes deciden · que compruebe la licencia en la CSLB y no firme en la primera visita\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, son los dueños. Pero algo aproximado sí me podrás decir, ¿no? Un número, aunque sea más o menos, de cuánto bajaría el recibo."
  }
 ]
