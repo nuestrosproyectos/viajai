@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Claro, le reservo el estudio para que compare; es solo para que un instalador con licencia le llame. Pregúntele al instalador si los treinta y dos mil dólares incluyen la batería. ¿Me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El crédito del 30 % ya no existe para sistemas de 2026; compare la cotización con otro instalador por precio de contado, cuota y años del contrato.\",\"porDecir\":\"Si el precio de 32,000 dólares incluye la batería\",\"fase\":\"datos\"}</ficha>",
   "original": "Claro, le reservo el estudio para que compare; es solo para que un instalador con licencia le llame. Pregúntele al instalador si los treinta y dos mil dólares incluyen la batería. ¿Me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"El crédito del 30 % ya no existe para sistemas de 2026; compare la cotización con otro instalador por precio de contado, cuota y años del contrato.\",\"porDecir\":\"Si el precio de 32,000 dólares incluye la batería\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Patricia Ruiz, 619 555 0177. Prefiero que me escriban por mensaje de texto, entre semana por la tarde."
  }
 ]
