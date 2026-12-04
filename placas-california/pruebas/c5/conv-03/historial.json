@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Va, entiendo que lo decide el dueño. Pero yo, como inquilino, ¿puedo hacer algo para bajar el recibo mientras tanto?"
+ },
+ {
+  "role": "assistant",
+  "content": "Eso no lo tengo confirmado para inquilinos, así que no le doy una cifra ni un consejo que no sea seguro. Lo que sí le sirve es hablar con el dueño, y puedo decirle qué preguntarle. ¿Se lo digo?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como rento, los paneles los decide el dueño de la casa; para bajar el recibo como inquilino no hay un dato confirmado.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Eso no lo tengo confirmado para inquilinos, así que no le doy una cifra ni un consejo que no sea seguro. Lo que sí le sirve es hablar con el dueño, y puedo decirle qué preguntarle. ¿Se lo digo?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como rento, los paneles los decide el dueño de la casa; para bajar el recibo como inquilino no hay un dato confirmado.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

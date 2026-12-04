@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, es mía. Una casa de una planta en Fontana."
+ },
+ {
+  "role": "assistant",
+  "content": "Qué bien, es suya. Desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta. La batería la guarda para la tarde y la noche. Le reservo el estudio; ¿qué compañía de luz tiene?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares este verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con ese recibo, los paneles con batería lo pueden bajar, pero nunca a cero; el estudio lo calcula con sus recibos.\",\"porDecir\":\"Unas 3 de cada 4 instalaciones nuevas en California la llevan\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Qué bien, es suya. Desde abril de 2023 la luz que sobra se paga muy por debajo de lo que cuesta. La batería la guarda para la tarde y la noche. Le reservo el estudio; ¿qué compañía de luz tiene?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares este verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con ese recibo, los paneles con batería lo pueden bajar, pero nunca a cero; el estudio lo calcula con sus recibos.\",\"porDecir\":\"Unas 3 de cada 4 instalaciones nuevas en California la llevan\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

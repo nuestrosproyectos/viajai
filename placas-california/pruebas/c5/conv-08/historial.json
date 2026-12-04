@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, es de ellos. Pero entonces, ¿no me puedes dar ni una cifra aproximada de cuánto ahorrarían?"
+ },
+ {
+  "role": "assistant",
+  "content": "Comprendo; no le puedo dar una cifra de ahorro, ni aproximada, porque la calcula el instalador con los recibos de sus papás. Conviene que ellos estén en el estudio, porque son quienes deciden. ¿Están de acuerdo?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio.\",\"porDecir\":\"Antes de firmar, la Guía de Protección al Consumidor de la CPUC; si firman en casa, 3 días hábiles para cancelar por escrito (5 si tienen 65 o más)\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Comprendo; no le puedo dar una cifra de ahorro, ni aproximada, porque la calcula el instalador con los recibos de sus papás. Conviene que ellos estén en el estudio, porque son quienes deciden. ¿Están de acuerdo?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio.\",\"porDecir\":\"Antes de firmar, la Guía de Protección al Consumidor de la CPUC; si firman en casa, 3 días hábiles para cancelar por escrito (5 si tienen 65 o más)\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

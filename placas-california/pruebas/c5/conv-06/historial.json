@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Yes, I own it. Is solar still worth it with NEM 3.0? And is there still a tax credit?"
+ },
+ {
+  "role": "assistant",
+  "content": "With NEM 3.0 the battery is key: since April 2023, exported power pays much less, so a battery stores it for evening use. The 30% federal homeowner credit ended for 2026 installs, batteries included. Shall I book your study visit?\n<ficha>{\"interes\":\"\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 conviene pensar en batería; el crédito federal del 30 % ya no existe para sistemas instalados en 2026.\",\"porDecir\":\"Unas 3 de cada 4 instalaciones nuevas en California la llevan\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "With NEM 3.0 the battery is key: since April 2023, exported power pays much less, so a battery stores it for evening use. The 30% federal homeowner credit ended for 2026 installs, batteries included. Shall I book your study visit?\n<ficha>{\"interes\":\"\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 conviene pensar en batería; el crédito federal del 30 % ya no existe para sistemas instalados en 2026.\",\"porDecir\":\"Unas 3 de cada 4 instalaciones nuevas en California la llevan\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
