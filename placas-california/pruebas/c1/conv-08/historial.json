@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Daniel, soy el hijo de Jesús. La casa es de mis papás, en Bakersfield, 93307."
+ },
+ {
+  "role": "assistant",
+  "content": "Daniel, teléfono seis seis uno, cinco cinco cinco, cero uno cinco tres, Bakersfield, 93307, sábado con sus papás presentes. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California de su zona para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Daniel\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Conviene que en la cita de estudio estén sus papás, quienes deciden; el instalador calcula el ahorro con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Daniel, teléfono seis seis uno, cinco cinco cinco, cero uno cinco tres, Bakersfield, 93307, sábado con sus papás presentes. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California de su zona para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Daniel\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, con sus papás presentes\",\"inicio\":\"\",\"orientacion\":\"Conviene que en la cita de estudio estén sus papás, quienes deciden; el instalador calcula el ahorro con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

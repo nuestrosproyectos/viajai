@@ -47,5 +47,10 @@
  {
   "role": "user",
   "content": "Miguel Ángel Torres, mi teléfono es 909 555 0142."
+ },
+ {
+  "role": "assistant",
+  "content": "Miguel Ángel, teléfono nueve cero nueve, cinco cinco cinco, cero uno cuatro dos, Fontana, sábado por la mañana. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de su zona con licencia de California que nos paga por el contacto?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo de verano, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Miguel Ángel, teléfono nueve cero nueve, cinco cinco cinco, cero uno cuatro dos, Fontana, sábado por la mañana. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de su zona con licencia de California que nos paga por el contacto?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison y ese recibo de verano, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
