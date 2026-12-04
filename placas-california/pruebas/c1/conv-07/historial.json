@@ -29,5 +29,10 @@
  {
   "role": "user",
   "content": "Rosa Hernández, 909 555 0189."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Rosa. Anoto su teléfono, nueve cero nueve, cinco cinco cinco, cero uno ocho nueve, y que le llamen por la mañana. Es solo para llamarle y organizar la cita de estudio. ¿En qué ciudad está la casa y cuál es su código postal?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Queda anotada la llamada por la mañana; con CARE y Edison, el instalador confirma si califica para DAC-SASH.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Rosa. Anoto su teléfono, nueve cero nueve, cinco cinco cinco, cero uno ocho nueve, y que le llamen por la mañana. Es solo para llamarle y organizar la cita de estudio. ¿En qué ciudad está la casa y cuál es su código postal?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Queda anotada la llamada por la mañana; con CARE y Edison, el instalador confirma si califica para DAC-SASH.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
