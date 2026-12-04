@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Edison. Oiga, ¿y cuánto cuesta más o menos todo esto?"
+ },
+ {
+  "role": "assistant",
+  "content": "Un sistema de cinco a ocho kilovatios suele costar entre doce y veintidós mil dólares antes de incentivos, y una batería aparte, de trece a dieciséis mil quinientos. El instalador le da el precio por escrito, según el techo. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con la factura de Edison, el estudio hace los números; lo más útil ahora es reservar la cita de estudio.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Un sistema de cinco a ocho kilovatios suele costar entre doce y veintidós mil dólares antes de incentivos, y una batería aparte, de trece a dieciséis mil quinientos. El instalador le da el precio por escrito, según el techo. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con la factura de Edison, el estudio hace los números; lo más útil ahora es reservar la cita de estudio.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

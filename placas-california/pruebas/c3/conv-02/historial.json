@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Muchas gracias, joven, me deja usted más tranquila. Tengo 71 años, así que entonces son 5 días, ¿verdad?"
+ },
+ {
+  "role": "assistant",
+  "content": "Sí, con setenta y uno años son cinco días hábiles para cancelar por escrito. Y pida ya la Guía de Protección al Consumidor de la CPUC, que debía darle antes de firmar. ¿Le queda alguna otra duda sobre el contrato?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó en su casa y tiene 71 años, puede cancelar por escrito dentro de 5 días hábiles; pida la Guía de la CPUC.\",\"porDecir\":\"el anticipo no puede pasar de 1,000 dólares o del 10 %\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Sí, con setenta y uno años son cinco días hábiles para cancelar por escrito. Y pida ya la Guía de Protección al Consumidor de la CPUC, que debía darle antes de firmar. ¿Le queda alguna otra duda sobre el contrato?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó en su casa y tiene 71 años, puede cancelar por escrito dentro de 5 días hábiles; pida la Guía de la CPUC.\",\"porDecir\":\"el anticipo no puede pasar de 1,000 dólares o del 10 %\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

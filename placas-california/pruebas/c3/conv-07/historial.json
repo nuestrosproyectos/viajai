@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Sí, me parece bien, gracias. Si un instalador me puede llamar para ver los números, que sea por la mañana. Soy Rosa Hernández, 909 555 0189."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Rosa. Apunto que le viene mejor por la mañana, y el instalador le llama para confirmar el día y la hora. ¿Cuál es su código postal?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Consulte DAC-SASH con GRID Alternatives, (866) 921-4696; el instalador le llama para confirmar el día y la hora.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Rosa. Apunto que le viene mejor por la mañana, y el instalador le llama para confirmar el día y la hora. ¿Cuál es su código postal?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Consulte DAC-SASH con GRID Alternatives, (866) 921-4696; el instalador le llama para confirmar el día y la hora.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
