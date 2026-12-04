@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Rosa Hernández, nueve cero nueve, cinco cinco cinco, cero uno ocho nueve, por la mañana. ¿Todo bien, me dice su ciudad y código postal, y le parece bien que pasemos sus datos a un instalador con licencia de su zona, que nos paga por el contacto, para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"(909) 555-0189\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, conviene pedir el programa DAC-SASH de GRID Alternatives; el instalador confirma si califica.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Rosa Hernández, nueve cero nueve, cinco cinco cinco, cero uno ocho nueve, por la mañana. ¿Todo bien, me dice su ciudad y código postal, y le parece bien que pasemos sus datos a un instalador con licencia de su zona, que nos paga por el contacto, para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"(909) 555-0189\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, conviene pedir el programa DAC-SASH de GRID Alternatives; el instalador confirma si califica.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien. Es San Bernardino, 92410, y sí, está bien que le pasen mis datos al instalador."
  }
 ]

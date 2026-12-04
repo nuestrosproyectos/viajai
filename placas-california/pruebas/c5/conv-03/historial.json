@@ -25,5 +25,9 @@
   "role": "assistant",
   "content": "Pregúntele al dueño si el sistema será de contado o de arrendamiento, que es pagar una cuota sin ser dueño de los paneles, y si esa cuota sube cada año. ¿Quiere que le diga qué más conviene que revise?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como rento, los paneles los decide el dueño de la casa; conviene preguntarle si el sistema será de contado o de arrendamiento y si la cuota sube cada año.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
   "original": "Pregúntele al dueño si el sistema será de contado o de arrendamiento, que es pagar una cuota sin ser dueño de los paneles, y si esa cuota sube cada año. ¿Quiere que le diga qué más conviene que revise?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como rento, los paneles los decide el dueño de la casa; conviene preguntarle si el sistema será de contado o de arrendamiento y si la cuota sube cada año.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Va, con eso me alcanza por ahora. Gracias por la ayuda, le paso la web al dueño. Saludos."
  }
 ]
