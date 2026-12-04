@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Fontana está en nuestra zona. Casi todos ponen batería porque desde abril de 2023 la luz que sobra se paga muy poco. Le puedo reservar la cita de estudio, y el instalador hace los números con sus recibos. ¿Qué compañía de luz tiene?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como es dueño, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"el precio de mercado ronda los 2.50 dólares por vatio · la batería guarda la luz para la tarde y la noche\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Fontana está en nuestra zona. Casi todos ponen batería porque desde abril de 2023 la luz que sobra se paga muy poco. Le puedo reservar la cita de estudio, y el instalador hace los números con sus recibos. ¿Qué compañía de luz tiene?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como es dueño, le puede convenir el estudio; el instalador hace los números con sus recibos.\",\"porDecir\":\"el precio de mercado ronda los 2.50 dólares por vatio · la batería guarda la luz para la tarde y la noche\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Edison, creo que es SCE. El techo es de teja, de unos 10 años, y no le da sombra."
  }
 ]

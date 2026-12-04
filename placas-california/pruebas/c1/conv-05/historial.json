@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Como ya tiene paneles, la batería la puede poner un instalador con licencia C-46, la de solar; una batería sola pediría la C-10, la eléctrica. ¿Me dice su nombre y un teléfono, solo para llamarle y organizar la cita?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles ya instalados, lo habitual es agregar batería; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"el instalador revisa el panel eléctrico y su contrato de facturación actual\",\"fase\":\"datos\"}</ficha>",
   "original": "Como ya tiene paneles, la batería la puede poner un instalador con licencia C-46, la de solar; una batería sola pediría la C-10, la eléctrica. ¿Me dice su nombre y un teléfono, solo para llamarle y organizar la cita?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Con paneles ya instalados, lo habitual es agregar batería; con DWP, el instalador confirma sus reglas propias.\",\"porDecir\":\"el instalador revisa el panel eléctrico y su contrato de facturación actual\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Roberto Mendoza, 323 555 0168."
  }
 ]

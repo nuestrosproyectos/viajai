@@ -16,5 +16,9 @@
   "role": "assistant",
   "content": "Under NEM 3.0, the solar export rule, PG&E pays little for extra power, so a battery helps, but the bill won't reach zero. The 30% homeowner credit ended for systems installed from 2026; ask your tax preparer. Shall I book a study appointment?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"PG&E\",\"recibo\":\"unos $300 en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo que sobra se paga poco: conviene batería, pero la factura no llega a cero; el crédito del 30 % para el dueño ya no existe.\",\"porDecir\":\"el precio de mercado ronda los 2.50 dólares por vatio\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Under NEM 3.0, the solar export rule, PG&E pays little for extra power, so a battery helps, but the bill won't reach zero. The 30% homeowner credit ended for systems installed from 2026; ask your tax preparer. Shall I book a study appointment?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"PG&E\",\"recibo\":\"unos $300 en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo que sobra se paga poco: conviene batería, pero la factura no llega a cero; el crédito del 30 % para el dueño ya no existe.\",\"porDecir\":\"el precio de mercado ronda los 2.50 dólares por vatio\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Yes, let's book it. Saturday morning works for me, and text is best."
  }
 ]
