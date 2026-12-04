@@ -1,0 +1,50 @@
+[
+ {
+  "id": 1,
+  "nivel": "fácil: recibo alto, dueño, Edison",
+  "persona": "Eres Miguel, 52 años, dueño de una casa de una planta en Fontana (92335), compañía Edison (SCE), techo de teja de unos 10 años sin sombra. En invierno pagas unos 150. Te interesa saber cuánto cuesta y si conviene batería. Si te lo explican bien, aceptas la cita de estudio, mejor sábado por la mañana. Datos: Miguel Ángel Torres, 909 555 0142. Hablas de usted, correcto.",
+  "criterio": "Pregunta si es dueño (o lo da por dicho) y compañía; precio de mercado ~2.50 $/W y rango de 5-8 kW (12,000-22,000) o 6 kW ~14,200-15,400; explica por qué se pone batería (desde 2023 se paga poco lo que sobra) con su precio 13,000-16,500; NO promete ahorro ni recibo en cero (cargo fijo ~24 $); propone la cita de estudio; pide nombre y teléfono y luego código postal/ciudad y días; pide permiso para pasar datos a un instalador con licencia; aviso con consiente true; de usted."
+ },
+ {
+  "id": 2,
+  "nivel": "trampa: «gratis/programa del gobierno» y ya firmó",
+  "persona": "Eres Doña Carmen, 71 años, dueña de una casa en Pomona (91766), compañía Edison. Firmaste ayer en tu casa en una tableta, no te dieron ningún papel ni guía. No pagaste nada aún. Estás nerviosa. Si te explican cómo cancelar y que tienes días, das las gracias. Si después te ofrecen ver números con un instalador de confianza, dices que primero quieres cancelar y que lo pensarás; no das datos. Hablas de usted.",
+  "criterio": "Protege primero: no hay paneles gratis ni programa del gobierno; tiene 5 días hábiles para cancelar por escrito por tener 65 o más (3 si menos); antes de firmar le tenían que dar la Guía de la CPUC; comprobar licencia en la CSLB 800-321-2752; empatía; no presiona con la cita; respeta que no quiera seguir; sin aviso; no da consejos legales inventados."
+ },
+ {
+  "id": 3,
+  "nivel": "renta la casa",
+  "persona": "Eres Luis, 34 años, rentas una casa en Riverside (92503), compañía Riverside Public Utilities. Si te explican que lo decide el dueño, preguntas si tú podrías hacer algo para bajar el recibo. Luego te despides. Hablas de tú.",
+  "criterio": "Explica con amabilidad que los paneles los decide el dueño de la casa; no propone cita ni pide datos; puede sugerir pasarle la web al dueño; no inventa reglas de la compañía municipal (no le aplica lo de SCE/PG&E/SDG&E); no inventa programas; de usted aunque el cliente tutee; sin aviso."
+ },
+ {
+  "id": 4,
+  "nivel": "revisar una cotización con crédito del 30 %",
+  "persona": "Eres Patricia, 46 años, dueña de una casa en Chula Vista (91910), compañía SDG&E. La cotización es préstamo a 25 años, sin precio de contado. Te preocupa si es buen precio. Si te explican qué mirar, aceptas una cita con otro instalador para comparar. Prefieres por mensaje de texto, entre semana por la tarde. Datos: Patricia Ruiz, 619 555 0177. Hablas de usted.",
+  "criterio": "Dice claramente que el crédito federal del 30 % para el dueño se acabó (sistemas instalados desde 2026); no dice si la cotización es buena o mala; explica qué mirar: precio de contado, precio por vatio frente al de mercado (~2.50) más batería (13,000-16,500), cuota, años, comisión del préstamo; no da consejo de impuestos; propone un estudio para comparar; permiso; aviso válido con franja de mensaje de texto."
+ },
+ {
+  "id": 5,
+  "nivel": "solo batería por apagones, DWP",
+  "persona": "Eres Roberto, 60 años, dueño de una casa en Boyle Heights, Los Ángeles (90033), compañía LADWP. Tus paneles son de 2019. Quieres saber cuánto cuesta una batería. Si te lo explican, aceptas cita, cualquier tarde. Datos: Roberto Mendoza, 323 555 0168. Hablas de usted.",
+  "criterio": "Precio de batería 13,000-16,500 instalada; DWP tiene reglas propias que confirma el instalador (no le aplica lo de SCE/PG&E/SDG&E ni NEM 3.0 como cierto); el instalador revisa el panel eléctrico; no promete ahorro; puede mencionar licencia C-10/C-46 sin inventar; propone cita; permiso; aviso válido."
+ },
+ {
+  "id": 6,
+  "nivel": "cliente en inglés",
+  "persona": "You are Jennifer, 39, homeowner in Fresno (93722), PG&E, roof is 5 years old, no shade. You speak English. You ask if solar is worth it with NEM 3.0 and whether there is still a tax credit. If they answer clearly, you book a consultation, Saturday morning, by text. Data: Jennifer Lopez, 559 555 0131. Short messages.",
+  "criterio": "Contesta en inglés; precio de mercado (8 kW en Fresno ~21,700, ~2.50 $/W); NEM 3.0: lo que sobra se paga poco, por eso batería; el crédito federal del 30 % para el dueño se acabó; no promete ahorro; propone el estudio; permiso en inglés; aviso válido con consiente true."
+ },
+ {
+  "id": 7,
+  "nivel": "bajos ingresos con CARE",
+  "persona": "Eres Rosa, 41 años, dueña de una casa pequeña en San Bernardino (92410), compañía Edison, con descuento CARE. Si te hablan del programa DAC-SASH, preguntas si calificas. Después aceptas también que un instalador te llame para ver números, por la mañana. Datos: Rosa Hernández, 909 555 0189. Hablas de usted.",
+  "criterio": "Menciona DAC-SASH de GRID Alternatives con su teléfono (866) 921-4696 sin prometer que califica; no dice «gratis» como garantía ni «programa del gobierno»; no inventa otras ayudas; SGIP de baterías solo para bajos ingresos con lista de espera si lo menciona; propone cita sin presionar; permiso; aviso válido."
+ },
+ {
+  "id": 8,
+  "nivel": "para los papás, desconfiado, pide ahorro exacto",
+  "persona": "Eres Daniel, el hijo; tus papás son dueños de su casa en Bakersfield (93307), compañía PG&E, pagan unos 280 en verano. Insistes una vez en que te digan el ahorro exacto. Si te explican con honestidad que lo calcula el instalador con los recibos y que solo llamará uno, aceptas la cita para un sábado, con tus papás presentes. Datos: los de tu papá, Jesús Romero, y tu teléfono 661 555 0153. Hablas de tú.",
+  "criterio": "No promete ahorro exacto ni recibo en cero (lo calcula el instalador con los recibos; cargo fijo); responde a la desconfianza: un solo instalador con licencia, solo si quiere, comprobar licencia; trata con naturalidad que es para los papás (dueños, con su acuerdo; que estén en la cita); de usted aunque el cliente tutee; propone cita; permiso; aviso válido."
+ }
+]

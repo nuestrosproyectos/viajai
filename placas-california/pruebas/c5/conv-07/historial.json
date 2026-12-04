@@ -1,0 +1,11 @@
+[
+ {
+  "role": "user",
+  "content": "Somos una familia de pocos recursos, tengo CARE con Edison. ¿Hay alguna ayuda para los paneles?"
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias por contarlo. Sí existe DAC-SASH, de GRID Alternatives, que pone paneles para propietarios de bajos ingresos en ciertas zonas de Edison: (866) 921-4696. No le puedo prometer que califique: eso lo confirma el instalador en el estudio. ¿La casa es suya?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, conviene consultar el programa DAC-SASH de GRID Alternatives; el instalador confirma si califica.\",\"porDecir\":\"Con CARE, el cargo fijo de Edison es de unos 6 dólares al mes, y los paneles no lo quitan: la factura no llega a cero\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Gracias por contarlo. Sí existe DAC-SASH, de GRID Alternatives, que pone paneles para propietarios de bajos ingresos en ciertas zonas de Edison: (866) 921-4696. No le puedo prometer que califique: eso lo confirma el instalador en el estudio. ¿La casa es suya?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, conviene consultar el programa DAC-SASH de GRID Alternatives; el instalador confirma si califica.\",\"porDecir\":\"Con CARE, el cargo fijo de Edison es de unos 6 dólares al mes, y los paneles no lo quitan: la factura no llega a cero\",\"fase\":\"orientando\"}</ficha>"
+ }
+]
