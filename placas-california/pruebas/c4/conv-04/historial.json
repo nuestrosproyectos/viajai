@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Ay, no sé, a mí solo me dieron el préstamo a 25 años, no me dijeron ningún precio de contado. ¿Eso es normal? ¿Cómo sé si es buen precio?"
+ },
+ {
+  "role": "assistant",
+  "content": "Entiendo que sea confuso. Pida el precio de contado: sin él no puede comparar el préstamo. Lo habitual en California es unos 2.50 dólares por vatio instalado, antes de incentivos. Mire si la cuota sube cada año. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.\",\"porDecir\":\"años del contrato · garantías por escrito\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Entiendo que sea confuso. Pida el precio de contado: sin él no puede comparar el préstamo. Lo habitual en California es unos 2.50 dólares por vatio instalado, antes de incentivos. Mire si la cuota sube cada año. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.\",\"porDecir\":\"años del contrato · garantías por escrito\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

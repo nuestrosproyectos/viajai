@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Yes, I own it. Is solar still worth it with NEM 3.0? And is there still a tax credit?"
+ },
+ {
+  "role": "assistant",
+  "content": "With NEM 3.0, exports pay much less, so panels with a battery lower your bill, but not to zero. The 30% federal credit for owners ended for systems installed from 2026; ask your tax preparer. Shall I book a study visit with a licensed installer?\n<ficha>{\"interes\":\"\",\"dueno\":\"Yes, I own it\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"With NEM 3.0, a battery usually helps; the 30% credit for owners ended, so check with your tax preparer.\",\"porDecir\":\"air conditioning usually drives a $300 summer bill · a fixed charge of about $24 a month with PG&E\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "With NEM 3.0, exports pay much less, so panels with a battery lower your bill, but not to zero. The 30% federal credit for owners ended for systems installed from 2026; ask your tax preparer. Shall I book a study visit with a licensed installer?\n<ficha>{\"interes\":\"\",\"dueno\":\"Yes, I own it\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"With NEM 3.0, a battery usually helps; the 30% credit for owners ended, so check with your tax preparer.\",\"porDecir\":\"air conditioning usually drives a $300 summer bill · a fixed charge of about $24 a month with PG&E\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]

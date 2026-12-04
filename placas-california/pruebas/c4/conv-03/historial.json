@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "No, todavía no le he dicho nada. Y si no se puede con paneles, ¿yo puedo hacer algo para bajar el recibo?"
+ },
+ {
+  "role": "assistant",
+  "content": "No tengo datos seguros para otras formas de bajar el recibo, y prefiero no adivinarle. Lo que sí puede hacer es hablarlo con el dueño de la casa. Si quiere, vuelva cuando ya lo haya hablado.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta la casa, los paneles los decide el dueño. Para bajar el recibo no tengo datos seguros que darle.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "No tengo datos seguros para otras formas de bajar el recibo, y prefiero no adivinarle. Lo que sí puede hacer es hablarlo con el dueño de la casa. Si quiere, vuelva cuando ya lo haya hablado.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta la casa, los paneles los decide el dueño. Para bajar el recibo no tengo datos seguros que darle.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

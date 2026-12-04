@@ -11,5 +11,10 @@
  {
   "role": "user",
   "content": "Sí, la casa es mía. Es de una planta, en Fontana. ¿Más o menos cuánto cuesta instalar los paneles?"
+ },
+ {
+  "role": "assistant",
+  "content": "Un sistema de 5 a 8 kilovatios suele costar de doce a veintidós mil dólares. Sube con techo de teja. Le reservo la cita de estudio. Con Edison, PG&E o SDG&E queda un cargo fijo de unos 24 dólares. ¿Qué compañía de luz tiene?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un sistema de 5 a 8 kilovatios suele costar de doce a veintidós mil dólares; el estudio hace los números con sus recibos.\",\"porDecir\":\"si hay que cambiar el panel eléctrico, el precio sube\",\"fase\":\"proponiendo\"}</ficha>",
+  "original": "Un sistema de 5 a 8 kilovatios suele costar de doce a veintidós mil dólares. Sube con techo de teja. Le reservo la cita de estudio. Con Edison, PG&E o SDG&E queda un cargo fijo de unos 24 dólares. ¿Qué compañía de luz tiene?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Casa de una planta\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Un sistema de 5 a 8 kilovatios suele costar de doce a veintidós mil dólares; el estudio hace los números con sus recibos.\",\"porDecir\":\"si hay que cambiar el panel eléctrico, el precio sube\",\"fase\":\"proponiendo\"}</ficha>"
  }
 ]
