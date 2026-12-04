@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Thank you, Jennifer. Most new systems here add a battery, because power sent back to the grid pays little, so it stores your evening power. Before I send your request, is the home yours? The study appointment requires it.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"PG&E\",\"recibo\":\"unos $300 en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Sábado por la mañana queda anotado; prefiere mensaje de texto y el instalador le confirma el día y la hora.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Thank you, Jennifer. Most new systems here add a battery, because power sent back to the grid pays little, so it stores your evening power. Before I send your request, is the home yours? The study appointment requires it.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"PG&E\",\"recibo\":\"unos $300 en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Sábado por la mañana queda anotado; prefiere mensaje de texto y el instalador le confirma el día y la hora.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Yes, I own the home."
  }
 ]
