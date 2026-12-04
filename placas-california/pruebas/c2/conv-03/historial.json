@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Ok, gracias. Le paso la web al dueño yo mismo. Hasta luego."
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, que le vaya bien con el dueño. Si vuelve a necesitarnos, nos escribe aquí o llama al (213) 555-0100. Hasta luego.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Dice que paga mucho\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta, los paneles los decide el dueño de la casa; quien escribe le pasará la web al dueño.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Perfecto, que le vaya bien con el dueño. Si vuelve a necesitarnos, nos escribe aquí o llama al (213) 555-0100. Hasta luego.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Rento\",\"compania\":\"\",\"recibo\":\"Dice que paga mucho\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como renta, los paneles los decide el dueño de la casa; quien escribe le pasará la web al dueño.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

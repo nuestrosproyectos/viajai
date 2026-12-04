@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Ok, that helps. Yes, please book it. Saturday morning works best for me."
+ },
+ {
+  "role": "assistant",
+  "content": "Thanks, I'll note Saturday morning. A battery stores your daytime solar for the evening, when power costs more. To book it, may I have your name and a phone number? It's only so an installer can call you to confirm the day and time.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo habitual es sumar batería; el crédito federal del 30 % para el dueño terminó para sistemas instalados desde 2026.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Thanks, I'll note Saturday morning. A battery stores your daytime solar for the evening, when power costs more. To book it, may I have your name and a phone number? It's only so an installer can call you to confirm the day and time.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"PG&E\",\"recibo\":\"unos 300 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con NEM 3.0 lo habitual es sumar batería; el crédito federal del 30 % para el dueño terminó para sistemas instalados desde 2026.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

@@ -1,2 +1,0 @@
-Con gusto. El instalador revisa su panel eléctrico y su contrato de facturación actual. ¿Me dice su nombre y un teléfono? Es solo para que le llamemos y organicemos la cita.
-<ficha>{"interes":"Agregar a lo que ya tengo","dueno":"Sí, es mía","compania":"DWP (Los Ángeles)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"Cualquier tarde","inicio":"","orientacion":"Con paneles desde 2019, agregar una batería es lo más común para los apagones; las reglas propias de DWP las confirma el instalador.","porDecir":"","fase":"datos"}</ficha>

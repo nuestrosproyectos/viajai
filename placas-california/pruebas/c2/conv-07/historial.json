@@ -20,5 +20,10 @@
  {
   "role": "user",
   "content": "Está bien, voy a llamar a GRID Alternatives. Y sí, también acepto que un instalador me llame para ver los números, mejor por la mañana."
+ },
+ {
+  "role": "assistant",
+  "content": "Qué bueno que lo tenga en mente. Anoto que le viene mejor por la mañana. ¿Me dice su nombre y un teléfono? Es solo para que el instalador le llame y organicemos la cita de estudio.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Es dueño y tiene CARE con Edison; puede llamar a GRID Alternatives para DAC-SASH, pero no se puede asegurar que califique.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Qué bueno que lo tenga en mente. Anoto que le viene mejor por la mañana. ¿Me dice su nombre y un teléfono? Es solo para que el instalador le llame y organicemos la cita de estudio.\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Es dueño y tiene CARE con Edison; puede llamar a GRID Alternatives para DAC-SASH, pero no se puede asegurar que califique.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
