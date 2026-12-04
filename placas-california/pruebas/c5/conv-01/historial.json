@@ -61,5 +61,9 @@
   "role": "assistant",
   "content": "Le repito: Miguel Ángel Torres, nueve cero nueve, cinco cinco cinco, cero uno cuatro dos; Fontana, código postal nueve, dos, tres, tres, cinco; el sábado por la mañana. ¿Está todo bien y le parece bien que pasemos sus datos a un instalador con licencia de su zona, que nos paga por el contacto, para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares este verano y unos 150 en invierno\",\"techo\":\"\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana (92335)\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Le repito: Miguel Ángel Torres, nueve cero nueve, cinco cinco cinco, cero uno cuatro dos; Fontana, código postal nueve, dos, tres, tres, cinco; el sábado por la mañana. ¿Está todo bien y le parece bien que pasemos sus datos a un instalador con licencia de su zona, que nos paga por el contacto, para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares este verano y unos 150 en invierno\",\"techo\":\"\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana (92335)\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo está bien. Puede pasar mis datos al instalador."
  }
 ]
