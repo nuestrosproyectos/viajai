@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "No, mijo, no me fijé si salía el nombre, todo era muy rápido. Pero muchas gracias por explicarme, ya me siento más tranquila de saber que tengo cinco días."
+ },
+ {
+  "role": "assistant",
+  "content": "Con calma: cancele por escrito dentro de los cinco días hábiles y guarde una copia. Y si le pidieron dinero, el anticipo no puede pasar de mil dólares ni del 10 % del precio, lo que sea menos. ¿Hay algo más en que le pueda ayudar?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó ayer en la tableta y tiene 71 años, tiene cinco días hábiles para cancelar por escrito; el nombre de la empresa no consta y lo confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
+  "original": "Con calma: cancele por escrito dentro de los cinco días hábiles y guarde una copia. Y si le pidieron dinero, el anticipo no puede pasar de mil dólares ni del 10 % del precio, lo que sea menos. ¿Hay algo más en que le pueda ayudar?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Como firmó ayer en la tableta y tiene 71 años, tiene cinco días hábiles para cancelar por escrito; el nombre de la empresa no consta y lo confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
  }
 ]

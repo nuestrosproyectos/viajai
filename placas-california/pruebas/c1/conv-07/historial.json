@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "San Bernardino, 92410."
+ },
+ {
+  "role": "assistant",
+  "content": "Le confirmo: Rosa Hernández, nueve cero nueve, cinco cinco cinco, cero uno ocho nueve, San Bernardino, 92410, por la mañana. Esta web recibe un pago por el contacto. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de su zona?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Queda pedida la cita de estudio por la mañana; con CARE y Edison, el instalador confirma si califica para DAC-SASH.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Le confirmo: Rosa Hernández, nueve cero nueve, cinco cinco cinco, cero uno ocho nueve, San Bernardino, 92410, por la mañana. Esta web recibe un pago por el contacto. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de su zona?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"San Bernardino\",\"idioma\":\"\",\"franja\":\"Por la mañana\",\"inicio\":\"\",\"orientacion\":\"Queda pedida la cita de estudio por la mañana; con CARE y Edison, el instalador confirma si califica para DAC-SASH.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

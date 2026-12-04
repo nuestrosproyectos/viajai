@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "93722"
+ },
+ {
+  "role": "assistant",
+  "content": "Confirming: Jennifer Lopez, five five nine, five five five, zero one three one, Fresno, nine three seven two two, Saturday mornings by text. This website receives a payment for each contact. Is that right, and may we pass your details to a licensed California solar installer?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"PG&E\",\"recibo\":\"unos $300 en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana, por mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Sábado por la mañana queda anotado; el instalador le llama para confirmar el día y la hora.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Confirming: Jennifer Lopez, five five nine, five five five, zero one three one, Fresno, nine three seven two two, Saturday mornings by text. This website receives a payment for each contact. Is that right, and may we pass your details to a licensed California solar installer?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"PG&E\",\"recibo\":\"unos $300 en verano\",\"techo\":\"\",\"nombre\":\"Jennifer Lopez\",\"telefono\":\"559 555 0131\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana, por mensaje de texto\",\"inicio\":\"\",\"orientacion\":\"Sábado por la mañana queda anotado; el instalador le llama para confirmar el día y la hora.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
