@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Los Ángeles, en Boyle Heights. El código es 90033."
+ },
+ {
+  "role": "assistant",
+  "content": "Le confirmo: Roberto Mendoza, teléfono tres dos tres, cinco cinco cinco, cero uno seis ocho; Boyle Heights, Los Ángeles, código postal nueve cero cero tres tres; cualquier tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"Los Ángeles, Boyle Heights, 90033\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común hoy; con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Le confirmo: Roberto Mendoza, teléfono tres dos tres, cinco cinco cinco, cero uno seis ocho; Boyle Heights, Los Ángeles, código postal nueve cero cero tres tres; cualquier tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?\n<ficha>{\"interes\":\"Agregar a lo que ya tengo\",\"dueno\":\"Sí, es mía\",\"compania\":\"DWP (Los Ángeles)\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Roberto Mendoza\",\"telefono\":\"323 555 0168\",\"municipio\":\"Los Ángeles, Boyle Heights, 90033\",\"idioma\":\"\",\"franja\":\"Cualquier tarde\",\"inicio\":\"\",\"orientacion\":\"Como ya tiene paneles, agregar batería es lo más común hoy; con DWP, las reglas propias las confirma el instalador.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

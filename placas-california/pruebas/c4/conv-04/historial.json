@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Chula Vista, 91910."
+ },
+ {
+  "role": "assistant",
+  "content": "Le confirmo: Patricia Ruiz, teléfono seis uno nueve, cinco cinco cinco, cero uno siete siete, Chula Vista, código postal nueve uno nueve uno cero, por mensaje entre semana por la tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista, 91910\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde, por mensaje\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Le confirmo: Patricia Ruiz, teléfono seis uno nueve, cinco cinco cinco, cero uno siete siete, Chula Vista, código postal nueve uno nueve uno cero, por mensaje entre semana por la tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista, 91910\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde, por mensaje\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de contado y compárelo con lo habitual, unos 2.50 dólares por vatio antes de incentivos; mire si la cuota sube cada año.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

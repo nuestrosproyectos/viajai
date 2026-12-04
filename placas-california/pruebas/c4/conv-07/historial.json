@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "92410. Cualquier día por la mañana me viene bien."
+ },
+ {
+  "role": "assistant",
+  "content": "Le confirmo: Rosa Hernández, teléfono nueve cero nueve, cinco cinco cinco, cero uno ocho nueve; San Bernardino, código postal nueve, dos, cuatro, uno, cero; cualquier día por la mañana. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"Casa pequeña\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"San Bernardino, 92410\",\"idioma\":\"\",\"franja\":\"Cualquier día por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Le confirmo: Rosa Hernández, teléfono nueve cero nueve, cinco cinco cinco, cero uno ocho nueve; San Bernardino, código postal nueve, dos, cuatro, uno, cero; cualquier día por la mañana. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"\",\"techo\":\"Casa pequeña\",\"nombre\":\"Rosa Hernández\",\"telefono\":\"909 555 0189\",\"municipio\":\"San Bernardino, 92410\",\"idioma\":\"\",\"franja\":\"Cualquier día por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con CARE y Edison, podría calificar para DAC-SASH; el instalador lo confirma. La batería con SGIP solo queda para bajos ingresos y con lista de espera.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

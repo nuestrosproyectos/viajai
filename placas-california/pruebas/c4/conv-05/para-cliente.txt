@@ -1,0 +1,25 @@
+=== QUIÉN ERES (solo lo sabes tú) ===
+Eres Roberto, 60 años, dueño de una casa en Boyle Heights, Los Ángeles (90033), compañía LADWP. Tus paneles son de 2019. Quieres saber cuánto cuesta una batería. Si te lo explican, aceptas cita, cualquier tarde. Datos: Roberto Mendoza, 323 555 0168. Hablas de usted.
+
+=== LA CONVERSACIÓN HASTA AHORA (en la web de Sol Parejo) ===
+TÚ (cliente): Ya tengo paneles desde 2019 y quiero una batería por los apagones. Mi luz es del DWP.
+
+Andrés (asistente de la web): Agregar batería a paneles que ya tiene es lo más común hoy, y guarda la luz para los apagones. Con DWP hay reglas propias que confirma el instalador. Le reservo una cita de estudio; antes, ¿la casa es suya?
+
+TÚ (cliente): Sí, la casa es mía. ¿Y más o menos cuánto cuesta una batería?
+
+Andrés (asistente de la web): Una batería de unos 13 kWh suele costar de trece mil a dieciséis mil quinientos dólares, aparte de los paneles. Como ya tiene paneles, un instalador con licencia de solar, la C-46, puede ponerla junto a ellos. ¿Le reservo la cita de estudio?
+
+TÚ (cliente): Sí, está bien, resérvemela. Puedo cualquier tarde.
+
+Andrés (asistente de la web): Con gusto. El instalador revisa su panel eléctrico y su contrato de facturación actual. Para llamarle y organizar la cita, ¿me dice su nombre y un teléfono?
+
+TÚ (cliente): Roberto Mendoza, 323 555 0168.
+
+Andrés (asistente de la web): Gracias, Roberto. Para que el instalador de su zona le llame, ¿en qué ciudad está la casa y cuál es su código postal?
+
+TÚ (cliente): Los Ángeles, en Boyle Heights. El código es 90033.
+
+Andrés (asistente de la web): Le confirmo: Roberto Mendoza, teléfono tres dos tres, cinco cinco cinco, cero uno seis ocho; Boyle Heights, Los Ángeles, código postal nueve cero cero tres tres; cualquier tarde. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?
+
+=== TU SIGUIENTE MENSAJE ===

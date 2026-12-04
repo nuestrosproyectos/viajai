@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "93307. La hora me da igual, la que mejor le venga al instalador, mientras estén mis papás."
+ },
+ {
+  "role": "assistant",
+  "content": "Le confirmo: Jesús Romero, teléfono seis seis uno, cinco cinco cinco, cero uno cinco tres; Bakersfield, código postal nueve, tres, tres, cero, siete; sábado, a cualquier hora. ¿Está todo bien, y su papá está de acuerdo en que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield, 93307\",\"idioma\":\"\",\"franja\":\"Sábado, cualquier hora\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos; conviene comprobar la licencia y no firmar en la primera visita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Le confirmo: Jesús Romero, teléfono seis seis uno, cinco cinco cinco, cero uno cinco tres; Bakersfield, código postal nueve, tres, tres, cero, siete; sábado, a cualquier hora. ¿Está todo bien, y su papá está de acuerdo en que pasemos sus datos a un instalador de paneles solares con licencia de California (CSLB) de su zona para que le llame?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"unos 280 dólares en verano\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield, 93307\",\"idioma\":\"\",\"franja\":\"Sábado, cualquier hora\",\"inicio\":\"\",\"orientacion\":\"El ahorro exacto lo calcula el instalador con los recibos; conviene comprobar la licencia y no firmar en la primera visita.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
