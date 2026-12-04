@@ -1,2 +1,0 @@
-Entiendo, pero los paneles los decide el dueño de la casa, así que aquí no le agendamos cita. Si quiere, puede pasarle la web al dueño para que lo vea con calma. ¿Su dueño ya sabe que quiere paneles?
-<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"Paga mucho de luz","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como renta la casa, los paneles los decide el dueño; puede pasarle la web para que lo vea.","porDecir":"","fase":"orientando"}</ficha>

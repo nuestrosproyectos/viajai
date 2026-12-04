@@ -2,5 +2,10 @@
  {
   "role": "user",
   "content": "Hi, how much do solar panels cost in Fresno? My bill is about $300 in summer with PG&E."
+ },
+ {
+  "role": "assistant",
+  "content": "In Fresno, an 8 kW system is roughly $21,700 before incentives. Tile roofs, two stories or a panel upgrade push the price up. A licensed installer checks your bills and roof at the study. Do you own the home?\n<mostrar>precios</mostrar>\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"For an 8 kW system in Fresno, roughly $21,700 before incentives; the final price depends on the roof and the panel.\",\"porDecir\":\"with PG&E, a fixed charge of about $24 a month stays even with solar · a battery keeps extra sun for the evening and night\",\"fase\":\"orientando\"}</ficha>",
+  "original": "In Fresno, an 8 kW system is roughly $21,700 before incentives. Tile roofs, two stories or a panel upgrade push the price up. A licensed installer checks your bills and roof at the study. Do you own the home?\n<mostrar>precios</mostrar>\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"PG&E\",\"recibo\":\"about $300 in summer\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fresno\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"For an 8 kW system in Fresno, roughly $21,700 before incentives; the final price depends on the roof and the panel.\",\"porDecir\":\"with PG&E, a fixed charge of about $24 a month stays even with solar · a battery keeps extra sun for the evening and night\",\"fase\":\"orientando\"}</ficha>"
  }
 ]
