@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "El crédito del 30 % terminó para sistemas instalados desde 2026; no cuente con él. Pida el precio de paneles y de batería por separado, y compárelo con los 2.50 dólares por vatio de media. ¿Le reservo un estudio con un instalador con licencia?\n<mostrar>precios</mostrar>\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de paneles y de batería por separado; el crédito del 30 % ya no aplica a sistemas instalados desde 2026.\",\"porDecir\":\"si la cuota sube cada año y cuántos años dura el contrato · las garantías por escrito · qué pasa si vende la casa\",\"fase\":\"orientando\"}</ficha>",
   "original": "El crédito del 30 % terminó para sistemas instalados desde 2026; no cuente con él. Pida el precio de paneles y de batería por separado, y compárelo con los 2.50 dólares por vatio de media. ¿Le reservo un estudio con un instalador con licencia?\n<mostrar>precios</mostrar>\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Pida el precio de paneles y de batería por separado; el crédito del 30 % ya no aplica a sistemas instalados desde 2026.\",\"porDecir\":\"si la cuota sube cada año y cuántos años dura el contrato · las garantías por escrito · qué pasa si vende la casa\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Ay, no sabía que el crédito ya terminó. Lo que me dieron es un préstamo a 25 años y no me dijeron el precio de contado. ¿Qué debo revisar para saber si es buen precio?"
  }
 ]

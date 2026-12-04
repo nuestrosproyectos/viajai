@@ -7,5 +7,9 @@
   "role": "assistant",
   "content": "Con 380 dólares en verano, lo habitual es el aire acondicionado. Con paneles y batería baja bastante, aunque nunca a cero: queda un cargo fijo de unos veinticuatro dólares al mes. Un instalador con licencia hace el estudio con sus recibos. ¿La casa es suya?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con un recibo tan alto en verano, los paneles con batería suelen bajarlo bastante, pero no a cero; el estudio hace los números con sus recibos.\",\"porDecir\":\"la batería guarda lo que sobra de día para la tarde y la noche, cuando la luz es más cara\",\"fase\":\"orientando\"}</ficha>",
   "original": "Con 380 dólares en verano, lo habitual es el aire acondicionado. Con paneles y batería baja bastante, aunque nunca a cero: queda un cargo fijo de unos veinticuatro dólares al mes. Un instalador con licencia hace el estudio con sus recibos. ¿La casa es suya?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"380 dólares en verano\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Con un recibo tan alto en verano, los paneles con batería suelen bajarlo bastante, pero no a cero; el estudio hace los números con sus recibos.\",\"porDecir\":\"la batería guarda lo que sobra de día para la tarde y la noche, cuando la luz es más cara\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, es mía. Casa de una planta en Fontana."
  }
 ]
