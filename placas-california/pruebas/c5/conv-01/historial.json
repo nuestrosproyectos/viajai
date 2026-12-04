@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Gracias, Miguel Ángel. Ya tengo su nombre y su teléfono, y el sábado por la mañana queda apuntado. ¿Me dice el código postal de Fontana?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares este verano y unos 150 en invierno\",\"techo\":\"\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Gracias, Miguel Ángel. Ya tengo su nombre y su teléfono, y el sábado por la mañana queda apuntado. ¿Me dice el código postal de Fontana?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares este verano y unos 150 en invierno\",\"techo\":\"\",\"nombre\":\"Miguel Ángel Torres\",\"telefono\":\"909 555 0142\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "92335."
  }
 ]

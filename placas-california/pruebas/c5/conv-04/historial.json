@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Patricia Ruiz, seis uno nueve, cinco cinco cinco, cero uno siete siete; código postal nueve, uno, nueve, uno, cero, en Chula Vista; por mensaje, entre semana por la tarde. ¿Está todo bien? ¿Le parece bien que pasemos sus datos a un instalador de su zona, que nos paga por el contacto, para que le escriba?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Mire si la cuota sube cada año, los años del contrato y qué pasa si vende la casa; compare el precio por vatio y pida las garantías por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Patricia Ruiz, seis uno nueve, cinco cinco cinco, cero uno siete siete; código postal nueve, uno, nueve, uno, cero, en Chula Vista; por mensaje, entre semana por la tarde. ¿Está todo bien? ¿Le parece bien que pasemos sus datos a un instalador de su zona, que nos paga por el contacto, para que le escriba?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Mire si la cuota sube cada año, los años del contrato y qué pasa si vende la casa; compare el precio por vatio y pida las garantías por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo está bien. Me parece bien que le pasen mis datos al instalador."
  }
 ]

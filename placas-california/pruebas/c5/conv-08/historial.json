@@ -52,5 +52,9 @@
   "role": "assistant",
   "content": "Jesús Romero, seis seis uno, cinco cinco cinco, cero uno cinco tres; código postal nueve, tres, tres, cero, siete, en Bakersfield; un sábado. ¿Está todo bien? ¿Le parece bien que pasemos sus datos a un instalador de su zona, que nos paga por el contacto, para que le llame?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, cuando estén todos\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Jesús Romero, seis seis uno, cinco cinco cinco, cero uno cinco tres; código postal nueve, tres, tres, cero, siete, en Bakersfield; un sábado. ¿Está todo bien? ¿Le parece bien que pasemos sus datos a un instalador de su zona, que nos paga por el contacto, para que le llame?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, cuando estén todos\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Sí, todo bien. Pueden pasar los datos al instalador, que me llame a mí a ese número."
  }
 ]
