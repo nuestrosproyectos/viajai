@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Una batería de casa cuesta, orientativamente, de trece mil a dieciséis mil quinientos dólares, aparte de los paneles. Guarda la luz del día para la tarde y la noche, cuando sale más cara, así que depende de sus recibos. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La batería guarda la luz para la tarde y la noche; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>",
   "original": "Una batería de casa cuesta, orientativamente, de trece mil a dieciséis mil quinientos dólares, aparte de los paneles. Guarda la luz del día para la tarde y la noche, cuando sale más cara, así que depende de sus recibos. ¿Le reservo la cita de estudio?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares en verano\",\"techo\":\"Teja, unos 10 años, sin sombra\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"La batería guarda la luz para la tarde y la noche; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"proponiendo\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Bueno, ya me quedó más claro. Sí, resérveme la cita de estudio, si se puede un sábado por la mañana."
  }
 ]

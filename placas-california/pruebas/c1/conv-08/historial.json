@@ -34,5 +34,9 @@
   "role": "assistant",
   "content": "Perfecto, anoto un sábado con sus papás presentes. Para que un instalador le llame y organice la cita de estudio, ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado\",\"inicio\":\"\",\"orientacion\":\"Conviene que en la cita de estudio estén sus papás, quienes deciden; el instalador calcula el ahorro con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
   "original": "Perfecto, anoto un sábado con sus papás presentes. Para que un instalador le llame y organice la cita de estudio, ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado\",\"inicio\":\"\",\"orientacion\":\"Conviene que en la cita de estudio estén sus papás, quienes deciden; el instalador calcula el ahorro con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Jesús Romero, que es mi papá, el dueño. El teléfono es el mío: 661 555 0153."
  }
 ]
