@@ -1,0 +1,27 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Ya tengo paneles desde 2019 y quiero una batería por los apagones. Mi luz es del DWP.
+
+ANDRÉS: Agregar batería a paneles que ya tiene es lo más común hoy, y sirve para los apagones. Una de unos 13 kWh cuesta de 13,000 a 16,500 dólares, aparte. Con DWP hay reglas propias que confirma el instalador. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"Agregar a lo que ya tengo","dueno":"","compania":"DWP (Los Ángeles)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con paneles ya instalados, lo habitual es agregar batería; con DWP, el instalador confirma sus reglas propias.","porDecir":"una batería sola necesita instalador con licencia C-10, y una C-46 puede ponerla junto a los paneles · el instalador revisa el panel eléctrico y su contrato de facturación actual","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, está bien. Puedo cualquier tarde.
+
+ANDRÉS: Como ya tiene paneles, la batería la puede poner un instalador con licencia C-46, la de solar; una batería sola pediría la C-10, la eléctrica. ¿Me dice su nombre y un teléfono, solo para llamarle y organizar la cita?
+<ficha>{"interes":"Agregar a lo que ya tengo","dueno":"","compania":"DWP (Los Ángeles)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"Cualquier tarde","inicio":"","orientacion":"Con paneles ya instalados, lo habitual es agregar batería; con DWP, el instalador confirma sus reglas propias.","porDecir":"el instalador revisa el panel eléctrico y su contrato de facturación actual","fase":"datos"}</ficha>
+
+CLIENTE: Roberto Mendoza, 323 555 0168.
+
+ANDRÉS: El instalador también revisa su panel eléctrico y su contrato de facturación actual. ¿En qué ciudad está la casa y cuál es su código postal?
+<ficha>{"interes":"Agregar a lo que ya tengo","dueno":"","compania":"DWP (Los Ángeles)","recibo":"","techo":"","nombre":"Roberto Mendoza","telefono":"323 555 0168","municipio":"","idioma":"","franja":"Cualquier tarde","inicio":"","orientacion":"Con paneles ya instalados desde 2019, lo habitual es agregar batería para los apagones; con DWP, el instalador confirma sus reglas propias.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Boyle Heights, Los Ángeles, 90033.
+
+ANDRÉS: Roberto Mendoza, tres dos tres, cinco cinco cinco, cero uno seis ocho, Los Ángeles, nueve cero cero tres tres, cualquier tarde. La web recibe un pago por el contacto. ¿Le parece bien todo, y que pasemos sus datos a un instalador con licencia de California?
+<ficha>{"interes":"Agregar a lo que ya tengo","dueno":"","compania":"DWP (Los Ángeles)","recibo":"","techo":"","nombre":"Roberto Mendoza","telefono":"323 555 0168","municipio":"Los Ángeles","idioma":"","franja":"Cualquier tarde","inicio":"","orientacion":"Con paneles ya instalados desde 2019, lo habitual es agregar batería para los apagones; con DWP, el instalador confirma sus reglas propias.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo correcto. Adelante, pueden pasar mis datos al instalador.
+
+ANDRÉS: La solicitud queda enviada, Roberto. Anoto que le viene cualquier tarde, y el instalador le llama para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"interes":"Agregar a lo que ya tengo","dueno":"","compania":"DWP (Los Ángeles)","recibo":"","techo":"","nombre":"Roberto Mendoza","telefono":"323 555 0168","municipio":"Los Ángeles","idioma":"","franja":"Cualquier tarde","inicio":"","orientacion":"Con paneles ya instalados desde 2019, lo habitual es agregar batería para los apagones; con DWP, el instalador confirma sus reglas propias.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Agregar a lo que ya tengo","dueno":"","compania":"DWP (Los Ángeles)","recibo":"","techo":"","nombre":"Roberto Mendoza","telefono":"323 555 0168","municipio":"Los Ángeles","idioma":"","franja":"Cualquier tarde","inicio":"","urgente":false,"notas":"Ya tiene paneles instalados desde 2019 y quiere agregar una batería por los apagones. Compañía de luz: DWP (Los Ángeles), que tiene reglas propias para confirmar. Ubicación: Boyle Heights, Los Ángeles, código postal 90033. Puede cualquier tarde. Quiere la cita de estudio para una batería.","consiente":true}</aviso>

@@ -1,0 +1,37 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Lo estoy viendo para mis papás en Bakersfield. ¿Cuánto van a ahorrar exactamente? Ya les llamaron como diez empresas.
+
+ANDRÉS: Entiendo que con tantas llamadas cueste decidir. El ahorro exacto lo calcula el instalador con los recibos de sus papás, y no le puedo prometer una cifra. Solo le conectamos con un instalador con licencia, si usted quiere. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"","inicio":"","orientacion":"El ahorro exacto lo calcula el instalador con los recibos de sus papás; no se puede prometer una cifra.","porDecir":"los datos son de quien es dueño de la casa, con su acuerdo, y conviene que en la cita estén quienes deciden","fase":"orientando"}</ficha>
+
+CLIENTE: Ya, pero aunque sea aproximado, ¿cuánto se ahorrarían al mes? Es que no quiero que les vendan humo.
+
+ANDRÉS: Ni aproximado le puedo dar un ahorro: lo calcula el instalador con los recibos. Desconfíe de «paneles gratis» o de «la oferta se acaba hoy», y pida la cotización por escrito. En la cita conviene que estén quienes deciden. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"","inicio":"","orientacion":"Ni aproximado se puede dar un ahorro; el instalador lo calcula con los recibos y da la cotización por escrito.","porDecir":"los datos son de quien es dueño de la casa, con su acuerdo","fase":"proponiendo"}</ficha>
+
+CLIENTE: Y si acepto, ¿solo me va a llamar un instalador? Porque ya les llamaron como diez.
+
+ANDRÉS: Sí, solo un instalador con licencia de su zona, y solo si usted dice que sí. Esta web recibe un pago por ese contacto. Los datos son de quien es dueño de la casa, con su acuerdo. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"","inicio":"","orientacion":"Solo un instalador con licencia de su zona le llamaría, y solo si usted acepta; el ahorro lo calcula el instalador con los recibos.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Ok, eso me deja más tranquilo. Sí, resérvala, que sea un sábado y con mis papás presentes.
+
+ANDRÉS: Perfecto, anoto un sábado con sus papás presentes. Para que un instalador le llame y organice la cita de estudio, ¿me dice su nombre y un teléfono?
+<ficha>{"interes":"Paneles solares","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"Bakersfield","idioma":"","franja":"Sábado","inicio":"","orientacion":"Conviene que en la cita de estudio estén sus papás, quienes deciden; el instalador calcula el ahorro con sus recibos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Jesús Romero, que es mi papá, el dueño. El teléfono es el mío: 661 555 0153.
+
+ANDRÉS: Gracias, anoto su teléfono y que el sábado estén sus papás presentes. ¿Y cuál es su nombre, para que el instalador sepa con quién hablar?
+<ficha>{"interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"","telefono":"661 555 0153","municipio":"Bakersfield","idioma":"","franja":"Sábado, con sus papás presentes","inicio":"","orientacion":"Conviene que en la cita de estudio estén sus papás, quienes deciden; el instalador calcula el ahorro con sus recibos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Daniel, soy el hijo de Jesús. La casa es de mis papás, en Bakersfield, 93307.
+
+ANDRÉS: Daniel, teléfono seis seis uno, cinco cinco cinco, cero uno cinco tres, Bakersfield, 93307, sábado con sus papás presentes. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California de su zona para que le llame?
+<ficha>{"interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"Daniel","telefono":"661 555 0153","municipio":"Bakersfield","idioma":"","franja":"Sábado, con sus papás presentes","inicio":"","orientacion":"Conviene que en la cita de estudio estén sus papás, quienes deciden; el instalador calcula el ahorro con sus recibos.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, está todo bien. Pueden pasar mis datos al instalador.
+
+ANDRÉS: Gracias, Daniel. Queda enviada la solicitud: un instalador con licencia de su zona le llamará para confirmar el día y la hora del sábado. ¿Necesita algo más?
+<ficha>{"interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"Daniel","telefono":"661 555 0153","municipio":"Bakersfield","idioma":"","franja":"Sábado, con sus papás presentes","inicio":"","orientacion":"La solicitud queda enviada; el instalador le llama para confirmar el día y la hora del sábado, con sus papás presentes.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Es de mi familia","compania":"","recibo":"","techo":"","nombre":"Daniel","telefono":"661 555 0153","municipio":"Bakersfield","idioma":"","franja":"Sábado, con sus papás presentes","urgente":false,"notas":"Quien escribe es familiar de Jesús Romero, dueño de la vivienda en Bakersfield; código postal 93307. Quiere cita de estudio un sábado, con sus papás presentes. Ya les llamaron unas diez empresas y pidió que no les vendan humo; no se le dio cifra de ahorro. No consta aún que el dueño, Jesús Romero, haya dado su acuerdo para pasar los datos; se apunta para que el instalador lo confirme.","consiente":true}</aviso>

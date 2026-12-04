@@ -1,0 +1,27 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Me dieron una cotización de 32,000 dólares por 7 kilovatios con batería, y me dicen que con el crédito del 30 % me sale mucho más barato. ¿Está bien?
+
+ANDRÉS: No le digo si está bien o mal. El crédito del 30 % ya no existe para sistemas instalados desde 2026. Compare el precio por vatio con los 2.50 dólares de media. ¿Le reservo una cita de estudio para otra cotización?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Compare el precio por vatio con los 2.50 dólares de media; el crédito del 30 % ya no existe para sistemas nuevos.","porDecir":"el precio de contado · si la cuota sube cada año y los años del contrato · las garantías por escrito · si la batería va incluida","fase":"orientando"}</ficha>
+
+CLIENTE: Ah, no sabía que el crédito ya no existía. Sí, me interesa comparar con otro instalador.
+
+ANDRÉS: Le reservo la cita de estudio con un instalador de su zona para otra cotización por escrito. Al comparar, fíjese primero en el precio de contado, que suele ser lo más barato por vatio. ¿Me dice su nombre y un teléfono, solo para llamarle?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Para comparar, fíjese primero en el precio de contado; un instalador de su zona le da otra cotización por escrito.","porDecir":"si la cuota sube cada año y los años del contrato · las garantías por escrito · si la batería va incluida","fase":"proponiendo"}</ficha>
+
+CLIENTE: Patricia Ruiz, 619 555 0177. Mi cotización es solo con préstamo a 25 años, no me dieron precio de contado.
+
+ANDRÉS: Con préstamo, pida el precio de contado por escrito. Y mire si la cuota sube cada año y cuántos años dura el contrato. ¿En qué ciudad está la casa, con su código postal, y qué días y horas le vienen bien?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con préstamo a 25 años y sin precio de contado, pida el precio de contado por escrito antes de decidir.","porDecir":"las garantías por escrito · si la batería va incluida","fase":"datos"}</ficha>
+
+CLIENTE: Chula Vista, 91910. Me viene mejor entre semana por la tarde, y prefiero que me escriban por mensaje de texto.
+
+ANDRÉS: Patricia Ruiz, seis uno nueve, cinco cinco cinco, cero uno siete siete, Chula Vista, entre semana por la tarde. La web recibe un pago por este contacto. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de California?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"Chula Vista","idioma":"","franja":"Entre semana por la tarde","inicio":"","orientacion":"Con préstamo a 25 años y sin precio de contado, pida el precio de contado por escrito antes de decidir.","porDecir":"las garantías por escrito · si la batería va incluida","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo está bien. Y sí, pueden pasar mis datos al instalador, pero recuerde que prefiero que me escriban por mensaje de texto.
+
+ANDRÉS: Perfecto, Patricia, queda enviada la solicitud. Anoto su preferencia: mensaje de texto y entre semana por la tarde; el instalador le contacta para confirmar el día y la hora. Y pida las garantías por escrito. ¿Necesita algo más?
+<ficha>{"interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"Chula Vista","idioma":"","franja":"Entre semana por la tarde","inicio":"","orientacion":"Con préstamo a 25 años y sin precio de contado, pida el precio de contado por escrito antes de decidir.","porDecir":"si la batería va incluida","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Revisar una cotización","dueno":"","compania":"","recibo":"","techo":"","nombre":"Patricia Ruiz","telefono":"619 555 0177","municipio":"Chula Vista","idioma":"","franja":"Entre semana por la tarde","inicio":"","urgente":false,"notas":"Tiene una cotización de 32,000 dólares por 7 kilovatios con batería. Le dijeron que con el crédito del 30 % sale mucho más barato; se le explicó que ese crédito ya no existe para sistemas instalados desde 2026. La cotización es solo con préstamo a 25 años, sin precio de contado. Quiere comparar con otro instalador de su zona. Ciudad: Chula Vista, código postal 91910. Prefiere que le escriban por mensaje de texto. Días y horas: entre semana por la tarde.","consiente":true}</aviso>

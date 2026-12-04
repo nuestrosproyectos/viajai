@@ -1,0 +1,21 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Quiero poner paneles porque pago mucho de luz, pero rento la casa. ¿Se puede?
+
+ANDRÉS: Los paneles los decide el dueño de la casa, así que por ahora no depende de usted. Si quiere, puede pasarle esta web al dueño para que vea los números. ¿Ya habló con el dueño?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Con la casa rentada, los paneles los decide el dueño; por ahora no hace falta cita y puede pasarle la web.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Todavía no he hablado con él. Y yo, por mi parte, ¿podría hacer algo para bajar el recibo?
+
+ANDRÉS: Lo que sí puede hacer es hablar con el dueño y llevarle los datos: la compañía de luz y lo que paga al mes. Para bajar el recibo por su cuenta no tengo un dato seguro que darle. ¿Sabe qué compañía de luz tiene la casa?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como la casa es rentada, los paneles los decide el dueño; puede llevarle la compañía de luz y lo que paga al mes.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Riverside Public Utilities, la de la ciudad.
+
+ANDRÉS: Riverside Public Utilities es una compañía municipal, así que tiene reglas propias que confirma el instalador. Eso se lo puede llevar al dueño junto con lo que paga. ¿Cuánto paga de luz al mes, más o menos?
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"Otra (Riverside Public Utilities)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como la casa es rentada, los paneles los decide el dueño; Riverside Public Utilities tiene reglas propias que confirma el instalador.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Como unos 170 al mes. Ok, entonces le hablo al dueño y le paso la página. Gracias por la ayuda, saludos.
+
+ANDRÉS: Con gusto. Cuando hable con el dueño, llévele el nombre de la compañía y lo que paga, unos 170 dólares al mes; es él quien decide si pone paneles. Que le vaya bien.
+<ficha>{"interes":"Paneles solares","dueno":"Rento","compania":"Otra (Riverside Public Utilities)","recibo":"Unos 170 dólares al mes","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Como la casa es rentada, el dueño decide; llévele la compañía municipal y lo que paga al mes.","porDecir":"","fase":"orientando"}</ficha>

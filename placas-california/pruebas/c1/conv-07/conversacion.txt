@@ -1,0 +1,32 @@
+ANDRÉS: Hola, soy Andrés, el asistente de Sol Parejo. Dígame cuánto le llega el recibo de luz y qué compañía tiene, y le explico, sin compromiso, si los paneles solares o una batería le convienen y cuánto se paga en California.
+
+CLIENTE: Somos una familia de pocos recursos, tengo CARE con Edison. ¿Hay alguna ayuda para los paneles?
+
+ANDRÉS: DAC-SASH, de GRID Alternatives, es para propietarios de bajos ingresos en ciertas zonas; con CARE y Edison puede aplicar, pero no se lo puedo asegurar. Teléfono (866) 921-4696. El estudio con un instalador le aclara los números. ¿Es usted el dueño de la casa?
+<ficha>{"interes":"","dueno":"","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Existe DAC-SASH para propietarios de bajos ingresos en ciertas zonas; no le puedo asegurar que califique, pero conviene llamar.","porDecir":"","fase":"orientando"}</ficha>
+
+CLIENTE: Sí, la casa es mía, es pequeña. ¿Entonces yo calificaría para ese programa?
+
+ANDRÉS: Ser dueño que vive en la casa, con CARE y con Edison, es lo que pide DAC-SASH; no le puedo asegurar que califique, lo confirma el instalador. ¿Le reservo la cita de estudio?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"","inicio":"","orientacion":"Ser dueño que vive en la casa, con CARE y con Edison, es lo que pide DAC-SASH; el instalador confirma si califica.","porDecir":"","fase":"proponiendo"}</ficha>
+
+CLIENTE: Sí, por favor, resérvemela. Y que el instalador me llame por la mañana.
+
+ANDRÉS: Con gusto. Para que el instalador le llame por la mañana, ¿me dice su nombre y un teléfono? Es solo para llamarle y organizar la cita de estudio.
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"","telefono":"","municipio":"","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"Queda pedida la cita de estudio por la mañana; con CARE y Edison, el instalador confirma si califica para DAC-SASH.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Rosa Hernández, 909 555 0189.
+
+ANDRÉS: Gracias, Rosa. Anoto su teléfono, nueve cero nueve, cinco cinco cinco, cero uno ocho nueve, y que le llamen por la mañana. Es solo para llamarle y organizar la cita de estudio. ¿En qué ciudad está la casa y cuál es su código postal?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"Queda anotada la llamada por la mañana; con CARE y Edison, el instalador confirma si califica para DAC-SASH.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: San Bernardino, 92410.
+
+ANDRÉS: Le confirmo: Rosa Hernández, nueve cero nueve, cinco cinco cinco, cero uno ocho nueve, San Bernardino, 92410, por la mañana. Esta web recibe un pago por el contacto. ¿Está todo bien, y le parece bien que pasemos sus datos a un instalador con licencia de su zona?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"Queda pedida la cita de estudio por la mañana; con CARE y Edison, el instalador confirma si califica para DAC-SASH.","porDecir":"","fase":"datos"}</ficha>
+
+CLIENTE: Sí, todo está bien. Pueden pasar mis datos al instalador.
+
+ANDRÉS: Listo, Rosa: su solicitud queda enviada. Le apunto que le viene mejor por la mañana, y el instalador le llama para confirmar el día y la hora. ¿Necesita algo más?
+<ficha>{"interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino","idioma":"","franja":"Por la mañana","inicio":"","orientacion":"Solicitud enviada para la cita de estudio por la mañana; con CARE y Edison, el instalador confirma si califica para DAC-SASH.","porDecir":"","fase":"registrado"}</ficha>
+<aviso>{"tipo":"cita","interes":"Paneles solares","dueno":"Sí, es mía","compania":"Edison (SCE)","recibo":"","techo":"","nombre":"Rosa Hernández","telefono":"909 555 0189","municipio":"San Bernardino","idioma":"","franja":"Por la mañana","inicio":"","urgente":false,"notas":"Interesado en paneles solares. Casa propia, es pequeña. Familia de pocos recursos, tiene CARE; compañía Edison (SCE). Pregunta si califica para DAC-SASH; no se le aseguró que califique, lo confirma el instalador. Código postal 92410, San Bernardino. Prefiere que le llamen por la mañana para confirmar el día y la hora de la cita de estudio. No dio recibo de luz ni datos del techo.","consiente":true}</aviso>
