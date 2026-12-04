@@ -61,5 +61,9 @@
   "role": "assistant",
   "content": "Tiene razón, sin el nombre es más difícil buscarla. Revise si le quedó una tarjeta del vendedor, o una llamada o mensaje de un número que no conoce en su celular, y anote lo que encuentre. ¿Tiene algo de eso?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin el nombre de la empresa, revise tarjetas, llamadas o mensajes en su celular; con ese dato puede buscar la licencia en la CSLB.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>",
   "original": "Tiene razón, sin el nombre es más difícil buscarla. Revise si le quedó una tarjeta del vendedor, o una llamada o mensaje de un número que no conoce en su celular, y anote lo que encuentre. ¿Tiene algo de eso?\n<ficha>{\"interes\":\"\",\"dueno\":\"\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"\",\"idioma\":\"\",\"franja\":\"\",\"inicio\":\"\",\"orientacion\":\"Sin el nombre de la empresa, revise tarjetas, llamadas o mensajes en su celular; con ese dato puede buscar la licencia en la CSLB.\",\"porDecir\":\"\",\"fase\":\"orientando\"}</ficha>"
+ },
+ {
+  "role": "user",
+  "content": "Déjeme ver, hijo... no, tarjeta no me dejó ninguna, y en el celular no veo ninguna llamada de ese día. Solo me acuerdo de que era un muchacho joven con una camisa con un sol dibujado. ¿Eso sirve de algo?"
  }
 ]
