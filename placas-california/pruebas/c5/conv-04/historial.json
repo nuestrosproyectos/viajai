@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Patricia Ruiz, 619 555 0177. Prefiero que me escriban por mensaje de texto, entre semana por la tarde."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Patricia. Anoto que prefiere un mensaje de texto entre semana por la tarde. Para terminar la solicitud, ¿me dice su código postal en Chula Vista?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Mire si la cuota sube cada año, los años del contrato y qué pasa si vende la casa; compare el precio por vatio y pida las garantías por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Patricia. Anoto que prefiere un mensaje de texto entre semana por la tarde. Para terminar la solicitud, ¿me dice su código postal en Chula Vista?\n<ficha>{\"interes\":\"Revisar una cotización\",\"dueno\":\"Sí, es mía\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Patricia Ruiz\",\"telefono\":\"619 555 0177\",\"municipio\":\"Chula Vista\",\"idioma\":\"\",\"franja\":\"Entre semana por la tarde\",\"inicio\":\"\",\"orientacion\":\"Mire si la cuota sube cada año, los años del contrato y qué pasa si vende la casa; compare el precio por vatio y pida las garantías por escrito.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

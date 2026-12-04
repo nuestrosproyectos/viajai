@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Jesús Romero, el de mi papá. El teléfono es el mío: 661 555 0153."
+ },
+ {
+  "role": "assistant",
+  "content": "Gracias, Jesús. Apunto el estudio para un sábado, cuando estén todos. Para terminar, ¿me dice el código postal de Bakersfield?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, cuando estén todos\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Gracias, Jesús. Apunto el estudio para un sábado, cuando estén todos. Para terminar, ¿me dice el código postal de Bakersfield?\n<ficha>{\"interes\":\"\",\"dueno\":\"Es de mi familia\",\"compania\":\"\",\"recibo\":\"\",\"techo\":\"\",\"nombre\":\"Jesús Romero\",\"telefono\":\"661 555 0153\",\"municipio\":\"Bakersfield\",\"idioma\":\"\",\"franja\":\"Sábado, cuando estén todos\",\"inicio\":\"\",\"orientacion\":\"Ningún instalador puede prometer el ahorro exacto; lo calcula con los recibos de luz. Conviene que sus papás estén en el estudio, un sábado.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]

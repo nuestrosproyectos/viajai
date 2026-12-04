@@ -38,5 +38,10 @@
  {
   "role": "user",
   "content": "Está bien, entonces sí, resérvemelo. Si puede ser un sábado por la mañana, mejor."
+ },
+ {
+  "role": "assistant",
+  "content": "Perfecto, apunto el sábado por la mañana como su preferencia. Es solo para llamarle y organizar el estudio: ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares este verano y unos 150 en invierno\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>",
+  "original": "Perfecto, apunto el sábado por la mañana como su preferencia. Es solo para llamarle y organizar el estudio: ¿me dice su nombre y un teléfono?\n<ficha>{\"interes\":\"Paneles solares\",\"dueno\":\"Sí, es mía\",\"compania\":\"Edison (SCE)\",\"recibo\":\"380 dólares este verano y unos 150 en invierno\",\"techo\":\"\",\"nombre\":\"\",\"telefono\":\"\",\"municipio\":\"Fontana\",\"idioma\":\"\",\"franja\":\"Sábado por la mañana\",\"inicio\":\"\",\"orientacion\":\"Con Edison, la batería suele ayudar porque guarda lo que sobra de día; el estudio calcula si le conviene con sus recibos.\",\"porDecir\":\"\",\"fase\":\"datos\"}</ficha>"
  }
 ]
