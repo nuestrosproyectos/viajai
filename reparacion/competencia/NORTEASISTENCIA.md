@@ -23,7 +23,7 @@ Sacado de su mapa de páginas (sitemap.xml) y de sus 385 páginas, una a una. El
 - «4.9★ Valoración clientes» sale en las 385 páginas.
 - La cifra de «reparaciones realizadas» cambia en cada página: hay 119 cifras distintas (3036, 1859, 4540…).
 - Las opiniones se repiten entre páginas. «El técnico especialista fue muy eficiente. Resolvió el problema sin tener que volver. 100% recomendable.» sale en 73 páginas, con nombres y fechas («hace 1 semana») distintos.
-- Esto no está comprobado con ellos, pero tiene toda la pinta de texto generado. Las reseñas falsas están prohibidas en España (Ley de Competencia Desleal, reformada en 2022 con la directiva europea Omnibus). Es un punto débil suyo; no conviene copiarlo.
+- Esto no está comprobado con ellos, pero tiene toda la pinta de texto generado. Ellos no dicen de dónde salen las opiniones (no dicen que sean de Google), pero da igual: en España está prohibido presentar opiniones como si fueran de clientes reales si no lo son, vengan de donde vengan (Ley de Competencia Desleal, reformada con la directiva europea Omnibus por el Real Decreto-ley 24/2021, en vigor desde el 28-05-2022). No lo he comprobado con un abogado. Es un punto débil suyo; no conviene copiarlo.
 
 ## Lo que NO dice el mapa de páginas
 **El texto de sus anuncios no está en el mapa.** Los anuncios reales de Norte ya los guarda tu servidor de competencia (`/opt/auditoria/competencia/anuncios_vistos.json`). En Guipúzcoa nombran la marca en el título casi siempre: Balay 61 de 61, Bosch 42 de 44, Miele 9 de 10. Lo vio la sesión «Herramienta Google Ads: continuación». La web solo dice a qué página manda cada anuncio.
